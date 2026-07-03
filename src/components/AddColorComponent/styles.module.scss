@@ -1,0 +1,37 @@
+.addColorBox {
+
+    margin: 10px 0 10px 10px;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  
+  
+
+    .plusIcon {
+        width: 70px;
+        height: 70px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border: 2px dashed var(--primary);
+        border-radius: 15px;
+        box-shadow: 0px 0px 2px 1px #80808078;
+        
+        span{
+          font-size: 50px;
+          color: var(--primary);
+        height: auto;
+        display: inline;
+        }
+    }
+  
+  
+  }
+  .addColorText {
+    margin-left: 22px;
+    vertical-align: middle;
+    font-size: var(--f18);
+    color:var(--eirie-black);
+    margin-left: 10px;
+  }

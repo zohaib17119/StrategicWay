@@ -1,0 +1,237 @@
+.userImg50 {
+  width: 50px;
+  height: 50px;
+}
+
+.userInfo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  position: relative;
+  .userImg45 {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    overflow: hidden;
+  }
+  .time{
+    color: var(--gray);
+    font-size: var(--f10);
+    margin-left: 24px;
+    position: absolute;
+    bottom: 0;
+  }
+  .time.online{
+    display: block;
+    background: var(--light-green);
+    height: 8px;
+    width: 8px;
+    border-radius: 50%;
+  }
+}
+
+.imgFull {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.ChatMessageMain {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 10px 0;
+  font-size: var(--f15);
+  color: var(--xdark-gray);
+
+  .userTime {
+    margin-left: 10px;
+    font-weight: 400;
+  }
+}
+
+.username {
+  font-weight: 600;
+  color: var(--black);
+  font-size: var(--f16);
+  font-family: "Grpahik Regular", sans-serif;
+}
+
+.time {
+  color: var(--gray);
+  font-size: var(--f12);
+  font-family: "Grpahik Regular", sans-serif;
+}
+
+.time.online {
+  display: block;
+}
+
+.sender {
+  background-color: var(--primary);
+  color: white;
+  padding: 10px 15px;
+  border-radius: 0px 10px 10px 10px;
+  font-size: var(--f16);
+  font-family: "Grpahik Regular", sans-serif;
+  line-height: 22px;
+  overflow-wrap: break-word;
+  white-space: break-spaces;
+
+}
+
+.reciever {
+  padding: 10px 15px;
+  border-radius: 0px 10px 10px 10px;
+  background-color: var(--dull-white);
+  font-size: var(--f16);
+  font-family: "Grpahik Regular", sans-serif;
+  line-height: 22px;
+  overflow-wrap: break-word;
+  white-space: break-spaces;
+}
+.Edit{
+  margin-left: 15px;
+  color: var(--black);
+}
+.textMessage {
+  padding: 10px;
+}
+
+.replyButton {
+  margin: 10px 0;
+  font-size: var(--f14);
+  font-family: "Grpahik Regular", sans-serif;
+
+  .mainMsgLikeIcon{
+    font-size: large;
+    margin-bottom: 4px;
+  }
+  span {
+    margin-right: 5px;
+    color: var(--gray);
+  }
+  .liked{
+    color: var(--primary);
+   font-size: var(--f14);
+    svg{
+      fill: var(--primary);
+      font-size: large;
+    }
+  }
+}
+.uploadContent::-webkit-scrollbar-track {
+  -webkit-box-shadow: inset 0 0 6px rgba(0, 0, 0, 0.092);
+  background-color: #F5F5F5;
+  border-radius: 10px;
+  margin-top: 10px;
+}
+
+.uploadContent::-webkit-scrollbar {
+  width: 2px;
+  height: 10px;
+  background-color: #F5F5F5;
+}
+
+.uploadContent::-webkit-scrollbar-thumb {
+  background-color: rgba(128, 128, 128, 0.3);
+  border-radius: 10px;
+}
+
+.uploadContent{
+  overflow-x: auto;
+  .imgWrap {
+    display: flex;  
+    border-radius: 10px;
+    margin-bottom: 6px;
+    .attachParent{
+      position: relative;
+      width: 170px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 150px;
+      margin: 0 10px 10px 0 ;
+      background-color: var(--dull-white);
+
+    }
+    .attachmentHoverEffect {
+      position: absolute;
+      top: 20px;
+      left: 48%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      cursor: pointer;
+      transform: translate(-50%, -50%);
+      background-color: rgba(46, 43, 43, 0.76);
+      padding: 10px 8px;
+      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+      font-size: 12px;
+      opacity: 1;
+      transition: opacity 0.5s ease;
+      color: var(--white);
+      font-size: var(--f17);
+      overflow: hidden;
+      width: 168px;
+      z-index: 1;
+      border-radius: 2px 2px 0 0;
+      .headingOverflow {
+        width: 50%; /* Adjust as needed */
+        text-overflow: ellipsis !important; 
+        overflow: hidden !important;
+        white-space: nowrap !important;
+      }
+     
+  }
+  
+    video {
+      cursor: pointer;
+      border-radius: 5px;
+      margin-right: 6px;
+    }
+    audio{
+      margin-right: 6px;
+    }
+    .imagesStyling {
+      width: 100%;
+      width: 170px;
+      height: 150px;
+      object-fit: cover;
+      border-radius: 5px;
+      margin-right: 6px;
+      cursor: pointer;
+      background: white;
+      transition: all 0.2s ease-in;
+      &:hover {
+          filter: brightness(0.7);
+        }
+    }
+    .documentsStyling{
+      
+      width: 80px;
+      object-fit: contain;
+      border-radius: 5px;
+      padding: 10px;
+      background: white;
+      
+    }
+  }
+}
+
+.attachParent:hover .attachmentHoverEffect {
+  opacity: 1;
+}
+.native_file_uploader {
+  width: 6.25rem !important;
+  height: 6.25rem !important;
+  text-align: center;
+}
+.replied {
+  font-style: italic;
+}
+.dropDown{
+  ::after{
+    display: none;
+  }
+}

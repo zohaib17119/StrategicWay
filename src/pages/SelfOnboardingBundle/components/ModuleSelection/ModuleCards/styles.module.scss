@@ -1,0 +1,32 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  border: 2px solid #ccc;
+  border-radius: 8px;
+  padding: 12px;
+  cursor: pointer;
+  margin: 4px;
+  transition: border-color 0.3s;
+
+  .checkbox {
+    display: flex;
+    justify-content: space-between;
+    input[type='checkbox'] {
+      accent-color: #ccc;
+    }
+  }
+  .content {
+    p {
+      text-align: start;
+      max-height: 80px;
+      overflow-y: scroll;
+    }
+  }
+}
+
+.selected {
+  border-color: var(--primary);
+  .checkbox input[type='checkbox'] {
+    accent-color: var(--primary);
+  }
+}

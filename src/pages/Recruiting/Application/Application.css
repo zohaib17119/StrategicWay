@@ -1,0 +1,452 @@
+.application_main_wrapper {
+    width: 95%;
+}
+
+.application_inner_wrapper {
+    width: 100%;
+    display: flex;
+}
+.job_Applications {
+    width: 70%;
+    border-right: 1px solid lightgray;
+}
+.add_application_btn select{
+    border-radius: 25px;
+    width: 10vw;
+    padding: 5px;
+    border: none;
+    outline: none;
+    border: 1px solid grey;
+    display: flex;
+    justify-content: space-between;
+}
+.add_application_btn {
+    width: 100%;
+
+}
+.add_application_btn button {
+    height: 40px;
+    width: 200px;
+    border-radius: 30px;
+    border: none;
+    background-color: #2394AE;
+    color: #FFFFFF;
+    font-family: "Grpahik Regular", sans-serif;
+}
+
+.application_header {
+    width: 100%;
+    height: 70px;
+    display: flex;
+    align-items: center;
+}
+.application_header h2 {
+    font-family: "Grpahik Medium", sans-serif;
+}
+.jobs_table table{
+    width: 100%;
+}
+.jobs_table table tr{
+    height: 50px;
+    box-shadow: 0px 1px lightgrey ;
+}
+.jobs_table table tr th{
+     font-family: "Grpahik Light", sans-serif;
+    color: #b4b4b4;
+    font-style: italic;
+}
+.Application_div {
+    height: 25px;
+    width: 25px;
+    background-color: #2394AE;
+    border-radius: 50%;
+    color: #FFFFFF;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: var(--f10);
+}
+.job_title{
+    font-family: "Grpahik Regular", sans-serif;
+}   
+.job_title a{
+    color: #000000;
+    text-decoration: none;
+    font-family: "Grpahik Semibold", sans-serif;
+}
+.j_ob{
+    font-family: "Grpahik Regular", sans-serif;
+   
+}
+.application_status {
+    width: 100%;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    font-family: "Grpahik Regular", sans-serif;
+}
+.app_status_div {
+    width: 13px;
+    height: 13px;
+    margin-right:10px ;
+    border-radius: 50%;
+}
+.recommended_candidates {
+    width: 30%;
+    display: flex;
+    justify-content: center;
+    right: 0;
+}
+
+.recommended_inner_wrapper{
+    width: 90%;
+}
+.recommended_header{
+    width: 100%;
+    background-color: #FFFFFF;
+    z-index: 1;
+}
+.recommrnded_search{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.recommrnded_search .MuiPaper-elevation {
+    border-radius: 25px;
+}
+
+.recommrnded_search .MuiIconButton-root {
+    background-color: #2394AE;
+    position: relative;
+    color: #FFFFFF;
+    right: -3%;
+}
+
+.recommrnded_search .MuiIconButton-root :hover {
+    position: relative !important;
+    right: -3% !important;
+    color: #000000;
+    border-radius: 50%;
+    background-color: #2394AE;
+}
+.recommended_title{
+    width: 100%;
+    height: 70px;
+    display: flex;
+    align-items: center;
+}
+.recommended_title h4{
+    font-size: var(--f24);
+}
+.filter_sort{
+    width: 100%;
+    margin-bottom: 10px;
+}
+.filter_sort select{
+    width: 80px;
+    height: 30px;
+    border-radius: 25px;
+    margin-right: 25px;
+    border: none;
+    outline: none;
+    padding: 0 5px;
+    border: 1px solid #b4b4b4;
+    font-size: var(--f11);
+}
+.recommended_card_container{
+    height:48vh;
+    overflow: scroll;
+}
+.recommended_card_container::-webkit-scrollbar{
+    display: none;
+}
+.recommended_card{
+    width: 100%;
+    height: 150px;
+    box-shadow: 2px 2px  5px #edededb5;
+    border-radius: 10px;
+    margin: 20px 0; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.r_card_header{
+    width: 100%;
+    height: 20%; 
+}
+.r_card_header p{
+    color: #2394AE;
+    font-family: "Grpahik Medium", sans-serif;
+    text-transform: uppercase;
+    font-size: var(--f12);
+    margin: 10px 0;
+}
+.recommended_user{
+    width: 100%;
+    height: 70%;
+    display: flex;
+    align-items: center;
+}
+.devloper_image{
+    width: 15%;
+    height: 80%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.devloper_image img{
+    width: 100%;
+    border-radius: 50%;
+}
+.devloper_name{
+    width: 40%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+   justify-content: center;
+   margin-left: 10px;
+}
+.devloper_name h4{
+    font-family: "Grpahik Semibold", sans-serif;
+    margin: 0;
+    font-size: var(--f20);
+}
+.devloper_name span{
+    font-family: "Grpahik Semibold", sans-serif;
+    color: #2394AE;
+    font-size: var(--f14);
+    margin: 5px 0;
+}
+.devloper_apply{
+    width: 35%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+}
+.devloper_apply button{
+    width: 95%;
+    height: 30px;
+    border-radius: 30px;
+    margin-top: 20px;
+    border: none;
+    background-color: #2394AE;
+    color: #FFFFFF;
+    font-family: "Grpahik Regular", sans-serif;
+    font-size: var(--f13);
+}
+
+.addapplication_wrapper{
+    width: 95%;
+}
+.Application_Upload_btn{
+    height: 40px;
+    width: 180px;
+    border-radius: 30px;
+    border: none;
+    background-color: #BF161F;
+    color: #FFFFFF;
+    font-family: "Grpahik Regular", sans-serif;
+    margin-bottom: 10px;
+}
+.Application_save{
+    width: 100px;
+    height: 40px;
+    margin: 5px;
+    border: none;
+    background-color: #BF161F;
+    color: #FFFFFF;
+    border-radius: 30px;
+}
+
+
+@media(max-width:1515px){
+    .recommended_title h4{
+        font-size: var(--f22);
+    }
+}
+@media(max-width:1389px){
+    .recommended_title h4{
+        font-size: var(--f20);
+    }
+}
+@media(max-width:1262px){
+    .recommended_title h4{
+        font-size: var(--f18);
+    }
+}
+@media(max-width:1136px){
+    .recommended_title h4{
+        font-size: var(--f16);
+    }
+}
+@media(max-width:1218px){
+    .filter_sort select{
+        width: 90px;
+        height: 30px;
+        border-radius: 25px;
+        margin-right: 20px;
+        border: none;
+        outline: none;
+        padding: 0 5px;
+        border: 1px solid #000000;
+    }
+}
+@media(max-width:1218px){
+    .filter_sort select{
+        width: 80px;
+        height: 30px;
+        border-radius: 25px;
+        margin-right: 15px;
+        border: none;
+        outline: none;
+        padding: 0 5px;
+        border: 1px solid #000000;
+    }
+}
+
+
+/* ============ */
+@media(max-width:1430px){
+    .devloper_name h4{
+        font-family: "Grpahik Semibold", sans-serif;
+        margin: 0;
+        font-size: var(--f18);
+    }
+}
+@media(max-width:1287px){
+    .devloper_name h4{
+        font-family: "Grpahik Semibold", sans-serif;
+        margin: 0;
+        font-size: var(--f16);
+    }
+}
+@media(max-width:1144px){
+    .devloper_name h4{
+        font-family: "Grpahik Semibold", sans-serif;
+        margin: 0;
+        font-size: var(--f14);
+    }
+
+}
+@media(max-width:1488px)
+{
+    .devloper_apply button{
+        width: 100%;
+        height: 30px;
+        border-radius: 30px;
+        margin-top: 20px;
+        border: none;
+        background-color: #2394AE;
+        color: white;
+        font-family: "Grpahik Regular", sans-serif;
+        font-size: var(--f12);
+    }
+}
+@media(max-width:1383px)
+{
+    .devloper_apply{
+        width: 40%;
+        height: 100%;
+        display: flex;
+        align-items: center;
+    }
+    .devloper_apply button{
+        width: 100%;
+        height: 30px;
+        border-radius: 30px;
+        margin-top: 20px;
+        border: none;
+        background-color: #2394AE;
+        color: #FFFFFF;
+        font-family: "Grpahik Regular", sans-serif;
+        font-size: var(--f11);
+    }
+}
+@media(max-width:1060px)
+{
+    .devloper_apply{
+        width: 45%;
+        height: 100%;
+        display: flex;
+        align-items: center;
+    }
+    .devloper_apply button{
+        width: 100%;
+        height: 30px;
+        border-radius: 30px;
+        margin-top: 20px;
+        border: none;
+        background-color: #2394AE;
+        color: #FFFFFF;
+        font-family: "Grpahik Regular", sans-serif;
+        font-size: var(--f11);
+    }
+}
+@media(max-width:1314px){
+    .job_title{
+        font-family: "Grpahik Bold", sans-serif;
+        font-size: var(--f14);
+    } 
+    .j_ob{
+        font-size: var(--f14);
+    }
+    .application_status {
+        width: 80%;
+        height: 50px;
+        display: flex;
+        align-items: center;
+        justify-content: flex-start;
+        font-family: "Grpahik Regular", sans-serif;
+        font-size: var(--f14);
+    }
+}
+@media(max-width:1264px){
+    .job_title{
+        font-family: "Grpahik Bold", sans-serif;
+        font-size: var(--f13);
+    } 
+    .j_ob{
+        font-size: var(--f13);
+    }
+    .application_status {
+        width: 80%;
+        height: 50px;
+        display: flex;
+        align-items: center;
+        justify-content: flex-start;
+        font-family: "Grpahik Regular", sans-serif;
+        font-size: var(--f13);
+    }
+}
+@media(max-width:1111px){
+    .job_title{
+        font-family: "Grpahik Bold", sans-serif;
+        font-size: var(--f12);
+    } 
+    .j_ob{
+        font-size: var(--f12);
+    }
+    .application_status {
+        width: 80%;
+        height: 50px;
+        display: flex;
+        align-items: center;
+        justify-content: flex-start;
+        font-family: "Grpahik Regular", sans-serif;
+        font-size: var(--f12);
+    }
+}
+.job_pagination ul{
+    width: 100%;
+    height: 80px;
+    align-items: center;
+    display: flex !important;
+    justify-content: center;
+    font-family: "Grpahik Regular", sans-serif;
+}
+.job_pagination ul li button{
+    color: #b4b4b4;
+}

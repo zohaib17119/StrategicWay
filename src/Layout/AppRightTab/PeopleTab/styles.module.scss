@@ -1,0 +1,22 @@
+.peopleTabContainer {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  padding-bottom: 20px;
+}
+
+.peopleTabContent {
+
+  .peopleTabCardWrap {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+    padding: 2px;
+    justify-content: space-between;
+
+    .peopleTabCard {
+      width: calc(100% / 2 - 5px);
+    }
+  }
+}

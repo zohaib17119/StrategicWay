@@ -1,0 +1,47 @@
+.playerMain {
+  padding: 20px;
+  max-width: 800px;
+  margin: 20px auto;
+  .noDataFoundError {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column-reverse;
+    margin-top: 25vh;
+  }
+  .playerAnalysis {
+    font-family: "Grpahik Regular", sans-serif;
+    line-height: 1.6;
+    height: 89vh;
+    overflow-y: scroll;
+    background: #f4f9fc;
+    box-shadow: 0 0 25px var(--primary)59;
+
+    h3 {
+      font-size: 1.5rem;
+      margin-bottom: 10px;
+      color: #333;
+    }
+
+    p {
+      font-size: 1rem;
+      margin-bottom: 20px;
+      text-indent: 30px; 
+    }
+
+    ul {
+      margin: 20px 0;
+      padding-left: 20px;
+      list-style-type: disc;
+
+      li {
+        margin-bottom: 10px;
+        font-size: 1rem;
+      }
+    }
+
+    strong {
+      color: var(--primary);
+    }
+  }
+}

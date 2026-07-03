@@ -1,0 +1,34 @@
+.card {
+    background: white;
+    box-shadow: 0 0 10px rgba(128, 128, 128, 0.473);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    width: 19%;
+    border-radius: 10px;
+    height: 130px;
+    cursor: pointer;
+
+    .cardContent {
+        p {
+
+            font-weight: 500;
+            font-size: 16px;
+            line-height: 17.6px;
+            letter-spacing: 0%;
+            text-transform: capitalize;
+            margin: 0 0 20px 0 ;
+            text-align: center;
+        }
+
+        h3 {
+            font-weight: 500;
+            font-size: 40px;
+            line-height: 44px;
+            letter-spacing: 0%;
+            text-transform: uppercase;
+            text-align: center;
+        }
+    }
+}

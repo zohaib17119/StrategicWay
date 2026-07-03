@@ -1,0 +1,38 @@
+.DirectChatMessagesMainContainer {
+    height: calc(100vh - 420px);
+    overflow-y: scroll;
+    scroll-behavior: smooth;
+}
+
+.DirectChatMainDate {
+    color: #4E5D78;
+    text-align: center;
+    font-family: 'Roboto Regular', sans-serif;
+    font-size: var(--f12);
+}
+
+.DirectChatNewMessageNotification {
+    text-align: center;
+    font-family: 'Roboto Medium', sans-serif;
+    font-size: var(--f14);
+    color: var(--red);
+}
+
+.NoDirectMessageNotification {
+    color: var(--secondary);
+    font-size: var(--f20);
+    font-family: "Roboto Medium", sans-serif;
+    color: #4E5D78;
+    margin-top: 30px;
+    transition: 0.2s ease-in-out;
+    text-align: center;
+}
+.BgNew {
+     position: absolute;
+    z-index: 1000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000;
+    width: 100px;
+    top: 59%;
+    left: 70%;
+    height: 50px;
+    background-color: red;
+}

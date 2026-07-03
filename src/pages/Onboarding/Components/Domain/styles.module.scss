@@ -1,0 +1,58 @@
+.loginInps_main {
+  p {
+    text-align: left;
+    padding: 2px 15px;
+  }
+}
+
+.dFlexRow {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+}
+
+.signUpMain {
+  flex-direction: column;
+  max-width: 500px;
+  margin: 0 auto;
+  text-align: center;
+  .w100 {
+    width: 100%;
+  }
+  .signUpForm {
+    margin-top: 20px;
+    > div {
+      display: block;
+      position: relative;
+      margin: auto;
+    }
+    h4,
+    p,
+    ul{
+      text-align: start;
+    }
+    .rememText {
+      display: flex;
+      justify-content: space-between;
+      font-size: var(--f16);
+      color: var(--gray45);
+      margin: 15px 0;
+      cursor: pointer;
+      span {
+        padding-left: 10px;
+      }
+    }
+  }
+}
+
+@media (max-width: 1600px) {
+  .signUpMain {
+    padding: 20px;
+  }
+  .signUpForm{
+    input{
+      min-height: 40px !important;
+      padding: 10px 30px;
+    }
+  }
+}

@@ -1,0 +1,103 @@
+
+body {
+    .inputLabel{
+    color: var(--primary);
+    font-size: var(--f18);
+    font-family: "Grpahik Medium", sans-serif;
+    font-weight: 400;
+}
+}
+.uploadedthumb {
+  .upinput {
+    z-index: 0;
+  }
+}
+.inpGroupName{
+    border-bottom: 1px solid #ccc;
+}
+.discription{
+    border-bottom: 1px solid #ccc;
+    margin-bottom: 20px;
+    
+}
+
+.videoIcon {
+  color: var(--primary);
+  font-size: var(--f30);
+  margin: 10px;
+  path {
+    color: var(--primary);
+    stroke: var(--primary);
+  }
+}
+
+.uploadedv .upinput {
+  height: 630px;
+}
+
+.fileUploader{
+  label{
+    padding: 50px 0; 
+  }
+}
+
+.upinput {
+  border-radius: 10px;
+  border: 3px dashed var(--primary);
+  padding: 30px;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  min-height: 250px;
+  width: 300px;
+  justify-content: center;
+  flex-direction: column;
+  left: 0;
+  position: relative;
+  z-index: 10;
+  .videoIcon {
+    transform: translateY(-10px);
+  }
+
+  label {
+    padding: 10px;
+    display: table;
+    color: #fff;
+    background-color: var(--primary);
+    border: 2px solid var(--primary);
+    font-size: var(--f18);
+    padding: 10px 20px;
+    align-items: center;
+    justify-content: center;
+    color: var(--white);
+    border-radius: 50px;
+    text-align: center;
+    transition: all 0.5s ease-in-out;
+    font-family: "Grpahik Medium", sans-serif;
+    width: 260px !important;
+    cursor: pointer;
+    transform: translateY(-10px);
+
+    svg {
+      margin-right: 5px;
+      margin-top: -3px;
+    }
+  }
+
+  input[type="file"] {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    opacity: 0;
+    cursor: pointer;
+    height: 100%;
+  }
+  &:after {
+    content: "or drag file";
+    position: absolute;
+    left: 50%;
+    top: 180px;
+    transform: translate(-50%, -50%);
+  }
+}

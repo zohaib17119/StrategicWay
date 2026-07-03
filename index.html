@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="cache-control" content="no-cache, no-store, must-revalidate">
+    <meta http-equiv="expires" content="0">
+    <meta http-equiv="pragma" content="no-cache">
+
+    <!-- Dynamic Favicon Script -->
+    <script>
+        (function () {
+            try {
+                const tenantId = '%VITE_APP_ID%';
+                var isstretegicApp = tenantId === '7bexo4s9';
+
+                var link = document.createElement('link');
+                link.rel = 'icon';
+                link.type = 'image/png';
+                link.href = isstretegicApp ?
+                    '/icons/MDHI-Black.png' :
+                    'https://stgstretegic.blob.core.windows.net/dashboard-assets/NewDesignAssests/Logo/stretegicLogo.png';
+
+                document.head.appendChild(link);
+            } catch (error) {
+                // Fallback to default favicon
+                var link = document.createElement('link');
+                link.rel = 'icon';
+                link.type = 'image/png';
+                link.href = 'https://stgstretegic.blob.core.windows.net/dashboard-assets/NewDesignAssests/Logo/stretegicLogo.png';
+                document.head.appendChild(link);
+            }
+        })();
+    </script>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Dynamic Open Graph Meta Tags Script -->
+    <script>
+        (function () {
+            try {
+                const tenantId = '%VITE_APP_ID%';
+                var isstretegicApp = tenantId === '7bexo4s9';
+
+                // Set og:title
+                var ogTitle = document.createElement('meta');
+                ogTitle.setAttribute('property', 'og:title');
+                ogTitle.content = isstretegicApp ? 'stretegic' : 'stretegic Inc.';
+                document.head.appendChild(ogTitle);
+
+                // Set og:site_name
+                var ogSiteName = document.createElement('meta');
+                ogSiteName.setAttribute('property', 'og:site_name');
+                ogSiteName.content = isstretegicApp ? 'stretegic' : 'stretegic Inc.';
+                document.head.appendChild(ogSiteName);
+
+                // Set og:image
+                var ogImage = document.createElement('meta');
+                ogImage.setAttribute('property', 'og:image');
+                ogImage.content = isstretegicApp ?
+                    window.location.origin + '/icons/MDHI-Black.png' :
+                    'https://stgstretegic.blob.core.windows.net/dashboard-assets/NewDesignAssests/Logo/stretegicLogo.png';
+                document.head.appendChild(ogImage);
+
+                // Set og:type
+                var ogType = document.createElement('meta');
+                ogType.setAttribute('property', 'og:type');
+                ogType.content = 'website';
+                document.head.appendChild(ogType);
+
+                // Set og:description
+                var ogDescription = document.createElement('meta');
+                ogDescription.setAttribute('property', 'og:description');
+                ogDescription.content = isstretegicApp ?
+                    'stretegic - Your business consulting platform' :
+                    'stretegic - Building better workplace cultures';
+                document.head.appendChild(ogDescription);
+
+                // Set twitter card
+                var twitterCard = document.createElement('meta');
+                twitterCard.setAttribute('name', 'twitter:card');
+                twitterCard.content = 'summary_large_image';
+                document.head.appendChild(twitterCard);
+            } catch (error) {
+                // Fallback to default meta tags
+                console.error('Error setting Open Graph meta tags:', error);
+            }
+        })();
+    </script>
+
+    <!-- Dynamic Title Script -->
+    <script>
+        (function () {
+            try {
+                const tenantId = '%VITE_APP_ID%';
+
+                var isstretegicApp = tenantId === '7bexo4s9';
+                document.title = isstretegicApp ? 'stretegic' : 'stretegic Inc.';
+            } catch (error) {
+                document.title = 'stretegic Inc.';
+            }
+        })();
+    </script>
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" type="text/css" charset="UTF-8"
+        href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.6.0/slick.min.css" />
+    <link rel="stylesheet" type="text/css"
+        href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.6.0/slick-theme.min.css" />
+    <script src="https://embedded.latenode.com/static/sdk/0.1.4.js"></script>
+    <meta charset="UTF-8" />
+    <meta http-equiv="cache-control" content="no-cache, no-store, must-revalidate">
+    <meta http-equiv="expires" content="0">
+    <meta http-equiv="pragma" content="no-cache">
+    <link rel="icon" type="image/svg+xml"
+        href="https://stgstretegic.blob.core.windows.net/dashboard-assets/NewDesignAssests/Logo/stretegicLogo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>stretegic Inc.</title>
+    <!-- Bootstrap 5 CSS -->
+    <script
+        src="https://www.google.com/recaptcha/enterprise.js?render=6LfKAUIsAAAAALduAYvu7E1175Mdamu2l3EytrCm"></script>
+
+    <!-- stg script  -->
+    <!-- <script src="https://cdn.userway.org/widget.js" data-account="nLw5ZL81bE"></script> -->
+
+
+    <!-- <script>
+    (function (d) {
+      var s = d.createElement("script");
+      /* uncomment the following line to override default position*/
+      /* s.setAttribute("data-position", 1);*/
+      /* uncomment the following line to override default size (values: small, large)*/
+      /* s.setAttribute("data-size", "large");*/
+      /* uncomment the following line to override default language (e.g., fr, de, es, he, nl, etc.)*/
+      /* s.setAttribute("data-language", "null");*/
+      /* uncomment the following line to override color set via widget (e.g., #053f67)*/
+      /* s.setAttribute("data-color", "#0048FF");*/
+      /* uncomment the following line to override type set via widget (1=person, 2=chair, 3=eye, 4=text)*/
+      /* s.setAttribute("data-type", "1");*/
+      /* s.setAttribute("data-statement_text:", "Our Accessibility Statement");*/
+      /* s.setAttribute("data-statement_url", "http://www.example.com/accessibility";*/
+      /* uncomment the following line to override support on mobile devices*/
+      /* s.setAttribute("data-mobile", true);*/
+      /* uncomment the following line to set custom trigger action for accessibility menu*/
+      /* s.setAttribute("data-trigger", "triggerId")*/
+      s.setAttribute("data-position", "3"); // Bottom-right (correct)
+      s.setAttribute("data-account", "nLw5ZL81bE");
+      s.setAttribute("src", "https://cdn.userway.org/widget.js");
+      (d.body || d.head).appendChild(s);
+    })(document)
+  </script> -->
+</head>
+
+<body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-kenU1KFdBIe4zVF0s0G1M5b4hcpxyD9F7jL+jjXkk+Q2h455rYXK/7HAuoJl+0I4"
+        crossorigin="anonymous"></script>
+
+    <!-- stg -->
+    <!-- <script src="https://cdn.userway.org/widget.js" data-account="nLw5ZL81bE" data-position="3"> </script> -->
+    <!-- tuskegee  -->
+    <script src="https://cdn.userway.org/widget.js" data-account="eJf8yHeWnA" data-position="3"></script>
+
+</body>
+
+</html>

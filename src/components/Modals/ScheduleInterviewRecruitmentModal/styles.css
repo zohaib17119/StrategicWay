@@ -1,0 +1,70 @@
+.custom-content-class {
+  border-radius: 25px;
+}
+.custom-input-field {
+  border: none;
+  border-bottom: 1px solid #ced4da;
+  border-radius: 0.0rem;
+}
+.custom-input-field:focus {
+  color: #212529;
+  background-color: #fff;
+  outline: 0;
+  box-shadow: none;
+}
+.custom-input-field:disabled,
+.custom-input-field[readonly] {
+  background-color: transparent;
+  opacity: 1;
+}
+.custom-input-area:focus {
+  color: #212529;
+  background-color: #fff;
+  border: none;
+  outline: 0;
+  box-shadow: none;
+}
+
+.interviewScheduleModal h6 {
+  text-align: left;
+  font-family: 'Grpahik Medium', sans-serif;
+  font-size: var(--f20);
+}
+.interviewScheduleModal input{
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: var(--f20);
+}
+.interviewScheduleModal textarea{
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: var(--f20);
+}
+
+
+.customTagStyleForScheduleINterview input{
+  margin: 3px;
+  width: auto!important;
+  flex-grow: 1;
+}
+.customTagStyleForScheduleINterview .customTagsForScheduleInterview{
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: var(--f20);
+  border-radius: 50px;
+  color: var(--black);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  padding-left: 12px;
+  padding-right: 12px;
+  white-space: nowrap;
+  background-color: var(--grayHsl) !important;
+}
+.customTagStyleForScheduleINterview .rti--container *{
+  padding-left: 10px !important;
+}
+
+
+.customTagStyleForScheduleINterview [aria-labelledby="email"] {
+  display: flex;
+  border-bottom: 1px solid lightgrey !important;
+  border-radius: 0.0rem;
+  padding-bottom: 0;
+}

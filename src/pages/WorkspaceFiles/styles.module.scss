@@ -1,0 +1,150 @@
+.WorkspaceInfoMainWrapper {
+    margin: 20px 0px;
+}
+.WorkspaceMainWrapper{
+    padding: 0 5px;
+}
+.WorkspaceActionsMainWrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.TopButtonsMainWrapper {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+}
+
+.SearchWrapper {
+    width: 100% !important;
+}
+
+.SettingIcon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 42px;
+    width: 45px;
+    background-color: #dadbdd;
+    border-radius: 30px;
+    cursor: pointer;
+}
+
+.FiltersMainWrapper {
+    margin-top: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    font-size: var(--f16) !important;
+    gap: 15px;
+
+}
+
+.FilterMain {
+    gap: 5px;
+    display: flex;
+    color: var(--primary);
+    cursor: pointer;
+}
+
+.FilterChipMainWrapper {
+    margin-top: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+.FilterChip {
+    display: flex;
+    cursor: pointer;
+    align-items: center;
+    border: 1px solid var(--black);
+    padding: 0.5rem 1rem;
+    gap: 10px;
+    border-radius: 20px;
+    margin: 0px 2px;
+}
+
+.FilterChip.Active {
+    background-color: var(--primary);
+    color: var(--white);
+    border: 1px solid var(--primary);
+}
+
+.FilterChipNameMain {
+    font-size: var(--f13) !important;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.WorkspaceFoldersMainWrapper {
+    height: calc(80vh - 145px);
+    overflow-y: scroll;
+}
+
+.FolderMainWrapper {
+    margin-top: 20px;
+    padding-top: 5px;
+}
+
+.FolderHeaderMain {
+    display: flex;
+    align-items: center;
+    font-family: "Grpahik Medium", sans-serif;
+    text-transform: capitalize;
+    font-size: var(--f28);
+    font-family: "Grpahik Medium", sans-serif !important;
+
+}
+
+.FolderSliderMain {
+    width: 100%;
+    padding: 10px 0px 10px 0px;
+}
+
+.UploadFileMain {
+    width: 270px;
+    height: 230px;
+    border-style: dashed;
+    border-radius: 0.637rem;
+    margin: 0rem 0.625rem 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-color: var(--primary);
+    cursor: pointer;
+    color: var(--primary);
+}
+
+.NotFoundMsg {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+
+.PollsHeading {
+    margin-top: 10px;
+    font-family: "Grpahik Medium", sans-serif;
+    text-transform: capitalize;
+    font-size: var(--f28);
+    font-family: "Grpahik Medium", sans-serif !important;
+}
+.DisabledDropdown {
+    pointer-events: none; 
+    opacity: 0.6; 
+    cursor: not-allowed!important; 
+}
+  
+@media(max-width:560px){
+    .WorkspaceInfoMainWrapper{
+        margin: 5px 0;
+    }
+    .WorkspaceActionsMainWrapper{
+        flex-direction: column;
+    }
+}

@@ -1,0 +1,22 @@
+.time {
+    color: var(--gray);
+    font-size: var(--f10);
+    position: absolute;
+}
+
+.time.online {
+    background: var(--light-green);
+    height: 8px;
+    width: 8px;
+    border-radius: 50%;
+
+
+}
+
+.time.offline {
+    background: var(--grayHsl);
+    height: 8px;
+    width: 8px;
+    border-radius: 50%;
+
+}

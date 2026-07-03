@@ -1,0 +1,69 @@
+.MainSectionWrapper {
+  padding: 0 30px;
+
+  .MyRobiHeaderMainWrapper {
+    height: 15vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+
+    .MyRobiIcon {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+
+      .robiglow {
+        cursor: pointer;
+        position: relative;
+        width: 72px !important;
+        max-height: 72px !important;
+        background-size: 400%;
+        border-radius: 12px;
+        background-color: var(--primary);
+        z-index: 0;
+        border: 2px solid #fff;
+        filter: brightness(1);
+        margin-right: 10px;
+
+        img {
+          width: 70px !important;
+          height: 70px !important;
+        }
+      }
+    }
+  }
+
+  .MyRobiMainSectionWrapper {
+    overflow-y: scroll;
+    height: calc(100vh - 260px);
+
+    .MainCallCardsBody {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-top: 40px;
+
+      .MainCallCards {
+        border-radius: 10px;
+        box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 6px;
+        width: 225px;
+        height: 104px;
+        padding: 20px;
+        text-align: center;
+      }
+    }
+  }
+}
+@media (max-width: 740px) {
+  .MainCallCards {
+    width: 100% !important;
+  }
+}
+@media (max-width: 780px) {
+  .RobiInfo {
+    flex-wrap: wrap;
+  }
+}

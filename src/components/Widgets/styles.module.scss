@@ -1,0 +1,157 @@
+.strategyBox {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  gap: 20px;
+  padding: 20px 0;
+
+  .headingBox {
+    padding: 20px 30px;
+    margin: 0 0 20px;
+  }
+  .headingBoxFlex {
+    padding: 20px 30px;
+    margin: 0 0 20px;
+    display: flex;
+    align-items: center;
+  }
+  .questionBox {
+    margin: 0 0 20px;
+    p {
+      padding: 10px 30px;
+      font-size: var(--f16);
+      font-family: "Grpahik Regular", sans-serif;
+      color: var(--eirie-black);
+      white-space: pre-line;
+    }
+  }
+  .ansBox {
+    padding: 30px 50px 30px 30px;
+    min-height: 150px;
+    position: relative;
+    p {
+      font-size: var(--f20);
+      font-family: "Grpahik Semibold", sans-serif;
+    }
+    .editIcon {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      button {
+        font-size: var(--f20);
+      }
+    }
+  }
+
+  .strategyImg {
+    width: 55px;
+    margin-top: 15px;
+
+    > div {
+      margin: 0 auto;
+    }
+  }
+  .strategyText {
+    width: calc(100% - 55px);
+  }
+}
+.show {
+  display: inline-block;
+}
+.hide {
+  display: none;
+}
+.editorPara {
+  display: block;
+  background-color: var(--white);
+  min-height: 80px;
+  padding: 15px;
+  outline: none;
+}
+.saveBtn {
+  button {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+  }
+}
+
+.cardsAudit {
+  padding: 20px 18px 50px 30px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+
+.boxQuest{
+  margin-top: 20px;
+  max-width: 300px;
+  flex: 0 0 100%;
+  width: 100%;
+  background: var(--white);
+  padding: 30px;
+  margin-right: 20px;
+  box-shadow: 0px 3px 6px #efefef;
+  border-radius: 11px;
+  .boxHeading{
+      text-align: center;
+      border-bottom: 1px solid #efefef;
+      padding-bottom: 10px;
+      margin-bottom: 30px;
+  }
+  .ansRadio{
+      p{
+          font-size: var(--f16);
+          font-family: "Grpahik Regular", sans-serif;
+          color: var(--black);
+          margin: 0;
+          text-align-last: left;
+      }
+      ul{
+          display: flex;
+          gap: 10px;
+          align-items: center;
+          padding: 10px 22px;
+      }
+      li{
+          display: inline-flex;
+          gap: 10px;
+          align-items: center;
+          label{
+              margin: 0;
+              font-size: var(--f14);
+              color: var(--gray);
+              padding: 0;
+              cursor: pointer;
+              font-family: "Grpahik Regular", sans-serif;
+          }
+      }
+  }
+}
+.mainWrapper{
+  padding-left: 75px;
+}
+@media (max-width: 600px) {
+  .mainWrapper{
+  padding-left:0;
+}
+  .strategyText{
+    width: 100% !important;
+  }
+   .strategyImg {
+    display: none;
+   }
+   .headingBoxFlex{
+    display: block !important;   
+  }
+  .headingBoxFlex{
+    h4{
+      font-size: var(--f18) !important;
+    }
+  }
+  .questionBox{
+    p{
+      padding: 10px 0px !important; }
+  }
+}

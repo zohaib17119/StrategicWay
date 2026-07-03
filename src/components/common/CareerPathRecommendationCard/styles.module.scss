@@ -1,0 +1,42 @@
+.CareerCardMain {
+  border-radius: 17px;
+  box-shadow: 0px 4px 10px 0px rgba(0, 0, 0, 0.10);
+  padding: 10px 20px;
+  margin: 20px 0px 20px 0px;
+  width: 85%;
+  cursor: pointer;
+
+  .SkillsHeading {
+    color: var(--gray);
+    padding: 2px 0px;
+    text-transform: capitalize;
+    font-family: "Grpahik Medium", sans-serif !important;
+    font-size: var(--f12) !important;
+    text-overflow: ellipsis;
+    overflow: hidden;
+    white-space: nowrap;
+  }
+
+
+  .RecommendationHeading {
+    padding: 2px 0px;
+    font-family: "Grpahik Medium", sans-serif !important;
+    font-size: var(--f20) !important;
+  }
+
+  .RecommendationDescription {
+    padding: 2px 0px;
+    font-size: var(--f14) !important;
+    font-family: "Grpahik Regular", sans-serif !important;
+  }
+}
+
+.CareerCardMain.Active {
+  .RecommendationHeading {
+    color: var(--primary) !important;
+  }
+
+  .RecommendationDescription {
+    color: var(--primary) !important;
+  }
+}

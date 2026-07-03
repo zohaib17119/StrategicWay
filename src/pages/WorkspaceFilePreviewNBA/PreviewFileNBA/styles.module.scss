@@ -1,0 +1,144 @@
+.myFileInputField {
+  border: none;
+  border-bottom: 1px solid var(--silver);
+}
+.uploadPostBtn {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.loadingOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.8); // Black background with opacity
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999; // High z-index to overlay everything
+}
+.DashboardMainWrapper {
+  height: auto;
+  overflow-y: scroll;
+}
+
+
+.DropdownMainWrapper {
+  position: relative;
+  cursor: pointer;
+  margin: 10px 0px;
+  background-color: white;
+  font-size: var(--f16);
+  width: 200px;
+
+}
+
+.DropdownMain {
+  height: 45px;
+  display: flex;
+  width: 90%;
+  justify-content: space-between;
+  border: 1px solid black;
+  font-family: "Grpahik Regular", sans-serif;
+  background-color: transparent;
+  color: black;
+  border-radius: 23px;
+  align-items: center;
+  padding: 10px;
+}
+
+.DropdownMenuMain {
+  border-radius: 0 0 23px 23px;
+  width: 90%;
+  z-index: 1;
+  border-bottom: 1px solid black;
+  border-right: 1px solid black;
+  border-left: 1px solid black;
+  top: 26.7px;
+  position: absolute;
+  padding: 10px 0px;
+  font-family: "Grpahik Regular", sans-serif;
+  background-color: white;
+}
+
+.DropdownMenuName {
+  padding: 0px 10px;
+  display: flex;
+  justify-content: space-between;
+
+  @keyframes spin {
+    from {
+      transform: rotate(0deg);
+    }
+
+    to {
+      transform: rotate(360deg);
+    }
+  }
+
+  .spinner {
+    display: inline-block;
+    animation: spin infinite linear 2000ms;
+  }
+
+}
+
+.DropdownMenuName:hover {
+  padding: 0px 10px;
+
+  background-color: #e9ecef;
+}
+
+
+@media (max-width: 1170px) {
+  .DropdownMainWrapper {
+    font-size: var(--f12);
+  }
+}
+
+@media (max-width: 1024px) {
+  .BadgesComponentBadgeSideMainWrapper {
+    width: 75%;
+  }
+
+  .DropdownMainWrapper {
+    font-size: var(--f16);
+  }
+
+  .BadgesComponentButtonSide {
+    width: 25%;
+  }
+}
+
+.strategyContent{
+    display: flex;
+    justify-content: center;
+
+    .aiStrategy{
+    width: 640px;
+    textarea{
+        width: 100%;
+        height: 120px;
+        border: 1px solid var(--silver);
+        border-radius: 10px;
+        padding: 10px;
+        margin-bottom: 10px;
+    }
+    button{
+      background-color: var(--primary);
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 30px;
+      cursor: pointer;
+
+    }
+    }
+}
+.strategyDescription{
+  max-height: 250px;
+  overflow-y: auto;
+
+}

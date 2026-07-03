@@ -1,0 +1,80 @@
+.status_div {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background-color: var(--primary);
+}
+.offerletterContainer {
+  width: 50%;
+}
+.alignTheOfferLetterTitleAndIcons{
+  display: flex;
+  align-items: center;
+}
+.offerletter_select {
+  width: 150px;
+  height: 35px;
+  border-radius: 30px;
+  padding: 0 10px;
+}
+.offerletterDescription button {
+  padding: 5px 13px;
+  border-radius: 30px;
+  border: none;
+  background-color: #bf161f;
+  color: white;
+  font-family: "Grpahik Regular", sans-serif;
+}
+.offerletterDetails {
+  width: 100%;
+}
+.offerletterDescriptionTableRow{
+  border-bottom: 1px solid #bbbbbb4a;
+}
+.__offerletterEntities__ {
+  font-size: var(--f20);
+  padding: 10px;
+  font-weight: 400;
+  font-family: "Grpahik Regular", sans-serif;
+}
+.offerletter_select {
+  width: auto;
+  height: 35px;
+  border-radius: 30px;
+  padding: 0 10px;
+}
+.offerlatterCandidateDetails {
+ display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px;
+}
+.offerlatterCandidateDetails h1{
+  font-size: var(--f40);
+}
+.offerletterDescription {
+  color: #bbbbbb;
+  font-size: var(--f20);
+  padding: 10px;
+  font-family: "Grpahik Regular", sans-serif;
+  min-width: 200px;
+}
+.__offerletterEntities__ {
+  font-size: var(--f20);
+  padding: 10px;
+  font-weight: 400;
+  font-family: "Grpahik Regular", sans-serif;
+}
+.editOfferLetterForm .css-1o6fpzh-control {
+  border: none !important;
+}
+.editOfferLetterForm input {
+  font-size: var(--f20);
+  font-family: "Grpahik Regular", sans-serif;
+  border: none;
+}
+.editOfferLetterForm textarea {
+  font-size: var(--f20);
+  font-family: "Grpahik Regular", sans-serif;
+  border: none;
+}

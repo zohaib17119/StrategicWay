@@ -1,0 +1,69 @@
+.CourseTitleHeading {
+    color: var(--primary);
+    font-family: "Grpahik Medium", sans-serif !important;
+    font-size: var(--f24) !important;
+}
+
+.CourseTitle {
+    font-family: "Grpahik Regular", sans-serif !important;
+    font-size: var(--f22) !important;
+}
+
+.CourseDescriptionHeading {
+    color: var(--primary);
+    font-family: "Grpahik Medium", sans-serif !important;
+    font-size: var(--f24) !important;
+}
+
+.CourseDescription {
+    font-family: "Grpahik Regular", sans-serif !important;
+    font-size: var(--f22) !important;
+}
+
+.CourseContentHeading {
+    color: var(--primary);
+    font-family: "Grpahik Medium", sans-serif !important;
+    font-size: var(--f24) !important;
+}
+
+.CourseContent {
+    font-size: var(--f22) !important;
+    font-family: "Grpahik Regular", sans-serif !important;
+}
+
+.LessonPreviewMainWrapper {
+    display: flex;
+    align-items: center;
+    border-radius: 10px;
+    gap: 10px;
+    width: 100%;
+    height: 300px;
+    background-color: var(--light-white);
+    padding: 10px;
+    margin: 10px 0px;
+}
+
+.LessonTeacherImage {
+    width: 600px;
+    height: 300px;
+    padding: 10px;
+    border-radius: 10px;
+
+    img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        border-radius: 10px;
+    }
+}
+
+.LessonScript {
+    overflow-y: scroll;
+    height: 100%;
+    width: 100%;
+}
+
+.LessonScriptText {
+    font-size: var(--f16) !important;
+    font-family: "Grpahik Regular", sans-serif !important;
+}

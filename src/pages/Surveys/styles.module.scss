@@ -1,0 +1,63 @@
+.createSurveyBtn {
+  button {
+    display: flex;
+    flex-direction: row-reverse;
+    gap: 20px;
+    max-width: 450px;
+    padding: 15px;
+  }
+}
+.topBtns {
+  .seeAll_btn {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--darkgray);
+    font-size: var(--f20);
+  }
+}
+.tabsNav {
+  margin: 30px 0;
+  border: 2px solid #efefef;
+  padding: 30px 0 0px;
+  border-left: 0;
+  border-right: 0;
+  .tab_button {
+    color: var(--black);
+    font-size: var(--f20);
+    cursor: pointer;
+    padding: 0 10px;
+    font-family: "Grpahik Regular", sans-serif;
+  }
+}
+.filterOptions {
+  li {
+    font-size: var(--f12);
+    margin: 5px 0;
+  }
+}
+.dateRange {
+  gap: 10px;
+  font-size: var(--f12);
+  border: 2px solid #efefef;
+  border-left: 0;
+  border-right: 0;
+  padding: 10px 0;
+  margin: 10px 0;
+  input {
+    width: 60px;
+    padding: 0 5px;
+    border-radius: 30px;
+  }
+  svg {
+    font-size: var(--f14);
+  }
+}
+.titleDropdown{
+    display: block;
+    width: 100%;
+    outline: none;
+    border-radius: 20px;
+    padding: 5px;
+    font-size: var(--f14);
+}

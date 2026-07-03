@@ -1,0 +1,53 @@
+.rewardsTabs {
+	padding: 20px 0;
+	margin-bottom: 20px;
+	button.active {
+		color: var(--secondary) !important;
+	}
+	li {
+		margin-right: 40px;
+		button {
+			padding: 0;
+			text-transform: uppercase;
+			font-size: var(--f14);
+			color: var(--black);
+			transform: all 0.4s ease-in;
+			position: relative;
+			border: none!important;
+		}
+		button:hover{
+			color: var(--secondary) !important;
+		}
+        button.active {
+            color: var(--secondary) !important;
+        }
+	}
+}
+
+.groupMainImg{
+	height: 75px;
+	width: 75px;
+	border-radius: 50%;
+	overflow: hidden;
+	img{
+		height: 100%;
+		width: 100%;
+		object-fit: cover;
+	}
+}
+
+.resourceTab [toggle_before]{
+		a{
+			color: var(--secondary)!important;
+		}
+}
+
+
+.groupHeading{
+	margin-left: 30px;
+	h4{
+		font-weight: 600;
+		font-size: var(--f26);
+		font-family: "Grpahik Semibold", sans-serif;
+	}
+}

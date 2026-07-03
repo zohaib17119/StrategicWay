@@ -1,0 +1,31 @@
+.card {
+  background: #fff;
+  box-shadow: 0 0px 20px rgb(0 0 0 / 5%);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  border-radius: 10px;
+  min-height: 140px;
+  height: 100%;
+}
+
+.cardText {
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  text-align: start;
+  padding: 8px 16px;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.addCard {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #bbb;
+  font-size: 24px;
+  border: 2px dashed var(--primary);
+  cursor: pointer;
+  box-shadow: none !important;
+}

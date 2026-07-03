@@ -1,0 +1,156 @@
+
+.MainHeading{
+    font-size: var(--f24);
+    color: var(--black);
+    font-family: 'Grpahik Medium', sans-serif;
+    margin: 10px 0px;
+}
+
+.graphsMinHeight{
+    min-height: 430px;
+}
+
+.engagementHeading {
+    font-size: var(--f18) !important;
+    letter-spacing: 0;
+}
+
+@media (max-width: 991px) {
+    .boxesResp {
+        gap: 15px;
+    }
+}
+
+@media (max-width: 768px) {
+    .MainHeading {
+        font-size: var(--f20);
+    }
+    .graphsMinHeight {
+        min-height: 320px;
+    }
+}
+
+@media (max-width: 576px) {
+    .MainHeading {
+        font-size: var(--f18);
+    }
+    .graphsMinHeight {
+        min-height: 280px;
+    }
+    .engagementHeading {
+        font-size: var(--f14) !important;
+    }
+}
+
+@media (max-width: 480px) {
+    .MainHeading {
+        font-size: var(--f16);
+        margin: 8px 0px;
+    }
+    .graphsMinHeight {
+        min-height: 240px;
+    }
+    .engagementHeading {
+        font-size: var(--f12) !important;
+    }
+    .TaskScrollBar {
+        height: calc(100vh - 180px) !important;
+    }
+}
+
+@media (max-width: 380px) {
+    .MainHeading {
+        font-size: var(--f14);
+    }
+    .graphsMinHeight {
+        min-height: 200px;
+    }
+    .TaskScrollBar {
+        height: calc(100vh - 160px) !important;
+    }
+}
+
+@media (max-width: 300px) {
+    .MainHeading {
+        font-size: var(--f14);
+    }
+    .graphsMinHeight {
+        min-height: 180px;
+    }
+    .TaskScrollBar {
+        height: calc(100vh - 150px) !important;
+    }
+}
+// Scrollbar styles
+.TaskScrollBar::-webkit-scrollbar-track {
+    -webkit-box-shadow: inset 0 0 6px rgba(0, 0, 0, 0.3);
+    border-radius: 10px;
+    background-color: #F5F5F5;
+}
+
+.TaskScrollBar::-webkit-scrollbar {
+    width: 4px;
+    background-color: #F5F5F5;
+}
+
+.TaskScrollBar::-webkit-scrollbar-thumb {
+    border-radius: 10px;
+    -webkit-box-shadow: inset 0 0 6px rgba(0, 0, 0, .3);
+    background-color: #b3afaff3;
+}
+
+.TaskScrollBar {
+    height: calc(100vh - 230px) !important;
+    overflow-y: scroll;
+}
+.endMessage {
+  text-align: center;
+  padding: 2rem 0;
+  color: var(--gray, #666);
+  
+  p {
+    font-family: "Grpahik Medium", sans-serif;
+    font-size: var(--f16);
+    margin: 0;
+    opacity: 0.7;
+  }
+}
+// No Data FOund Component scss 
+.NoDataWrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 300px;
+    padding: 3rem 2rem;
+    background: linear-gradient(135deg, #f8f9fa 0%, #ffffff 100%);
+    border-radius: 16px;
+    border: 1px solid #e9ecef;
+    margin-bottom: 2rem;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+    .NoDataContent {
+        text-align: center;
+        max-width: 450px;
+    }
+    .NoDataIcon {
+        font-size: 4rem;
+        margin-bottom: 1.5rem;
+        opacity: 0.8;
+        display: block;
+    }
+
+    .NoDataTitle {
+        color: #2c3e50;
+        font-size: 1.5rem;
+        font-weight: 600;
+        margin-bottom: 1rem;
+        line-height: 1.3;
+    }
+
+    .NoDataText {
+        color: #6c757d;
+        font-size: 1rem;
+        line-height: 1.6;
+        margin-bottom: 2rem;
+        font-weight: 400;
+    }
+}

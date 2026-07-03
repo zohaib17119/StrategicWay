@@ -1,0 +1,228 @@
+.inboxPage {
+  padding: 10px;
+  background: #ffffff;
+  min-height: calc(100vh - 140px);
+}
+
+/* ================= HEADER ================= */
+
+.headerWrap {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-bottom: 18px;
+}
+
+/* Row 1 */
+.topRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.messageButton {
+  justify-self: center;
+  height: 50px;
+  width: 100%;
+  max-width: 520px;
+  border-radius: 999px;
+  border: 2px solid #cfcfcf;
+  background: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  cursor: pointer;
+  padding: 0 22px;
+
+  &:hover {
+    border-color: var(--yellow);
+  }
+}
+
+.messageText {
+  font-size: 14px;
+  font-weight: 500;
+  color: #454545;
+}
+
+.messagePlus {
+  font-size: 18px;
+  font-weight: 700;
+  margin-top: -1px;
+  color: #454545;
+  &:hover {
+    color: var(--yellow);
+  }
+}
+
+/* Row 2 */
+.bottomRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.filterRow {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: var(--f20);
+  color: #4c4c4c;
+  cursor: pointer;
+}
+
+/* Search pill */
+.searchWrapper {
+  display: flex;
+  align-items: center;
+  padding: 6px 6px 6px 18px;
+  width: 100%;
+  max-width: 340px;
+  gap: 10px;
+}
+
+/* ================= MESSAGE LIST ================= */
+
+.messageList {
+  margin-top: 10px;
+  display: flex;
+  flex-direction: column;
+}
+
+.messageItem {
+  display: grid;
+  grid-template-columns: 44px minmax(0, 1fr) 34px; /* keep icon column always */
+  gap: 14px;
+  padding: 14px 0;
+  border-bottom: 1px solid #eceff3;
+  align-items: center;
+}
+
+.avatar {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  overflow: hidden;
+  background: #eef2f6;
+  display: grid;
+  place-items: center;
+}
+
+.avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* IMPORTANT: allow middle column to shrink so icon never gets pushed out */
+.messageContent {
+  min-width: 0;
+}
+
+.messageHeader {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  min-width: 0;
+}
+
+.messageName {
+  font-weight: 700;
+  white-space: nowrap;
+  color: #111111;
+}
+
+.messageDash {
+  color: #8b8b8b;
+  flex: 0 0 auto;
+}
+
+.messagePreview {
+  color: #8b8b8b;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.messageMeta {
+  font-size: 12px;
+  color: #9c9c9c;
+  margin-top: 4px;
+}
+
+.messageChannel {
+  justify-self: end; /* keep pinned right */
+  display: grid;
+  place-items: center;
+  font-size: 18px;
+  color: #2b2b2b;
+  flex: 0 0 auto;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 1024px) {
+  .topRow {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .messageButton {
+    justify-self: start;
+    max-width: 420px;
+  }
+
+  .searchWrapper {
+    max-width: 260px;
+  }
+}
+
+/* Tablet & below: keep icon visible by truncating line (no wrapping) */
+@media (max-width: 768px) {
+  .inboxPage {
+    padding: 18px 16px;
+  }
+
+  .bottomRow {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .searchWrapper {
+    max-width: 100%;
+  }
+
+  /* Critical: do not wrap header line, otherwise it can push icon out */
+  .messageHeader {
+    flex-wrap: nowrap;
+  }
+
+  .messagePreview {
+    white-space: nowrap;
+  }
+}
+
+/* Mobile fine-tuning (icon still visible) */
+@media (max-width: 520px) {
+  .topRow{
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .messageItem {
+    grid-template-columns: 40px minmax(0, 1fr) 30px;
+    gap: 10px;
+  }
+
+  .avatar {
+    width: 38px;
+    height: 38px;
+  }
+
+  .messageChannel {
+    font-size: 16px;
+  }
+}

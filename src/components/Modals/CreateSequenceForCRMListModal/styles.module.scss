@@ -1,0 +1,31 @@
+.AddGoalModal {
+    max-width: 1000px;
+}
+
+.AddGoalModalBody {
+    padding: 30px;
+    border: none;
+    border-radius: 30px;
+}
+
+.ActionButtonWrapper {
+    display: flex;
+    justify-content: center;
+
+    button {
+        margin: 0px;
+        padding: 10px 20px;
+        font-size: var(--f16) !important;
+    }
+}
+.SequenceCardMainWrapper{
+    height: 40vh;
+    overflow-y: scroll;
+}
+.NotFound{
+    height: 40vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: var(--f24) !important; 
+}

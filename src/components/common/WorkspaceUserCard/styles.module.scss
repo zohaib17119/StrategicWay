@@ -1,0 +1,49 @@
+.WorkspaceUserCardMainWrapper {
+    border-radius: 10px;
+    position: relative;
+    border: 1px solid var(--dull-white);
+    height: 100%;
+    background: #e9ecef;
+    .emptySpace{
+        height: 25px;
+    }
+}
+
+.WorkspaceUserCardMain {
+    padding: 0px 12px 43% 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+
+    img {
+        width: 60px;
+        height: 60px;
+        object-fit: cover;
+        border-radius: 50%;
+    }
+}
+
+.userName {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    font-size: var(--f12) !important;
+    font-weight: 600;
+    padding: 6px 8px;
+    text-align: center;
+    border-radius: 0 0 10px 10px;
+    line-height: 1.1;
+    z-index: 1;
+    font-family: 'Grpahik Regular', sans-serif;
+    overflow-x: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+@media(max-width:1500px){
+    .WorkspaceUserCardMain{
+        padding: 0px 12px 30% 12px;
+    }
+}

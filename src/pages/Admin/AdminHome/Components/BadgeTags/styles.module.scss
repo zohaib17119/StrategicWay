@@ -1,0 +1,91 @@
+.BadgesWrapper{
+    display: flex;
+    justify-content: center;
+    margin: 20px 0;
+    flex-wrap: wrap;
+    gap: 20px;
+    width: 100%;
+    
+}
+.card {
+    background: white;
+    box-shadow: 0 0 10px rgba(128, 128, 128, 0.473);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    width: 19%;
+    border-radius: 10px;
+    height: 130px;
+    width: 23.7%;
+    cursor: pointer;
+
+    .cardContent {
+        p {
+
+            font-weight: 500;
+            font-size: 16px;
+            line-height: 17.6px;
+            letter-spacing: 0%;
+            text-transform: capitalize;
+            margin: 0 0 20px 0 ;
+            text-align: center;
+        }
+
+        h3 {
+            font-weight: 500;
+            font-size: 40px;
+            line-height: 44px;
+            letter-spacing: 0%;
+            text-transform: uppercase;
+            text-align: center;
+        }
+    }
+}
+@media (max-width: 1650px) {
+    .card {
+        width: 21.7%;
+    }
+    .cardContent {
+
+        h3 {
+            font-size: 33px !important;
+            line-height: 33px !important;
+           
+        }
+        p{
+            font-size: 18px !important;
+            line-height: 18px !important;
+        }
+        
+    }
+}
+@media (max-width: 1200px) {
+    
+    .cardContent {
+        h3 {
+            font-size: 22px !important;
+            line-height: 22px !important;
+        }
+        p{
+            font-size: 15px !important;
+            line-height: 15px !important;
+        }
+    }
+}
+@media (max-width: 1000px) {
+    .card {
+        width: 45%;
+        height: 80px;
+    }
+    .cardContent {
+        h3 {
+            font-size: 20px !important;
+            line-height: 20px !important;
+        }
+        p{
+            font-size: 14px !important;
+            line-height: 14px !important;
+        }
+    }
+}

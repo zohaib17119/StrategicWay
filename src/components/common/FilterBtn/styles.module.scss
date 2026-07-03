@@ -1,0 +1,53 @@
+.filterBtn {
+  position: relative;
+  display: inline-block;
+
+  select {
+    font-size: var(--f18);
+    font-family: "Grpahik Regular", sans-serif;
+    padding: 0px 30px 0px 10px;
+    border: none;
+    appearance: none;
+    outline: none;
+    background-color: transparent;
+
+    :focus {
+      outline: none;
+      border: none;
+
+    }
+
+    option {
+      padding: 10px 0;
+    }
+  }
+
+  .iconCaret {
+    position: absolute;
+    top: 50%;
+    color: var(--primary);
+    transform: translateY(-50%);
+    pointer-events: none;
+    right: 5px;
+  }
+}
+
+
+@media(max-width:1750px) {
+  .filterBtn {
+    select {
+      font-size: var(--f12);
+      padding: 4px 20px 4px 35px;
+    }
+  }
+}
+
+@media(max-width:1650px) {
+  .filterBtn {
+    width: 27%;
+
+    select {
+      padding: 4px 5px 4px 35px;
+    }
+  }
+}

@@ -1,0 +1,15 @@
+.RecentUpdateMain{
+    height: calc(90vh - 200px);
+    overflow: auto;
+}
+.RecentViewedMain{
+    height: calc(90vh - 200px);
+    overflow: auto;
+}
+.NotFound{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+}

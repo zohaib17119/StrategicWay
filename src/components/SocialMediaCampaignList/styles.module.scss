@@ -1,0 +1,302 @@
+
+.SocialCampaignListMainWrapper{
+  height: calc(100vh - 650px);
+  overflow-y: scroll;
+  min-height: 200px;
+}
+.SocialCampaignCardMain {
+  padding: 20px 25px 13px 25px;
+  position: relative;
+  margin: 10px 0px;
+  background-color: #ffffff;
+  border-radius: 17px;
+  box-shadow: 0px 4px 10px 0px #0000001A;
+  width: 100%;
+}
+
+.SocialCampaignCard {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+
+.LeftSideContentMain {
+  max-width: 400px;
+  width: auto;
+  flex: 1;
+  min-width: 0;
+}
+
+.CampaignStatus {
+  font-size: var(--f12);
+  color: var(--primary);
+  font-family: "Grpahik Regular", sans-serif;
+
+}
+
+.campaignTypeBadge {
+  display: inline-block;
+  font-size: var(--f11);
+  font-family: "Grpahik Medium", sans-serif;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  padding: 4px 10px;
+  border-radius: 999px;
+  margin-top: 6px;
+  width: fit-content;
+}
+
+.campaignTypeBadgeAd {
+  color: #0d47a1;
+  background: #e3f2fd;
+  border: 1px solid #90caf9;
+}
+
+.campaignTypeBadgePost {
+  color: #424242;
+  background: #f5f5f5;
+  border: 1px solid #e0e0e0;
+}
+
+.CampaginName {
+  font-size: var(--f20);
+  font-family: "Grpahik Regular", sans-serif;
+
+}
+
+.CampaginDueDate {
+  font-size: var(--f12);
+  color: var(--gray);
+  font-family: "Grpahik Regular", sans-serif;
+}
+
+.MiddleContentMain {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.CampaignInteractions {
+  font-size: var(--f20);
+  font-family: "Grpahik Regular", sans-serif;
+}
+
+.RightSideContentMain {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.EditIcon {
+  color: var(--primary);
+  font-size: var(--f26);
+  cursor: pointer;
+}
+
+.DeleteIcon {
+  color: var(--black);
+  font-size: var(--f20);
+  cursor: pointer;
+  &:hover{
+    color: var(--red);
+  }
+}
+.NotFound {
+  font-size: var(--f16);
+  font-family: "Grpahik Regular", sans-serif;
+  margin: 10px 0px;
+  text-align: center;
+}
+
+.CampaignProcessing {
+  opacity: 0.8;
+  background: linear-gradient(90deg, #f5f5f5 0%, #e8e8e8 50%, #f5f5f5 100%);
+  background-size: 200% 100%;
+  animation: shimmer 2s infinite;
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.ProcessingStatus {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--yellow);
+  font-weight: 500;
+}
+
+.ClockIcon {
+  animation: spin 2s linear infinite;
+}
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.ProcessingMessage {
+  font-size: 12px;
+  color: #666;
+  margin-top: 4px;
+  font-style: italic;
+}
+
+.ProcessingStats {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  
+  p {
+    font-size: 12px;
+    color: #999;
+    margin: 0;
+  }
+}
+
+.LoadingDots {
+  display: flex;
+  gap: 4px;
+  
+  span {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    animation: pulse 1.5s infinite ease-in-out;
+    
+    &:nth-child(1) {
+      animation-delay: -0.32s;
+    }
+    
+    &:nth-child(2) {
+      animation-delay: -0.16s;
+    }
+  }
+}
+
+@keyframes pulse {
+  0%, 80%, 100% {
+    transform: scale(0);
+    opacity: 1;
+  }
+  40% {
+    transform: scale(1);
+    opacity: 0.5;
+  }
+}
+
+.DisabledIcon {
+  opacity: 0.3;
+  cursor: not-allowed !important;
+  pointer-events: none;
+  
+  &:hover {
+    opacity: 0.3;
+    transform: none;
+  }
+}
+
+.EditIcon, .DeleteIcon {
+  position: relative;
+  
+  &:hover:before {
+    content: attr(title);
+    position: absolute;
+    bottom: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #333;
+    color: white;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 12px;
+    white-space: nowrap;
+    z-index: 10;
+    opacity: 1;
+  }
+}
+
+@media (max-width: 768px) {
+  .SocialCampaignCardMain {
+    padding: 15px 18px 10px 18px;
+  }
+  .LeftSideContentMain {
+    max-width: 300px;
+  }
+  .CampaginName {
+    font-size: var(--f18);
+  }
+  .CampaignInteractions {
+    font-size: var(--f16);
+  }
+}
+
+@media (max-width: 576px) {
+  .SocialCampaignCard {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+  .LeftSideContentMain {
+    max-width: 100%;
+    width: 100%;
+  }
+  .SocialCampaignCardMain {
+    padding: 12px 16px 10px 16px;
+  }
+  .MiddleContentMain {
+    width: 100%;
+    justify-content: flex-start;
+  }
+  .RightSideContentMain {
+    width: 100%;
+    justify-content: flex-start;
+  }
+  .CampaginName {
+    font-size: var(--f16);
+  }
+}
+
+@media (max-width: 480px) {
+  .SocialCampaignListMainWrapper {
+    min-height: 180px;
+  }
+  .SocialCampaignCardMain {
+    padding: 10px 12px 8px 12px;
+    border-radius: 12px;
+  }
+  .CampaginName {
+    font-size: var(--f16);
+  }
+  .CampaignInteractions {
+    font-size: var(--f14);
+  }
+}
+
+@media (max-width: 300px) {
+  .SocialCampaignCardMain {
+    padding: 8px 10px 6px 10px;
+    border-radius: 10px;
+  }
+  .CampaginName {
+    font-size: var(--f14);
+  }
+  .CampaignInteractions {
+    font-size: var(--f12);
+  }
+}

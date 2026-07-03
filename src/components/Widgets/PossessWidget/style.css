@@ -1,0 +1,32 @@
+
+
+.posses_card_swiper .swiper-button-prev {
+    left: -14px !important;
+    z-index: 99;
+  }
+  .posses_card_swiper .swiper-button-next:after{
+  right: -4px !important;
+  }
+  .posses_card_swiper .swiper-button-next.swiper-button-disabled, .swiper-button-prev.swiper-button-disabled{
+    color: var(--secondary)!important;
+  }
+  .posses_card_swiper .swiper-button-next:after,
+  .posses_card_swiper .swiper-button-prev:after {
+    background-color: transparent!important;
+    color: var(--secondary)!important;
+    font-size: 18px !important;
+    opacity: 1;
+  }
+  .posses_card_swiper .swiper-button-next,
+  .posses_card_swiper .swiper-button-prev {
+    color: var(--primary);
+    width: 40px;
+    border-radius: 50%;
+  }
+  .posses_card_swiper .swiper-button-next:after,
+  .posses_card_swiper .swiper-button-prev:after {
+    font-size: var(--f14);
+  }
+  .swiper-button-next{
+    right: -10px !important;
+  }

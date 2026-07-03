@@ -1,0 +1,84 @@
+.dataMatchingForm {
+    padding: 20px;
+    border-radius: 10px;
+    background-color: var(--white);
+    box-shadow: 0px 0px 10px 0px rgba(0, 0, 0, 0.1);
+
+    input,
+    select {
+        width: 100%;
+        padding: 10px;
+        border-radius: 5px;
+        border: 1px solid #DBDBDB;
+        font-size: var(--f15);
+        cursor: pointer;
+        font-family: 'Grpahik Regular', sans-serif !important;
+    }
+
+    input[type="text"] {
+        cursor: auto !important;
+    }
+
+    .mainDiv {
+        display: flex;
+        justify-content: space-between;
+        padding: 10px;
+        border-radius: 8px;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .leftDiv {
+        display: flex;
+        flex: 0 0 80%;
+        gap: 20px;
+    }
+
+    .leftDiv>div {
+        flex: 1;
+        min-width: 0;
+    }
+
+    .rightDiv {
+        display: flex;
+        flex: 0 0 20%;
+        align-items: center;
+        justify-content: flex-end;
+        padding-left: 10px;
+    }
+
+    .errorText {
+        color: red;
+        font-size: 12px;
+        display: block;
+        margin-top: -5px;
+        margin-bottom: 5px;
+    }
+
+    .errorBorder {
+        border-color: red !important;
+    }
+
+    @media (max-width: 1000px) {
+        .mainDiv {
+            flex-direction: column;
+        }
+
+        .leftDiv,
+        .rightDiv {
+            flex: 1 1 100%;
+            width: 100%;
+        }
+
+        .leftDiv {
+            flex-direction: column;
+            gap: 15px;
+            margin-bottom: 15px;
+        }
+
+        .rightDiv {
+            justify-content: center;
+            padding-left: 0;
+        }
+    }
+}

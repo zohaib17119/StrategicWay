@@ -1,0 +1,11 @@
+.detailCardMain {
+    padding: 20px 15px;
+    margin: 0 10px 10px;
+    border-radius: 8px;
+    .detailCardLeftMain{
+        justify-content: space-between;
+        .card_dscp{
+            width: calc(100% - 120px);
+        }
+    }
+}

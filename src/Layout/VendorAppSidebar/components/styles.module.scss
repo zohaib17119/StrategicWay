@@ -1,0 +1,31 @@
+.userListScroll {
+    height: calc(60vh - 350px) !important;
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+
+.WorkspaceScroll {
+    height: calc(60vh - 375px) !important;
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+
+@media(max-height:950px) {
+    .userListScroll {
+        height: calc(60vh - 340px) !important;
+    }
+
+    .WorkspaceScroll {
+        height: calc(60vh - 365px) !important;
+    }
+}
+
+@media(max-height:850px) {
+    .userListScroll {
+        height: calc(60vh - 330px) !important;
+    }
+
+    .WorkspaceScroll {
+        height: calc(60vh - 345px) !important;
+    }
+}

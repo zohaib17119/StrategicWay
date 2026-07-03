@@ -1,0 +1,5 @@
+.modal-header .btn-close:focus,
+.modal-header .btn-close:active {
+    outline: none;
+    box-shadow: none; 
+}

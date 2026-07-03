@@ -1,0 +1,46 @@
+.RecentTabMain {
+  margin-top: 10px;
+}
+
+.RecentTabMain .tab-content::-webkit-scrollbar {
+  display: none;
+}
+.RecentTabMain .tab-content {
+  margin-top: 15px;
+}
+.RecentTabMain .nav-tabs .nav-link {
+  color: var(--gray);
+  border: none;
+  outline: none;
+  padding: 0;
+  margin: 0;
+  font-size: var(--f14);
+  border-radius: 0;
+  font-family: "Grpahik Medium", sans-serif;
+}
+
+
+body .RecentTabMain .nav-tabs.sub_tab {
+  border-bottom: 1px solid var(--color-c9);
+}
+
+body .RecentTabMain .nav-tabs.sub_tab .nav-link {
+  font-size: var(--f14);
+  border-bottom: 0px;
+}
+
+.RecentTabMain .nav-tabs .nav-link.active {
+  color: var(--black);
+}
+
+.RecentTabMain .nav-tabs .nav-link.active span {
+  font-family: "Grpahik Medium", sans-serif !important;
+}
+
+.RecentTabMain .nav-tabs {
+  border-bottom: none;
+  display: flex;
+  justify-content: start;
+  gap: 8px;
+}
+

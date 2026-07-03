@@ -1,0 +1,143 @@
+.surveytab {
+    border-bottom: none;
+    padding: 20px 0;
+    margin-bottom: 20px;
+
+    button.active {
+        color: var(--black) !important;
+        font-family: "Grpahik Regular", sans-serif;
+    }
+
+    li {
+        &:first-child {
+            border-right: 2px solid #efefef;
+        }
+
+        &:last-child {
+            padding-left: 40px;
+        }
+
+        padding-right: 40px;
+
+        button {
+            padding: 0;
+            margin-top: 0;
+            text-transform: capitalize;
+            font-size: var(--f25);
+            color: var(--gray2);
+            transform: all 0.4s ease-in;
+            position: relative;
+            border: none !important;
+        }
+
+        button:hover {
+            color: var(--black) !important;
+        }
+
+        button.active {
+            color: var(--black) !important;
+            font-family: "Grpahik Regular", sans-serif;
+        }
+    }
+}
+
+.surveyAccordion {
+    border: none;
+
+    .surveyItem {
+        border: none;
+        border-bottom: 2px solid #efefef;
+
+        h2 {
+            font-size: var(--f20);
+            color: var(--black);
+            font-family: "Grpahik Regular", sans-serif;
+        }
+
+        .surveybody {
+            padding-top: 0;
+
+            ul {
+                margin-left: 80px;
+
+                li {
+                    padding-bottom: 5px !important;
+
+                    span {
+                        font-size: var(--f16);
+                        color: var(--primary);
+                        font-family: "Grpahik Regular", sans-serif;
+                        position: relative;
+
+                        margin-bottom: 8px;
+                    }
+
+                    .surveyDragIcon {
+                        padding-right: 5px;
+
+                        svg {
+                            padding-bottom: 4px !important;
+                            color: var(--black);
+                            height: 25px;
+                            width: 25px;
+                            cursor: move;
+                        }
+                    }
+                }
+
+            }
+        }
+
+        button {
+            background-color: transparent;
+            color: var(--grey2);
+            position: relative;
+            box-shadow: none;
+            font-size: var(--f20);
+            font-family: "Grpahik Regular", sans-serif;
+
+            &:focus {
+                box-shadow: none;
+            }
+
+            .actionBtns {
+                position: absolute;
+                right: 10px;
+                font-size: var(--f20) !important;
+
+                button {
+                    font-weight: 600;
+                    font-size: var(--f20) !important;
+
+                    &:first-child {
+                        color: var(--primary);
+                    }
+
+                    &:last-child {
+                        color: var(--secondary);
+                    }
+                }
+            }
+
+            &::after {
+                margin-left: 30px;
+                filter: brightness(100) invert(1);
+            }
+        }
+    }
+
+}
+
+.categoryBtn {
+    button {
+        color: var(--primary) !important;
+        background-color: transparent !important;
+        border: none !important;
+        font-family: "Grpahik Medium", sans-serif;
+        font-size: var(--f18);
+        display: flex;
+        flex-direction: row-reverse;
+        justify-content: center;
+        align-items: normal;
+    }
+}

@@ -1,0 +1,365 @@
+.jobs_main_wrapper {
+  width: 95%;
+  padding-bottom: 20px;
+}
+
+.addjobs_hader_pr {
+  width: 95%;
+}
+
+.addjob_button {
+  width: auto;
+}
+
+.SearchComponent input {
+  padding: 6px 30px;
+  margin: 5px;
+}
+
+body .addjob_button button {
+  width: 220px;
+  height: 40px;
+  border-radius: 30px;
+  background-color: var(--primary);
+  color: white;
+  border: none;
+  font-family: "Grpahik Regular", sans-serif;
+}
+
+.jobs_header {
+  width: 100%;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-family: "Grpahik Medium", sans-serif;
+  padding-left: 30px;
+}
+
+.calendar_view {
+  padding: 5px 18px 5px 30px;
+  overflow-x: scroll;
+  scrollbar-width: 100;
+}
+
+.calendar_view::-webkit-scrollbar-track {
+  border-radius: 10px;
+  background-color: transparent;
+}
+
+.calendar_view::-webkit-scrollbar {
+  width: 100px;
+  height: 10px;
+  background-color: transparent;
+}
+
+.calendar_view::-webkit-scrollbar-thumb {
+  width: 100px;
+  border-radius: 10px;
+  background-color: var(--gray);
+}
+
+.calendar_view::-webkit-scrollbar-thumb:hover {
+  background-color: var(--primary);
+}
+
+.title {
+  width: 90%;
+  height: 50%;
+}
+
+.title h2 {
+  font-family: "Graphik_Medium", sans-serif;
+  font-size: var(--f20);
+}
+
+.link_buttons {
+  width: 100%;
+  height: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.selectMonth {
+  max-width: 290px;
+  margin-left: 20px;
+}
+
+.selectMonth input {
+  padding: 6px 20px;
+  border-radius: 50px;
+}
+
+.selectMonthwrapper {
+  display: flex;
+  align-items: center;
+}
+
+.link_buttons button {
+  width: 100px;
+  height: 40px;
+  border: none;
+  border-radius: 30px;
+  color: white;
+}
+
+.link_buttons a {
+  width: 100px;
+  height: 40px;
+  margin: 10px;
+  border: none;
+  border-radius: 30px;
+  color: white;
+}
+
+.cal_btn_1 {
+  background-color: var(--primary);
+}
+
+.cal_btn_2 {
+  background-color: #bf161f;
+}
+
+.css-1t1j96h-MuiPaper-root-MuiDialog-paper {
+  height: 15% !important;
+  width: 22% !important;
+}
+
+/* =========================================================== */
+.interview_calender {
+  height: auto;
+  min-width: 1300px;
+  overflow: scroll;
+}
+
+.interview_calender::-webkit-scrollbar {
+  display: none;
+}
+
+.rs__event__item .MuiPaper-elevation {
+  background-color: #fff9e9 !important;
+  border-left: 2px solid #f5a413;
+}
+
+.MuiTypography-subtitle2 {
+  color: black;
+}
+
+.MuiTypography-body1 {
+  color: black;
+}
+
+.rs__cell {
+  text-align: center;
+}
+
+.MuiModal-root .MuiPopover-paper {
+  width: 23vw !important;
+  background-color: #fff9e9 !important;
+  border-left: 2px solid #f5a413 !important;
+  z-index: 0;
+}
+
+.css-u9arwz div {
+  background-color: #fff9e9 !important;
+}
+
+.MuiIconButton-sizeSmall svg {
+  color: black !important;
+}
+
+.rs__multi_day .MuiPaper-rounded {
+  background-color: #fff9e9 !important;
+  border-left: 2px solid #f5a413;
+}
+
+.css-1e6y48t-MuiButtonBase-root-MuiButton-root {
+  color: var(--primary) !important;
+}
+
+.rs__cell div .css-vkc4v8-MuiTypography-root {
+  color: var(--primary) !important;
+}
+
+.rs__cell .MuiAvatar-circular {
+  background-color: white !important;
+}
+
+.redirect_div {
+  padding: 6px 10px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.redirect_div span {
+  font-family: "Graphik_Medium", sans-serif;
+  margin-right: 8px;
+}
+
+.redirect_div a button {
+  width: 60px;
+  height: 28px;
+  border-radius: 30px;
+  border: none;
+  color: white;
+}
+
+.redirect_div :nth-child(2) button {
+  background-color: var(--primary);
+}
+
+.redirect_div :nth-child(3) button {
+  background-color: #bf161f;
+}
+
+.css-s22wio div {
+  background-color: #fff9e9 !important;
+}
+
+.rbc-header {
+  background-color: transparent !important;
+  min-height: 80px;
+  display: flex;
+  justify-content: center;
+  border: none;
+}
+
+.rbc-header+.rbc-header {
+  border: none;
+}
+
+.rbc-time-header.rbc-overflowing {
+  border: none;
+}
+
+.rbc-today {
+  background-color: transparent !important;
+  border: none;
+}
+
+.rbc-time-slot {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.rbc-current:not(.rbc-today) .rbc-button-link div {
+  background-color: var(--primary) !important;
+  padding: 8px;
+  border-radius: 10px;
+  color: #fff;
+  font-size: var(--f12);
+  font-weight: lighter;
+}
+
+.rbc-today .rbc-button-link div {
+  background-color: #bf161f;
+  padding: 8px;
+  border-radius: 10px;
+  color: #fff;
+  font-size: var(--f12);
+  font-weight: lighter;
+}
+
+.rbc-header button p {
+  font-family: "Grpahik Regular", sans-serif;
+}
+
+.rbc-event {
+  border: none !important;
+}
+
+.rbc-event-label {
+  display: none;
+}
+
+.rbc-event,
+.rbc-day-slot .rbc-background-event {
+  background-color: rgb(254, 250, 234) !important;
+  height: 90px;
+  border-left: 3px solid rgb(245, 188, 65) !important;
+  padding-top: 10px !important;
+}
+
+.rbc-event,
+.rbc-day-slot .rbc-background-event {
+  color: #000 !important;
+  font-size: 13px !important;
+}
+
+.rbc-time-view {
+  border-top: none;
+  border-left: none;
+  border-right: none;
+}
+
+.rbc-timeslot-group {
+  min-height: 150px;
+  border-bottom: 1px solid rgb(240, 240, 240);
+}
+
+.rbc-time-content>*+*>* {
+  border-left: 1px solid rgb(240, 240, 240);
+}
+
+.rbc-allday-cell {
+  display: none;
+}
+
+.calendar-btn {
+  background-color: rgb(237, 245, 248);
+  padding: 0px 8px;
+  font-size: var(--f24);
+  color: #000;
+}
+
+.rbc-event-content p {
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  font-family: "Grpahik Regular", sans-serif;
+  font-size: var(--f12);
+  width: 75px;
+  margin-bottom: 6px;
+}
+
+.rbc-event-content .interviewTiming {
+  font-family: "Grpahik Regular", sans-serif;
+  font-size: var(--f10);
+}
+
+.rbc-event-content .jobHiringTitle {
+  font-family: "Grpahik Regular", sans-serif;
+  font-size: var(--f10);
+  line-height: 15px;
+  margin-bottom: 6px;
+}
+
+.rbc-event-content .jobHiringTitle p {
+  margin-bottom: 0;
+}
+
+.rbc-day-slot .rbc-events-container {
+  margin-right: 0px !important;
+}
+
+.rbc-day-slot .rbc-events-container .rbc-event {
+  height: 7.8% !important;
+}
+
+.eventContentWrapper {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100%;
+}
+.fc-icon-chevron-right::before {
+  content: "" !important;
+  display: block !important;
+}
+.fc-icon-chevron-left::before {
+  content: "";
+  display: block !important;
+}

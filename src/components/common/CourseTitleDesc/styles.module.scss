@@ -1,0 +1,104 @@
+.courseBottom {
+  display: flex;
+  justify-content: space-between;
+  >div{
+    width: 49%;
+  }
+}
+.courseinfo {
+  display: flex;
+}
+.videoTxt {
+  display: flex;
+  margin: 18px 0;
+}
+.expbox {
+  margin-left: 15px;
+  padding-right: 0;
+  border-right: 1.5px solid #acacac;
+}
+.expbox.borderless {
+  border-right: 0px solid #acacac;
+}
+.contentbox {
+  padding-left: 0px !important;
+}
+.CAY {
+  font-size: var(--f16);
+  font-family: 'Grpahik Medium', sans-serif !important;
+  margin-bottom: 5px;
+}
+.colorgreenay2 {
+  color: var(--primary);
+  text-transform: uppercase;
+  margin-top: 10px;
+}
+.applyDiffFontFamily{
+  .contentbox{
+    .ctitle{
+        font-family: "Grpahik Bold", sans-serif !important;
+    }
+  }
+}
+.courseinfo {
+  display: flex;
+  align-items: flex-end;
+  flex-direction: column;
+  justify-content: center;
+  p:first-child {
+    color: var(--primary);
+    margin-bottom: 6px;
+  }
+  p {
+    font-size: var(--f14);
+    color: #c9c9c9;
+  }
+}
+.uploadMain.expvideo {
+  object-fit: cover;
+  border-radius: 0px 0px 0 0;
+  position: relative;
+  width: 100%;
+  height: auto;
+  padding: 0 !important;
+  box-shadow: 0 0 3px var(--gray);
+}
+.uploadVideo {
+  .expbox {
+    padding-right: 0;
+  }
+  .colorgreenay2 {
+    color: var(--primary);
+    margin-top: 0;
+    font-size: var(--f16);
+    font-family: "Grpahik Medium", sans-serif;
+  }
+  p {
+    font-size: var(--f12);
+    color: var(--gray);
+    line-height: 16px;
+  }
+  .expvideo {
+    object-fit: cover;
+    border-radius: 16px;
+    position: relative;
+    width: auto;
+    height: auto;
+    padding: 0 !important;
+    box-shadow: none;
+  }
+  .contentbox {
+    padding-left: 0;
+    margin-top: 15px;
+    .grpImg{
+      width: 60px;
+      height: 60px;
+      min-width: 60px;
+      min-height: 60px;
+      border-radius: 100px;
+      img{
+        width: 100%;
+      }
+    }
+  }
+}

@@ -1,0 +1,281 @@
+.dropdownUser {
+    .peerAvatarMain {
+        flex-direction: column;
+    }
+}
+    .meetingSpeaker{
+        border: 2px solid var(--red);
+        border-radius: 100px;
+        }
+        .meetingNotSpeaker{
+            border: 2px solid var(--primary);
+            border-radius: 100px;
+    }
+
+
+
+
+
+.eventActionsList {
+    border-bottom: 2px solid var(--white-ae);
+    padding: 10px 0;
+
+    .recordScreen {
+        &:hover {
+            color: var(--secondary);
+        }
+    }
+
+    .turnOnCamera {
+        &:hover {
+            color: var(--primary);
+        }
+    }
+
+    .shareScreen {
+        &:hover {
+            color: var(--yellow);
+        }
+    }
+}
+
+.peerVideosMapCaontainer{
+    flex-wrap: nowrap;
+    overflow: auto;
+}
+.videoMain {
+    video {
+        height: 170px;
+        width: 306px;
+        border-radius: 20px;
+        background: #000;
+        overflow: hidden;
+        object-fit: fill;
+    }
+    .meetingvideoSpeaker{
+        border: 2px solid var(--red);
+    }
+}
+
+.videoMain{
+    video{
+        width: 100%;
+        height: 360px;
+    }
+    .norVideo{
+        height: 170px;
+        width: 306px;
+    }
+}
+
+
+.hosttVideo{
+    width: 100%;
+}
+
+
+.interview{
+    background-color: var(--black);
+    display: flex;
+    flex-direction: column-reverse;
+    align-items: center;
+    height: 100%;
+    color: var(--white);
+    padding: 10px;
+    overflow: auto;
+    span{
+        color: var(--white);
+    }
+    .eventActionsList{
+        border: none;
+    }
+    .iconText{
+        display: none;
+    }
+    .enableIcon{
+        background-color: var(--gray);
+        padding: 10px;
+        border-radius: 50px;
+    }
+    .disableIcon{
+        background-color: var(--primary);
+        padding: 10px;
+        border-radius: 50px;
+    }
+    .allScreen{
+        display: flex;
+    }
+    p{
+        text-align: center ;
+    }
+    video{
+        height: 90%!important;
+        width: 95%!important;
+    }
+    .videoMain{
+        display: flex;
+    }
+    .recordingIcon{
+        background-color: var(--gray);
+        padding: 10px;
+        border-radius: 50px;
+        svg{
+            color: var(--secondary);
+            animation: colorchange 1.5s ease-in-out infinite;
+        }
+
+    }
+    @keyframes colorchange {
+        from{color: var(--secondary);}
+        to{color: var(--black);}
+}
+}
+
+body .essityGuestMeeting{
+    all :unset;
+    display: block;
+    width: 90%;
+    margin: auto;
+    span{color: var(--black);}
+    .iconText{ all :unset; }
+    .enableIcon{ all: unset;}
+    .peerVideosMapCaontainer{
+        display: flex;
+        flex-wrap: wrap;
+        flex-direction: column-reverse;
+        video{
+            width: 100%;
+        }
+    }
+    .enable{
+        background-color: var(--primary);
+    }
+    .disableIcon{all: unset;}
+    .allScreen{all: unset;}
+    p{ text-align: center ;all: unset; }
+    video{ all: unset;width: 100%!important;
+        border-radius: 5px;
+        overflow: hidden;}
+    .videoMain{ display: flex;all: unset; 
+        width: 100%;
+    div {
+        position: relative;
+        p{
+            background-color: rgba(27, 22, 22, 0.774);
+            color: var(--white);
+            padding: 5px 40px;
+            position: absolute;
+            left: 30px;
+            bottom: 30px;
+            border-radius: 50px;
+        }
+    }
+        
+    .guestVideo{
+        p{
+            padding: 2px 15px;
+            bottom: 5px;
+            left: 5px;
+            font-size: var(--12);
+        }
+    }}
+    .guestVideo{
+        video{
+            max-width: 200px;
+        }
+    }
+    .hosttVideo{
+        video{
+            max-height: 669px;
+        }
+    }
+    .screenSharing{
+        video{
+            max-height: 669px;
+        }
+            
+    }
+    .recordingIcon{all: unset;
+        svg{ all: unset; }
+    }
+    .AllHosts{ justify-content: flex-start!important; }
+    .AllSpeakers{ justify-content: flex-start!important; }
+    .recordScreen{
+        border: 2px solid;
+        padding: 3px 25px;
+        border-radius: 30px;
+        font-size: var(--f16);
+    }
+    .recordScreen:hover{
+        color: var(--black);
+        border-color: var(--secondary);
+    }
+    .enableIcon{
+        color: var(--secondary);
+    }
+    .disableIcon{
+        color: var(--white);
+    }
+    .enable{
+        background-color: var(--primary);
+        color: var(--white);
+        border-color: var(--primary);
+        span{
+            color: var(--white);
+        }
+    }
+    .enablemic{
+        background-color: var(--primary);
+        border-color:var(--primary);
+        span{
+            color: var(--white);
+        }
+    }
+    .enablemic:hover{
+        background-color: var(--primary);
+        border-color:var(--primary);
+    }
+    .enable:hover{
+        border-color: var(--primary); 
+    }
+    .enable.shareScreen{
+        background-color: var(--yellow);
+        color: var(--white);
+        border-color: var(--yellow);
+    }
+}
+
+.event{
+    .recordScreen{
+        border: 2px solid;
+        padding: 3px 25px;
+        border-radius: 30px;
+        font-size: var(--f16);
+    }
+    .recordScreen:hover{
+        color: var(--black);
+        border-color: var(--secondary);
+    }
+    .enableIcon{
+        color: var(--secondary);
+    }
+    .disableIcon{
+        color: var(--white);
+    }
+    .enable{
+        background-color: var(--primary);
+        color: var(--white);
+        border-color: var(--primary);
+        span{
+            color: var(--white);
+        }
+    }
+    .enable:hover{
+        border-color: var(--primary); 
+    }
+    .enable.shareScreen{
+        background-color: var(--yellow);
+        color: var(--white);
+        border-color: var(--yellow);
+    }
+}

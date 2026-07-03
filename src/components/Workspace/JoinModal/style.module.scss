@@ -1,0 +1,16 @@
+.width_550 {
+  max-width: 500px;
+}
+.modalBody {
+  border-radius: 10px;
+  padding: 0.8rem;
+  .modal-body {
+    padding-top: 0;
+  }
+}
+
+.uploadPostBtn {
+  display: flex;
+  align-items: center;
+  justify-content: start;
+}

@@ -1,0 +1,115 @@
+.HeadingMainWrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+}
+
+.MainHeading {
+    font-size: var(--f40);
+    color: #191919;
+    font-family: "Grpahik Medium", sans-serif !important;
+}
+
+.FacingTabsMainWrapper {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    border-bottom: 1px solid #929292 !important;
+    gap: 40px;
+}
+
+.FacingTabsMain {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    cursor: pointer;
+    padding-bottom: 10px;
+    font-family: "Grpahik Regular", sans-serif !important;
+}
+
+.FacingTabsMain.Active {
+    color: var(--primary);
+    font-family: "Grpahik Medium", sans-serif !important;
+    border-bottom: 2px solid var(--primary) !important;
+}
+
+.EmployeeFacingHeading {
+    font-size: 16px;
+}
+
+.CustomerFacingHeading {
+    font-size: 16px;
+}
+
+@media (max-width: 1660px) {
+    .MainHeading {
+        font-size: 34px;
+    }
+
+    .EmployeeFacingHeading {
+        font-size: 12px;
+    }
+
+    .CustomerFacingHeading {
+        font-size: 12px;
+    }
+
+    .FacingTabsMainWrapper {
+        gap: 20px;
+    }
+
+    .FacingTabsMain {
+        gap: 10px;
+        padding-bottom: 5px;
+    }
+}
+
+@media (max-width: 1660px) {
+    .MainHeading {
+        font-size: 30px;
+    }
+
+    .EmployeeFacingHeading {
+        font-size: 10px;
+    }
+
+    .CustomerFacingHeading {
+        font-size: 10px;
+    }
+
+    .FacingTabsMainWrapper {
+        gap: 10px;
+    }
+
+    .FacingTabsMain {
+        gap: 5px;
+        padding-bottom: 5px;
+    }
+}
+
+@media (max-width: 1200px) {
+    .MainHeading {
+        font-size: 24px;
+    }
+    .HeadingMainWrapper {
+        margin: 15px 0px;
+    }
+}
+@media (max-width: 800px) {
+    .MainHeading {
+        font-size: 20px;
+    }
+ 
+}
+@media (max-width: 600px) {
+    .MainHeading {
+        font-size: 22px;
+        text-align: center;
+        margin: 0 0 10px 0 ;
+    }
+    .HeadingMainWrapper {
+        display: block;
+        margin: 0;
+    }
+}

@@ -1,0 +1,53 @@
+.tableContainer {
+    overflow-x: auto;
+    padding: 20px;
+    border-radius: 10px 20px;
+    box-shadow: 0 0 10px rgba(128, 128, 128, 0.473);
+    h3{
+        padding: 20px 0 ;
+        font-size: 26px;
+    }
+}
+
+.table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.table th,
+.table td {
+    padding: 8px;
+}
+
+.table td {
+    border-top: 1px solid rgba(128, 128, 128, 0.534);
+    padding: 10px 0;
+}
+
+.table th {
+    text-align: left;
+    font-style: italic;
+    color: grey;
+    font-size: 18px;
+    font-weight: 400;
+}
+
+.wideColumn {
+    width: 25%;
+    font-weight: 600;
+
+    .content {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+}
+
+.table tr:first-child td {
+    border-top: none;
+}
+
+.table th:not(.wideColumn),
+.table td:not(.wideColumn) {
+    width: 18.75%;
+}

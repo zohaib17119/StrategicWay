@@ -1,0 +1,60 @@
+.timeline {
+    position: relative;
+    padding-left: 40px;
+    border-left: 2px solid #d3d3d3;
+    z-index: 999 !important;
+}
+
+.timeline-point-plan {
+    position: absolute;
+    left: 5px;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 999 !important;
+
+    img {
+        width: 34px;
+        height: 34px;
+        object-fit: contain;
+    }
+}
+
+.timeline-point-position {
+    position: absolute;
+    left: 5px;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 999 !important;
+
+    img {
+        width: 30px;
+        height: 30px;
+        object-fit: contain;
+    }
+}
+
+.timeline-point-posses {
+    position: absolute;
+    left: 5px;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 999 !important;
+
+    img {
+        width: 26px;
+        height: 26px;
+        object-fit: contain;
+    }
+}

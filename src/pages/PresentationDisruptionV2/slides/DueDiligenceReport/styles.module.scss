@@ -1,0 +1,3972 @@
+.slideMain {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    container-type: size;
+    position: relative;
+    background-color: var(--white);
+    h1{
+        font-size: 3cqw;
+    }
+    h2{
+        font-size: 2.5cqw;
+        font-family: 'Grpahik Medium', sans-serif; 
+    }
+    h3{
+        font-size: 2cqw;
+        font-family: 'Grpahik Medium', sans-serif; 
+    }
+    h4{
+        font-size: 1.3cqw;
+        font-family: 'Grpahik Medium', sans-serif; 
+    }
+    h5{
+        font-size: 1cqw;
+        font-family: 'Grpahik Medium', sans-serif; 
+    }
+    h6{
+        font-size: 0.5cqw;
+        font-family: 'Grpahik Medium', sans-serif; 
+    }
+    .slideLogo {
+        width: 12%;
+        aspect-ratio: 16 / 9;
+        position: absolute;
+        top: 8%;
+        left: 8%;
+    }
+
+    .TitleContainer {
+        width: 90%;
+        margin: 1% 5% 0%;
+        border-bottom: 0.1cqw solid black;
+        aspect-ratio: 22 / 2;
+        position: absolute;
+        display: flex;
+        justify-content: left;
+        align-items: center;
+
+        .Title {
+            font-size: 3cqw; 
+            border-left: 0.5cqw solid var(--primary);
+            padding-left: 1.5%;
+            color: var(--secondary);
+        }
+    }
+
+    .BottomContainer {
+        display: flex;
+        justify-content: right;
+        align-items: center;
+        position: absolute;
+        bottom: 0px;
+        border-top: 0.1cqw solid black;
+        width: 90%;
+        margin: 1% 5% 0%;
+        aspect-ratio: 30 / 2;
+
+        h4 {
+            font-size: 1cqw; 
+            margin-right: 5%;
+            text-transform: capitalize;
+        }
+    }
+
+    .BulletContainer {
+        position: absolute;
+        top: 16cqh;
+        width: 90%;
+        aspect-ratio: 24/11;
+        margin: 0% 5%;
+        padding: 2% 0%;
+        display: flex;
+        flex-direction: column;
+        gap: 2cqh;
+
+        h3 {
+            font-size: 2cqw; 
+            font-family: 'Grpahik Medium', sans-serif;
+            color: var(--secondary);
+        }
+
+        ul {
+            li {
+                line-height: 3.8cqh;
+                font-size: 1.3cqw;
+                list-style-type: disc;
+                font-family: 'Grpahik Regular', sans-serif;
+                margin-left: 2cqw;
+                
+            }
+        }
+        .BulletContainerImages{
+            margin-bottom: 0%;
+            display: flex;
+            justify-content: center;
+            gap: 5%;
+            .BulletImages{
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                flex-direction: column;
+                gap: 2cqw;
+                h3{
+                    text-transform: uppercase;
+                    font-size: 1cqw;
+                }
+                img{
+                    width: 9cqw;
+                    height: 16cqh;
+                }
+            }
+        }
+    }
+    .TableOfContentsDD{
+        .tableList{
+            display: flex;
+            gap: 2cqw;
+            ul{
+                border-left: 0.2cqw solid;
+                li{
+                    margin-left: 1cqw;
+                    list-style-type: none;
+                    margin-bottom: 0cqh;
+                    font-size: 1cqw;
+                    line-height: 2cqh;
+                }
+                margin-bottom: 0.3cqw;
+            }
+            .listBorder{
+                display: flex;
+                h3{
+                    height: 5cqh;
+                    width: 11cqw;
+                    font-size: 1.6cqw;
+                    text-transform: uppercase;
+                    text-align: center;
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+                }
+            }
+            .insight{
+                h3{
+                    background-color: var(--black);
+                    color: var(--white);
+                    
+                }
+                ul{
+                    border-color: var(--black);
+                }
+            }
+            .strategy{
+                h3{
+                    background-color: #1e70a0;
+                    color: var(--white);
+                }
+                ul{
+                    border-color: #1e70a0;
+                    color: #1e70a0;
+                }
+            }
+            .execution{
+                h3{
+                    background-color: var(--primary);
+                    color: var(--white);  
+                }
+                ul{
+                    border-color: var(--primary);
+                    color: var(--primary);
+                }
+            }
+        }
+    }
+    .ExecutiveSummaryDD{
+            ul{
+                li{
+                    ul{
+                        margin-top: 1.3cqh;
+                        list-style-type: circle;
+                        li{
+                            list-style-type: circle;
+                        }
+                    }
+                }
+            }
+    }
+    .TableOfContentsSE{
+        .tableList{
+            gap: 20cqw;
+            .listBorder{
+                ul{
+                    border-color: var(--black);
+                    li{
+                        margin-bottom: 0.5cqw;
+                        list-style-type: disc;
+                        margin-left: 3.5cqw;
+                        color: var(--black);
+                    }
+                }
+            }
+        }
+    }
+    .SummaryOfKey{
+        .SummaryImage{
+            position: relative;
+            img{
+                margin-top: 16cqh;
+                width: 90cqw;
+            }
+            .ImageHeading{
+                position: absolute;
+                text-align: center;
+                h3{
+                    font-size: 1.6cqw;
+                }
+                h4{
+                    font-size: 1.3cqw;
+                    font-family: 'Grpahik Regular', sans-serif;
+                }
+            }
+            .ImageHeadingOne{
+                left: 10cqw;
+                top: 4cqw;
+            }
+            .ImageHeadingTwo{
+                left: 37cqw;
+                top: 4cqw;
+            }
+            .ImageHeadingThree{
+                left: 25cqw;
+                top: 29cqw;
+            }
+            .ImageHeadingFour{
+                left: 58cqw;
+                top: 29cqw;
+            }
+        }
+    }
+    .SocialPlanningSM{
+        .SummaryImage{
+            img{
+                margin-top: 16cqh;
+                width: 90cqw;
+            }
+            .ImageHeading{
+                h3{
+                    margin-bottom: 2cqw;
+                }
+            }
+            .ImageHeadingOne{
+                left: 3cqw;
+                top: 29cqw;
+            }
+            .ImageHeadingTwo{
+                left: 35cqw;
+                top: 2cqw;
+                h3{
+                    color: #1e70a0;
+                }
+                color: #1e70a0;
+            }
+            .ImageHeadingThree{
+                left: 66cqw;
+                top: 29cqw;
+                h3{
+                    color: var(--primary);
+                }
+                color: var(--primary);
+            }
+        }
+    }
+    .MarketShareCM{
+        .SummaryImage{
+            text-align: center;
+            img{
+                margin-top: 10cqh;
+                width: 50cqw;
+            }
+            .ImageHeading{
+                position: absolute;
+            }
+            .ImageHeadingOne{
+                left: 10cqw;
+                top: 8cqw;
+            }
+            .ImageHeadingTwo{
+                left: 10cqw;
+                top: 27cqw;
+            }
+            .ImageHeadingThree{
+                left: 60cqw;
+                top: 8cqw;
+                h3{
+                    color: var(--primary);
+                }
+                h4{
+                    color: var(--primary);
+                }
+            }
+            .ImageHeadingFour{
+                left: 60cqw;
+                top: 27cqw;
+                color: var(--secondary);
+                h3{
+                    color: var(--primary);
+                }
+                h4{
+                    color: var(--primary);
+                }
+            }
+        }
+    }
+    .OverlappingFeasibility{
+        text-align: center;
+        img{
+            width: 35cqw;
+        }
+    }
+    
+    .PeopleStrategy{
+        ul{
+            margin-left: 2cqw;
+        }
+    }
+    .BrandHouse{
+        .BoxesWrap{
+            display: flex;
+            gap: 1cqw;
+            .Boxleft{
+                width: 28cqw;
+                h2{
+                    font-size: 4cqw;
+                    font-family: 'Grpahik Bold', sans-serif;
+                }
+            }
+            .Boxmiddle{
+                width: 15cqw;
+                text-align: center;
+                h4{
+                    span{
+                        color: var(--primary);
+                    }
+                }
+                .BoxmiddleInner{
+                    background-color: var(--black);
+                    color: var(--white);
+                    padding: 6cqh 1cqh;
+                    margin-top: 1cqh;
+                    height: 80%;
+                    h4{
+                        margin-bottom: 2cqh;
+                    }
+                }
+            }
+            .Boxright{ 
+                text-align: center;
+                .BoxmiddleInnerFlex{
+                    display: flex;
+                    border: 0.5cqh dashed var(--primary);
+                    border-radius: 0.8cqh;
+                    background-color: var(--Light-Hover);
+                    aspect-ratio: 9/2;
+                    margin-bottom: 2.5cqh;
+                    .Boxmiddleleft{
+                        padding: 1cqh;
+                        width: 13cqw;
+                        display: flex;
+                        justify-content: left;
+                        align-items: end;
+                        ul{
+                            margin: 0;
+                            li{
+                                line-height: 2.5cqh;
+                                text-align: left;
+                                list-style-type: circle;
+                            }
+                        }
+                    }
+                    .Boxmiddlemiddle{
+                        padding: 1cqh;
+                        width: 20cqw;
+                        display: flex;
+                        flex-direction: column;
+                        justify-content: flex-start;
+                        align-items: flex-start;
+                    }
+                    .Boxmiddleright{
+                        padding: 1cqh;
+                        width: 9cqw;
+                        display: flex;
+                        justify-content: center;
+                        align-items: center;
+                    }
+                }
+                .BoxmiddleInner{
+                    text-align: center;
+                    h5{
+                        margin-bottom: 2.5cqh;
+                        font-size: 1.2cqw;
+                        font-family: 'Grpahik Regular', sans-serif;
+                    }
+                    img{
+                        width: 4cqw;
+                        margin: 1cqh 0 1cqh 10cqw;
+                    }
+                }
+            }
+        }
+    }
+    .AgenticExecution{
+        h4{
+            text-align: center;
+            max-width: 40cqw;
+            margin: 0 auto;
+            height: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+    }
+    .BulletContainerMB{
+        ul{
+            li{
+                margin-bottom: 2%;
+            }
+        }
+    }
+
+    .BulletContainerAlternative1 {
+        position: absolute;
+        top: 16cqh;
+        width: 90%;
+        aspect-ratio: 24/11;
+        margin: 0% 5%;
+        padding: 2% 0%;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        gap: 2cqh;
+
+        h3 {
+            font-size: 2cqw; 
+            font-family: 'Grpahik Medium', sans-serif;
+            color: var(--secondary);
+        }
+
+        ul {
+            li {
+                line-height: 3.8cqh;
+                font-size: 1.6cqw;
+                list-style-type: disc;
+                font-family: 'Grpahik Regular', sans-serif;
+                margin-left: 2cqw;
+
+            }
+        }
+        .BulletContainerImages{
+            margin-bottom: 0%;
+            display: flex;
+            justify-content: center;
+            gap: 5%;
+            .BulletImages{
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                flex-direction: column;
+                gap: 2cqw;
+                h3{
+                    text-transform: uppercase;
+                    font-size: 1cqw;
+                }
+                img{
+                    width: 9cqw;
+                    height: 16cqh;
+                }
+            }
+        }
+    }
+    .idealCustomer{
+        gap: 0;
+        .profile{
+            display: flex;
+            gap: 2cqw;
+            img{
+                width: 12cqw;
+            }
+            .ProfileContent{
+                width: 48cqw;
+                h3{
+                    font-size: 1.2cqw; 
+                    font-family: 'Grpahik Medium', sans-serif;
+                }
+                h4{
+                    font-size: 0.9cqw;
+                    color: var(--primary); 
+                    font-family: 'Grpahik Medium', sans-serif;
+                    padding-right: 5cqw;
+                    margin: 1% 0;
+                }
+                
+            }
+            .ProfileContentList{
+                margin-top: 1.5cqw;
+                display: flex;
+                width: 40cqw;
+                h4{
+                    font-size: 0.9cqw;
+                    font-family: 'Grpahik Medium', sans-serif;
+                    margin: 1% 0;
+                }
+                p{
+                    margin-bottom: 0.8cqw;
+                    font-family: 'Grpahik Regular', sans-serif;
+                }
+                .ProfileListWrapfirst{
+                    width: 40%;
+                }
+                .ProfileListWrap{
+                    width: 55%;
+                }
+            }
+        }
+        .Goals{
+            display: flex;
+            gap: 3cqw;
+            .GoalsContent{
+                margin-bottom: 2cqw;
+            }
+            .preferredContent{
+                padding: 1cqw 0;
+                display: flex;
+                justify-content: space-between;
+                gap: 8cqw;
+            }
+            .PreferIcon{
+                display: flex;
+                align-items: center;
+                gap: 2cqw;
+                margin-bottom: 0.6cqw;
+                span{
+                    font-family: 'Grpahik Regular', sans-serif;
+                    svg{
+                        font-size: 1.3cqw;
+                        font-family: 'Grpahik Regular', sans-serif;
+                    }
+                }
+            }
+        }
+        h3{
+            font-size: 1cqw; 
+            font-family: 'Grpahik Medium', sans-serif;
+            color: var(--secondary);
+            margin-bottom: 1%;
+        }
+        h4{
+            font-size: 0.9cqw; 
+            font-family: 'Grpahik Medium', sans-serif;
+            color: var(--secondary);
+        }
+        ul{
+            li{
+                font-size: 0.9cqw; 
+                font-family: 'Grpahik Regular', sans-serif;
+                margin-bottom: 0;
+                line-height: 2.3cqh;
+            }
+        }
+        p{
+            font-size: 0.9cqw!important; 
+            font-family: 'Grpahik Regular', sans-serif;
+        }
+        .challanges{
+            margin-top: 1%;
+        }
+    }
+    .KeywordRanking{
+        td{
+            color: var(--primary);
+            padding: 1.2cqw 1cqw;
+            font-size: 1.1cqw;
+            border: 1px solid var(--playerTableRowColor);
+        }
+        .firstRow{
+            background-color: var(--playerTableRowColor);
+        }
+
+        .firstcol{
+            background-color: var(--playerTableRowColor);
+        }
+    }
+    .CustomerBulletContainer{
+        ul{
+            margin-bottom: 3%;
+        }
+    }
+    .valueProposition{
+        ul{
+            margin-top: 6%;
+            margin-bottom: 6%;
+        }
+        .valueImgWrap{
+            justify-content: space-between;
+            display: flex;
+            img{
+                width: 50cqw;
+            }
+        }
+    }
+    .MeasurementBusiness{
+        .Visibilitylist{
+            aspect-ratio: 11 / 5;
+            overflow-y: scroll;
+            width: 45cqw;
+        }
+        ul {
+            margin: 0;
+            ul{
+                li{
+                    list-style-type: circle;
+                    margin-left: 2cqw;
+                }
+            }
+        }
+        .valueImgWrap{
+            img{
+                width: 43cqw;
+            }
+        }
+
+    }
+    .AssessmentAndOpportunity{
+        gap: 0;
+        aspect-ratio: 11 / 5;
+        overflow-y: scroll;
+        ul {
+            margin-bottom: 1cqw;
+            ul{
+                li{
+                    list-style-type: circle;
+                    margin-left: 4cqw;
+                }
+            }
+        }
+    }
+    .ExpandingMarketSB{
+        .wrapper{
+            display: flex;
+            gap: 5cqw;
+            .wrapperPoints{
+                padding-top: 3cqh;
+            }
+            img{
+                width: 42cqw;
+                margin-left: 2cqw;
+            }
+            .bottom{
+                margin-top: 12cqh;
+            }
+        }
+    }
+    .ObjectivesSM{
+        .wrapper{
+            gap: 7cqw;
+            img{
+                margin-left: 0;
+                width: 45cqw;
+            }
+        }
+        .wrapperPoints{
+            ul{
+                li{
+                    margin-bottom: 5cqh;
+                }
+            }
+        }
+    }
+    .MarketSegmentsDD{
+        .wrapper{
+            gap: 0;
+            overflow: inherit;
+            .wrapperPoints{
+                width: 50%;
+                padding-top: 0;
+                position: relative;
+                .points{
+                    position: absolute;
+                    left: 0;
+                    width: 100%;
+                    ul{
+                        li{
+                            margin-bottom: 1%;
+                            list-style-type: none;
+                        }
+                    }
+                }
+                .pointsOne{
+                    left: 0;
+                    top: 0;
+                }
+                .pointsTwo{
+                    left: 0;
+                    top: 10cqw;
+                }
+                .pointsThree{
+                    top: 19cqw;
+                    left: -1cqw;
+                }
+                .pointsFour{
+                    top: 29cqw;
+                    left: -2cqw;
+                    border: 0.1cqw dashed;
+                    height: 16cqh;
+                    border-radius: 1cqw;
+                    .pointsList{
+                        position: relative;
+                        h4{
+                            position: absolute;
+                            top: -2.4cqw;
+                            left: 2cqw;
+                            margin: 0;
+                            padding: 0 1cqw;
+                            background-color: var(--white);
+                        }
+                        ul{
+                            margin-top: 1cqw;
+                        }
+                    }
+                }
+            }
+        }
+    }
+    .VisibilityDecisions{
+        .Visibilitylist{
+            overflow-y: scroll;
+            aspect-ratio: 17 / 2;
+            margin-right: 2cqw;
+        }
+        .Visibilitylist::-webkit-scrollbar-track {
+            border-radius: 1cqw;
+        }
+        .Visibilitylist::-webkit-scrollbar {
+            width: 0.19cqw;
+            height: 50px;
+            background-color: var(--very-light-gray);
+        }
+        .Visibilitylist::-webkit-scrollbar-thumb {
+            border-radius: 1cqw;
+            background-color: var(--gray);
+        }
+        .Visibilitylist::-webkit-scrollbar-thumb:hover {
+            background-color: var(--primary);
+        }
+    }
+    .WhereTheSocialSM{
+        .wrapper{
+            display: flex;
+            gap: 5cqw;
+            .social{
+                margin-left: 2cqw;
+                img{
+                    width: 52cqw;
+                }
+            }
+            .audience{
+                img{
+                    width: 30cqw;
+                }
+            }
+        }
+        .wrapperlist{
+            display: flex;
+            gap: 1cqw;
+            .wrapperPoints{
+                margin-top: 1cqh;
+                width: 50%;
+            }
+        }
+    }
+    .salesStrategy{
+        h3{
+            font-size: 1.2cqw; 
+            font-family: 'Grpahik Medium', sans-serif;
+            span{
+                font-size: 1cqw; 
+                font-family: 'Grpahik Regular', sans-serif;
+            }
+        }
+        ul{
+            margin-bottom: 4%;
+        }
+        .valueImgWrap{
+            gap: 10cqw;
+            display: flex;
+            img{
+                width: 33cqw;
+            }
+        }
+        .salesList{
+            margin-top: 3%;
+            overflow-y: scroll;
+            aspect-ratio: 28/5;
+            padding-right: 0.2cqw;
+        }
+        .salesList::-webkit-scrollbar-track {
+            border-radius: 1cqw;
+        }
+        .salesList::-webkit-scrollbar {
+            width: 0.19cqw;
+            height: 50px;
+            background-color: var(--very-light-gray);
+        }
+        .salesList::-webkit-scrollbar-thumb {
+            border-radius: 1cqw;
+            background-color: var(--gray);
+        }
+        .salesList::-webkit-scrollbar-thumb:hover {
+            background-color: var(--primary);
+        }
+    }
+    .audienceIntelligence{
+        .chart{
+            width: 60%;
+            text-align: center;
+        }
+        .chartText{
+            width: 40%;
+            .audienceContent{
+                background-color: var(--playerTableRowColor);
+                padding: 1.2cqw;
+                text-align: center;
+                margin-bottom: 4%;
+                border-radius: 2%;
+                h3{
+                    font-size: 1.3cqw; 
+                    font-family: 'Grpahik Medium', sans-serif;
+                }
+                p{
+                    font-size: 1.2cqw; 
+                    font-family: 'Grpahik Regular', sans-serif;
+                    margin: 2% auto;
+                }
+            }
+        }
+    }
+    .trafficSources{
+        .chart{
+            width: 40%;
+        }
+        .chartText{
+            width: 60%;
+            .audienceContent{
+                background-color: var(--white);
+                border: 0.3cqw solid var(--playerTableRowColor);
+                border-radius: 1cqw;
+                 h3{
+                    font-size: 1.4cqw; 
+                    font-family: 'Grpahik Medium', sans-serif;
+                }
+                p{
+                    font-size: 1.2cqw; 
+                    font-family: 'Grpahik Regular', sans-serif;
+                    margin: 2cqw auto;
+                }
+            }
+            .chartTextInner{
+                display: flex;
+                gap: 2cqw;
+                .audienceContent{
+                    width: 50%;
+                }
+            }
+        }
+    }
+    .withOutBulletContainer{
+        gap: 2cqh;
+        h2{
+            font-size: 1.3cqw; 
+            font-family: 'Grpahik bold', sans-serif;
+            color: var(--secondary);
+            margin-bottom: 2%;   
+        }
+        h4{
+            font-size: 1.3cqw; 
+            font-family: 'Grpahik Medium', sans-serif;
+            color: var(--secondary);
+            margin-bottom: 2%; 
+        }
+        ul{
+            margin-bottom: 5%;
+            li{
+                list-style-type: none;
+            }
+        }
+    }
+
+    .BulletContainerInBoxes {
+        position: absolute;
+        top: 16cqh;
+        width: 90%;
+        margin: 0% 5%;
+        padding: 2% 0%;
+        display: flex;
+        gap: 2cqh;
+
+        .ChildBox {
+            width: 50%;
+            background-color: var(--playerTableRowColor);
+            border-radius: 2cqh;
+            display: flex;
+            flex-direction: column;
+            gap: 2cqh;
+
+            .ChildBoxTitleBox {
+                width: 100%;
+                height: 10cqh;
+                border-radius: 2cqh;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+
+                .ChildBoxTitle {
+                    font-size: 1.6cqw;
+                    color: var(--white);
+                }
+            }
+
+            .ChildBoxBulletContainer {
+                padding: 0 2cqw;
+                width: 100%;
+
+                li {
+                    font-size: 1.3cqw;
+                    font-family: 'Grpahik Regular', sans-serif;
+                    list-style-type: disc;
+                    margin: 1% 3% 8% 3%;
+                }
+
+                h3 {
+                    font-size: 1.3cqw;
+                    font-family: 'Grpahik Bold', sans-serif;
+                }
+            }
+
+        }
+    }
+    .MarketingStrategy{
+        display: block;
+        gap: initial;
+        .ChildBoxWrap{
+            display: flex;
+            gap: 2.5cqh;
+            aspect-ratio: 23/6;
+        }
+        .ChildBox{
+            .ChildBoxTitleBox{
+                border-radius: 0;
+                height: 6cqh;
+                .ChildBoxTitle {
+                    font-size: 1.2cqw;
+                }
+            }
+            .ChildBoxBulletContainer{
+                padding: 0 1.3cqw;
+                overflow-y: scroll;
+                ul{
+                    li{
+                        font-size: 1.1cqw;
+                        margin: 1% 3% 4% 3%;
+                    }
+                }
+            }
+            .ChildBoxBulletContainer::-webkit-scrollbar-track {
+                border-radius: 1cqw;
+            }
+            .ChildBoxBulletContainer::-webkit-scrollbar {
+                width: 0.19cqw;
+                height: 50px;
+                background-color: var(--very-light-gray);
+            }
+            .ChildBoxBulletContainer::-webkit-scrollbar-thumb {
+                border-radius: 1cqw;
+                background-color: var(--gray);
+            }
+            .ChildBoxBulletContainer::-webkit-scrollbar-thumb:hover {
+                background-color: var(--primary);
+            }
+        }
+        .ChildBoxFull{
+            width: 100%;
+            margin-top: 2%;
+            gap: 1cqh;
+            .ChildBoxBulletContainer{
+                display: flex;
+                padding: 0 1.3cqw;
+                aspect-ratio: 19/ 2;
+                overflow-y: scroll;
+                ul{
+                    width: 50%;
+                    li{
+                        font-size: 1.1cqw;
+                        margin: 1% 1% 1% 1%;
+                    }
+                }
+            }
+        }
+        
+    }
+    .CapturingTheSM{
+        .ChildBoxWrap{
+            aspect-ratio: 20 / 8;
+            align-items: center;
+            .ChildBox{
+                height: 100%;
+                .ChildBoxTitleBox{
+                    height: 8cqh;
+                }
+                .ChildBoxTitle{
+                    text-transform: uppercase;
+                }
+            }
+        }
+        .ChildBoxImg{
+            img{
+                width: 4.5cqw;
+            }
+        }
+    }
+    .TestingWhatSM{
+        .ChildBoxWrap{
+            display: flex;
+            gap: 8cqh;
+            aspect-ratio: 23/6;
+            .ChildBoxBorder{
+                &::before{
+                    content: "";
+                    height: 100%;
+                    position: absolute;
+                    right: -2cqw;
+                    width: 0.1cqh;
+                    background-color: var(--light-gray);
+                }
+            }
+            .ChildBox{
+            background-color: var(--white);
+            position: relative;
+            .ChildBoximg{
+                position: absolute;
+                border: 0.1cqh solid var(--white);
+                border-radius: 30cqw;
+                left: -1.2cqw;
+                top: -0.6cqw;
+                img{
+                    width: 4.5cqw;
+                }
+            }
+            .ChildBoxTitleBox{
+                height: 6cqh;
+                background-color: var(--secondary);
+                color: var(--white);
+                .ChildBoxTitle {
+                    font-size: 1.2cqw;
+                }
+            }
+            .ChildBoxBulletContainer{
+                padding-left: 4.5cqw;
+            }
+        }
+        }
+        .ChildBoxFull{
+            .ChildBox{
+                width: 100%;
+                background-color: var(--white);
+                position: relative;
+                .ChildBoximg{
+                    position: absolute;
+                    left: 0;
+                    border: 0.1cqh solid var(--white);
+                    border-radius: 30cqw;
+                    left: -1.2cqw;
+                    top: -0.6cqw;
+                    img{
+                        width: 4.5cqw;
+                    }
+                }
+                .ChildBoxTitleBox{
+                height: 6cqh;
+                background-color: var(--primary);
+                color: var(--white);
+                .ChildBoxTitle {
+                    font-size: 1.2cqw;
+                    }
+                }
+                .ChildBoxBulletContainer{
+                    padding-left: 4.5cqw;
+                }
+            }
+        }
+    }
+    .ObjectiveCM{
+        .ChildBoxWrap{
+            display: block;
+            position: relative;
+            .ChildBox{
+                position: absolute;
+                left: 0;
+                top: 0;;
+                height: 20cqh;
+                width: 18cqw;
+                .ChildBoxBulletContainer{
+                    padding: 0 0.1cqh;
+                }
+                ul{
+                    li{
+                        list-style-type: none;
+                        text-align: center;
+                    }
+                }
+            }
+            .objectImage{
+                position: absolute;
+                left: 32cqh;
+                top: 15cqh;
+                img{
+                    width: 54cqw;
+                }
+            }
+            .ChildBoxOne{
+                left: 0;
+                top: 23cqh;
+            }
+            .ChildBoxTwo{
+                left: 42.2cqh;
+                top: 5cqh;
+            }
+            .ChildBoxThree{
+                left: 42.2cqh;
+                top: 45cqh;
+            }
+            .ChildBoxFour{
+                left: 86.7cqh;
+                top: 5cqh;
+            }
+            .ChildBoxFive{
+                left: 86.7cqh;
+                top: 45cqh;
+            }
+            .ChildBoxSix{
+                left: auto;
+                right: 0;
+                top: 23cqh;
+            }
+        }
+    }
+    .PurposeAndVisionSB{
+        .ChildBoxWrap{
+            aspect-ratio: 10 / 2;
+            margin-top: 2cqh;
+        }
+        .ChildBoxFull{
+            .ChildBoxBulletContainer{
+                aspect-ratio: 21 / 2;
+                overflow-y: scroll;
+                flex-direction: column;
+                h3{
+                    padding-top: 1cqh;
+                }
+            }
+        }
+        
+    }
+    .CompanyProfileSB{
+        .ChildBoxWrapFirst{
+            .ChildBox{
+                padding-left: 3cqw;
+                position: relative;
+                .ChildBoxImg{
+                    position: absolute;
+                    left: -5cqh;
+                    top: 10cqh;
+                    img{
+                        width: 6cqw;
+                    }
+                }
+            }
+        }
+        .ChildBoxWrap{
+            aspect-ratio: 20 / 4;
+            margin-bottom: 2cqh;
+            gap: 4cqw;
+            h3{
+                padding-top: 1.5cqh;
+            }
+        }
+        
+    }
+    .MarketLandscapeSB{
+        .ChildBoxWrap{
+            aspect-ratio: 14 / 6;
+        }
+        .ChildBoxWrapParent{
+            position: relative;
+            .ChildBox{
+                position: absolute;
+                left: 0;
+                top: 0;
+                width: 31cqw;
+                height: 28cqh;
+                .ChildBoxBulletContainer{
+                    h3{
+                        text-align: center;
+                        padding-top: 1cqh;
+                    }
+                }
+            }
+            .ChildBoxOne{
+                left: 0;
+                top: 0;
+            }
+            .ChildBoxTwo{
+                top: 0;
+                right: 0;
+                left: auto;
+            }
+            .ChildBoxThree{
+                top: auto;
+                left: 0;
+                bottom: 0;
+            }
+            .ChildBoxFour{
+                top: auto;
+                right: 0;
+                left: auto;
+                bottom: 0;
+            }
+            .mainImg{
+                position: absolute;
+                top: 12cqh;
+                left: 55cqh;
+                img{
+                    width: 28cqw;
+                }
+            }
+        }
+    }
+    .BuildingTheRightSB{
+        .BuildImage{
+            position: relative;
+            img{
+                position: absolute;
+                left: 26cqw;
+                top: 0;
+                width: 37.1cqw;
+            }
+        }
+        .ChildBoxWrap{
+            .ChildBoxOne{
+                padding-right: 14cqw;
+                padding-left: 3cqw;
+                border-top-right-radius: 0;
+                border-bottom-right-radius: 0;
+            }
+            .ChildBoxTwo{
+                padding-left: 17cqw;
+                padding-right: 2cqw;
+                border-top-left-radius: 0;
+                border-bottom-left-radius: 0;
+            }
+            .ChildBox{
+                border: 0.1cqh dashed;
+                .ChildBoxBulletContainer{
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+                    height: 100%;
+                    width: 100%;
+                    ul{
+                        width: 100%;
+                    }
+                }
+            }
+        }
+    }
+    .ExecutionTimelineSB{
+        .ChildBoxWrap{
+            aspect-ratio: 7 / 3;
+            gap: 0;
+            .ChildBox{
+                .ChildBoxTitleBox{
+                    border-bottom: 0.1cqw solid var(--light-gray);
+                    height: 12cqh;
+                    align-items: flex-start;
+                    padding-top: 1.5cqw;
+                    position: relative;
+                    .count{
+                        height: 14cqh;
+                        width: 8cqw;
+                        background-color: var(--white);
+                        border-radius: 30cqw;
+                        position: absolute;
+                        right: -1cqw;
+                        top: -2.6cqh;
+                        display: flex;
+                        justify-content: center;
+                        align-items: center;
+                        border: 2.8cqh solid;
+                        z-index: 1;
+                        h2{
+                            color: var(--black);
+                        }
+                        
+                    }
+                    h3{
+                        font-size: 1.4cqw;
+                        padding-right: 4cqw;
+                    }
+                }
+                color: var(--white);
+                border-radius: 0;
+                .ChildBoxBulletContainer{
+                    ul{
+                        li{ 
+                            color: var(--white);
+                        }
+                    }
+                }
+            }
+        }
+    }
+    .StrategicPositioningCM{
+        .ChildBoxWrap{
+            aspect-ratio: 21 / 6;
+            .ChildBox{
+                .ChildBoxTitleBox{
+                    height: 17cqh;
+                    display: flex;
+                    flex-direction: column;
+                    h2{
+                        font-size: 5cqw;
+                        color: var(--white);
+                    }
+                }
+            }
+        }
+        .ChildBoxWrapFull{
+            aspect-ratio: 16 / 2;
+            .ChildBox{
+                margin-top: 2cqh;
+                width: 100%;
+                height: 100%;
+                .ChildBoxBulletContainer{
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+                    flex-direction: column;
+                    height: 100%;
+                    ul{
+                        width: 100%;
+                        li{
+                            margin-bottom: 1%;
+                        }
+                    }
+                }
+            }
+        }
+    }
+    .TailoringMessagesSM{
+        .ChildBoxWrap{
+            aspect-ratio: 17 / 7;
+            gap: 2cqw;
+            .ChildBox{
+                .ChildBoxTitleBox{
+                    height: 12cqh;
+                    .ChildBoxTitle{
+                        font-size: 1.6cqw;
+                        text-align: center;
+                        text-transform: uppercase;
+                    }
+                }
+            }
+        }
+    }
+    .RegulatoryAndPolicyCM{
+        .ChildBoxWrap{
+            aspect-ratio: 18 / 7;
+            .ChildBox{
+                .ChildBoxTitleBox{
+                    height: 10cqh;
+                    .ChildBoxTitle{
+                        font-size: 1.3cqw;
+                        text-align: center;
+                        border-bottom: 0.1cqh dashed;
+                        height: 100%;
+                        display: flex;
+                        justify-content: center;
+                        align-items: center;
+                        width: 60%;
+                        color: var(--black);
+                    }
+                }
+            }
+        }
+    }
+    .ProgramParticipationSE{
+        .mainChild{
+            display: flex;
+            .mainChildLeft{
+                width: 50%;
+                img{
+                    width: 42cqw;
+                }
+            }
+            .mainChildRight{
+                width: 50%;
+                .ChildBoxWrap{
+                    aspect-ratio: 15 / 6;
+                    margin-bottom: 1cqw;
+                    .ChildBox{
+                        .ChildBoxTitleBox{
+                            height: 8cqh;
+                            padding: 0 4cqw;
+                            text-align: center;
+                            background-color: var(--light-gray);
+                        }
+                    }
+                }
+            }
+        }
+    }
+    .LocalRegionalSE{
+        .ChildBoxWrap{
+            .ChildBox{
+                .ChildBoxBulletContainer{
+                    display: flex;
+                    flex-direction: column;
+                    justify-content: space-between;
+                    height: 100%;
+                    .listBottom{
+                        background-color: var(--white);
+                        padding: 2cqw;
+                        text-align: center;
+                        margin-bottom: 2cqw;
+                    }
+                }
+            }
+        }
+    }
+    .EmpoweringTeamsSB{
+        .ChildBoxWrap{
+            margin-bottom: 4cqh;
+            gap: 4cqh;
+            .ChildBox{
+                background-color: #439cb8;
+                .ChildBoxBulletContainer{
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+                    flex-direction: column;
+                    height: 100%;
+                    ul{
+                        width: 100%;
+                    }
+                    h3{
+                        text-align: center;
+                    }
+                }
+            }
+        }
+    }
+    .UnlockingSuccessSB{
+        .ChildBoxWrap{
+            padding: 0 6cqw;
+            position: relative;
+            gap: 5cqw;
+            .ChildBox{
+                position: absolute;
+                background-color: var(--playerTableRowColor);
+                height: 25cqh;
+                width: 60cqh;
+                .ChildBoxBulletContainer{
+                    .count{
+                        position: absolute;
+                        left: -3cqw;
+                        z-index: 2;
+                        height: 11cqh;
+                        width: 6.3cqw;
+                        border-radius: 20cqw;
+                        display: flex;
+                        justify-content: center;
+                        align-items: center;
+                        color: var(--white);
+                    }
+                }
+            }
+            .ChildBoxOne{
+                left: 5cqw;
+                top: 0;
+            }
+            .ChildBoxTwo{
+                left: 50cqw;
+                top: 3cqw;
+            }
+            .ChildBoxThree{
+                left: 8cqw;
+                top: 0cqw;
+            }
+            .ChildBoxFour{
+                left: 55cqw;
+                top: 2cqw;
+            }
+        }
+    }
+    .CustomerBaseDD{
+        .ChildBoxWrap{
+            .ChildBox{
+                height: 30cqh;
+                width: 67cqh;
+                .ChildBoxBulletContainer{
+                    ul{
+                        padding-left: 3cqw;
+                    }
+                    .count{
+                        overflow: hidden;
+                    }
+                }
+            }
+            .ChildBoxOne{
+                left: 5cqw;
+                top: 0;
+            }
+            .ChildBoxTwo{
+                left: 50cqw;
+                top: 0cqw;
+            }
+            .ChildBoxThree{
+                left: 5cqw;
+                top: 0cqw;
+            }
+            .ChildBoxFour{
+                left: 50cqw;
+                top: 0cqw;
+            }
+        }
+    }
+    .MarketSegmentsDD{
+     .ChildBoxWrap{
+        display: inline-block;
+        width: 100%;
+        .ChildBoxOne{
+            img{
+                width:45cqw;
+            }
+        }
+        .ChildBoxTwo{
+            position: absolute;
+            left: 52cqw;
+            top: -1cqw;
+            .ChildBoxBulletContainer{
+                h3{
+                    color: var(--black);
+                }
+            }
+        }
+     }   
+    }
+    .TechnologyInfrastructureDD{
+        .ChildBoxWrap{
+            .ChildBox{
+                background-color: var(--playerTableRowColor);
+                height: 35cqh;
+                width: 35cqh;
+                border: 0.8cqw solid;
+                border-radius: 50cqw;
+                justify-content: center;
+                align-items: center;
+                .ChildBoxBulletContainer{
+                    justify-content: center;
+                    align-items: center;
+                    ul{
+                        padding-left: 1cqw;
+                        li{
+                            text-align: center;
+                        }
+                    }
+                    h3{
+                        text-align: center;
+                        font-size: 1cqw;
+                    }
+                }
+            }
+            .ChildBoxOne{
+                left: 5cqw;
+                top: 0;
+            }
+            .ChildBoxTwo{
+                left: 45cqw;
+                top: 0cqw;
+            }
+            .ChildBoxThree{
+                left: 25cqw;
+                top: 0cqw;
+            }
+            .ChildBoxFour{
+                left: 65cqw;
+                top: 0cqw;
+            }
+        }
+    }
+    .ScenarioPlanningDD{
+        .ChildBoxWrap{
+            .ChildBox{
+                border-radius: 0;
+                .ChildBoxTitleBox{
+                    background-color: var(--white);
+                    text-align: left;
+                    justify-content: left;
+                    .ChildBoxTitle{
+                        color: var(--black);
+                        text-align: left;
+                    }
+                }
+            }
+        }
+        .ChildBoxFull{
+            border-radius: 0;
+            .ChildBoxBulletContainer{
+                background-color: var(--secondary);
+                color: var(--white);
+            }
+            .ChildBoxTitleBox{
+                text-align: left;
+                background-color: var(--white);
+                justify-content: left;
+                .ChildBoxTitle{
+                    color: var(--black);
+                }
+            }
+        }
+    }
+    .PeopleValuesDD{
+        .ChildBoxWrap{
+            aspect-ratio: 15/6;
+            .ChildBox{
+                border-top: 0.7cqw solid;
+                padding: 1cqw;
+                border-radius: 0;
+                .ChildBoxTitleBox{
+                    .ChildBoxTitle{
+                        color: var(--black);
+                        text-align: center;
+                    }
+                }
+                .ChildBoxBulletContainer{
+                    background-color: var(--white);
+                    height: 100%;
+                    border-radius: 1.5cqw;
+                    ul{
+                        padding-left: 0.6cqw;
+                        padding-top: 0.6cqw;
+                    }
+                }
+            }
+        }
+    }
+    .StrategicSWOTSB{
+        .ChildBoxWrap{
+            aspect-ratio: 15 / 6;
+            .ChildBox{
+                .ChildBoxTitleBox{
+                flex-direction: column;
+                height: 20cqh;
+                h2{
+                    color: var(--white);
+                    font-size: 7cqw;
+                }
+            }
+        }
+    }
+    }
+    .RouteToRevenueSB{
+        .ChildBoxWrap{
+            .ChildBox{
+                .ChildBoxTitleBox{
+                    justify-content: flex-start;
+                    height: 23cqh;
+                    padding-top: 4.5cqh;
+                    clip-path: polygon(0 0, 100% 0, 100% 70%, 50% 100%, 0 70%);
+                    img{
+                        width: 4cqw;
+                        margin-bottom: 1cqh;
+                    }
+                }
+            }
+        }
+    }
+    .StrategicImperativesSB{
+        .ChildBoxWrap{
+            gap: 1cqh;
+            margin-bottom: 1cqh;
+            justify-content: center;
+            .ChildBox{
+                width: 38%;
+            }
+        }
+    }
+    .StrategicSWOTSB{
+        .ChildBoxWrap{
+            .ChildBox{
+                background-color: transparent;
+                color: var(--white);
+                .ChildBoxTitleBox{
+                    height: 8cqh;
+                    .ChildBoxTitle{
+                        color: var(--black);
+                    }
+                }
+                .ChildBoxBulletContainer{
+                    background-color: transparent;
+                    color: var(--white);
+                    ul{
+                        li{
+                            color: var(--white);
+                            
+                        }
+                    }
+                }
+
+            }
+        }
+    }
+    .RegulatoryAndLegal{
+        top: 23cqh;
+        .ChildBoxWrap{
+            aspect-ratio: 16 / 6;
+        }
+        .ChildBox {
+            position: relative;
+            padding-top: 12cqh;
+            .ChildBoximg{
+                width: 100%;
+                position: absolute;
+                top: -7cqh;
+                display: flex;
+                justify-content: center;
+                img{
+                    width: 8cqw;
+                }
+            }
+            .ChildBoxTitleBox {
+                height: auto;
+                .ChildBoxTitle {
+                    font-size: 1.6cqw;
+                    color: var(--black);
+                }
+            }
+        }
+    } 
+    .LanguageThatSM{
+        top: 16cqh;
+        .ChildBoxWrap{
+            aspect-ratio: 17 / 7;
+            .ChildBox{
+                background-color: var(--white);
+                border: 0;
+                border-radius: 0;
+                padding-top: 0;
+                .ChildBoximg{
+                    position: static;
+                    img{
+                        width: 4cqw;
+                    }
+                }
+            }
+        }
+    }
+    .StrategicMaterialityDD{
+        .ChildBoxWrap{
+            aspect-ratio: 26 / 6;
+            margin-bottom: 2cqw;
+            .ChildBox{
+                padding-top: 9cqh;
+            }
+        }
+        .ChildBoxWrapFull{
+            aspect-ratio: 47 / 6;
+            .ChildBox{
+                text-align: center;
+                background-color: var(--playerTableRowColor);
+                padding-top: 1cqw;
+            }
+        }
+    }
+    .EnvironmentalSocialDD{
+        .ChildBoxWrapFull{
+            justify-content: flex-start;
+            .ChildBox{
+                gap: 0cqw;
+                padding: 2cqw;
+                text-align: left;
+                .ChildBoxTitleBox{
+                    justify-content: flex-start;
+                    .ChildBoxTitle{
+                        margin-bottom: 0;
+                    }
+                }
+            }
+        }
+    }
+    .StrategicTalent{
+        .ChildBoxWrap{
+            margin-bottom: 3cqh;
+            aspect-ratio: 20 / 4;
+            .ChildBox{
+                border: 0.1cqw solid var(--light-gray);
+                background-color: var(--white);
+                .imagebox{
+                    margin-top: 1cqh;
+                    text-align: center;
+                    img{
+                        margin-bottom: 1cqh;
+                        width: 8cqw;
+                    }
+                }
+            }
+        }
+    }
+    .StrengtheningFinancialSB{
+        .ChildBoxWrap{
+            gap: 3cqw;
+            aspect-ratio: 28 / 6;
+            .ChildBox{
+                padding-top: 8cqh;
+            }
+        }
+        .ChildBoxFull{
+            .ChildBox{
+                padding-top: 1.5cqh;
+                width: 100%;
+                .ChildBoxTitleBox{
+                    text-align: left;
+                    padding-left: 1cqw;
+                    justify-content: flex-start;
+                }
+            }
+        }
+
+    }
+    .CoreInsightsCM{
+        top: 16cqh;
+        .ChildBoxWrap{
+            display: flex;
+            flex-direction: column;
+            .ChildBox{
+                padding-top: 0;
+                display: flex;
+                flex-direction: row;
+                .ChildBoxTitleBox{
+                    justify-content: flex-start;
+                }
+                .ChildBoximg{
+                    position: static;
+                    width: 11cqw;
+                    img{
+                        width: 6cqw;
+                    }
+                }
+            }
+        }
+        .ChildBoxFull{
+            .ChildBox{
+                .ChildBoxTitleBox{
+                    height: 20cqh;
+                    text-align: center;
+                    width: 100%;
+                    justify-content: center;
+                }
+            }
+        }
+    }
+    .CriterialBased{
+        .ChildBoxWrap{
+            .ChildBox{
+                .ChildBoxBulletContainer{
+                    padding-top: 2cqh;
+                }
+            }
+        }
+    }
+    .RiskAssessment{
+        .topTitle{
+            position: absolute;
+            top: 1.3cqw;
+            left: 1.5cqw;
+            padding: 0 0.5cqw;
+            background-color: var(--white);
+        }
+        .ChildBoxWrap{
+            aspect-ratio: 20 / 8;
+            .ChildBox{
+                .ChildBoxBulletContainer{
+                    padding-top: 2cqh;
+                }
+            }
+            .ChildBoxWrapleft{
+                border: 0.1cqw dashed;
+                padding: 1.5cqw;
+                border-radius: 1cqw;
+                height: 67.4cqh;
+                width: 100%;
+                .ChildBoxBulletContainer{
+                    display: flex;
+                    flex-direction: column;
+                    gap: 1.5cqw;
+                }
+                .ChildBox{
+                    width: 100%;
+                    border: none;
+                    background-color: var(--playerTableRowColor);
+                    .ChildBoxBulletContainer{
+                        gap: 0;
+                        height: 13cqh;   
+                    }
+                }
+            }
+            .ChildBoxWrapRight{
+                height: 64.5cqh;
+                width: 100%;
+                .ChildBox{
+                    width: 100%;
+                    background-color: var(--playerTableRowColor);
+                    height: 100%;
+                }
+            }
+        }
+        
+    }
+    .BeingReadySM{
+        .ChildBoxWrap{
+            .ChildBoxWrapleft{
+                position: relative;
+                height: 30.7cqh;
+                margin-bottom: 2cqw;
+                border-color: var(--primary);
+                .ChildBoxBulletContainer{
+                    height: 100%;
+                    .ChildBox{
+                        background-color: var(--white);
+                        height: 100%;
+                        color: var(--primary);
+                    }
+                }
+                .topTitle{
+                    color: var(--primary);
+                    top: -1cqh;
+                    left: 1.2cqw;
+                }
+            }
+        }
+    }
+    .SeeingPerformanceSM{
+        .ChildBoxWrap{
+            .ChildBoxWrapleftWrap{
+                width: 35cqw;
+                .ChildBoxWrapleft{
+                    border-color: var(--black);
+                }
+                .ChildBoxBulletContainer{
+                    .topTitle{
+                        color: var(--black);
+                    }
+                    height: 100%;
+                    .ChildBox{
+                        color: var(--black);
+                    }
+                }
+            }
+            .ChildBoxWrapRight{
+                width: 57cqw;
+                height: 65cqh;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                gap: 2cqw;
+                img{
+                    width:47cqw;
+                }
+            }
+        }
+    }
+    .BringingTheBrandSM{
+        .ChildWrap{
+            display: flex;
+            flex-direction: column;
+            gap: 1cqw;
+            .ChildBox{
+                display: flex;
+                flex-direction: row;
+                align-items: center;
+                width: 100%;
+                border-radius: 0;
+                .ChildBoxHeading{
+                    background-color: var(--secondary);
+                    display: flex;
+                    align-items: center;
+                    color: var(--white);
+                    padding: 0.5cqw;
+                    border-top-left-radius: 5cqw;
+                    border-bottom-left-radius: 5cqw;
+                    clip-path: polygon(0 0, 93% 0, 100% 100%, 100% 100%, 0 100%);
+                    h3{
+                        width: 25cqw;
+                        text-align: center;
+                        font-size: 1.5cqw;
+                    }
+                }
+                img{
+                    border-radius: 50cqw;
+                    width: 4.5cqw;
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+                }
+            }
+        }
+        .ChildBoxWrap{
+            position: relative;
+            aspect-ratio: 28 / 5;
+            margin-top: 2cqw;
+            .ChildBoxWrapleft{
+                height: 30cqh;
+                overflow-y: scroll;
+                .ChildBoxBulletContainer{
+                    .topTitle{
+                        top: -0.7cqw;
+                    }
+                    display: flex;
+                    flex-direction: row;
+                    width: 100%;
+                    .ChildBoxList{
+                        width: 50%;
+                        ul{
+                            padding: 0 2cqw;
+                            list-style-type: disc;
+                            font-size: 1.2cqw;
+                            li{
+                                ul{
+                                    font-family: 'Grpahik Regular', sans-serif;
+                                    list-style-type: circle;
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+    .AppendixAndReferenceCM{
+        .ChildBoxWrap{
+            .ChildBoxWrapleft{
+                padding-left: 3.2cqw;
+                .ChildBoxBulletContainer{
+                    gap: 3.5cqw;
+                }
+                .ChildBox{
+                    position: relative;
+                    .ChildBoxHeading{
+                        position: absolute;
+                        left: -3.8cqh;
+                        top: 8cqh;
+                        height: 8cqh;
+                        width: 4.5cqw;
+                        background-color: var(--primary);
+                        border-radius: 30cqw;
+                        display: flex;
+                        justify-content: center;
+                        align-items: center;
+                        color: var(--white);
+                    }
+                    .ChildBoxBulletContainer{
+                        height: 26cqh;
+                        display: flex;
+                        align-items: center;
+                        padding-left: 4cqw;
+                        justify-content: center;
+                        ul{
+                            width: 100%;
+                            color: var(--primary);
+                        }
+                    }
+                }
+            }
+            .ChildBoxWrapRight{
+                height: 30.5cqh;
+                width: 100%;
+                .ChildBox{
+                    width: 100%;
+                    background-color: var(--white   );
+                    height: 100%;
+                }
+            }
+        }
+    }
+    .ComprehensiveBreakdownSM{
+        .ChildBoxWrap{
+            aspect-ratio: 12 / 6;
+            .ChildBoxWrapleft{
+                .ChildBoxBulletContainerWrap{
+                    gap: 1cqw;
+                    display: flex;
+                    flex-direction: column;
+                }
+                .ChildBox{
+                    width: 100%;
+                    .ChildBoxHeading{
+                        top: 4.2cqh;
+                        height: 6.9cqh;
+                        width: 4cqw;
+                        background-color: var(--black);
+                    }
+                    .ChildBoxBulletContainer{
+                        height: 15.5cqh;
+                        padding-left: 2.5cqw;
+                        ul{
+                            li{
+                                font-size: 1.6cqw;
+                                margin-bottom: 1%;
+                                color: var(--black);
+                            }
+                        }
+                    }
+                }
+                width: 100%;
+            }
+        }
+    }
+    .TranslatingStrategySM{
+        .ChildBoxWrap{
+            .ChildBoxWrapleft{
+                .ChildBoxBulletContainerWrap{
+                    gap: 2cqw;
+                }
+                .ChildBox{
+                    background-color: var(--white);
+                    .ChildBoxHeading{
+                        top: 3.2cqh;
+                        height: 10.9cqh;
+                        width: 6cqw;
+                    }
+                    .ChildBoxBulletContainer{
+                        height: 18cqh;
+                        flex-direction: column;
+                        gap: 0;
+                        align-items: flex-start;
+                        padding-left: 6cqw;
+                        h3{
+                            text-align: left;
+                            font-size: 1.5cqw;
+                        }
+                    }
+                }
+            }
+        }
+    }
+    .MaintainingVoiceSM{
+        .ChildBoxWrap{
+            .ChildBoxWrapleft{
+                .ChildBoxBulletContainerWrap{
+                    gap: 1cqw;
+                }
+                .ChildBox{
+                    .ChildBoxHeading{
+                        left: -4cqw;
+                        top: 2.5cqh;
+                        height: auto;
+                        width: 8cqw;
+                        border-radius: 0;
+                        background-color: transparent;
+                        img{
+                            width: 100%;
+                        }
+                    }
+                    .ChildBoxBulletContainer{
+                        height: 21cqh;
+                        gap: 0;
+                        padding-left: 5cqw;
+                        ul{
+                            margin-left: 3cqw;
+                        }
+                        h3{
+                            text-align: left;
+                            font-size: 1.5cqw;
+                            width: 22cqw;
+                            border-right: 1px solid var(--light-gray);
+                            height: 75%;
+                            display: flex;
+                            align-items: center;
+                            font-family: 'Grpahik Medium', sans-serif;
+                        }
+                    }
+                }
+            }
+        }
+    }
+    .ExpandingReachThroughSM{
+        .ChildBoxWrap{
+            .ChildBoxWrapleft{
+                .ChildBoxBulletContainerWrap{
+                    gap: 1cqw;
+                }
+                .ChildBox{
+                    border: 0.1cqw solid;
+                    border-radius: 0;
+                    margin-left: 8.8cqw;
+                    width: 90%;
+                    background-color: var(--white);
+                    .ChildBoxHeading{
+                            top: 0cqh;
+                            height: auto;
+                            width: 12cqw;
+                            border-radius: 0;
+                            left: -12.1cqw;
+                            background-color: var(--secondary);
+                            h3{
+                                font-size: 1.4cqw;
+                                padding: 0.6cqw 1cqw;
+                                text-align: center;
+                            }
+                    }
+                    .ChildBoxBulletContainer{
+                        height: 21cqh;
+                        flex-direction: column;
+                        gap: 0;
+                        align-items: flex-start;
+                        justify-content: flex-start;
+                        padding-left: 1cqw;
+                        h3{
+                            text-align: left;
+                            font-size: 1.5cqw;
+                        }
+                    }
+                }
+            }
+        }
+    }
+    .PhasedTransformation{
+        ul{
+            li{
+                color: var(--white);
+            }
+        }
+        .ChildBoxWrap{
+            gap: 0;
+        }
+        .ChildBox{
+            position: relative;
+            margin-top: 5cqh;
+            padding: 0 1.5cqw;
+            .personWalk{
+                position: absolute;
+                top: -9cqh;
+                left: 2cqh;
+                img{
+                    width: 4.8cqw;
+                }
+            }
+            .walk{
+                left: 7cqh;
+            }
+            .run{
+                left: 9cqh;
+            }
+            .personWalkborder{
+                position: absolute;
+                right: -4.5cqw;
+                height: 100%;
+                z-index: 1;
+                img{
+                    width: 5.38cqw;
+                }
+            }
+        }
+        .ChildBoxpadding{
+            padding: 0 4cqw;
+        }
+        .ChildBoxSecond{
+            border-bottom-left-radius: 0;
+            border-top-left-radius: 0;
+        }
+        .triangleShap{
+            border-top-right-radius: 0;
+            border-bottom-right-radius: 0;
+        }
+        .ChildBoxFull{
+            border-radius: 1cqw;
+            aspect-ratio: 31 / 2;
+            margin-top: 3cqh;
+            .ChildBoxTitleBox{
+                justify-content: flex-start;
+                .ChildBoxTitle{
+                    color: var(--black);
+                    span{
+                        font-family: 'Grpahik Regular', sans-serif;
+                    }
+                }
+        }
+        }
+    }
+    .PhasedTransformation{
+        .ChildBoxWrap{
+            aspect-ratio: 15 / 6;
+            .ChildBox{
+                .ChildBoxTitleBox{
+                    margin-top: 4cqw;
+                }
+                .personWalk{
+                    height: 12cqh;
+                    width: 7cqw;
+                    left: 12cqw;
+                    top: -3.5cqw;
+                    h3{
+                        display: flex;
+                        border-radius: 18cqw;
+                        justify-content: center;
+                        align-items: center;
+                        color: var(--primary);
+                        border: 1cqw solid var(--primary);
+                        background-color: var(--white);
+                        height: 100%;
+                        width: 100%;
+                    }
+                }
+                .personWalkborder{
+                    img{
+                        height: 100%;
+                    }
+                }
+
+            }
+            .ChildBoxSecond{
+                .personWalk{
+                    h3{
+                        border-color: #1e70a0;
+                        color: #1e70a0;
+                    }
+                }
+            }
+            .ChildBoxThree{
+                .personWalk{
+                    h3{
+                        border-color: var(--secondary);
+                        color: var(--secondary);
+                    }
+                }
+            }
+        }
+    }
+    .WhyThisSM{
+        .ChildBoxWrap{
+                aspect-ratio: 15 / 6;
+            .ChildBox{
+                margin-top: 0;
+                .ChildBoxTitleBox{
+                    .ChildBoxTitle{
+                        color: var(--black);
+                        padding-top: 2cqw;
+                    }
+                }
+                .ChildBoxBulletContainer{
+                    padding: 0;
+                    padding-top: 1cqw;
+                    ul{
+                        li{
+                            color: var(--black);
+                        }
+                    }
+                }
+                .personWalkborder{
+                    right: -2.5cqw;
+                    img{
+                        width: 7cqw;
+                        height: 100%;
+                    }
+                }
+            }
+        }
+    }
+    .RegionalOpportunityCM{
+        .ChildBoxWrap{
+            gap: 4cqw;
+            .ChildBoxWrapleftParent{
+                width: 100%;
+                gap: 4cqw;
+                display: flex;
+                color: var(--primary);
+                flex-direction: column;
+                .ChildBoxWrapleft{
+                    height: 30cqh;
+                    .ChildBoxBulletContainer{
+                        display: flex;
+                        align-items: center;
+                        flex-direction: column;
+                        justify-content: center;
+                        position: relative;
+                        height: 100%;
+                        width: 100%;
+                        .topTitle{
+                            top: -3.9cqh;
+                            left: 0cqh;
+                        }
+                    }
+                }
+            }
+            .ChildBoxWrapRight{
+                height: 100%;
+                width: 100%;
+                display: flex;
+                flex-direction: column;
+                gap: 6cqh;
+                .ChildBox{
+                    height: 30cqh;
+                }
+            }
+        }
+    }
+    .BuildingRepeatable{
+        .ChildBoxWrap{
+            aspect-ratio: 12 / 3;
+            margin-bottom: 1cqw;
+        }
+        .ChildBoxFull{
+            .ChildBoxBulletContainer{
+                aspect-ratio: 19 / 2;
+            }
+        }
+        .ChildBox{
+            border: 1px dashed;
+            background-color: transparent;
+            position: relative;
+            .ChildBoxTitleBox{
+                .ChildBoxTitle{
+                    color: var(--primary);
+                    background-color: var(--white);
+                    padding: 0.4cqw 1cqw;
+                    border-radius: 0.5cqw;
+                    position: absolute;
+                    top: -2cqh;
+                    font-size: 1.4cqw;
+                }
+            }
+        }
+    }
+    .TechToolSE{
+        .ChildBoxWrap{
+            aspect-ratio: 15 / 2;
+            margin-bottom: 1cqw;
+            .ChildBox{
+                border: 0.1cqw solid var(--light-gray);
+                border-radius: 0;
+                background-color: var(--white);
+            }
+        }
+        .ChildBoxFull{
+            margin-top: 1%;
+            background-color: var(--white);
+            border-radius: 0;
+            border: 0.1cqw solid var(--light-gray);
+            .ChildBoxBulletContainer{
+                aspect-ratio: 23 / 2;
+                border-radius: 0;
+            }
+        }
+    }
+    .CrossFunctionalSE{
+        .childMainBox{
+            display: flex;
+            gap: 1.5cqw;
+            margin-top: 3cqw;
+            .ChildBox{
+                border: none;
+                background-color: var(--playerTableRowColor);
+            }
+            .childLeftx{
+                width: 50%;
+                .ChildBoxFull{
+                    .ChildBoxBulletContainer{
+                        aspect-ratio: 8 / 2;
+                    }
+                }
+            }
+            .childRight{
+                margin-top: 0.3cqw;
+                width: 50%;
+                .ChildBoxWrap{
+                    aspect-ratio: 14.4 / 10;
+                    .ChildBoxTitleBox{
+                        height: 13cqh;
+                        .ChildBoxTitle{
+
+                        }
+                    }
+                }
+            }
+        }
+    }
+    .CompetitorMonitoring{
+        h2{
+             font-size: 2cqw;
+             margin-bottom: 3cqh;
+        }
+        .ChildBoxWrap{
+            aspect-ratio: 11 / 4;
+            h4{
+                font-size: 1.3cqw;
+            }
+            h5{
+                font-size: 1.2cqw;
+                font-family: 'Grpahik Regular', sans-serif;
+                margin-top: 0.6cqw;
+            }
+        }
+        .ChildBox{
+            .ChildBoxTitleBox{
+                height: 11cqh;
+                .ChildBoxTitle{
+                    font-size: 1.5cqw;
+                    padding: 0 5.5cqw;
+                    text-align: center;
+                }
+            }
+        }
+    }
+    .CompetitorMonitoring{
+        .ChildBoxWrap{
+            gap: 0;   
+            .ChildBox{
+                background-color: transparent;
+                .ChildBoxTitleBox{
+                    clip-path: polygon(0 0, 90% 0, 100% 50%, 90% 100%, 0 100%, 10% 50%);
+                    .ChildBoxTitle{
+                        font-size: 1.2cqw;
+                        padding: 0 4.5cqw;
+                        text-align: center;
+                    }
+                }
+            }
+        }
+    }
+   
+    .StrategicRecommendations{
+        top: 21cqh;
+        .ChildBoxWrap{
+            aspect-ratio: 13 / 2;
+            margin-bottom: 2ch;
+        }
+        .ChildBox {
+            position: relative;
+            padding-top: 5cqh;
+            text-align: center;
+            .ChildBoximg{
+                position: absolute;
+                top: -7cqh;
+                left: 0;
+                right: 0;
+                margin: 0 auto;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                color: var(--white);
+                background-color: var(--primary);
+                height: 10.1cqh;
+                width: 6cqw;
+                border-radius: 50cqw;
+            }
+            .ChildBoxTitleBox {
+                height: auto;
+                .ChildBoxTitle {
+                    font-size: 1.6cqw;
+                    color: var(--black);
+                }
+            }
+            .ChildBoxBulletContainer{
+                ul{
+                    li{
+                        list-style-type: none;
+                        text-align: center;
+                    }
+                }
+            }
+        }
+        .ChildBoxWrapborder{
+            aspect-ratio: 19 / 2;
+            .ChildBox{
+                padding: 1.3cqh;
+                text-align: left;
+                justify-content: flex-start;
+                border: 1px dashed;
+                background-color: var(--white);
+                .ChildBoxBulletContainer{
+                    ul {
+                        li{
+                            margin: 0;
+                            text-align: left;
+                            list-style-type: disc;
+                            margin-left: 1.1cqw;
+                        }
+                    }
+                }
+            }
+        }
+        .ChildBoxfull{
+            aspect-ratio: 19 / 2;
+            .ChildBox{
+                background-color: var(--white);
+                padding: 0;
+                width: 100%;
+            }
+        }
+    }
+    .FuelforGrowthSB {
+        .ChildBox{
+            gap: 0;
+            .ChildBoxTitleBox{
+                height: 17cqh;
+            }
+            .ChildBoxBulletContainer{
+                padding-left: 0;
+                padding-right: 2cqw;
+                height: 100%;
+            }
+            ul{
+                height: 100%;
+                border: 0.1cqw dashed;
+                border-top: 0;
+                padding: 1cqw;
+                border-bottom-left-radius: 1.3cqw;
+                border-bottom-right-radius: 1.3cqw;
+            }
+        }
+    }
+    .SocialPostingSM{
+        .ChildBox{
+            .ChildBoxBulletContainer{
+                padding-right: 2.9cqw;
+            }
+        }
+    }
+    .ENPSandEngagement{
+        top: 16cqh;
+        .ChildBoximg{
+            img{
+                width: 41cqw;
+            }
+        }
+        .ChildBoxWrap{
+            .ChildBox{
+                padding-top: 3cqh;
+                .ChildBoxBulletContainer{
+                    text-align: left;
+                    ul{
+                        li{
+                            text-align: left;
+                            list-style-type: disc;
+                        }
+                    }
+                }
+            }
+        }
+        .ChildBoxWrapMain{
+            margin-top: 5.5cqh;
+            .ChildBox{
+                padding-top: 6cqh;
+                h3{
+                    font-family: 'Grpahik Regular', sans-serif;
+                }
+                .ChildBoximg{
+                    top: -2cqh;
+                    left: -2cqh;
+                    right: auto;
+                    height: 7.1cqh;
+                    width: 4cqw;
+                }
+            }
+        }
+    }
+    .PeopleEngagement{
+        top: 18cqh;
+        .ChildBoxWrap{
+            gap: 0;
+            aspect-ratio: unset;
+            .ChildBox{
+                padding-top: 0;
+                border-radius: 0;
+                .ChildBoxtext{
+                    h3{
+                        color: var(--white);
+                        padding: 2cqh 0;
+                        padding-left: 5cqh;
+                        text-align: left;
+                        font-size: 1.2cqw;
+                        font-family: 'Grpahik Regular', sans-serif;
+                    }
+                }
+                .ChildBoximg{
+                   left: auto;
+                   right: -2cqw;
+                   margin: 0;
+                   z-index: 1;
+                   top: -4.2cqh;
+                   height: 15.2cqh;
+                   width: 9cqw;
+                   border: 2.3cqh solid var(--primary); 
+                }
+            }
+        }
+        .ChildBoxWrapborder{
+        margin-top: 4cqh;
+        gap: 1.5cqw;
+        aspect-ratio: 14 / 2;
+       .ChildBox{
+           padding: 1.3cqh;
+           border: 0;
+           background-color: var(--playerTableRowColor);
+           .ChildBoxBulletContainer{
+               ul {
+                   li{
+                       margin: 0;
+                   }
+               }
+           }
+       }
+   }
+
+    }
+    .StrategicTalentSegmentation{
+        .ChildBoxWrap{
+            .ChildBox{
+                .ChildBoxtext{
+                    h3{
+                        text-align: center;
+                        padding: 3.5cqh 0;
+                    }
+                }
+            }
+        }
+        .ChildBoxWraperborder{
+            display: flex;
+            gap: 1cqw;
+            .borderBoxWrapleft{
+                width: 60cqw;
+            }
+            .borderBoxWrapright{
+                width: 40cqw;
+                .borderBoxrightWrap{
+                    margin-top: 0.5cqh;
+                    aspect-ratio: 16 / 3;
+                    gap: 0.7cqw;
+                    display: flex;
+                    flex-direction: column;
+                    .borderBox{
+                        border: 0.1cqw dashed var(--gray);
+                        width: 100%;
+                        padding: 0.5cqw;
+                        height: 100%;
+                        border-radius: 1cqh;
+                        background-color: var(--playerTableRowColor);
+                    }
+                }
+            }
+            .borderBoxWraprightBottom{
+                margin-top: 1cqh;
+            }
+            .borderBoxWrap{
+                margin-top: 0.5cqh;
+                display: flex;
+                align-items: stretch;
+                aspect-ratio: 18/8;
+                gap: 1cqw;
+                .borderBox{
+                    border: 0.1cqw dashed var(--gray);
+                    width: 100%;
+                    padding: 0.5cqw;
+                    height: 100%;
+                    border-radius: 1cqh;
+                }
+            }
+        }
+    }
+    .KeyDecisions{
+        .ChildBoxWrap{
+            aspect-ratio: 10 / 4;
+        }
+        .boxParent{
+            width: 100%;
+            h3{
+                 font-size: 1.3cqw;
+                 margin-bottom: 2%;
+            }
+        }
+         .ChildBox {
+            border-radius: 0;
+            width: 100%;
+             .ChildBoxBulletContainer{
+                padding: 1cqw 1.3cqw;
+            }
+            .ChildBoxTitleBox {
+                .ChildBoxTitle {
+                    color: var(--black);
+                }
+            }
+         }
+    }
+    .MarketAndIndustry{
+        .halfBox{
+            background-color: var(--playerTableRowColor);
+            padding: 2cqw 1cqw;
+            width: 50%;
+            gap: 1cqw;
+            border-radius: 1.3cqw;
+            .ChildBoxWrap{
+                .ChildBox{
+                    background-color: var(--white);
+                    border-radius: 1.3cqw;
+                    h3{
+                        font-size: 1.3cqw; 
+                        font-family: 'Grpahik Medium', sans-serif; 
+                    }
+                    p{
+                        font-size: 1.3cqw; 
+                        font-family: 'Grpahik Regular', sans-serif;
+                        margin: 2cqw auto;
+                    }
+                    .ChildBoxBulletContainer{
+                        padding: 1cqw 1cqw;
+                    }
+                }
+            }
+            text-align: center;
+        }
+    }
+    .ConclusionAndStrategic{
+        .ChildBoxWrap{
+            display: flex;
+            flex-direction: column;
+            aspect-ratio: 22 / 2;
+            .ChildBox {
+                width: 100%;
+                background-color: var(--playerTableRowColor);
+                border-radius: 0;
+                border-left: 0.8cqw solid;
+                padding: 1.5cqw 0;
+                height: 100%;
+                h4{
+                    font-family: 'Grpahik regular', sans-serif;
+                    margin: 1% 0;
+                    font-size: 1.3cqw;
+                }
+                .ChildBoxTitle{
+                    font-size: 1.6cqw; 
+                    font-family: 'Grpahik Medium', sans-serif;   
+                }
+            }
+        }
+    }
+    .DefiningTheRightSM{
+        .ChildBoxWrap{
+            aspect-ratio: 16 / 2;
+            gap: 2cqw;
+        }
+    }
+    .UntappedSocialSM{
+        .ChildBoxWrap{
+            display: flex;
+            flex-direction: row;
+            aspect-ratio: 15 / 6;
+            gap: 2cqw;
+            img{
+                width: 37cqw;
+                margin-top: 2cqw;
+            }
+           .ChildBoxLeftSpace{
+               margin-left: 3cqw;
+               width: 87cqw;
+           }
+           .ChildBoxWrapLeft{
+            width: 50%;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            gap: 2cqh;
+            .ChildBox{
+                height: 20cqh;
+            }
+        }
+        .ChildBoxWrapRight{
+            width: 50%;
+            height: 100%;
+               .ChildBox{
+                border: 1px solid var(--gray);
+                text-align: center;
+                height: 100%;
+                border-radius: 1cqw;
+                ul{
+                    li{
+                        text-align: left;
+                    }
+                }
+               }
+           }
+       }
+    }
+    .WhoWeSM{
+        .ChildBoxWrap{
+            .ChildBoxWrapRight{
+                img{
+                    width: 42cqw;
+                }
+            }
+            .ChildBoxWrapLeft{
+                padding-top: 1cqw;
+                gap: 3cqw;
+                .ChildBox{
+                    position: relative;
+                    padding-left: 3.1cqw;
+                    border-radius: 0.8cqw;
+                    .ChildBoxImage{
+                        position: absolute;
+                        left: -1.5cqw;
+                        top: -3cqw;
+                        img{
+                            width: 5cqw;
+                        }
+                    }
+                }
+            }
+        }
+    }
+    .RetentionRiskSE{
+        .ChildBoxWrap{
+            aspect-ratio: 16 / 6;
+            gap: 5cqw;
+            .ChildBoxWrapRight{
+                img{
+                    width: 42cqw;
+                }
+            }
+            .ChildBoxWrapLeft{
+                gap: 1cqw;
+                .ChildBox{
+                    padding-left: 1.2cqw;
+                }
+            }
+        }
+    }
+    .EngagementTrendsSE{
+        .ChildBoxWrap{
+            aspect-ratio: 22 / 2;
+            gap: 5cqw;
+            .ChildBoxWrapLeft{
+                gap: 1.5cqw;
+                .ChildBox {
+                    background-color: var(--white);
+                    padding-left: 0;
+                    ul{
+                        li{
+                            margin-bottom: 1%;
+                        }
+                    }
+                }
+            }
+        }
+    }
+    .WhereWeSM{
+        .ChildBoxWrap{
+            .ChildBoxWrapRight{
+                width: 60cqw;
+                margin: 0;
+                img{
+                    margin: 0;
+                    width: 55cqw;
+                }
+            }
+            .ChildBoxWrapLeft{
+                .ChildBox{
+                    padding-top: 0;
+                    .ChildBoxBulletContainer{
+                        padding: 0;
+                        .ChildBoxTitle{
+                            text-align: center;
+                            background-color: var(--black);
+                            color: var(--white);
+                            padding: 1.5cqh;
+                        }
+                        ul{
+                            padding: 1cqw;
+                        }
+                    }
+                }
+            }
+        }
+    }
+    .TableOfContentsDD{
+        .tableList{
+            display: flex;
+            gap: 2cqw;
+            ul{
+                border-left: 0.2cqw solid;
+                li{
+                    margin-left: 1.3cqw;
+                    list-style-type: none;
+                    margin-bottom: 0cqh;
+                    font-size: 0.9cqw;
+                    line-height: 2.7cqh;
+                }
+                margin-bottom: 0.3cqw;
+            }
+            .listBorder{
+                display: flex;
+                h3{
+                    height: 5cqh;
+                    width: 11cqw;
+                    font-size: 1.6cqw;
+                    text-transform: uppercase;
+                    text-align: center;
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+                }
+            }
+            .insight{
+                h3{
+                    background-color: var(--black);
+                    color: var(--white);
+                    
+                }
+                ul{
+                    border-color: var(--black);
+                }
+            }
+            .strategy{
+                h3{
+                    background-color: #1e70a0;
+                    color: var(--white);
+                }
+                ul{
+                    border-color: #1e70a0;
+                    color: #1e70a0;
+                }
+            }
+            .execution{
+                h3{
+                    background-color: var(--primary);
+                    color: var(--white);  
+                }
+                ul{
+                    border-color: var(--primary);
+                    color: var(--primary);
+                }
+            }
+        }
+    }
+    .CustomerSegmentsCM{
+        .ChildBoxWrap{
+            .ChildBox{
+                width: 40cqw;
+            }
+        }
+    }
+    .DecisionMakingTable{
+         .ChildBoxWrap{
+            aspect-ratio: 16 / 2;
+            .ChildBoxLeftSpace{
+                margin-left: 3cqw;
+                width: 87cqw;
+            }
+        }
+
+    }
+    .OperationalExcellence{
+        .ChildBoxWrap{
+            .ChildBox {
+                padding: 0;               
+                .ChildBoxBulletContainer{
+                    display: flex;
+                    align-items: center;
+                    .ChildBoxTitle{
+                        min-height: 9.3cqh;
+                        width: 12cqw;
+                        font-size: 1.2cqw;
+                        margin-right: 3cqw;
+                        padding: 0 1cqw 0 0;
+                        box-shadow: 20px 0 22px 0px #92929229;
+                        display: flex;
+                        align-items: center;
+                    }   
+                }
+            }
+        }
+    }
+    .RealExamplesSM{
+        .ChildBoxWrap{
+            aspect-ratio: 31 / 4;
+            .ChildBox{
+                .ChildBoxBulletContainer{
+                    height: 100%;
+                    .ChildBoxTitle{
+                        height: 100%;
+                        padding-right: 3cqw;
+                        width: 11cqw;
+                    }
+                }
+            }
+        }
+    }
+    .AutomatingWhat{
+        .ChildBoxWrap{
+            display: flex;
+            .ChildBox {
+                padding: initial;   
+                border: none;            
+            
+        .ChildBoxBulletContainer{
+            padding: 0;
+            display: flex;
+            align-items: center;
+            .ChildBoxTitle{
+                height: 11.5cqh;
+                background-color: var(--secondary);
+                color: var(--white);
+                padding: 2cqw 1cqw 2cqw 1cqw;
+                margin-right: 1cqw;
+                width: 22cqw;
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                margin-right: 1cqw;
+                clip-path: polygon(0 0, 85% 0, 100% 50%, 85% 100%, 0 100%);
+                img{
+                    max-width: 5cqw;
+                }
+            }
+            h4{
+                width: 65cqw;
+            }   
+        }
+        }
+        }
+    } 
+    .thestretegic{
+        .ChildBoxWrap{
+            gap: 3cqh;
+            .ChildBox {   
+                background-color: transparent;
+        .ChildBoxBulletContainer{
+            .ChildBoxTitle{
+                width: 13.5cqw;
+                display: flex;
+                text-align: center;
+                align-items: center;
+                justify-content: center;
+                padding: 1.4cqw 1cqw 1.4cqw 1cqw;
+                clip-path: none;
+                border-radius: 1.1cqw;
+                height: 14.5cqh;
+                margin: 0;
+            }
+            h4{
+                width: 87.5cqw;
+                background-color: var(--playerTableRowColor);   
+                height: 100%;
+                display: flex;
+                align-items: center;
+                padding-left: 2cqw;
+            }   
+        }
+        }
+        .ChildBoxTwo{
+            padding-left: 2cqw;
+        }
+        .ChildBoxThree{
+            padding-left: 4cqw;
+        }
+        .ChildBoxFour{
+            padding-left: 6cqw;
+        }
+        }
+    }
+    .FiveYearSB{
+        .ChildBoxWrap{
+            gap: 1.5cqh;
+            aspect-ratio: 50 / 4;
+            .ChildBox{
+                .ChildBoxBulletContainer{
+                    .ChildBoxTitle{
+                        height: 12.5cqh;
+                        padding-left: 4cqw;
+                    }
+                }
+            }
+        }
+    }
+    .StreamliningOperationsSB{
+        .ChildBoxWrap{
+            aspect-ratio: 30 / 3;
+            gap: 1cqh;
+            .ChildBox{
+                .ChildBoxBulletContainer{
+                    align-items: flex-start;
+                    img{
+                        width: 3.8cqw;
+                    }
+                    .ChildBoxTitle{
+                        width: 18cqw;
+                        height: 15.5cqh;
+                    }
+                    h4{
+                        width: inherit;
+                        margin: 0;
+                    }
+                }
+            }
+            .ChildBoxTwo{
+                padding-left: 4cqw;
+            }
+            .ChildBoxThree{
+                padding-left: 11cqw;
+            }
+            .ChildBoxFour{
+                padding-left: 18cqw;
+            }
+        }
+    }
+    .EngagementbySE{
+        display: inline-block;
+        .ChildBoxWrap{
+            display: flex;
+            justify-content: space-around;
+            margin: 0 auto 3cqw auto;
+            width: 60%;
+            .ChildBox{
+                background-color: var(--white);
+                width: 100%;
+                justify-content: center;
+                flex-direction:row;
+                text-align: center;
+                h3{
+                    margin: 1cqw 0;
+                    font-size: 1.5cqw;
+                }
+                img{
+                    width: 9cqw;
+                }
+            }
+        }
+        .ChildBoxWrapper{
+            gap: 2cqh;
+            display: flex;
+            flex-direction: column;
+            aspect-ratio: 20 / 2;
+            .ChildBox{
+                width: 100%;
+                height: 100%;
+                h3{
+                    padding: 2cqh 0 1cqh 0;
+                }
+                h4{
+                    font-family: 'Grpahik Regular', sans-serif;
+                }
+            }
+        }
+    }
+    .VoiceofSE{
+        .ChildBoxWrap{
+            width: 100%;
+            aspect-ratio: 8 / 2;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 5cqw;
+            .ChildBox{
+                .ChildBoximg{
+                    width: 100%;
+                }
+                ul{
+                    width: 100%;
+                    padding-top: 1cqw;
+                    margin-top: 2cqw;
+                    border-top: 0.1cqw solid;
+                }
+            }
+        }
+        .ChildBoxWrapper{
+            text-align: center;
+            .ChildBox{
+                .ChildBoxBulletContainer{
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+                    height: 100%;
+                    flex-direction: column;
+                }
+            }
+        }
+    }
+    .PerformanceEnablement{
+        .ChildBoxWrap{
+            gap: 2cqh;
+            .ChildBox{
+                .ChildBoxBulletContainer{
+                    .ChildBoxTitle{
+                        height: 12cqh;
+                    }
+                }
+            }
+        }
+    }
+    .WeatherAndClimate{
+        .ChildBoxWrap{
+            aspect-ratio: 26 / 2;
+            .ChildBox{
+                .ChildBoxBulletContainer{
+                    .ChildBoxTitle{
+                        font-size: 1.3cqw; 
+                        font-family: 'Grpahik Medium', sans-serif;
+                        width: 18.5cqw;   
+                    }
+                }
+            }
+        }
+    }
+    .StrategicQuestionsCM{
+        .ChildBoxWrap{
+            padding-left: 12cqw;
+            .ChildBoxTwo{
+                .ChildBoxBulletWrap{
+                    .questionMark{
+                        h2{
+                            color: #1e70a0;
+                        }
+                    }
+                }
+            }
+            .ChildBoxThree{
+                .ChildBoxBulletWrap{
+                    .questionMark{
+                        h2{
+                            color: var(--primary);
+                        }
+                    }
+                }
+            }
+            .ChildBoxFour{
+                .ChildBoxBulletWrap{
+                    .questionMark{
+                        h2{
+                            color: #000000;
+                        }
+                    }
+                }
+            }
+            .ChildBox{
+                .ChildBoxBulletWrap{
+                    display: flex;
+                    position: relative;
+                    .questionMark{
+                        position: absolute;
+                        left: -3.9cqw;
+                        top: -4.3cqh;
+                        
+                    }
+                    h2{
+                        font-size: 12cqw;
+                        font-family: 'Grpahik Bold', sans-serif;
+                    }
+                    .ChildBoxTitle{
+                        padding: 1cqw;
+                        border-radius: 0.9cqw;
+                        width: 60cqw;
+                        height: 10.7cqh;
+                        color: var(--white);
+                        padding-left: 3.9cqw;
+                        h3{
+                            font-size: 1.4cqw;
+                        }
+                    }
+                }
+            }
+        }
+    }
+    .StrategicQuestionsCM{
+        .ChildBoxWrap{
+            padding-left: 0;
+            .ChildBox{
+                padding-left: 0cqw;
+                height: 15cqh;
+                .ChildBoxBulletWrap{
+                    height: 100%;
+                    .ChildBoxTitle{
+                        border-top-left-radius: 30cqw;
+                        border-bottom-left-radius: 30cqw;
+                        height: 100%;
+                        display: flex;
+                        padding-left: 1cqw;
+                        width: 85cqw;
+                        clip-path: polygon(0 0, 100% 0, 100% 0%, 95% 100%, 0 100%);
+                        h3{
+                            background-color: var(--white);
+                            color: var(--black);
+                            border-radius: 3cqw;
+                            height: 100%;
+                            width: 20cqw;
+                            text-align: center;
+                            display: flex;
+                            justify-content: center;
+                            align-items: center;
+                        }
+                        h4{
+                            padding-left: 1cqw;
+                            align-items: center;
+                            display: flex;
+                        }
+                    }
+                }
+            }
+            .ChildBoxTwo{
+                .ChildBoxBulletWrap{
+                    .ChildBoxTitle{
+                        width: 80cqw;
+                    }
+                }
+            }
+            .ChildBoxThree{
+                .ChildBoxBulletWrap{
+                    .ChildBoxTitle{
+                        width: 75cqw;
+                    }
+                }
+            }
+            .ChildBoxFour{
+                .ChildBoxBulletWrap{
+                    .ChildBoxTitle{
+                        width: 70cqw;
+                    }
+                }
+            }
+        }
+    }
+    .GoToMarketCM{
+        .ChildBoxWrap{
+            .ChildBox{
+                text-align: left;
+                color: var(--white);
+                .ChildBoxBulletWrap{
+                    .ChildBoxTitle{
+                        flex-direction: column;
+                        clip-path: none;
+                        border-radius: 30cqw;
+                        justify-content: center;
+                        padding-left: 3cqw;
+                        background-color: var(--white);
+                        color: var(--black);
+                        width: 88cqw;
+                        h3{
+                            height: auto;
+                            width: auto;
+                            background-color: transparent;
+                            align-items: flex-start;
+                            color: var(--black);
+                            justify-content: flex-start;
+                        }
+                        h4{
+                            margin: 0.2cqh 0;
+                        }
+                    }
+                }
+            }
+            .ChildBoxTwo{
+                .ChildBoxBulletWrap{
+                    .ChildBoxTitle{
+                        width: 86cqw;
+                    }
+                }
+                margin-left: 3cqw;
+            }
+            .ChildBoxThree{
+                .ChildBoxBulletWrap{
+                    .ChildBoxTitle{
+                        width: 84cqw;
+                    }
+                }
+                margin-left: 6cqw;
+            }
+            .ChildBoxFour{
+                .ChildBoxBulletWrap{
+                    .ChildBoxTitle{
+                        width: 81cqw;
+                    }
+                }
+                margin-left: 10cqw;
+            }
+        }
+    }
+    .ReadyToLaunchSM{
+        .ChildBoxWrap{
+            .ChildBox{
+                margin-left: 0;
+                .ChildBoxBulletWrap{
+                    .ChildBoxTitle{
+                        width: 100%;
+                        background-color: var(--secondary);
+                        display: flex;
+                        align-items: center;
+                        justify-content: flex-start;
+                        flex-direction: row;
+                        padding-left: 1cqw;
+                        gap: 2cqw;
+                        border-top-right-radius: 0;
+                        border-bottom-right-radius: 0;
+                        h3{
+                            color: var(--white);
+                        }
+                        h4{
+                            color: var(--white);
+                        }
+                        .check{
+                            height: 12cqh;
+                            width: 6.6cqw;
+                            background-color: var(--white);
+                            border-radius: 50cqw;
+                            display: flex;
+                            justify-content: center;
+                            align-items: center;
+                            svg{
+                                font-size: 4cqw;
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+    .StrategicRecommendationsSummarySE{
+        .ChildBoxWrap{
+            gap: 1cqw;
+            .ChildBox{
+                .ChildBoxBulletWrap{
+                    .ChildBoxTitle{
+                        background-color: var(--white);
+                        ul{
+                            margin-left: 2cqw;
+                            li{
+                                list-style-type: disc;
+                                ul{
+                                    li{
+                                        list-style-type: circle;
+                                    }
+                                }
+                            }
+                        }
+                        .check{
+                            background-color: var(--primary);
+                            svg{
+                                color: var(--white);
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+    .StrategicThemesSE{
+        .ChildBoxWrap{
+            gap: 1cqw;
+            .ChildBox{
+                .ChildBoxBulletWrap{
+                    .ChildBoxTitle{
+                        ul{
+                            margin-left: 5cqw;
+                            li{
+                                color: var(--white);
+                                list-style-type: disc;
+                                font-size: 1.5cqw;
+                                font-family: 'Grpahik Regular', sans-serif;
+                                ul{
+                                    margin-left: 3cqw;
+                                    li{
+                                        list-style-type: circle;
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+    .RecommandationIcons {
+
+        gap: 1cqh;
+        h2 {
+            font-size: 1.8cqw;
+            margin-bottom: 2%;
+        }
+
+        h3 {
+            font-family: 'Grpahik Regular', sans-serif;
+            display: flex;
+            gap: 1%;
+            margin-bottom: 1%;
+            align-items: center;
+
+            .icon {
+                background-color: var(--secondary);
+                border-radius: 100px;
+                color: var(--white);
+                height: 3.5cqw;
+                width: 3.5cqw;
+                padding: 0.7%;
+            }
+
+            span {
+                font-size: 1.6cqw;
+
+            }
+        }
+
+        .half {
+            margin-left: 1%;
+        }
+
+        .secondHalf {
+            margin-left: 4%;
+        }
+
+        .closing {
+            margin-left: 7%;
+        }
+
+
+    }
+
+    .RecommandationList {
+        margin-top: 4%;
+
+        h2 {
+            font-size: 1.6cqw;
+            font-family: 'Grpahik Medium', sans-serif;
+        }
+
+        ul {
+            li {
+                font-size: 1.6cqw;
+                font-family: 'Grpahik Medium', sans-serif;
+                list-style-type: disc;
+                margin: 1% 0 1% 2%;
+            }
+        }
+    }
+    .WhatMustSB{
+        .ChildBoxWrap{
+            aspect-ratio: 22 / 2;
+            .ChildBox{
+                position: relative;
+                .ChildBoxBulletContainer{
+                    .count{
+                        position: absolute;
+                        left: -1.4cqw;
+                        height: 5cqh;
+                        width: 2.9cqw;
+                        background-color: var(--black);
+                        color: var(--white);
+                        border-radius: 20cqw;
+                        display: flex;
+                        justify-content: center;
+                        align-items: center;
+                        z-index: 23;
+                    }
+                    gap: 1cqw;
+                    .ChildBoxTitle{
+                        border-radius: 0;
+                        font-family: 'Grpahik Medium', sans-serif;
+                        width: 18.5cqw;  
+                        background-color: #1e70a0; 
+                        font-size: 1.4cqw;
+                    }
+                    h4{
+                        padding-left: 0.3cqw;
+                    }
+                    ul{
+                        margin-left: 2cqw;
+                        li{
+                            margin-bottom: 1%;
+                        }
+                    }
+                }
+            }
+        }
+    } 
+    .GapAnalysisSE{
+        .ChildBoxWrap{
+            aspect-ratio: 20 / 2;
+            flex-direction: row;
+            gap: 1.3cqw;
+            .ChildBoxfirst{
+                .top{
+                    height: 2.5cqw;
+                    margin-bottom: 0.5cqw;
+                }
+                .ChildBox{
+                    width: 12cqw;
+                }
+                .ChildBoxBulletContainer{
+                    width: 12cqw;
+                    .ChildBoxTitle{
+                        background-color: var(--black);
+                    }
+                }
+            }
+            .ChildBoxleft{
+                .top{
+                    height: 2.5cqw;
+                    border-bottom: 0.1cqw solid var(--gray);
+                    margin-bottom: 0.5cqw;
+                }
+                width: 41%;
+                .ChildBoxBulletContainer{
+                    width: 100%;
+                    height: 14.5cqh;
+                }
+            }
+        }
+    }
+    .CommunicationCampaignSE{
+        .ChildBoxWrap{
+            .ChildBox{
+                height: 20cqh;
+            }
+            aspect-ratio: 5 / 2;
+            .ChildBoxfirst{
+                height: 100%;
+                width: 18cqw;
+                .ChildBox{
+                    height: 100%;
+                    width: 100%;
+                    .ChildBoxBulletContainer{
+                        height: 100%;
+                        width: 100%;
+                        h3{
+                            background-color: var(--secondary);
+                            height: 100%;
+                            width: 100%;
+                        }
+                    }
+                }
+            }
+            .ChildBoxleft{
+                width: 78%;
+                display: flex;
+                flex-direction: column;
+                gap: 2cqw;
+                .ChildBox{
+                    .ChildBoxBulletContainer{
+                        height: 100%;
+                        h4{
+                            display: flex;
+                            flex-direction: column;
+                            justify-content: center;
+                            align-items: flex-start;
+                            padding-left: 2cqw;
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    .topHeading{
+        position: absolute;
+        top: 5%;
+        left: 8%;
+        width: 80%;
+        h2{
+            font-size: 1.3cqw;
+            text-transform: capitalize;
+        }
+    }
+
+
+    .heading1 {
+        position: absolute;
+        top: 20cqw;
+        left: 8%;
+        color: var(--secondary);
+        display: flex;
+        flex-direction: column;
+        gap: 6cqh;
+        
+        /* enable container queries */
+        h1 {
+            color: var(--secondary);
+            font-family: 'Grpahik Semibold', sans-serif;
+            font-size: 4cqw;
+            text-transform: capitalize;
+            width: 80%;
+        }
+        
+        h2 {
+            color: var(--primary);
+            width: 75%;
+            margin-top: 3%;
+            font-size: 1.8cqw
+        }
+
+        h4 {
+            font-size: 1.4cqw
+        }
+    }
+
+    display: flex;
+
+    .QandALine {
+        width: 10cqw;
+        height: 100%;
+        background-color: var(--dark-primary);
+        border-left: 1cqw solid var(--secondary);
+        text-align: center;
+        color: var(--white);
+        display: flex;
+        justify-content: center;
+        align-items: end;
+        h4{
+            font-size: 1.3cqw;
+            font-family: 'Grpahik Medium', sans-serif;
+            margin-bottom: 10%;
+        }
+    }
+    .QandALContent{
+        position: absolute;
+        left: 10cqw;
+        display: flex;
+        flex-direction: column;
+        gap: 3cqh;
+        width: 90cqw;
+        height: 100%;
+        background-color: var(--white);
+    }
+
+    .QandAMain {
+        padding: 1cqh 2cqw;
+        .HeadingTitle{
+            font-size: 2.4cqw;
+            padding-left: 1.5cqw;
+            color: var(--secondary);
+        }
+        .QandAMainList {
+            margin-top: 1cqw;
+            margin-left: 2cqw;
+            h2 {
+                font-size: 1.5cqw;
+                font-family: 'Grpahik Medium', sans-serif;
+                color: var(--primary);
+                margin: 2cqh 0 1cqh 0;
+            }
+
+            ul {
+                margin-left: 2cqw;
+                li {
+                    margin-bottom: 1cqw;
+                    font-size: 1.3cqw;
+                    font-family: 'Grpahik Regular', sans-serif;
+                    list-style-type: disc;
+                }
+            }
+        }
+    }
+
+    .ThankyouMain{
+        color: var(--white);
+        width: 100%;
+        height: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 5% 3% 0% 3%;
+        background-color: var(--white);
+        .ThankyouBottomColor{
+            position: absolute;
+            bottom: 0;
+            width: 100%;
+            height: 40%;
+            background-color: var(--secondary);
+            z-index: 0;
+        }
+        .ThankyouContent{
+            background: radial-gradient(circle at 0% 0%, var(--primary), #1e70a0);
+            text-align: center;
+            display: flex;
+            height: 100%;
+            width: 100%;
+            border-top-left-radius: 2%;
+            border-top-right-radius: 2%;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 4cqh;
+            z-index: 1;
+            h2{
+                font-size: 4.5cqw;
+                font-family: 'Grpahik Medium', sans-serif;
+                padding: 0 17cqw;
+                
+            }
+            h3{
+                font-size: 1.4cqw;
+                font-family: 'Grpahik Regular', sans-serif;
+                width: 50cqw;
+            }
+            h4{
+                margin-top: 1%;
+                font-size: 1.3cqw;
+                font-family: 'Grpahik Regular', sans-serif;
+                width: 50cqw;
+            }
+        }
+    }
+    .globalScrollBar::-webkit-scrollbar-track {
+        border-radius: 1cqw;
+    }
+    .globalScrollBar::-webkit-scrollbar {
+        width: 0.19cqw;
+        height: 50px;
+        background-color: var(--very-light-gray);
+    }
+    .globalScrollBar::-webkit-scrollbar-thumb {
+        border-radius: 1cqw;
+        background-color: var(--gray);
+    }
+    .globalScrollBar::-webkit-scrollbar-thumb:hover {
+        background-color: var(--primary);
+    }
+
+}
+.ProactiveRisk{
+    color: var(--white);
+    background: radial-gradient(circle at 0% 0%, var(--primary), #1e70a0);
+
+    .TitleContainer{
+        border-color: var(--white);
+        .Title{
+            color: var(--white);
+        }
+    }
+    .BottomContainer{
+        border-color: var(--white);
+    }
+    .BottomContainer{
+        h4{
+            color: var(--white);
+        }
+    }
+}
+

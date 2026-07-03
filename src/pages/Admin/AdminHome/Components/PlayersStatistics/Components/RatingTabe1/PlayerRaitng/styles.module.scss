@@ -1,0 +1,38 @@
+.playerProfile {
+    border-bottom: 1px solid var(--silver);
+    padding-top: 0.9rem;
+    padding-bottom: 0.99rem;
+    .pointsPerGame {
+        font-size: 1.25rem;
+       font-weight: 400;
+        margin-bottom: 1rem;
+    }
+
+    .profileSection {
+        display: flex;
+        align-items: center;
+
+        .profileDetails {
+            width: 75%;
+            margin-left: 1rem;
+
+            .nameAndNumber {
+                display: flex;
+                align-items: center;
+                margin-bottom: 0.5rem;
+                gap: 0.5rem;
+            }
+
+            .stats {
+                .averageGoal{
+                    display: flex;
+                    align-items: baseline;
+                }
+            }
+        }
+    }
+}
+.playerProfile:last-child{
+    border-bottom: none;
+}
+

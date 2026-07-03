@@ -1,0 +1,276 @@
+.CampaignPostCard {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+}
+
+.PostDeleteIcon {
+  position: absolute;
+  right: 0;
+}
+
+.PostDeleteIcon{
+  &:hover{
+    color: var(--red);
+  }
+}
+
+.PostNUmberingIcon {
+  position: absolute;
+  left: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+.PostNUmberingIcon .Number {
+  color: white;
+  background-color: #000;
+  border-radius: 100%;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.CampaignPostCard .CampaignPostBox {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0px 4px 10px 0px #0000001A;
+  padding: 20px 20px 13px 25px;
+  margin: 10px 30px 10px 80px;
+  width: 100%;
+  border-radius: 10px;
+  position: relative;
+}
+
+.CampaignPostCard .contentLeft {
+  width: 80%;
+  display: flex;
+  gap: 20px;
+}
+
+.CampaignPostCard .catt {
+  font-size: var(--f12);
+  text-transform: uppercase;
+}
+
+.CampaignPostCard .title {
+  font-size: var(--f24);
+  color: #161616;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: -webkit-box;
+  -webkit-line-clamp: 1;
+  -webkit-box-orient: vertical;
+  margin: 5px 0 10px 0;
+}
+
+.CampaignPostCard .contentLeft p {
+  font-size: var(--f16);
+  line-height: 20px;
+  color: #656565;
+  font-family: "Grpahik Regular", sans-serif;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  margin-bottom: 2px;
+  -webkit-box-orient: vertical;
+}
+
+.CampaignPostCard .contentRight h5 {
+  font-size: var(--f30);
+  color: #000;
+  margin-bottom: 0;
+}
+
+.CampaignPostCard .contentRight .status {
+  font-size: var(--f12);
+  text-align: end;
+  font-family: "Grpahik Medium", sans-serif;
+  text-transform: capitalize;
+}
+
+.CampaignPostCard {
+  .contentRight {
+    position: absolute;
+    right:3px;
+    top: 10px;
+    .dueDate {
+      text-align: start;
+      text-transform: capitalize;
+      font-size: var(--f12);
+      color: var(--gray);
+      font-family: "Grpahik Medium", sans-serif !important;
+    }
+  }
+}
+
+.CampaignPostCard .check {
+  position: absolute;
+  top: 5px;
+  right: 15px;
+  width: 12px;
+  height: 12px;
+  cursor: pointer;
+}
+
+.contentRight {
+  min-width: 55px;
+}
+
+.Blocked_card {
+  background-color: #bf161f17;
+  opacity: 0.8;
+}
+
+
+.dots {
+  button {
+    line-height: 10px;
+    margin: 0;
+    box-shadow: none !important;
+
+    &:focus {
+      box-shadow: none !important;
+    }
+  }
+
+  .dotIcon {
+    background-color: transparent !important;
+    color: var(--dark-gray) !important;
+    padding: 0;
+    border: none;
+    box-shadow: none;
+    outline: none;
+    font-size: var(--f14);
+
+    &::after {
+      display: none;
+    }
+  }
+
+  .dropdownMenu {
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    box-shadow: 0px 3px 6px #00000029;
+    min-width: 15px !important;
+
+    a {
+      font-size: var(--f16);
+      color: var(--eirie-black) !important;
+      font-family: "Grpahik Regular", sans-serif;
+
+      &:active {
+        background-color: transparent;
+      }
+    }
+
+  }
+}
+
+.RightdropDowns {
+  position: absolute;
+  right: 10px;
+  top: -10px;
+}
+.iconWrapper {
+  display: flex;
+  height: 100%;
+  align-items: center;
+  justify-content: center;
+  font-size: var(--f40);
+  color: var(--primary);
+}
+
+.postImage {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+@media (max-width: 992px) {
+  .CampaignPostCard .CampaignPostBox {
+    margin: 10px 20px 10px 60px;
+  }
+  .CampaignPostCard .title {
+    font-size: var(--f20);
+  }
+}
+
+@media (max-width: 768px) {
+  .CampaignPostCard .CampaignPostBox {
+    margin: 10px 15px 10px 50px;
+    padding: 15px 15px 10px 18px;
+  }
+  .CampaignPostCard .title {
+    font-size: var(--f18);
+  }
+  .CampaignPostCard .contentLeft {
+    gap: 14px;
+  }
+}
+
+@media (max-width: 576px) {
+  .CampaignPostCard .CampaignPostBox {
+    margin: 8px 10px 8px 40px;
+    padding: 12px 12px 8px 14px;
+  }
+  .CampaignPostCard .title {
+    font-size: var(--f16);
+  }
+  .CampaignPostCard .contentLeft {
+    width: 75%;
+    gap: 10px;
+  }
+  .PostNUmberingIcon .Number {
+    width: 32px;
+    height: 32px;
+    font-size: var(--f12);
+  }
+}
+
+@media (max-width: 480px) {
+  .CampaignPostCard .CampaignPostBox {
+    margin: 6px 6px 6px 36px;
+    padding: 10px 10px 8px 10px;
+  }
+  .CampaignPostCard .title {
+    font-size: var(--f14);
+  }
+  .CampaignPostCard .contentLeft {
+    gap: 8px;
+    width: 70%;
+  }
+  .PostNUmberingIcon .Number {
+    width: 28px;
+    height: 28px;
+    font-size: 11px;
+  }
+}
+
+@media (max-width: 300px) {
+  .CampaignPostCard .CampaignPostBox {
+    margin: 5px 4px 5px 28px;
+    padding: 8px 8px 6px 8px;
+  }
+  .CampaignPostCard .title {
+    font-size: var(--f12);
+  }
+  .CampaignPostCard .contentLeft {
+    gap: 6px;
+    width: 65%;
+  }
+  .PostNUmberingIcon .Number {
+    width: 24px;
+    height: 24px;
+    font-size: 10px;
+  }
+}

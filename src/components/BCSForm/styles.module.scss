@@ -1,0 +1,233 @@
+.Loader {
+    min-height: 550px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.slidesCount {
+    text-align: center;
+
+    span {
+        padding: 0 10px;
+    }
+}
+
+.BrandCultureModalTabMain {
+    margin-top: 5px;
+    background-color: white;
+}
+
+.BrandCultureModalNavigationMain {
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    gap: 0px 9px;
+}
+
+.BrandCultureModalNavigationName {
+    font-size: var(--f16) !important;
+    font-family: 'Grpahik Regular', sans-serif;
+
+}
+
+.CopyLinkMainHeading {
+    font-family: 'Grpahik Medium', sans-serif;
+    font-size: var(--f28) !important;
+    margin-top: 20px;
+}
+
+.CopyLinkMain {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+
+    button {
+        text-align: left;
+        width: 50px;
+    }
+}
+
+.CopyLinkText {
+    text-overflow: ellipsis;
+    overflow: hidden;
+    max-width: 100%;
+    white-space: nowrap;
+    font-size: var(--f16) !important;
+    font-family: 'Grpahik Regular', sans-serif;
+    color: var(--primary);
+    margin-top: 10px;
+    border-bottom: 1px solid var(--grayHsl);
+}
+
+.ShowCopied {
+    font-size: var(--f8) !important;
+    font-family: 'Grpahik Regular', sans-serif;
+    color: var(--primary);
+    display: block;
+}
+
+.HideCopied {
+    display: none;
+}
+
+.SaveToFilesMainHeading {
+    font-family: 'Grpahik Medium', sans-serif;
+    font-size: var(--f28) !important;
+    margin-top: 20px;
+}
+
+.DirectMessageMainHeading {
+    font-family: 'Grpahik Medium', sans-serif;
+    font-size: var(--f28) !important;
+    margin-top: 20px;
+}
+
+.ChatSearchWrapper {
+    margin: 20px 0px;
+    position: relative !important;
+
+    .SearchLoader {
+        position: absolute;
+        right: 40px;
+        top: 9px;
+        z-index: 9;
+    }
+}
+
+.DirectMessageInput {
+    margin-top: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    gap: 20px;
+
+    textarea {
+        outline: none;
+        border: none;
+        font-size: var(--f14) !important;
+        height: 100px !important;
+        border-bottom: 1px solid var(--grayHsl);
+        display: block;
+        width: 100%;
+        font-family: "Grpahik Regular", sans-serif;
+        resize: none;
+        overflow-y: hidden;
+
+        &::placeholder {
+            font-family: "Grpahik Regular", sans-serif;
+            font-size: var(--f14) !important;
+        }
+    }
+}
+
+.DirectChatUserListMainWrapper {
+    margin-top: 10px;
+    position: absolute;
+    width: 100%;
+    border-radius: 10px;
+    height: 20vh;
+    overflow-y: scroll;
+}
+
+.DirectChatUserMainWrapper {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    padding: 5px 10px;
+    background-color: var(--dull-white);
+    color: var(--primary);
+    cursor: pointer;
+
+}
+
+.DirectChatUserMainWrapper:hover {
+    background-color: var(--white-ae);
+}
+
+.DirectChatUserMainWrapper.Active {
+    background-color: var(--white-ae);
+}
+
+.DirectChatUserName {
+    font-family: "Grpahik Regular", sans-serif;
+    font-size: var(--f18) !important;
+}
+
+.UserNotFound {
+    font-family: "Grpahik Medium", sans-serif;
+    font-size: var(--f18) !important;
+    color: var(--black) !important;
+}
+
+.AssigneeChip {
+    background-color: var(--white-ae);
+    padding: 5px 10px;
+    border-radius: 30px;
+    color: black !important;
+    font-family: "Grpahik Regular", sans-serif !important;
+    font-size: var(--f14);
+}
+
+.crossIcon {
+    color: var(--gray);
+    font-size: var(--f18);
+    transition: color .5s ease-in-out;
+    cursor: pointer;
+}
+
+.crossIcon:hover {
+    color: black;
+    transition: color .5s ease-in-out;
+}
+
+.UploadToWorkspaceMainHeading {
+    font-family: 'Grpahik Medium', sans-serif;
+    font-size: var(--f28) !important;
+    margin-top: 20px;
+}
+
+.WorkSpacesContainer {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 100%;
+
+    button {
+        height: 45px;
+        width: 100%;
+        min-width: auto;
+        border-radius: 23px;
+        border: none;
+        background-color: transparent;
+        color: var(--black);
+        font-family: "Grpahik Regular", sans-serif;
+        border: 1px solid var(--black);
+        display: flex;
+        align-items: center;
+
+        &:disabled {
+            height: 45px;
+            width: 100%;
+            min-width: auto;
+            border-radius: 23px;
+            border: none;
+            background-color: transparent;
+            color: var(--black);
+            font-family: "Grpahik Regular", sans-serif;
+            border: 1px solid var(--black);
+            display: flex;
+            align-items: center;
+            opacity: 0.6;
+            cursor: not-allowed !important;
+        }
+    }
+}
+
+.doneBtn {
+    display: inline-block;
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+}

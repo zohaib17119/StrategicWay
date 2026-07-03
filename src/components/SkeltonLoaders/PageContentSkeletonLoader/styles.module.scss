@@ -1,0 +1,22 @@
+.pageSkeleton {
+  padding: 20px;
+
+  .header {
+    margin-bottom: 20px;
+    margin-left: 50px;
+  }
+
+  .mainImage {
+    margin-bottom: 20px;
+    width: 100%;
+  }
+
+  .content {
+    max-width: 600px;
+    margin: 0 auto;
+
+    & > div {
+      margin-bottom: 10px;
+    }
+  }
+}

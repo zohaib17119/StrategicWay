@@ -1,0 +1,701 @@
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 50px 0 50px;
+}
+
+.topHeader {
+    padding: 0 50px;
+}
+
+.card {
+    background-color: #fff;
+    border-radius: 8px;
+    width: 100%;
+    box-shadow: 0px 0px 10px 0px rgba(0, 0, 0, 0.1);
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #233849;
+    padding: 10px 20px;
+    border-radius: 10px 10px 0 0;
+    color: #fff;
+
+}
+
+.exportButton {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 5px;
+    cursor: pointer;
+
+    &:hover {
+        background-color: #0056b3;
+    }
+}
+
+.details {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 10px;
+    background: #DBDBDB;
+    padding: 10px 20px 15px 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+
+    .detailChild {
+        width: 45%;
+
+
+        p {
+
+            font-weight: 400;
+            font-size: 14px;
+            line-height: 100%;
+            letter-spacing: 0%;
+            margin-top: 20px;
+            font-family: 'Grpahik Regular', sans-serif !important;
+
+        }
+
+        span {
+            display: block;
+            font-weight: 400;
+            font-style: italic;
+            font-size: 14px;
+            line-height: 100%;
+            letter-spacing: 0%;
+            color: #929292;
+            margin: 0 0 10px 0;
+            font-family: 'Grpahik Regular', sans-serif !important;
+
+        }
+    }
+}
+
+.sectionTitle {
+
+    font-size: 18px;
+    font-weight: bold;
+    font-family: 'Grpahik Medium', sans-serif !important;
+}
+
+.serviceBlock {
+    border-radius: 5px;
+    padding: 15px 0;
+    margin-top: 15px;
+}
+
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    box-shadow: 0px 0px 10px 0px rgba(0, 0, 0, 0.1);
+    padding: 10px;
+
+    tr {
+
+        border-bottom: 1px solid #ddd;
+
+        &:hover {
+            background-color: #f1f1f1;
+        }
+    }
+
+    td {
+        font-weight: 400;
+        font-size: 14px;
+        line-height: 100%;
+        letter-spacing: 0%;
+        color: black;
+
+        font-family: 'Grpahik Regular', sans-serif !important;
+    }
+
+    th {
+        font-weight: 400;
+        font-style: italic;
+        font-size: 14px;
+        line-height: 100%;
+        letter-spacing: 0%;
+        text-transform: uppercase;
+        color: #929292;
+
+        font-family: 'Grpahik Regular', sans-serif !important;
+
+    }
+}
+
+.negativeQty {
+    color: red;
+}
+
+.negativeVariance {
+    color: red;
+    font-weight: bold;
+}
+
+.subtotal {
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+.grandTotal {
+    margin-top: 15px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.serviceMain {
+    padding: 0 20px;
+}
+
+.detailsRow {
+    padding: 10px;
+    display: flex;
+    width: 100%;
+
+
+    h5 {
+        font-weight: 500;
+        font-size: 16px;
+        line-height: 100%;
+        margin: 10px 0 0 0;
+        font-family: 'Grpahik Medium', sans-serif !important;
+    }
+
+    ul {
+        margin-top: 5px;
+
+        li {
+            list-style: none;
+            font-weight: 400;
+            font-size: 14px;
+            line-height: 100%;
+            letter-spacing: 0%;
+            font-family: 'Grpahik Regular', sans-serif !important;
+        }
+    }
+
+}
+
+.redQty {
+    background: rgb(255 6 6 / 36%) !important;
+}
+
+.DiscrepancyRow {
+    background: rgba(255, 6, 6, 0.103) !important;
+}
+
+.selector {
+    margin: 10px 0 0 0;
+    width: 250px;
+}
+
+.summaryBody {
+    padding: 15px 30px;
+}
+
+.scrollBody tbody {
+    display: block;
+    max-height: 60vh;
+    /* adjust as needed */
+    overflow-y: auto;
+}
+
+.linkish {
+    span {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+
+        h6 {
+            min-width: 60px;
+            max-width: 80%;
+        }
+
+        p {
+            font-weight: 500;
+            font-size: 15px;
+            color: var(--primary);
+        }
+    }
+
+
+}
+
+.detailTableContainer {
+    position: relative;
+    height: 500px;
+}
+
+.detailHeaderTable,
+.detailBodyTable {
+    width: 100%;
+    table-layout: fixed; // Ensures consistent column widths
+    border-collapse: collapse;
+}
+
+.detailHeaderTable {
+    margin-bottom: 0;
+
+    height: 60px !important;
+    border-radius: 10px 10px 0 0 !important;
+    margin-top: 10px;
+
+
+    th {
+        width: 10%;
+
+        font-weight: bold;
+
+        // Adjust specific column widths if needed
+        &:nth-child(1) {
+            width: 6%;
+        }
+
+        // S.No
+        &:nth-child(2) {
+            width: 10%;
+        }
+
+        // Date
+        &:nth-child(3) {
+            width: 10%;
+        }
+
+        // Exam Class
+        &:nth-child(4) {
+            width: 15%;
+        }
+
+        // Exam Description (wider)
+        &:nth-child(5) {
+            width: 12%;
+        }
+
+        // Facility
+        &:nth-child(6) {
+            width: 12%;
+        }
+
+        // Patient
+        &:nth-child(7) {
+            width: 10%;
+        }
+
+        // Examiner
+        &:nth-child(8) {
+            width: 8%;
+        }
+
+        // Price
+        &:nth-child(9) {
+            width: 7%;
+        }
+
+        // Count
+        &:nth-child(10) {
+            width: 10%;
+        }
+
+        // Total
+    }
+}
+
+.detailTableBodyContainer {
+    max-height: 340px; // Adjust as needed for detail records
+    overflow-y: auto;
+    border: 1px solid #ddd;
+    border-top: none; // Remove top border to connect with header
+}
+
+.detailBodyTable {
+    margin-bottom: 0;
+
+    td {
+        padding: 10px 5px;
+
+        // Match header column widths exactly
+        &:nth-child(1) {
+            width: 6%;
+        }
+
+        // S.No
+        &:nth-child(2) {
+            width: 10%;
+        }
+
+        // Date
+        &:nth-child(3) {
+            width: 10%;
+        }
+
+        // Exam Class
+        &:nth-child(4) {
+            width: 15%;
+        }
+
+        // Exam Description
+        &:nth-child(5) {
+            width: 12%;
+        }
+
+        // Facility
+        &:nth-child(6) {
+            width: 12%;
+        }
+
+        // Patient
+        &:nth-child(7) {
+            width: 10%;
+        }
+
+        // Examiner
+        &:nth-child(8) {
+            width: 8%;
+        }
+
+        // Price
+        &:nth-child(9) {
+            width: 7%;
+        }
+
+        // Count
+        &:nth-child(10) {
+            width: 10%;
+        }
+
+        // Total
+    }
+
+    tbody tr:hover {
+        background-color: #f5f5f5;
+    }
+}
+
+// Custom scrollbar for detail table
+.detailTableBodyContainer::-webkit-scrollbar {
+    width: 4px;
+}
+
+.detailTableBodyContainer::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+.detailTableBodyContainer::-webkit-scrollbar-thumb {
+    background: #888;
+    border-radius: 4px;
+}
+
+.detailTableBodyContainer::-webkit-scrollbar-thumb:hover {
+    background: #555;
+}
+
+.totalTable {
+    border-radius: 10px !important;
+    margin-top: 10px;
+    width: 100%;
+    box-shadow: 0px 0px 10px 0px rgba(0, 0, 0, 0.1);
+    border-collapse: collapse;
+
+    tr {
+        th {
+            font-weight: 400;
+            font-style: italic;
+            font-size: 14px;
+            line-height: 100%;
+            letter-spacing: 0%;
+            text-transform: uppercase;
+            color: #929292;
+            padding: 20px;
+
+            font-family: 'Grpahik Regular', sans-serif !important;
+        }
+
+        td {
+            padding: 20px;
+            font-family: 'Grpahik Regular', sans-serif !important;
+        }
+    }
+}
+
+// Daily Summary Table Container
+.dailySummaryTableContainer {
+    position: relative;
+    margin-top: 10px;
+}
+
+.dailySummaryHeaderTable,
+.dailySummaryBodyTable {
+    width: 100%;
+    table-layout: fixed; // Ensures consistent column widths
+    border-collapse: collapse;
+}
+
+.dailySummaryHeaderTable {
+    margin-bottom: 0;
+    height: 60px !important;
+    border-radius: 10px 10px 0 0 !important;
+    box-shadow: 0px 0px 10px 0px rgba(0, 0, 0, 0.1);
+
+    th {
+        padding: 15px 10px;
+        background-color: #f8f9fa;
+        border-bottom: 2px solid #ddd;
+
+        // Column width distribution for Daily Summary
+        &:nth-child(1) {
+            width: 8%;
+        }
+
+        // S no
+        &:nth-child(2) {
+            width: 20%;
+        }
+
+        // Date
+        &:nth-child(3) {
+            width: 13%;
+        }
+
+        // Discrepancies
+        &:nth-child(4) {
+            width: 11%;
+        }
+
+        // Disc Count
+        &:nth-child(5) {
+            width: 13%;
+        }
+
+        // Invoiced
+        &:nth-child(6) {
+            width: 11%;
+        }
+
+        // Inv Count
+        &:nth-child(7) {
+            width: 13%;
+        }
+
+        // Verified
+        &:nth-child(8) {
+            width: 11%;
+        }
+
+        // Ver Count
+    }
+}
+
+.dailySummaryTableBodyContainer {
+    max-height: 480px; // Adjust as needed for daily summary
+    overflow-y: auto;
+    border: 1px solid #ddd;
+    border-top: none; // Remove top border to connect with header
+    border-radius: 0 0 10px 10px;
+}
+
+.dailySummaryBodyTable {
+    margin-bottom: 0;
+
+    tr {
+
+        border-bottom: 1px solid #ddd;
+
+        &:hover {
+            background-color: #f1f1f1;
+        }
+    }
+
+    td {
+        padding: 20px 10px;
+
+        &:nth-child(1) {
+            width: 8%;
+        }
+
+       
+        &:nth-child(2) {
+            width: 20%;
+        }
+
+        &:nth-child(3) {
+            width: 13%;
+        }
+
+        &:nth-child(4) {
+            width: 11%;
+        }
+
+        &:nth-child(5) {
+            width: 13%;
+        }
+
+        &:nth-child(6) {
+            width: 11%;
+        }
+
+        &:nth-child(7) {
+            width: 13%;
+        }
+
+        // Verified
+        &:nth-child(8) {
+            width: 11%;
+        }
+
+        // Ver Count
+    }
+
+    tbody tr:hover {
+        background-color: #f5f5f5;
+    }
+}
+@media (max-width: 1400px) {
+    .dailySummaryTableBodyContainer {
+        font-size: 12px;
+
+       td {
+        padding: 20px 10px;
+
+        // Match header column widths exactly
+        &:nth-child(1) {
+            width: 5%;
+        }
+
+        // S no
+        &:nth-child(2) {
+            width: 14%;
+        }
+
+        // Date
+        &:nth-child(3) {
+            width: 15%;
+        }
+
+        // Discrepancies
+        &:nth-child(4) {
+            width: 6%;
+        }
+
+        // Disc Count
+        &:nth-child(5) {
+            width: 13%;
+        }
+
+        // Invoiced
+        &:nth-child(6) {
+            width: 6%;
+        }
+
+        // Inv Count
+        &:nth-child(7) {
+            width: 13%;
+        }
+
+        // Verified
+        &:nth-child(8) {
+            width: 6%;
+        }
+
+        // Ver Count
+    }
+
+    }
+    .linkish span h6 {
+    
+    font-size: 12px;
+    max-width: 90%;
+}
+.linkish span p {
+    font-size: 12px;
+}
+}
+
+// Custom scrollbar for daily summary table
+.dailySummaryTableBodyContainer::-webkit-scrollbar {
+    width: 4px;
+}
+
+.dailySummaryTableBodyContainer::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 3px;
+}
+
+.dailySummaryTableBodyContainer::-webkit-scrollbar-thumb {
+    background: #888;
+    border-radius: 3px;
+}
+
+.dailySummaryTableBodyContainer::-webkit-scrollbar-thumb:hover {
+    background: #555;
+}
+.summaryDiv{
+    width: 100%;
+    overflow-x: auto;
+    padding: 5px 0 ;
+}
+@media (max-width: 1400px) {
+    .totalTable tr th {
+   
+    font-size: 11px;
+   
+}
+    .dailySummaryHeaderTable {
+        font-size: 12px;
+
+       th {
+        padding: 20px 10px;
+
+        // Match header column widths exactly
+        &:nth-child(1) {
+            width: 6%;
+        }
+
+        // S no
+        &:nth-child(2) {
+            width: 14%;
+        }
+
+        // Date
+        &:nth-child(3) {
+            width: 15%;
+        }
+
+        // Discrepancies
+        &:nth-child(4) {
+            width: 6%;
+        }
+
+        // Disc Count
+        &:nth-child(5) {
+            width: 13%;
+        }
+
+        // Invoiced
+        &:nth-child(6) {
+            width: 6%;
+        }
+
+        // Inv Count
+        &:nth-child(7) {
+            width: 13%;
+        }
+
+        // Verified
+        &:nth-child(8) {
+            width: 6%;
+        }
+
+        // Ver Count
+    }
+
+    }
+}

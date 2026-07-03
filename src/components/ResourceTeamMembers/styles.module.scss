@@ -1,0 +1,26 @@
+
+.RecentSearches{
+    max-height: 500px;
+    overflow-y: auto;
+    padding-right: 30px;
+    margin-top: 10px;
+}
+
+.RecentSearches::-webkit-scrollbar-track
+{
+	-webkit-box-shadow: inset 0 0 6px rgba(0,0,0,0.3);
+	background-color: #F5F5F5;
+    border-radius: 10px;
+}
+
+.RecentSearches::-webkit-scrollbar
+{
+	width: 5px;
+	background-color: #F5F5F5;
+}
+
+.RecentSearches::-webkit-scrollbar-thumb
+{
+	background-color: var(--gray);
+    border-radius: 10px;
+}

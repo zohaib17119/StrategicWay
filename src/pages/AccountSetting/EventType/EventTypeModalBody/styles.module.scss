@@ -1,0 +1,12 @@
+.layoutImgsList{
+
+    .layoutImg{
+        border: 2px solid #fff;
+        width: 100px;
+        cursor: pointer;
+    }
+    
+    .layoutImg.ActiveLayoutImg{
+        border: 2px solid red;
+    }
+}

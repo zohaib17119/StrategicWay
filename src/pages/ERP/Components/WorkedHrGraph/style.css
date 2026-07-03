@@ -1,0 +1,13 @@
+._scorecardGraphBox_10c7k_1 ._scorecardContent_10c7k_9 {
+    width: 100% !important;
+}
+.workChart{
+    position: relative;
+}
+.categories {
+    text-align: center;
+    margin-bottom: 10px;
+    position: absolute;
+    right: 0;
+    top: -80px;
+}

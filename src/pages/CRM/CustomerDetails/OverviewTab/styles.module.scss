@@ -1,0 +1,10 @@
+.OverviewFieldRow{
+    padding: 20px 0;
+    border-bottom: 1px solid var(--gray);
+    &:last-child{
+         border-bottom: none;
+    }
+}
+.overviewAndEditMain{
+    padding: 20px 0;
+}

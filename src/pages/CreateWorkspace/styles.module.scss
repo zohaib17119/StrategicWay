@@ -1,0 +1,295 @@
+.createWorkspacesWepper {
+    margin: 1% 0px 0px 0px;
+    max-height: calc(100vh - 205px);
+    overflow-y: auto;
+}
+
+
+
+.DescriptionInput {
+    border: 1px solid var(--gray);
+    width: 100%;
+    padding: 10px;
+    border-radius: 20px;
+    min-height: 100px;
+    resize: none;
+    font-size: var(--f16);
+    font-family: "Grpahik Regular", sans-serif !important;
+    color: black !important;
+
+    &::-webkit-scrollbar {
+        display: none;
+    }
+}
+
+.createWorkspacesHeading {
+    display: flex;
+    align-items: center;
+    margin-top: 10px;
+    margin-left: 10px;
+}
+
+::placeholder,
+.labelFont {
+    font-size: 14px;
+    color: #B2B2B2;
+    font-family: "Grpahik Regular", sans-serif;
+}
+
+.labelFontOptional {
+    font-size: 14px;
+    color: #B2B2B2;
+    font-family: "Grpahik Regular", sans-serif;
+}
+
+.create_workspaces_Form {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    height: 100%;
+    margin-left: 20px;
+
+}
+
+.createworkspace_title {
+    padding-bottom: 25px;
+    font-family: "Grpahik Semibold", sans-serif;
+}
+
+.create_workspaces_Form label {
+    font-size: var(--f24) !important;
+    font-family: "Grpahik Medium", sans-serif !important;
+}
+.createWorkspacesWepper .create_workspaces_Form label{
+    color: var(--black);
+}
+.workspace_date {
+    width: 100%;
+    border: none;
+    border-bottom: 1px solid grey;
+    margin-bottom: 20px;
+    outline: none;
+    padding: 5px 5px;
+}
+
+.Date_n_time ::-webkit-input-placeholder {
+    color: grey;
+}
+
+.Date_n_time .MuiFormControl-root .MuiOutlinedInput-root {
+    border: none !important;
+    outline: none;
+}
+
+.inputFieldWithBorder {
+    border: none;
+    border-bottom: 1px solid var(--CourseDesColor);
+    margin-bottom: 25px;
+}
+
+.inputFieldWithBorder :focus {
+    border: none;
+    outline: none;
+}
+
+.createWorkspacesPicture {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.createWorkspacesPicture img {
+    height: 550px;
+    width: 100% !important;
+    object-fit: contain;
+}
+
+.buttons {
+    width: 100%;
+}
+
+.Next-btn {
+    padding: 10px 40px;
+    border-radius: 30px;
+    color: aliceblue;
+    margin-right: 15px;
+    font-size: var(--f20);
+    font-family: "Grpahik Medium", sans-serif;
+    height: 60px;
+    max-width: 151px;
+}
+
+.Skip-btn {
+    font-size: var(--f17);
+    color: gray;
+    border: none;
+    background-color: white;
+    font-family: "Grpahik Regular", sans-serif;
+}
+
+.input_date {
+    border-top: none;
+    border-left: none;
+    border-right: none;
+    border-bottom: 1px solid gray;
+    margin-bottom: 15px;
+}
+
+.input_date :focus {
+    border: none;
+    outline: none;
+
+}
+
+.create_workspaces_Form>.MuiTextField-root>.MuiInputBase-root ::-webkit-input-placeholder {
+    font-family: "Grpahik Light", sans-serif;
+    font-size: var(--f15);
+}
+
+.dateTime {
+    border-bottom: 1px solid gray;
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+.dateTime label{
+    padding-bottom: 0 !important;
+    font-size: var(--f16)!important;
+}
+
+.dateTime input {
+    border: none;
+    background-color: #efefef;
+    margin: 4px 2px;
+    border-radius: 7px;
+    padding: 5px 7px;
+    font-size: var(--f16);
+    font-family: "Grpahik medium", sans-serif;
+}
+
+.borderBottomSelect .MuiOutlinedInput-notchedOutline {
+    border: none;
+    border-bottom: 1px solid;
+    border-radius: 0;
+}
+
+@media (max-width:1670px) {
+    .createWorkspacesPicture img {
+        width: 80%;
+        height: 80%;
+    }
+}
+
+@media (max-width:1513px) {
+    .createworkspace_title {
+        font-size: 2rem !important;
+    }
+
+    .create_workspaces_Form label {
+        padding-bottom: 7px;
+        font-size: var(--f15);
+        font-family: "Grpahik Medium", sans-serif;
+    }
+
+    .createWorkspacesPicture img {
+        width: 70%;
+        height: 70%;
+    }
+}
+
+@media (max-width:1374px) {
+    .create_campaignNew_version_ch {
+        position: sticky;
+        top: 0;
+        z-index: 1;
+        background-color: white;
+        height: 11.25rem;
+        margin-left: 20%;
+        width: 92vw;
+    }
+}
+
+@media (max-width:1024px) {
+
+    .create_campaignNew_version_ch {
+        position: sticky;
+        top: 0;
+        z-index: 1;
+        background-color: white;
+        height: 11.25rem;
+        margin-left: 20%;
+        width: 92vw;
+    }
+}
+
+.errorMessageWorkspace {
+    margin: 0px 0px 0px 0px;
+    color: var(--red);
+    font-size: var(--f16) !important;
+}
+
+.hostsInviteTeam {
+    display: flex;
+
+    .InviteTeam {
+        width: 100%;
+        margin-left: 5px;
+    }
+
+    .Hosts {
+        width: 100%;
+        margin-right: 5px;
+    }
+}
+
+@media (max-width:1000px) {
+    .hostsInviteTeam {
+        display: flex;
+        flex-direction: column;
+
+        .InviteTeam {
+            margin-left: 0px;
+        }
+
+        .Hosts {
+            margin-right: 0px;
+        }
+    }
+}
+
+.DisplayItem {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.emptyGoalDropdown {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+    padding: 4px 0;
+    font-size: var(--f14);
+    color: var(--gray);
+}
+
+.createGoalLink {
+    border: none;
+    background: transparent;
+    padding: 0;
+    color: var(--primary);
+    font-size: var(--f14);
+    font-family: "Grpahik Medium", sans-serif;
+    cursor: pointer;
+    text-decoration: underline;
+}
+
+@media(max-width:768px){
+    .create_workspaces_Form{
+        margin-left: 10px;
+    }
+    .createWorkspacesWepper .create_workspaces_Form label {
+        margin-bottom: 0px;
+    }
+}

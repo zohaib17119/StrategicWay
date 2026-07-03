@@ -1,0 +1,12 @@
+.custom-modal-width .modal-dialog {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 800px!important;
+  min-height: 100vh; /* Ensures vertical centering */
+}
+
+.custom-modal-width .modal-content {
+  width: 800px;
+  border-radius: 10px;
+}

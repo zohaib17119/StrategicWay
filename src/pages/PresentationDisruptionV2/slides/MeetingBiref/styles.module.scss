@@ -1,0 +1,418 @@
+.slideMain {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    container-type: size;
+    position: relative;
+    .slideLogo {
+        width: 12%;
+        aspect-ratio: 16 / 9;
+        position: absolute;
+        top: 8%;
+        left: 8%;
+    }
+
+    .TitleContainer {
+        width: 90%;
+        margin: 1% 5% 0%;
+        border-bottom: 0.1cqw solid black;
+        aspect-ratio: 22 / 2;
+        position: absolute;
+        display: flex;
+        justify-content: left;
+        align-items: center;
+
+        .Title {
+            font-size: 3cqw; 
+            border-left: 0.5cqw solid var(--primary);
+            padding-left: 1.5%;
+            color: var(--secondary);
+        }
+    }
+
+    .BottomContainer {
+        display: flex;
+        justify-content: right;
+        align-items: center;
+        position: absolute;
+        bottom: 0px;
+        border-top: 0.1cqw solid black;
+        width: 90%;
+        margin: 1% 5% 0%;
+        aspect-ratio: 30 / 2;
+
+        h4 {
+            font-size: 1cqw; 
+            margin-right: 5%;
+            text-transform: capitalize;
+        }
+    }
+
+    .BulletContainer {
+        position: absolute;
+        top: 16cqh;
+        width: 90%;
+        margin: 0% 5%;
+        padding: 2% 0%;
+        display: flex;
+        flex-direction: column;
+        gap: 2cqh;
+
+        h3 {
+            font-size: 2.2cqw; 
+            font-family: 'Grpahik Medium', sans-serif;
+            color: var(--secondary);
+        }
+
+        ul {
+            li {
+                line-height: 3.8cqh;
+                font-size: 1.6cqw;
+                list-style-type: disc;
+                font-family: 'Grpahik Regular', sans-serif;
+                margin-left: 2cqw;
+
+            }
+        }
+    }
+
+    .BulletContainerInBoxes {
+        position: absolute;
+        top: 16cqh;
+        width: 90%;
+        margin: 0% 5%;
+        padding: 2% 0%;
+        display: flex;
+        gap: 2cqh;
+
+        .ChildBox {
+            width: 50%;
+            background-color: var(--playerTableRowColor);
+            border-radius: 2cqh;
+            display: flex;
+            flex-direction: column;
+            gap: 2cqh;
+
+            .ChildBoxTitleBox {
+                width: 100%;
+                height: 10cqh;
+                border-radius: 2cqh;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+
+                .ChildBoxTitle {
+                    font-size: 1.8cqw;
+                    color: var(--white);
+                }
+            }
+
+            .ChildBoxBulletContainer {
+                padding: 0 2cqw;
+                width: 100%;
+
+                li {
+                    font-size: 1.5cqw;
+                    font-family: 'Grpahik Regular', sans-serif;
+                    list-style-type: disc;
+                    margin: 1% 3% 8% 3%;
+                }
+
+                h3 {
+                    font-size: 1.5cqw;
+                    font-family: 'Grpahik Bold', sans-serif;
+                }
+            }
+
+        }
+    }
+
+    .RecommandationIcons {
+
+        gap: 1cqh;
+        h2 {
+            font-size: 2cqw;
+            margin-bottom: 2%;
+        }
+
+        h3 {
+            font-family: 'Grpahik Regular', sans-serif;
+            display: flex;
+            gap: 1%;
+            margin-bottom: 1%;
+            align-items: center;
+
+            .icon {
+                background-color: var(--secondary);
+                border-radius: 100px;
+                color: var(--white);
+                height: 3.5cqw;
+                width: 3.5cqw;
+                padding: 0.7%;
+            }
+
+            span {
+                font-size: 1.8cqw;
+
+            }
+        }
+
+        .half {
+            margin-left: 1%;
+        }
+
+        .secondHalf {
+            margin-left: 4%;
+        }
+
+        .closing {
+            margin-left: 7%;
+        }
+
+
+    }
+
+    .RecommandationList {
+        margin-top: 4%;
+
+        h2 {
+            font-size: 1.8cqw;
+            font-family: 'Grpahik Medium', sans-serif;
+        }
+
+        ul {
+            li {
+                font-size: 1.8cqw;
+                font-family: 'Grpahik Medium', sans-serif;
+                list-style-type: disc;
+                margin: 1% 0 1% 2%;
+            }
+        }
+    }
+
+    .topHeading{
+        position: absolute;
+        top: 5%;
+        left: 8%;
+        width: 80%;
+        h2{
+            font-size: 1.5cqw;
+            text-transform: capitalize;
+        }
+    }
+
+
+    .heading1 {
+        position: absolute;
+        top: 25%;
+        left: 8%;
+        color: var(--secondary);
+        display: flex;
+        flex-direction: column;
+        gap: 6cqh;
+        
+        /* enable container queries */
+        h1 {
+            color: var(--secondary);
+            font-family: 'Grpahik Semibold', sans-serif;
+            font-size: 4cqw;
+            text-transform: capitalize;
+        }
+        
+        h2 {
+            color: var(--primary);
+            width: 60%;
+            margin-top: 3%;
+            font-size: 2cqw
+        }
+
+        h4 {
+            font-size: 1.5cqw
+        }
+    }
+
+    display: flex;
+
+    .QandALine {
+        width: 7cqw;
+        height: 100%;
+        background-color: var(--secondary);
+    }
+    .QandALContent{
+        position: absolute;
+        left: 7cqw;
+        display: flex;
+        flex-direction: column;
+        gap: 3cqh
+    }
+
+    .QandAMain {
+        padding: 1cqh 2cqw;
+        .HeadingTitle{
+            font-size: 3.5cqw;
+            border-left: 0.5cqw solid var(--primary);
+            padding-left: 1.5cqw;
+            color: var(--secondary);
+        }
+        .QandAMainList {
+            margin-left: 2cqw;
+            h2 {
+                font-size: 2cqw;
+                font-family: 'Grpahik Medium', sans-serif;
+                color: var(--primary);
+                margin: 2cqh 0 1cqh 0;
+            }
+
+            ul {
+                margin-left: 2cqw;
+                li {
+                    font-size: 1.8cqw;
+                    font-family: 'Grpahik Regular', sans-serif;
+                    list-style-type: disc;
+                }
+            }
+        }
+    }
+
+    .ThankyouMain{
+        color: var(--white);
+        width: 100%;
+        height: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 5%;
+        .ThankyouBottomColor{
+            position: absolute;
+            bottom: 0;
+            width: 100%;
+            height: 40%;
+            background-color: var(--secondary);
+            z-index: 0;
+        }
+        .ThankyouContent{
+            background-color: var(--primary);
+            text-align: center;
+            display: flex;
+            height: 100%;
+            width: 100%;
+            border-radius: 2%;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 4cqh;
+            z-index: 1;
+            h2{
+                font-size: 9cqw;
+                font-family: 'Grpahik Medium', sans-serif;
+                
+            }
+            h3{
+                font-size: 2cqw;
+                font-family: 'Grpahik Regular', sans-serif;
+                width: 50cqw;
+                span{
+                    text-transform: capitalize;
+                }
+            }
+            img{
+                width: 20cqw;
+            }
+        }
+    }
+
+}
+
+
+// ExecutiveeMain
+
+.ExecutiveTitle {
+    margin: 30px 0;
+
+    h2 {
+        font-size: var(--f20);
+        font-family: 'Grpahik Medium', sans-serif;
+    }
+
+    ul {
+        li {
+            list-style-type: disc;
+            list-style-position: inside;
+            font-family: 'Grpahik Regular', sans-serif;
+
+        }
+    }
+}
+
+
+// Business Priority
+.BusinessMain {
+    padding-bottom: 3%;
+
+    .BusinessSections {
+        background-color: var(--playerTableRowColor);
+        border-radius: 15px;
+        width: calc(100% / 2);
+        margin-top: 3%;
+
+        .BusinessSubTitle {
+            background-color: var(--secondary);
+            color: var(--white);
+            text-align: center;
+            padding: 3%;
+            border-radius: 15px;
+
+            h2 {
+                font-size: var(--f25);
+                font-family: 'Grpahik Medium', sans-serif;
+            }
+        }
+
+        .BusinessContent {
+            padding: 3%;
+        }
+    }
+
+    .BusinessSections.BusinessSectionsleft {
+        .BusinessSubTitle {
+            background-color: var(--secondary);
+        }
+
+        ul {
+            li {
+                list-style-type: disc;
+                margin: 0 3% 8% 3%;
+                font-size: var(--f25);
+                font-family: 'Grpahik Medium', sans-serif;
+                color: var(--secondary);
+            }
+        }
+    }
+
+    .BusinessSections.BusinessSectionsRight {
+        .BusinessSubTitle {
+            background-color: var(--yellow);
+        }
+
+        .BusinessContent {
+            h2 {
+                font-size: var(--f25);
+                font-family: 'Grpahik Medium', sans-serif;
+            }
+
+            ul {
+                li {
+                    font-size: var(--f22);
+                    font-family: 'Grpahik Regular', sans-serif;
+                    list-style-type: disc;
+                    margin: 1% 3% 8% 3%;
+                }
+            }
+        }
+    }
+}
+
+
+

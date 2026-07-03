@@ -1,0 +1,41 @@
+.matchupsContainer {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    margin: 0 auto;
+    padding: 15px;
+  }
+  
+  .heading {
+    font-size: 24px;
+    margin-bottom: 20px;
+  }
+  
+  .matchupsSlider {
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+  }
+  
+  .skeletonMatchup {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    border-right: 1px solid #ddd;
+    padding: 15px;
+    width: 220px;
+    height: 90px;
+    box-sizing: border-box;
+    flex-shrink: 0;
+  }
+  
+  .skeletonLogo {
+    margin-right: 15px;
+  }
+  
+  .skeletonInfo {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+  }
+  

@@ -1,0 +1,925 @@
+@font-face {
+  font-family: "Grpahik Medium";
+  src: url("https://stgstretegic.blob.core.windows.net/dashboard-assets/NewDesignAssests/fonts/GRAPHIK-MEDIUM.TTF");
+}
+
+button {
+  margin: 5px;
+}
+
+button.isLoadinga {
+  opacity: 0.6;
+  pointer-events: none;
+}
+
+button.notLoading {
+  opacity: 1;
+}
+
+.button.bg-white {
+  background-color: white;
+}
+
+button.qaBtn1 {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--white);
+  border-radius: 50px;
+  text-align: center;
+  transition: all 0.5s ease-in-out;
+  font-family: "Grpahik Medium", sans-serif;
+}
+
+body button.before {
+  display: flex;
+  flex-direction: row-reverse;
+
+  .btnIcon {
+    margin-right: 10px;
+    margin-left: 0px;
+  }
+}
+
+button.medium {
+  min-width: 130px;
+  padding: 8px 15px;
+  font-size: var(--f18);
+
+}
+
+.learning {
+  min-width: 190px !important;
+  padding: 8px 5px !important;
+}
+
+button.smallBtn {
+  min-width: 90px;
+  padding: 8px 10px;
+  font-size: var(--f14);
+}
+
+button.large {
+  display: block;
+  width: 100%;
+  font-size: var(--f20);
+  padding: 10px 0;
+  font-family: "Grpahik Semibold", sans-serif !important;
+}
+
+body button.changeProfileBtn {
+  width: 30px;
+  height: 30px;
+
+  span {
+    margin-left: 0px;
+  }
+
+  .btnIcon {
+    margin-left: 0;
+    font-size: var(--f18);
+  }
+}
+
+button.qaBtn1 {
+  .btnIcon {
+    display: inline-flex;
+    padding-right: 0px;
+    margin-left: 8px;
+    font-size: larger;
+  }
+}
+
+
+.withOutOutline {
+  border: 0px solid black !important;
+}
+
+button.black:hover,
+button.secondary:hover,
+button.primary {
+  background-color: var(--primary);
+  border: 2px solid var(--primary);
+}
+
+button.saveBtn {
+  background-color: var(--green);
+  border: 2px solid var(--green);
+  color: var(--white);
+}
+
+div button.saveBtn:hover {
+  background-color: transparent;
+  border: 2px solid var(--green);
+  color: var(--green);
+}
+
+div button.dark {
+  background-color: transparent;
+  color: var(--black);
+  border: 2px solid var(--black);
+}
+
+.WithOutOutline {
+  border: 0px solid black !important;
+}
+
+div button.dark:hover {
+  background-color: var(--black);
+  color: var(--white);
+  border: 2px solid var(--black);
+}
+
+button.primary:hover,
+button.secondary {
+  box-shadow: 0px 0px 5px 3px #2394AE4D;
+  background-color: var(--secondary);
+  border: 2px solid var(--secondary);
+}
+
+button.secondary {
+  box-shadow: none;
+}
+
+//black bg button color
+button.black {
+  color: var(--black);
+  border: 2px solid var(--black);
+}
+
+//black bg button color
+button.gray {
+  background-color: var(--gray);
+  border: 2px solid var(--gray);
+}
+
+button.white {
+  background-color: var(--white);
+  border: 2px solid var(--white);
+  color: var(--primary);
+}
+
+button.outlined:hover,
+button.transparent:hover,
+button.transparent {
+  background-color: transparent;
+}
+
+button.outlined {
+  background-color: transparent;
+  color: var(--primary);
+  border: 2px solid var(--primary);
+}
+
+button.outlined:hover {
+  box-shadow: 0px 0px 5px 1px #6c757da8;
+  color: var(--dark-gray);
+  border: 2px solid var(--dark-gray);
+}
+
+button.redOutlined {
+  color: var(--secondary);
+  border: 2px solid var(--secondary);
+  background-color: transparent;
+}
+
+button.redOutlined:hover {
+  color: var(--white);
+  border: 2px solid var(--secondary);
+  background-color: var(--secondary);
+}
+
+button.outlined.secondary:hover,
+button.outlined.primary {
+  color: var(--primary);
+  border: 2px solid var(--primary);
+}
+
+button.followBtn:hover,
+button.outlined.primary:hover,
+button.outlined.secondary {
+  color: var(--secondary);
+  border: 2px solid var(--secondary);
+}
+
+button.transparent:hover,
+button.transparent {
+  background-color: transparent;
+  border: none;
+  padding: 0;
+}
+
+button.yellowBtn {
+  border: 2px solid var(--yellow);
+  background-color: var(--yellow);
+  color: var(--white);
+}
+
+button.yellowBtn.outlined {
+  border-color: var(--yellow);
+  background-color: transparent;
+  color: var(--yellow);
+}
+
+button.grayBtn {
+  border: 2px solid var(--gray);
+  background-color: var(--gray);
+  color: var(--white);
+}
+
+button.grayBtn.outlined {
+  border-color: var(--gray);
+  background-color: transparent;
+  color: var(--gray);
+}
+
+button.hoverYellowBorder {
+  border-color: var(--gray2);
+  background-color: transparent;
+
+  span {
+    color: var(--gray2);
+  }
+}
+
+button.hoverYellowBorder:hover {
+  border-color: var(--yellow);
+  background-color: transparent;
+  color: var(--black);
+
+  span {
+    color: var(--black);
+
+    svg {
+      color: var(--yellow);
+    }
+  }
+}
+
+button.sizeAuto {
+  min-width: unset;
+}
+
+button.sizeSmallest {
+  max-width: 1px;
+}
+
+button.sizeSmall {
+  max-width: 20px;
+}
+
+button.transparent.primary:hover,
+button.transparent.primary {
+  color: var(--primary);
+  box-shadow: none;
+  border-radius: 0;
+}
+
+button.transparent.secondary:hover,
+button.transparent.secondary {
+  color: var(--secondary);
+  box-shadow: none;
+  border-radius: 0;
+}
+
+button.transparent.secondary,
+button.transparent.primary {
+  position: relative;
+  min-width: 0;
+
+  &::after {
+    content: '';
+    width: 100%;
+    height: 1px;
+    background-color: transparent;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+  }
+}
+
+button.transparent.primary:hover {
+  &::after {
+    background-color: var(--primary);
+  }
+}
+
+button.transparent.secondary:hover {
+  &::after {
+    background-color: var(--secondary);
+  }
+}
+
+
+button.gray {
+  color: var(--gray);
+}
+
+button.txtPrimary {
+  color: var(--primary);
+}
+
+button.black,
+button.darkGrayColor:hover,
+button.white:hover,
+button.gray:hover {
+  color: var(--black);
+}
+
+button.whiteColor {
+  color: var(--white);
+}
+
+button.darkGrayColor {
+  color: var(--dark-gray);
+}
+
+button.followBtn {
+  background-color: transparent;
+  border: 2px solid var(--primary);
+  color: var(--primary);
+  font-size: var(--f10);
+  min-width: 120px;
+}
+
+button.followBtn:hover {
+  background-color: transparent;
+}
+
+button.followBtn {
+  .btnIcon {
+    font-size: var(--f10);
+  }
+}
+
+button.profileBtn {
+  flex-direction: row-reverse;
+
+  span {
+    font-size: var(--f12);
+    margin-left: 5px;
+  }
+
+  .btnIcon {
+    margin-left: 0;
+  }
+  &:hover{
+    color: var(--primary) !important;
+  }
+}
+button.ActiveProfileBtn{
+  flex-direction: row-reverse;
+
+  span {
+    font-size: var(--f12);
+    margin-left: 5px;
+    color: var(--primary);
+  }
+
+  .btnIcon {
+    margin-left: 0;
+    color: var(--primary);
+  }
+  &:hover{
+    color: var(--seconday) !important;
+  }
+}
+
+button.blackBtn {
+  color: var(--white);
+  background-color: var(--black);
+  border-color: var(--black);
+}
+
+button.outlined.gray {
+  color: var(--gray);
+  background-color: transparent;
+  border-color: var(--gray);
+}
+
+button.outlined.gray:hover {
+  border-color: var(--primary);
+  background-color: var(--primary);
+  color: var(--white) !important;
+}
+
+button.disabledBtn {
+  opacity: 0.6;
+  pointer-events: painted;
+  cursor: not-allowed;
+}
+
+.AdjustPaddingOfButtonForResponsive {
+  padding: 7px 7px !important;
+}
+
+.GoliveENDButtonAdjustment {
+  margin-top: 20px !important;
+  background-color: var(--black) !important;
+  padding: 8px 35px !important;
+  border: none !important;
+}
+
+.ChangeCancelButtonColor {
+  min-width: 90px !important;
+  color: var(--gray) !important;
+  font-size: var(--f16) !important;
+  padding: 8px 15px;
+}
+
+.ChangeSaveButtonSize {
+  min-width: 90px !important;
+  padding: 8px 15px;
+  font-size: var(--f16) !important;
+}
+
+
+//Create FOrm Button Of Culture Check Acc to XD
+
+button.large.AdjustThepaddingOfCreateFormButtonCultureCheck {
+  height: 56px;
+  width: 400px;
+  color: var(--gray) !important;
+  border-color: var(--gray) !important;
+  display: flex;
+  align-items: center;
+
+  span {
+    font-size: var(--f20);
+    font-family: "Grpahik Medium", sans-serif;
+  }
+
+  .btnIcon {
+    font-size: var(--f20);
+  }
+
+  &:hover {
+    border-color: var(--secondary) !important;
+
+    .btnIcon {
+      transition: all 0.5s ease-in-out;
+      color: var(--secondary);
+    }
+
+    span {
+      transition: all 0.5s ease-in-out;
+      color: var(--black);
+    }
+  }
+}
+
+
+@media (max-width: 622px) {
+  button.large.AdjustThepaddingOfCreateFormButtonCultureCheck {
+    height: 56px;
+    width: 250px;
+
+    span {
+      font-size: var(--f16);
+      font-family: "Grpahik Medium", sans-serif;
+    }
+
+    .btnIcon {
+      font-size: var(--f16);
+    }
+  }
+}
+
+@media (max-width: 582px) {
+  button.large.AdjustThepaddingOfCreateFormButtonCultureCheck {
+    height: 50px;
+    width: 220px;
+
+    span {
+      font-size: var(--f14);
+      font-family: "Grpahik Medium", sans-serif;
+    }
+
+    .btnIcon {
+      font-size: var(--f14);
+    }
+  }
+}
+@media (max-width: 555px) {
+  button.large.AdjustThepaddingOfCreateFormButtonCultureCheck {
+    height: 35px;
+    width: 195px;
+
+    span {
+      font-size: var(--f14);
+      font-family: "Grpahik Medium", sans-serif;
+    }
+
+    .btnIcon {
+      font-size: var(--f14);
+    }
+  }
+}
+
+button.large.CreateGoalBtnRim {
+  height: 56px;
+  width: 240px;
+  color: var(--gray) !important;
+  border-color: var(--gray) !important;
+  display: flex;
+  align-items: center;
+
+  span {
+    font-size: var(--f20);
+    font-family: "Grpahik Medium", sans-serif;
+  }
+
+  .btnIcon {
+    font-size: var(--f20);
+  }
+
+  &:hover {
+    border-color: var(--secondary) !important;
+
+    .btnIcon {
+      transition: all 0.5s ease-in-out;
+      color: var(--secondary);
+    }
+
+    span {
+      transition: all 0.5s ease-in-out;
+      color: var(--black);
+    }
+  }
+}
+
+button.large.CreateSurveyBtnRim {
+  height: 56px;
+  width: 70%;
+  color: var(--gray) !important;
+  border-color: var(--gray) !important;
+  display: flex;
+  align-items: center;
+  @media (max-width:568px) {
+    width: 100%;
+    height: 36px;
+  }
+  
+  span {
+    font-size: var(--f20);
+    font-family: "Grpahik Medium", sans-serif;
+  }
+
+  .btnIcon {
+    font-size: var(--f20);
+  }
+
+  &:hover {
+    border-color: var(--secondary) !important;
+
+    .btnIcon {
+      transition: all 0.5s ease-in-out;
+      color: var(--secondary);
+    }
+
+    span {
+      transition: all 0.5s ease-in-out;
+      color: var(--black);
+    }
+  }
+}
+
+//Create Temp Button Of Culture Check Right Side bar Acc to XD
+
+button.Height-40_CreateTempButton {
+  height: 40px;
+  color: var(--gray) !important;
+  border-color: var(--gray) !important;
+  margin: 0px !important;
+  display: flex;
+  align-items: center;
+
+  span {
+    font-size: var(--f14);
+    font-family: "Grpahik Medium", sans-serif;
+  }
+
+  .btnIcon {
+    font-size: var(--f14);
+  }
+
+  &:hover {
+    border-color: var(--secondary) !important;
+
+    .btnIcon {
+      transition: all 0.5s ease-in-out;
+      color: var(--secondary);
+    }
+
+    span {
+      transition: all 0.5s ease-in-out;
+      color: var(--black);
+    }
+  }
+}
+
+.robiAnalyzDataBtn {
+  width: 210px;
+  height: 40px;
+
+  span {
+    font-family: 'Grpahik Medium', sans-serif;
+    font-size: var(--f20);
+  }
+}
+
+.robiReAnalyzDataBtn {
+  width: 260px;
+  height: 40px;
+
+  span {
+    font-family: 'Grpahik Medium', sans-serif;
+    font-size: var(--f20);
+  }
+}
+
+button.removePaddingMarginNewCategoryBtn {
+  padding: 0 !important;
+  margin: 0 !important;
+
+  span {
+    font-family: 'Grpahik Medium', sans-serif;
+    font-size: var(--f20);
+  }
+
+  .btnIcon {
+    font-size: var(--f20);
+  }
+
+}
+
+//Add white bg-color in outlined
+button.uploadaFileBtn {
+  background-color: var(--white) !important;
+}
+
+.AdjustTheWidthOfAddAJObButton {
+  width: 183px;
+  height: 43px;
+}
+
+.onboardingButton {
+  width: 60%;
+  height: 43px;
+}
+
+.addHeightWidthAccToXD {
+  width: 228px;
+  height: 43px;
+}
+
+.createButtonStyling {
+  background-color: var(--yellow) !important;
+  border-color: var(--yellow) !important;
+  min-width: 116px !important;
+  height: 52px;
+}
+
+.createButtonStyling span {
+  font-size: var(--f20);
+  font-family: "Grpahik Medium", sans-serif;
+}
+
+button.adjustThepaddingOfTheButton {
+  height: 56px;
+  width: 400px;
+}
+
+.adjustThepaddingOfTheButton span {
+  padding: 4px;
+  font-size: var(--f16);
+  font-family: "Grpahik Medium", sans-serif;
+}
+
+.changeTheFontFamily span,
+.AdjustPaddingOfButtonForResponsive span,
+.changeTheFontFamilyOfFiletrsAccToXD span,
+.changeTheFontFamilyAccToXD span {
+  font-size: var(--f16);
+  font-family: "Grpahik Regular", sans-serif;
+}
+
+button.changeTheFontFamilyAccToXD {
+  height: 40px;
+  width: 319px;
+}
+
+button.changeTheFontFamilyOfFiletrsAccToXD {
+  height: 40px;
+  width: 250px;
+}
+
+button.adjustTheFollowButtonOfUSerLearning {
+  padding: 2px 20px;
+}
+
+button.adjustTheFollowButtonOfUSerLearning span {
+  margin-top: 4px;
+  font-size: var(--f14);
+}
+
+button.adjustTheFollowButtonOfUSerLearning .btnIcon {
+  font-size: var(--f14);
+  margin-bottom: 5px;
+}
+
+button.adjustTheJobsSaveChnagesBtnHeightWidth {
+  height: 40px;
+  width: 170px;
+}
+
+button.newResourceGroupCreateButton {
+  width: 170px;
+  height: 40px;
+}
+
+button.addNotesButton {
+  font-family: "Grpahik Medium", sans-serif;
+  font-size: var(--f20);
+}
+
+button.saveButtonForNotes {
+  position: absolute;
+  right: 1px;
+  bottom: -60px;
+}
+
+button.videoSpaceBtn {
+  width: 136px;
+  height: 40px;
+  font-size: var(--f16);
+  font-family: "Grpahik Medium", sans-serif;
+}
+
+button.saveButtonForNotes:hover,
+button.addNotesButton:hover {
+  background: var(--white);
+  color: var(--yellow);
+  border: 2px solid var(--white);
+}
+
+button.adjustTheWidthOfTheEditButton {
+  height: 40px;
+}
+
+button.adjustTheWidthOfTheEditButton span {
+  font-size: var(--f14);
+  font-family: "Grpahik Regular", sans-serif;
+}
+
+button.addCustomHeightAndWidth {
+  height: 43px;
+
+  span {
+    font-size: var(--f20);
+    font-family: "Grpahik Medium", sans-serif;
+  }
+}
+
+button.documentSubmissionResume {
+  width: 180px;
+}
+
+button.documentSubmissionCoverLetter {
+  width: 220px;
+}
+
+button.large.increaseFontSizeOfLabel {
+  font-size: var(--f20);
+  font-family: "Grpahik Medium", sans-serif;
+}
+
+button.designCampaignUploadFileBtn {
+  height: 35px;
+}
+
+button.addFontSizeAccToXD {
+  font-size: var(--f20);
+  height: 60px;
+  width: 150px;
+}
+
+button.adjustThePaddingOfTheButtonOfCampaign {
+  padding: 8px;
+}
+
+button.adjustH-43W-250-OfferLetterUploadDocumentBtn {
+  height: 43px;
+  width: 250px;
+}
+
+button.adjustH-40W-90-OfferLetterContinueBtn {
+  height: 40px;
+  width: 90px;
+}
+
+button.adjustH-43W-250-OfferLetterUploadDocumentBtn span {
+  max-width: 250px;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+button.changer:hover {
+  background-color: var(--primary);
+}
+
+button.connectCampaignButton {
+  height: 35px;
+}
+button.addAnnotationBtn {
+  font-size: var(--f14);
+  height: 35px;
+  min-width: 30px;
+}
+@media (max-width: 993px) {
+  button.connectCampaignButton {
+    width: 200px;
+  }
+}
+
+@media (max-width: 600px) {
+  button.adjustThepaddingOfTheButton {
+    width: 100%;
+  }
+
+  button.changeTheFontFamilyAccToXD {
+    width: 100%;
+  }
+}
+
+@media (min-width: 1400px) and (max-width: 1500px) {
+  button.large {
+    width: 100%;
+    font-size: var(--f15) !important;
+    padding: 10px 0;
+  }
+}
+
+@media (max-width: 900px) {
+  button.changeTheFontFamilyOfFiletrsAccToXD {
+    width: 100%;
+  }
+
+  .changeTheFontFamilyOfFiletrsAccToXD span {
+    font-size: var(--f15);
+  }
+}
+
+@media (max-width: 720px) {
+  .AdjustThepaddingOfCreateFormButtonCultureCheck {
+    width: 95%;
+  }
+}
+
+.BoldText {
+  font-family: "Grpahik SemiBold", sans-serif !important;
+}
+
+.createGoal-darkRedBtn {
+  background-color: var(--darkRed) !important;
+  border: 0px solid transparent !important;
+}
+
+button.w-84 {
+  width: 84% !important;
+}
+
+// .balcker.primary{
+.red-btn {
+  background-color: rgb(199, 23, 23) !important;
+  border: 0px solid transparent !important;
+  color: var(--white) !important;
+  opacity: 0.6;
+}
+
+.red-btn.disabledBtn {
+  opacity: 0.7 !important;
+}
+@media (max-width:550px) {
+  .brandBtn.filled{
+    width: 100px !important;
+    font-size: var(--f12) !important;
+    padding: 5px 5px !important;
+  }
+}
+
+@media (max-width: 450px) {
+  .mediaLearningSize{
+    min-width: 110px !important;
+    font-size: 12px !important;
+    padding: 3px 5px !important;
+  }
+  .robiAnalyzDataBtn{
+    padding: 5px 0 !important;
+    min-width: 100px !important;
+    span {
+      font-size: 12px !important;
+    }
+  }
+}

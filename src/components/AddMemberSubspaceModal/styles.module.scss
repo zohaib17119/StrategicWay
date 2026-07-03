@@ -1,0 +1,22 @@
+.privacyCotent {
+  margin-left: 10px;
+  span {
+    padding-left: 10px;
+    font-size: var(--f16);
+    font-family: "Grpahik Regular", sans-serif;
+    color: var(--black);
+  }
+  p {
+    color: var(--gray2);
+    font-size: var(--f16);
+    font-family: "Grpahik Regular", sans-serif;
+  }
+}
+.errorMsg {
+  div {
+    color: var(--secondary);
+    font-size: var(--f16);
+    margin-top: 0;
+    display: block;
+  }
+}

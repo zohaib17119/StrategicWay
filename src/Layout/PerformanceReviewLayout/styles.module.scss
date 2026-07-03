@@ -1,0 +1,120 @@
+.SettingLayoutMainWrapper {
+    display: flex;
+    justify-content: space-between;
+}
+
+.SettingLayoutMain {
+    display: block;
+    margin-left: 0;
+    width: 97%;
+    padding: 0;
+}
+
+.settingMainContent {
+    margin-left: 0;
+    width: 97%;
+    padding: 0;
+}
+
+.SettingLayoutHeaderMain {
+    display: block;
+}
+
+.ProfileInfoBoxMainWrapper {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.UserName {
+    font-size: var(--f24);
+    font-family: "Grpahik SemiBold" !important;
+    line-height: 1.2;
+}
+
+.UserDesignation {
+    font-size: var(--f16);
+    font-family: "Grpahik Regular", sans-serif !important;
+    color: var(--gray);
+    line-height: 1.2;
+
+}
+
+.UserDesignation2 {
+    font-size: var(--f16);
+    font-family: "Grpahik Regular", sans-serif !important;
+    color: var(--yellow);
+    line-height: 1.2;
+
+}
+.ActionButtonsMainWrapper{
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.select{
+    min-width: 150px;
+}
+
+/* ── Dropdown — exact copy of AdminHome BadgesCards dropdown ── */
+.DropdownMainWrapper {
+    position: relative;
+    cursor: pointer;
+    margin: 0;
+    background-color: white;
+    font-size: var(--f16);
+}
+
+.DropdownMain {
+    height: 42px;
+    display: flex;
+    width: 100%;
+    min-width: 130px;
+    justify-content: space-between;
+    border: 1px solid var(--black);
+    font-family: "Grpahik Regular", sans-serif;
+    background-color: transparent;
+    color: var(--black);
+    border-radius: 18px;
+    align-items: center;
+    padding: 10px;
+    gap: 8px;
+}
+
+.DropdownName {
+    white-space: nowrap;
+}
+
+.DropdownIcon {
+    display: flex;
+    align-items: center;
+}
+
+.DropdownMenuMain {
+    border-radius: 0 0 23px 23px;
+    width: 100%;
+    min-width: 130px;
+    z-index: 9999;
+    border-bottom: 1px solid var(--black);
+    border-right: 1px solid var(--black);
+    border-left: 1px solid var(--black);
+    top: 26.7px;
+    position: absolute;
+    padding: 10px 0px;
+    font-family: "Grpahik Regular", sans-serif;
+    background-color: white;
+}
+
+.DropdownMenuName {
+    padding: 4px 10px;
+    display: flex;
+    justify-content: space-between;
+    white-space: nowrap;
+
+    &:hover {
+        background-color: #e9ecef;
+    }
+}

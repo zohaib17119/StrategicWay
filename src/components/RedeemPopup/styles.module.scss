@@ -1,0 +1,25 @@
+.balance {
+    font-family: "Grpahik Semibold", sans-serif;
+    span {
+        color: var(--secondary);
+    }
+}
+
+.modalContent {
+    border-radius: 15px;
+    padding: 15px 20px;
+
+    .closeIcon {
+        svg {
+            path {
+                stroke: red;
+            }
+        }
+    }
+}
+
+.primary {
+    color: var(--primary);
+    text-decoration: 2px var(--primary) underline;
+    font-weight: 700;
+}

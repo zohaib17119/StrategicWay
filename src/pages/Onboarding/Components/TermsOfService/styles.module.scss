@@ -1,0 +1,51 @@
+.dFlexRow {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+}
+
+.signUpMain {
+  flex-direction: column;
+  max-width: 450px;
+  margin: 0 auto;
+  text-align: center;
+  .w100 {
+    width: 100%;
+    button{
+      margin-top: 130px;
+    }
+  }
+  .signUpForm {
+    padding-top: 190px;
+    > div {
+      display: block;
+      position: relative;
+      margin: 5px auto;
+    }
+    h4 {
+      text-align: start;
+    }
+    p{
+      text-align: left;
+    }
+    .terms {
+      display: flex;
+      align-items: center;
+      margin-top: 20px;
+      input[type="checkbox"] {
+        accent-color: var(--primary);
+        margin-right: 10px;
+        height: 18px;
+        width: 20px;
+        border-radius: 10px;
+      }
+    }
+    
+  }
+}
+
+@media (max-width: 1100px) {
+  .signUpMain {
+    padding: 20px;
+  }
+}

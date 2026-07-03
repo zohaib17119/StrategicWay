@@ -1,0 +1,28 @@
+.signUpMain {
+  flex-direction: column;
+  max-width: 600px;
+  margin: 0 auto;
+  text-align: center;
+  .w100 {
+    width: 100%;
+  }
+  .page {
+    max-height: 70vh;
+    overflow: scroll;
+    .cardGrid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(200px, 2fr));
+      margin-bottom: 10px;
+    }
+    button{
+      width: 80% !important;
+      margin: 0 auto;
+    }
+  }
+}
+@media (max-width: 1600px) {
+  .page {
+    max-height: 50vh;
+    margin: 15px 0 0 0;
+  }
+}

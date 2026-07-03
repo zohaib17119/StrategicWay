@@ -1,0 +1,494 @@
+.interviewspace_main_wrapper {
+  width: 95%;
+  display: flex;
+}
+
+.interviewer_question_section {
+  width: 100%;
+}
+
+.interview_header {
+  width: 95%;
+  height: 70px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.interview_name {
+  width: 70%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+}
+
+.candidate_details_tab {
+  border-left: 1px solid lightgray;
+}
+
+.interview_name h2 {
+  font-family: "Grpahik Medium", sans-serif;
+}
+
+.interviewer {
+  width: 25%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+.interviewer1 {
+  height: 50px;
+  width: 50px;
+  margin-left: 5px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.interviewer2 {
+  height: 50px;
+  width: 50px;
+  margin-left: 5px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: lightgrey;
+}
+
+.interview_end_btn {
+  width: 25%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.interview_end_btn button {
+  width: 150px;
+  height: 40px;
+  border-radius: 30px;
+  background-color: #bf161f;
+  color: white;
+  border: none;
+  font-family: "Grpahik Regular", sans-serif;
+}
+
+.interview_question {
+  width: 95%;
+  height: 30px;
+  display: flex;
+  align-items: center;
+}
+
+.interview_question span {
+  margin: 5px;
+  font-family: "Grpahik Regular", sans-serif;
+}
+
+.interview_screen {
+  width: 95%;
+  height: 560px;
+}
+.interview_footer {
+  width: 95%;
+  display: flex;
+}
+
+.notes {
+  width: 50%;
+  height: 200px;
+}
+
+.notes_header {
+  width: 100%;
+  height: 25%;
+  display: flex;
+  align-items: center;
+}
+
+.notes_header h3 {
+  font-family: "Grpahik Medium", sans-serif;
+}
+
+.notes_input {
+  width: 90%;
+  height: 75%;
+}
+
+.notes_input textarea {
+  width: 100%;
+  height: 100%;
+  padding: 10px;
+}
+
+.notes_input textarea::-webkit-input-placeholder {
+  font-size: var(--f15);
+  font-family: "Grpahik Regular", sans-serif;
+  color: gray;
+}
+
+.candidate_rating {
+  width: 50%;
+  height: 200px;
+}
+
+.candidate_header {
+  width: 100%;
+  height: 25%;
+  display: flex;
+  align-items: center;
+}
+
+.candidate_header h3 {
+  font-family: "Grpahik Medium", sans-serif;
+}
+
+.rating svg {
+  color: #f5ab30;
+  font-size: 26px;
+}
+
+.interviewnotes {
+  position: relative;
+
+}
+
+.cancel-button {
+  position: absolute;
+  right: -10px;
+  top: 30px;
+  background-color: var(--primary);
+  color: white;
+  border: none;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.interviewnotes textarea {
+  width: 100%;
+  padding: 10px;
+}
+
+.interviewer_profile_section {
+  width: 35%;
+  display: flex;
+  justify-content: center;
+}
+.interviewer1 .MuiAvatar-root {
+  width: 100% !important;
+  height: 100% !important;
+}
+@media (max-width: 1416px) {
+  .profile_tabs ul li {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: "Grpahik Regular", sans-serif;
+    padding: 0 10px;
+  }
+}
+
+.text-preview {
+  font-size: var(--f14);
+  font-family: "Grpahik Regular", sans-serif;
+}
+
+.avatar {
+  width: 60px !important;
+  height: 60px !important;
+}
+
+@media (max-width: 1470px) {
+  .interview_name h2 {
+    font-size: var(--f20) !important;
+    font-family: "Grpahik Medium", sans-serif;
+  }
+
+  .notes_header h3 {
+    font-size: var(--f22) !important;
+    font-family: "Grpahik Medium", sans-serif;
+  }
+
+  .candidate_header h3 {
+    font-size: var(--f22) !important;
+    font-family: "Grpahik Medium", sans-serif;
+  }
+
+  .profile_user h3 {
+    margin: 0;
+    font-size: var(--f22) !important;
+  }
+}
+
+@media (max-width: 1350px) {
+  .interviewer1 {
+    height: 40px;
+    width: 40px;
+    margin-left: 5px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .interviewer2 {
+    height: 40px;
+    width: 40px;
+    margin-left: 5px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: lightgrey;
+  }
+
+  .interview_end_btn button {
+    width: 140px;
+    height: 35px;
+    border-radius: 30px;
+    background-color: #bf161f;
+    color: white;
+    border: none;
+    font-size: var(--f15);
+    font-family: "Grpahik Regular", sans-serif;
+  }
+}
+
+@media (max-width: 1297px) {
+  .profile_tabs ul li {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: "Grpahik Regular", sans-serif;
+    padding: 0 5px;
+  }
+}
+
+@media (max-width: 1120px) {
+  .interview_name h2 {
+    font-size: var(--f20) !important;
+    font-family: "Grpahik Medium", sans-serif;
+  }
+
+  .notes_header h3 {
+    font-size: var(--f20) !important;
+    font-family: "Grpahik Medium", sans-serif;
+  }
+
+  .candidate_header h3 {
+    font-size: var(--f20) !important;
+    font-family: "Grpahik Medium", sans-serif;
+  }
+
+  .profile_user h3 {
+    margin: 0;
+    font-size: var(--f18) !important;
+  }
+}
+
+@media (max-width: 1178px) {
+  .profile_tabs ul li {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: "Grpahik Regular", sans-serif;
+    font-size: var(--f14);
+  }
+}
+
+@media (max-width: 1097px) {
+  .profile_tabs ul li {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: "Grpahik Regular", sans-serif;
+    font-size: var(--f12);
+  }
+
+  .interviewer1 {
+    height: 35px;
+    width: 35px;
+    margin-left: 5px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .interviewer2 {
+    height: 35px;
+    width: 35px;
+    margin-left: 5px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: lightgrey;
+  }
+
+  .interview_end_btn button {
+    width: 130px;
+    height: 30px;
+    border-radius: 30px;
+    background-color: #bf161f;
+    color: white;
+    border: none;
+    font-size: var(--f13);
+    font-family: "Grpahik Regular", sans-serif;
+  }
+}
+
+
+.meeting-room {
+  padding-block: 20px;
+}
+
+.interview-replay h3 {
+  font-family: "Grpahik Medium", sans-serif;
+  font-size: 24px;
+  font-weight: 500;
+  line-height: 16px;
+  text-align: left;
+  color: black;
+  margin: 10px 0;
+
+}
+
+.interview-replay video {
+  max-width: 500px;
+  max-height: 300px;
+  margin: 20px 0;
+}
+
+.given-notes p {
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 22px;
+  text-align: left;
+  color: #929292;
+
+}
+
+.notes-heading {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.notes-heading button {
+  color: var(--primary);
+}
+
+.notes-heading p {
+  font-weight: 500;
+  color: black;
+  margin-bottom: 0 !important;
+}
+
+textarea {
+  border: 2px solid #929292;
+  display: block;
+  height: 150px;
+  border-radius: 5px;
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+}
+
+@media (max-width:1200px) {
+  .hms-ui-c-dhzjXW.hms-ui-c-etamtH {
+    gap: 2px !important;
+  }
+
+  button.hms-ui-c-iKBXPV.hms-ui-c-gNDzlQ.hms-ui-c-iKBXPV-ietQRdW-css.hms-ui-c-iPYhUp.hms-ui-c-iPYhUp-iPJLV-css {
+    margin: 2px;
+  }
+
+  .hms-ui-c-dhzjXW.hms-ui-c-dwKuRU.hms-ui-c-dhzjXW-ikDZLt-css {
+    gap: 2px;
+  }
+
+  button.hms-ui-c-iKBXPV.hms-ui-c-gNDzlQ.hms-ui-c-iKBXPV-jJMpxu-active-true.hms-ui-c-gNDzlQ-hatmej-active-true.hms-ui-c-iPYhUp.hms-ui-c-iPYhUp-iPJLV-css {
+    display: none;
+  }
+
+  button.hms-ui-c-iKBXPV.hms-ui-c-gNDzlQ.hms-ui-c-iKBXPV-iPJLV-css.hms-ui-c-bugyqC {
+    display: none !important;
+  }
+
+  button#radix-\:r7c\: {
+    display: none !important;
+  }
+
+  .hms-ui-c-dhzjXW.hms-ui-c-ggQHRn.hms-ui-c-dhzjXW-iEmOhL-css {
+    gap: 2px;
+  }
+
+  button#radix-\:r8o\: {
+    display: none;
+  }
+
+  button.hms-ui-c-iKBXPV.hms-ui-c-gNDzlQ.hms-ui-c-iKBXPV-icmWGHb-css {
+    margin: 5px 0;
+  }
+
+  button#radix-\:r1e\: {
+    margin: 5px 0;
+  }
+
+  button#radix-\:rbo\: {
+    margin: 5px 0;
+  }
+
+  button#radix-\:r1a\: {
+    margin: 5px 0;
+  }
+
+  button#radix-\:r16\: {
+    margin: 5px 0;
+  }
+
+  button#radix-\:rbk\: {
+    display: none;
+  }
+
+  button.hms-ui-c-iKBXPV.hms-ui-c-gNDzlQ.hms-ui-c-iKBXPV-iCEFHS-css.hms-ui-c-bugyqC {
+    display: none;
+  }
+
+  button.hms-ui-c-iKBXPV.hms-ui-c-bIwPpW.hms-ui-c-kbTwHa.hms-ui-c-bugyqC.hms-ui-c-bugyqC-igrEbGH-css {
+    margin: 5px 0;
+  }
+}
+
+.hms-ui-c-PJLV.hms-ui-c-PJLV-iiLiNLJ-css {
+  bottom: 20px;
+  position: relative;
+}
+
+@media (max-width: 568px) {
+  form.hms-ui-c-bmOnJD.hms-ui-c-bmOnJD-inWiek-css {
+    position: relative;
+    bottom: 20px;
+  }
+
+  .hms-ui-c-dhzjXW-ikipnkq-css {
+    height: 95% !important;
+    width: 100%;
+    overflow: hidden;
+  }
+
+  .hms-ui-c-DRiAT-iiAAmAn-css {
+    height: 95% !important;
+
+  }
+}

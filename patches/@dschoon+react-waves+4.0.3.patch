@@ -1,0 +1,68 @@
+diff --git a/node_modules/@dschoon/react-waves/dist/index.es.js b/node_modules/@dschoon/react-waves/dist/index.es.js
+index 5007ec8..5ce7944 100644
+--- a/node_modules/@dschoon/react-waves/dist/index.es.js
++++ b/node_modules/@dschoon/react-waves/dist/index.es.js
+@@ -1,5 +1,6 @@
+ import React from 'react';
+ import PropTypes from 'prop-types';
++import { log } from 'console';
+ 
+ var commonjsGlobal = typeof globalThis !== 'undefined' ? globalThis : typeof window !== 'undefined' ? window : typeof global !== 'undefined' ? global : typeof self !== 'undefined' ? self : {};
+ 
+@@ -6457,6 +6458,7 @@ class Region {
+         this.style = this.util.style;
+         this.regionsUtil = regionsUtils;
+ 
++        this.paramsData = params;
+         this.id = params.id == null ? ws.util.getId() : params.id;
+         this.start = Number(params.start) || 0;
+         this.end =
+@@ -6612,7 +6614,7 @@ class Region {
+         const regionEl = document.createElement('region');
+ 
+         regionEl.className = 'wavesurfer-region';
+-        regionEl.title = this.formatTime(this.start, this.end);
++        regionEl.title =  this.paramsData?.data?.comment ?? this.formatTime(this.start, this.end);
+         regionEl.setAttribute('data-id', this.id);
+ 
+         for (const attrname in this.attributes) {
+@@ -6742,7 +6744,8 @@ class Region {
+                 );
+             }
+ 
+-            this.element.title = this.formatTime(this.start, this.end);
++            console.log("paramsData", this.paramsData);
++            this.element.title = this.paramsData?.data?.comment ?? this.formatTime(this.start, this.end);
+         }
+     }
+ 
+diff --git a/node_modules/@dschoon/react-waves/dist/index.js b/node_modules/@dschoon/react-waves/dist/index.js
+index 332746a..3fca400 100644
+--- a/node_modules/@dschoon/react-waves/dist/index.js
++++ b/node_modules/@dschoon/react-waves/dist/index.js
+@@ -6533,6 +6533,7 @@ class Region {
+ 
+     /* Update region params. */
+     update(params) {
++      this.paramsData = params;
+         if (params.start != null) {
+             this.start = Number(params.start);
+         }
+@@ -6618,7 +6619,7 @@ class Region {
+         const regionEl = document.createElement('region');
+ 
+         regionEl.className = 'wavesurfer-region';
+-        regionEl.title = this.formatTime(this.start, this.end);
++        regionEl.title = this.paramsData?.data?.comment ?? this.formatTime(this.start, this.end);
+         regionEl.setAttribute('data-id', this.id);
+ 
+         for (const attrname in this.attributes) {
+@@ -6748,7 +6749,7 @@ class Region {
+                 );
+             }
+ 
+-            this.element.title = this.formatTime(this.start, this.end);
++            this.element.title = this.paramsData?.data?.comment ?? this.formatTime(this.start, this.end);
+         }
+     }
+ 

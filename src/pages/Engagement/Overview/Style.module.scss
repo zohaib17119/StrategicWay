@@ -1,0 +1,115 @@
+.OverviewMainWrapper{
+    height: calc(100vh - 400px);
+    overflow-y: scroll;
+}
+
+.CompanyOverview {
+    font-size: var(--f16);
+    color: black;
+    font-family: "Grpahik Regular", sans-serif !important;
+    margin: 30px 0px;
+}
+.GraphHeading{
+    font-size: var(--f24);
+    font-family: "Grpahik SemiBold", sans-serif !important;
+
+}
+.IndustryMainWrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid #DBDBDB;
+    padding-bottom: 10px;
+    margin-top: 20px;
+    width: 100%;
+}
+
+.IndustryHeading {
+    color: var(--gray);
+    font-size: var(--f20);
+    font-family: "Grpahik Regular", sans-serif !important;
+    width: 50%;
+}
+
+.IndustryName {
+    color: var(--black);
+    font-size: var(--f20);
+    font-family: "Grpahik Medium", sans-serif !important;
+    text-align: start;
+    width: 50%;
+
+}
+
+.HashtagMainWrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid #DBDBDB;
+    padding-bottom: 10px;
+    margin-top: 10px;
+    width: 100%;
+}
+
+.HashtagHeading {
+    color: var(--gray);
+    font-size: var(--f20);
+    font-family: "Grpahik Regular", sans-serif !important;
+    width: 50%;
+}
+
+.HashtagName {
+    color: var(--black);
+    font-size: var(--f20);
+    font-family: "Grpahik Medium", sans-serif !important;
+    text-align: start;
+    width: 50%;
+}
+
+
+.LocationMainWrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid #DBDBDB;
+    padding-bottom: 10px;
+    margin-top: 10px;
+    width: 100%;
+}
+
+.LocationHeading {
+    color: var(--gray);
+    font-size: var(--f20);
+    font-family: "Grpahik Regular", sans-serif !important;
+    width: 50%;
+}
+
+.LocationName {
+    color: var(--black);
+    font-size: var(--f20);
+    font-family: "Grpahik Medium", sans-serif !important;
+    text-align: start;
+    width: 50%;
+}
+.RevenueMainWrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 10px;
+    margin-top: 10px;
+    width: 100%;
+}
+
+.RevenueHeading {
+    color: var(--gray);
+    font-size: var(--f20);
+    font-family: "Grpahik Regular", sans-serif !important;
+    width: 50%;
+}
+
+.RevenueName {
+    color: var(--black);
+    font-size: var(--f20);
+    font-family: "Grpahik Medium", sans-serif !important;
+    text-align: start;
+    width: 50%;
+}

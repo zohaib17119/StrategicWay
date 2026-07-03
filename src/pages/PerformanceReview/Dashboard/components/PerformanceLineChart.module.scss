@@ -1,0 +1,43 @@
+.chartContainer {
+  width: 100%;
+  height: 400px;
+  padding: 10px 16px;
+  background: #fff;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  svg {
+    max-width: 100%;
+    max-height: 100%;
+    overflow: visible;
+  }
+
+  // Ensure recharts elements are styled properly
+  :global {
+    .recharts-surface {
+      overflow: visible;
+    }
+
+    .recharts-cartesian-axis-tick-value {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', sans-serif;
+    }
+
+    .recharts-dot {
+      transition: r 0.2s ease;
+      cursor: pointer;
+
+      &:hover {
+        r: 6;
+      }
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  .chartContainer {
+    height: 250px;
+    padding: 10px;
+  }
+}

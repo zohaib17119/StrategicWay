@@ -1,0 +1,17 @@
+.CourseMainWrapper {
+  margin-top: 20px;
+  overflow-y: scroll;
+  height: calc(100vh - 260px);
+  padding: 10px;
+}
+
+.NotFound {
+  margin: 20px 0px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: var(--f14);
+  font-family: "Grpahik Regular", sans-serif;
+  color: var(--gray);
+}

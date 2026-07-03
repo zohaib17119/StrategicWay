@@ -1,0 +1,36 @@
+.userPic_main {
+  position: relative;
+  width: 128px;
+  height: 127px;
+  border-radius: 50%;
+  margin: 18px 0px 10px 0px;
+  border: 3px solid var(--primary);
+
+  >div {
+    width: 100%;
+    height: 100%;
+  }
+
+  label {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    left: 72%;
+    width: 32px;
+    height: 32px;
+    background-color: var(--white);
+    border-radius: 50%;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 3px;
+    border: 2px solid var(--primary);
+    font-size: large;
+    cursor: pointer;
+  }
+
+  .ChangeColor {
+    color: var(--primary) !important;
+  }
+}

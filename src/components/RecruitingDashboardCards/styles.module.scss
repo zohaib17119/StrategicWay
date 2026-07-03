@@ -1,0 +1,33 @@
+.dashboardTab {
+  min-width: 30%;
+  padding: 20px;
+  border-radius: 1rem;
+  box-shadow: 1px 5px 10px 1px #edededb5;
+  height: 150px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  .dashboardTabName {
+    height: 40%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .dashboardTabCount {
+    height: 60%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  @media (max-width: 1200px) {
+    min-width: 45%;
+  }
+
+  @media (max-width: 768px) {
+    min-width: 90%;
+  }
+}

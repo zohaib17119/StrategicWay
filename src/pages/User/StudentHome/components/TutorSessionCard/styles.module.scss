@@ -1,0 +1,83 @@
+.tutorSessionCard {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 16px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+
+  &:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+  }
+
+  & + & {
+    margin-top: 12px;
+  }
+}
+
+.sessionHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.statusBadge {
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 11px;
+  font-weight: 400;
+  text-transform: capitalize;
+}
+
+.statusAtTime {
+  background: var(--primary);
+  color: white;
+  
+
+}
+
+.statusAdvisor {
+  background: silver;
+  color:black;
+}
+
+.statusCompleted {
+  background: #F3E5F5;
+  color: #9C27B0;
+}
+
+.arrowIcon {
+  flex-shrink: 0;
+}
+
+.sessionTitle {
+  font-size: 15px;
+  font-weight: 600;
+  color: #1a1a1a;
+  margin: 0 0 8px 0;
+  line-height: 1.4;
+}
+
+.sessionInfo {
+  margin-bottom: 8px;
+}
+
+.sessionDate {
+  font-size: 13px;
+  color: #666666;
+}
+
+.sessionDuration {
+  font-size: 13px;
+  color: #999999;
+  padding-top: 8px;
+  border-top: 1px solid #f0f0f0;
+}
+@media (max-width:450px) {
+  .sessionTitle {
+    font-size: 13px;
+    font-weight: 400;
+  }
+}

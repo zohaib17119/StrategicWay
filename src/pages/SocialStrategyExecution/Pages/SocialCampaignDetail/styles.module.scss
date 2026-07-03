@@ -1,0 +1,149 @@
+.MainHeading {
+    font-size: var(--f24);
+    color: var(--black);
+    font-family: 'Grpahik Medium', sans-serif;
+    margin: 10px 0px;
+}
+
+.PostHeader {
+    border: 1px solid lightgray;
+    border-radius: 10px;
+    margin: 0px 3px;
+}
+
+.CampaignPlatform {
+    border-radius: 5px;
+    border: 1px solid #DBDBDB;
+    padding: 4px 10px;
+    cursor: pointer;
+}
+
+.Selected {
+    color: #fff;
+    background-color: var(--black);
+}
+
+.unSelected {
+    color: #DBDBDB;
+}
+
+.ErrorText {
+    font-size: var(--f14);
+    color: var(--red);
+    font-family: "Grpahik Regular", sans-serif !important;
+}
+
+.CampaginHeader {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.HeaderBox {
+    flex: 1 0 0%;
+    min-width: 200px;
+}
+
+.CampaignNameHeading {
+    font-size: var(--f24);
+}
+
+.CampaignName {
+    width: 100%;
+    border: none;
+    outline: none;
+    font-size: var(--f16);
+    font-family: "Grpahik Regular", sans-serif !important;
+    background-color: white;
+    border-bottom: 1px solid var(--gray);
+    margin-top: 6px;
+    padding: 3px 0px;
+}
+
+.CampaignGoalHeading {
+    font-size: var(--f24);
+}
+
+.CampaignPostCardMainWrapper {
+    margin: 10px 0px;
+    height: calc(100vh - 600px);
+    overflow-y: scroll;
+}
+
+@media (max-width: 768px) {
+    .MainHeading {
+        font-size: var(--f20);
+    }
+    .CampaignNameHeading {
+        font-size: var(--f20);
+    }
+    .CampaignGoalHeading {
+        font-size: var(--f20);
+    }
+    .CampaignPostCardMainWrapper {
+        height: calc(100vh - 520px);
+    }
+}
+
+@media (max-width: 576px) {
+    .MainHeading {
+        font-size: var(--f18);
+    }
+    .CampaginHeader {
+        gap: 12px;
+    }
+    .HeaderBox {
+        min-width: 140px;
+    }
+    .CampaignNameHeading {
+        font-size: var(--f18);
+    }
+    .CampaignGoalHeading {
+        font-size: var(--f18);
+    }
+    .CampaignPostCardMainWrapper {
+        height: 300px;
+    }
+}
+
+@media (max-width: 480px) {
+    .MainHeading {
+        font-size: var(--f16);
+    }
+    .CampaginHeader {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+    }
+    .HeaderBox {
+        width: 100%;
+        flex: unset;
+    }
+    .CampaignNameHeading {
+        font-size: var(--f16);
+    }
+    .CampaignGoalHeading {
+        font-size: var(--f16);
+    }
+    .CampaignPostCardMainWrapper {
+        height: 260px;
+    }
+}
+
+@media (max-width: 300px) {
+    .MainHeading {
+        font-size: var(--f14);
+    }
+    .CampaignNameHeading {
+        font-size: var(--f14);
+    }
+    .CampaignGoalHeading {
+        font-size: var(--f14);
+    }
+    .CampaignPostCardMainWrapper {
+        height: 220px;
+    }
+}

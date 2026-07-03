@@ -1,0 +1,29 @@
+.width_500 {
+  max-width: 500px;
+}
+
+.width_721 {
+  max-width: 721px;
+}
+
+.modalBody {
+  border-radius: 10px;
+  padding: 0.8rem;
+  .modal-body {
+    padding-top: 0;
+  }
+}
+
+.uploadPostBtn {
+  display: flex;
+  align-items: center;
+  justify-content: start;
+}
+
+.recordContent {
+  text-align: left;
+  font-size: 16px;
+  letter-spacing: 0px;
+  color: #000000;
+  opacity: 1;
+}

@@ -1,0 +1,43 @@
+.positionDetailsContainer {
+  width: 75%;
+  padding: 0 30px;
+
+  .detailsGrid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-gap: 20px;
+    margin-bottom: 30px;
+  }
+
+  .detailItem {
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+  }
+
+  .detailLabel {
+    font-size: var(--f20);
+    color: var(--gray);
+    margin-bottom: 5px;
+    font-family: "Grpahik Regular", sans-serif;
+  }
+
+  .detailValue {
+    font-size: var(--f19);
+    color: var(--eirie-black);
+    font-family: "Grpahik Regular", sans-serif;
+    border-bottom:1px solid #DBDBDB ;
+    padding: 0px;
+    margin-top: 2px;
+    border-radius: 0;
+    height: 30px;
+  }
+
+  .positionDescription {
+    font-size: var(--f16);
+    color: var(--eirie-black);
+    line-height: 1.5;
+    font-family: "Grpahik Regular", sans-serif;
+    padding-top: 15px;
+  }
+}

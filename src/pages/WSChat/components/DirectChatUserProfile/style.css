@@ -1,0 +1,14 @@
+.sidebarprofile .username{
+    width: 65%;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    
+}
+.sidebarprofile{
+    position: relative;
+}
+.sidebarprofile .time{
+        position: absolute;
+        left: 7px;
+}

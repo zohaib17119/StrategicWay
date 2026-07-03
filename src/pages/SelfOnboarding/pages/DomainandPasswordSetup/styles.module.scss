@@ -1,0 +1,97 @@
+.loginInps_main {
+    p {
+      text-align: left;
+      padding: 2px 15px;
+    }
+  }
+.inputWithRequirementsHint {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 0.5rem;
+}
+
+.inputWithRequirementsHintInput {
+  flex: 1;
+  min-width: 0;
+}
+  
+  .dFlexRow {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+  }
+  
+  .signUpMain {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    max-width: 830px;
+    margin: 0 auto;
+    padding: 20px;
+    width: 100%;
+
+    .w100 {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      flex-grow: 1;
+      justify-content: center;
+    }
+
+    .signUpForm {
+      padding: 20px 0;
+      width: 100%;
+      > div {
+        display: block;
+        position: relative;
+        margin: 0 auto;
+        width: 100%;
+      }
+      h4,
+      p,
+      ul{
+        text-align: start;
+      }
+      .terms {
+        margin-top: 20px;
+      }
+      .rememText {
+        display: flex;
+        justify-content: space-between;
+        font-size: var(--f16);
+        color: var(--gray45);
+        margin: 15px 0;
+        cursor: pointer;
+        span {
+          padding-left: 10px;
+        }
+      }
+    }
+  }
+  
+  @media (max-width: 1600px) {
+    .signUpMain {
+      padding: 15px;
+      .signUpForm {
+        padding: 15px 0;
+      }
+    }
+  }
+
+  @media (max-width: 1100px) {
+    .signUpMain {
+      max-width: 100%;
+      padding: 15px;
+    }
+  }
+
+  @media (max-width: 768px) {
+    .signUpMain {
+      padding: 10px;
+      .signUpForm {
+        padding: 10px 0;
+      }
+    }
+  }
+  

@@ -1,0 +1,131 @@
+.jobemployeedetailsWrapper{
+  width: 95%;
+  display: flex;
+}
+
+.jobemployeedetails {
+  width: 100%;
+}
+.alignTheJobTitleAndIcons{
+  display: flex;
+  align-items: center;
+}
+.jobemployeedetails_ch h1{
+  font-size: var(--f40);
+  font-family: "Grpahik Regular", sans-serif;
+  margin-right: 40px;
+
+}
+.employee_details {
+  width: 60%;
+}
+.error-msg {
+  font-size: var(--f16);
+  color: var(--secondary);
+}
+.employee_description {
+  width: 10%;
+  color: #bbbbbb;
+  font-size: var(--f20);
+  padding: 10px;
+  font-family: "Grpahik Regular", sans-serif;
+}
+.__employee__ {
+  width: 20%;
+  font-size: var(--f20);
+  padding: 10px;
+  font-weight: 400;
+  font-family: "Grpahik Regular", sans-serif;
+}
+.employee_description_tr {
+  border-bottom: 1px solid #bbbbbb4a;
+}
+.job_job_decription_cont {
+  display: flex;
+}
+.job_job_decription {
+  width: 25%;
+  color: #bbbbbb;
+  font-size: var(--f20);
+  padding: 10px;
+  font-family: "Grpahik Regular", sans-serif;
+}
+.__employee__det {
+  width: 70%;
+  font-size: var(--f20);
+  padding: 10px;
+  font-weight: 400;
+  overflow-x: visible;
+  font-family: "Grpahik Regular", sans-serif;
+}
+.editJobForm .css-1o6fpzh-control {
+  border: none !important;
+}
+.editJobForm input {
+  font-size: var(--f20);
+  font-family: "Grpahik Regular", sans-serif;
+  border: none;
+}
+.editJobForm textarea {
+  font-size: var(--f20);
+  font-family: "Grpahik Regular", sans-serif;
+  border: none;
+}
+
+.Applicant_Table table {
+  width: 95%;
+}
+.Applicant_Table table tr {
+  height: 50px;
+  box-shadow: 0px 1px lightgrey;
+}
+.Applicant_Table table tr th {
+  font-family: "Grpahik Light", sans-serif;
+  color: #b4b4b4;
+  font-style: italic;
+  font-size: var(--f20);
+}
+.Applicant_Table table tr td.Applicants_Name{
+  font-family: "Grpahik Medium", sans-serif;
+  font-size: var(--f20);
+}
+.Applicant_Table table tr td.Applicants_Entities{
+  font-family: "Grpahik Regular", sans-serif;
+  font-size: var(--f20);
+} 
+
+
+.Application_div {
+  height: 35px;
+  width: 35px;
+  background-color: var(--primary);
+  border-radius: 50%;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Roboto Medium', sans-serif;
+  font-size: var(--f14);
+}
+
+.Applicant_Table td svg{
+  font-size: var(--f20);
+  padding: 0;
+}
+.app_status_div {
+  width: 10px;
+  height: 10px;
+  margin-right: 10px;
+  border-radius: 50%;
+  display: inline-table;
+  background-color: var(--black);
+}
+.font-italic{
+  font-style: italic;
+}
+@media (max-width: 1100px) {
+  .jobemployeedetails_ch h1 {
+    font-size: var(--f35);
+  }
+}
+

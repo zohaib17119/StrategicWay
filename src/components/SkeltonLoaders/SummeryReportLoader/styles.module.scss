@@ -1,0 +1,31 @@
+/* grey bar that pulses left-to-right */
+.pulse {
+  position: relative;
+  height: 40px;               /* ~ line-height of table cells */
+  background: #e2e3e5;
+  overflow: hidden;
+}
+.pulse::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, transparent 0%, #f7f7f7 40%, transparent 80%);
+  animation: shimmer 1.2s infinite;
+}
+
+@keyframes shimmer {
+  0%   { transform: translateX(-100%); }
+  100% { transform: translateX(100%);  }
+}
+
+/* keeps column widths aligned with the real table */
+.skeletonTable {
+  width: 100%;
+  border-collapse: collapse;
+}
+.skeletonTable th,
+.skeletonTable td {
+  padding: 0;          /* no inner spacing */
+  width: 90%;
+  height: 90%;
+}

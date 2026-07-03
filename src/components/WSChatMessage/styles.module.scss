@@ -1,0 +1,253 @@
+.DirectMessageUserInfo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.DirectMessageUsername {
+  font-size: var(--f16);
+  font-family: "Grpahik Medium", sans-serif;
+}
+
+.DirectMessageTime {
+  color: var(--gray);
+  font-size: var(--f16);
+  font-family: "Grpahik Regular", sans-serif;
+}
+
+.DirectMessageReplied {
+  display: flex;
+  align-items: center;
+  font-size: var(--f16);
+  font-family: "Roboto Medium", sans-serif;
+  color: var(--primary);
+  gap: 5px;
+  width: 75%;
+}
+
+.MessageBoxMainWrapper {
+  margin: 15px 0px;
+}
+
+.MyMessage {
+  background-color: #F1F1F1;
+  padding: 10px;
+  border-radius: 0px 10px 10px 10px;
+  font-family: "Roboto Regular", sans-serif;
+  font-size: var(--f18);
+  white-space: pre-line;
+  overflow-wrap: break-word;
+word-break: break-word;
+
+}
+.MyMessage pre{
+  background-color: #F1F1F1;
+  margin: 0px;
+  border-radius: 0px 10px 10px 10px;
+  font-family: "Roboto Regular", sans-serif;
+  font-size: var(--f18);
+  white-space: pre-line;
+  overflow-wrap: break-word;
+word-break: break-word;
+
+}
+
+.SenderMessage {
+  background-color: var(--secondary);
+  color: white;
+  padding: 10px;
+  border-radius: 0px 10px 10px 10px;
+  font-family: "Roboto Regular", sans-serif;
+  font-size: var(--f18);
+  white-space: pre-line;
+  overflow-wrap: break-word;
+word-break: break-word;
+
+}
+.SenderMessage pre{
+  background-color: var(--secondary);
+  color: white;
+  margin: 0px;
+  border-radius: 0px 10px 10px 10px;
+  font-family: "Roboto Regular", sans-serif;
+  font-size: var(--f18);
+  white-space: pre-line;
+  overflow-wrap: break-word;
+word-break: break-word;
+
+}
+
+.DeletedMessage {
+  color: var(--gray);
+  font-size: var(--f18);
+  font-family: "Roboto Regular", sans-serif;
+  padding: 10px;
+}
+
+.ActionButton {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin-bottom: 10px;
+}
+
+.ReplyButton {
+  color: var(--gray);
+  font-family: "Grpahik Regular", sans-serif;
+  font-size: var(--f14) !important;
+  cursor: pointer;
+}
+
+.ReplyButton:hover {
+  color: var(--primary);
+  cursor: pointer;
+}
+
+.LikeButton {
+  color: var(--primary);
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  cursor: pointer;
+  font-size: var(--f14);
+}
+
+.LikedMessage {
+  font-size: var(--f20);
+}
+
+.AttachmentMainWrapper {
+  margin-top: 10px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 10px 0px;
+  background-color: #F1F1F1;
+
+  .imgWrap {
+    display: flex;
+    border-radius: 10px;
+
+    .attachParent {
+      position: relative;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .attachmentHoverEffect {
+      position: absolute;
+      background-color: rgba(46, 43, 43, 0.76);
+      z-index: 1;
+      bottom: 0;
+      color: var(--white);
+      opacity: 1;
+      transition: opacity 0.5s ease;
+      overflow: hidden;
+      border-radius: 2px 2px 0 0;
+      margin: auto;
+      cursor: pointer;
+
+      h4 {
+        text-overflow: ellipsis !important;
+        font-size: var(--f14) !important;
+        white-space: nowrap !important;
+        width: 300px;
+        overflow: hidden;
+      }
+    }
+
+    video {
+      cursor: pointer;
+      border-radius: 10px;
+      width: 390px;
+      height: 225px;
+    }
+
+    audio {
+
+      margin-right: 6px;
+
+      source {
+        background-color: black;
+
+      }
+    }
+
+    .imagesStyling {
+      margin: auto;
+      width: 390px;
+      height: 225px;
+      object-fit: contain;
+      border-radius: 5px;
+      cursor: pointer;
+      background: white;
+      transition: all 0.2s ease-in;
+      margin: 0px 10px;
+
+      &:hover {
+        filter: brightness(0.7);
+      }
+    }
+
+    .documentsStyling {
+      width: 300px;
+      height: 180px;
+      object-fit: contain;
+      border-radius: 5px;
+      cursor: pointer;
+      background: white;
+      transition: all 0.2s ease-in;
+      margin: 0px 10px;
+
+      &:hover {
+        filter: brightness(0.7);
+      }
+    }
+  }
+}
+
+.AttachmentMainWrapper::-webkit-scrollbar-track {
+  -webkit-box-shadow: inset 0 0 6px rgba(0, 0, 0, 0.3);
+  border-radius: 10px;
+  background-color: #F5F5F5;
+}
+
+.AttachmentMainWrapper::-webkit-scrollbar {
+  height: 5px;
+  background-color: #F5F5F5;
+}
+
+.AttachmentMainWrapper::-webkit-scrollbar-thumb {
+  border-radius: 10px;
+  -webkit-box-shadow: inset 0 0 6px rgba(0, 0, 0, .3);
+  background-color: #b3afaff3;
+}
+
+.attachParent:hover .attachmentHoverEffect {
+  opacity: 1;
+}
+
+.FullScreenContainerWrapper {
+  width: calc(100% - 400px);
+  height: calc(100vh - 200px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: auto;
+
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+}
+
+.LinksInMessages {
+  color: var(--primary);
+}
+
+@media(max-width:768px){
+  .FullScreenContainerWrapper{
+    width: 90%;
+  }
+}

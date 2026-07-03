@@ -1,0 +1,46 @@
+@font-face {
+  font-family: "Grpahik Medium";
+  src: url("https://stgstretegic.blob.core.windows.net/dashboard-assets/NewDesignAssests/fonts/GRAPHIK-MEDIUM.TTF");
+}
+
+button.iconBtn{
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  text-align: center;
+  font-size: var(--f16);
+  transition: all .5s ease-in-out;
+  height: 20px;
+  margin: 0;
+}
+button.black{
+  color: var(--black);
+}
+button.transparent{
+  background-color: transparent;
+}
+button.primary{
+  background-color: var(--primary);
+  color: var(--white);
+  padding: 4px 15px;
+  border-radius: 5px;
+}
+button.secondary:hover{
+  background-color: var(--primary);
+  color: var(--white);
+}
+button.primary:hover{
+  background-color: var(--secondary);
+  color: var(--white);
+}
+button.secondary{
+  background-color: var(--secondary);
+  color: var(--white);
+  padding: 4px 15px;
+  border-radius: 5px;
+}
+
+.calenderLockBtn{
+  min-width: auto!important;
+}

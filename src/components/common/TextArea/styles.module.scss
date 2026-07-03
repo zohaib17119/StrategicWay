@@ -1,0 +1,65 @@
+.TextAreaQa{
+    margin: 10px 0;
+    .labelClass {
+        color: var(--primary);
+        font-size: var(--f16);
+        font-family: "Grpahik Medium", sans-serif;
+        font-weight: 600;
+        padding-left: 0;
+      }
+
+    .textAreaBox{
+        position: relative;
+        height: 120px;
+        textarea{
+            padding: 10px 80px 10px 20px;
+            border: 1px solid var(--gray);
+            border-radius: 10px;
+            font-size: var(--f18);
+            width: 100%;
+            height: 100%;
+            outline: none;
+            resize: none;
+        }
+        .actions{
+            position: absolute;
+            right: 20px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: var(--secondary);
+            font-size: var(--f14);
+        }
+    }
+}
+.borderBottom{
+    .textAreaBox{
+        height: auto;
+        textarea{
+            border-radius: 0;
+            border: none;
+            border-bottom: 1px solid var(--gray);
+            padding-left: 0;
+        }
+    }
+}
+.NoBorders{
+    .textAreaBox{
+        height: 90px;
+        textarea{
+            border-radius: 0;
+            border: none;
+            padding: 0 !important;
+        }
+    }
+}
+
+.heightfiftypx{
+    margin-bottom: 0;
+    .textAreaBox{
+        height: 55px;
+        textarea{
+            line-height: 20px;
+            padding-top: 14px;
+        }
+    }
+}

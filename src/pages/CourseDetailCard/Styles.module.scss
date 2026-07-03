@@ -1,0 +1,492 @@
+  .CardDetailMainWrapper {
+    margin: 0px;
+    padding: 30px 0px;
+    border-bottom: 1px solid black;
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+    box-sizing: border-box;
+    
+    .row {
+      margin-left: 0;
+      margin-right: 0;
+      width: 100%;
+      max-width: 100%;
+    }
+    
+    [class*="col-"] {
+      padding-left: 8px;
+      padding-right: 8px;
+      box-sizing: border-box;
+      max-width: 100%;
+      overflow: hidden;
+    }
+    
+    @media (max-width: 768px) {
+      [class*="col-"] {
+        padding-left: 4px;
+        padding-right: 4px;
+      }
+    }
+  }
+
+  .ThumbnailMainWrapper {
+    position: relative;
+    width: 100%;
+    max-width: 100%;
+    overflow: hidden;
+    box-sizing: border-box;
+  }
+
+  .ThumbnailImageMain {
+    width: 100%;
+    height: 300px;
+
+    img {
+      width: 100%;
+      height: 100%;
+    }
+  }
+
+  .CourseHeading {
+    font-size: 13px;
+    color: var(--primary);
+    margin-left: 0;
+  }
+
+  .CourseTitle {
+    font-size: 18px;
+    font-family: "Grpahik Bold", sans-serif;
+    margin: 10px 0px;
+    line-height: 1.4;
+  }
+
+  .CourseDetailMain {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .InstructorDetailMainWrapper {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .InstructorImageMain {
+    width: 40px;
+    height: 40px;
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 100%;
+    }
+  }
+
+  .InstructorName {
+    font-size: 14px;
+    font-family: "Grpahik Medium", sans-serif;
+
+  }
+
+  .InstructorType {
+    font-size: 11px;
+    font-family: "Grpahik Regular", sans-serif;
+    color: var(--gray);
+  }
+
+  .LessonDuration {
+    font-family: "Grpahik Medium", sans-serif;
+    font-size: 11px;
+    color: var(--gray);
+  }
+
+  .LessonCount {
+    font-family: "Grpahik Regular", sans-serif;
+    font-size: 11px;
+    color: var(--gray);
+  }
+
+  .CourseDuration {
+    font-size: 13px;
+    font-family: "Grpahik Regular", sans-serif;
+    position: absolute;
+    bottom: 5px;
+    right: 5px;
+    color: var(--white);
+    background-color: rgba(0, 0, 0, 0.50);
+    padding: 8px;
+    border-radius: 10px;
+
+  }
+
+  .Seperator {
+    padding-left: 20px;
+    border-left: 1px solid #d9d9d9;
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+
+  .CourseDescription {
+    font-size: 14px;
+    font-family: "Grpahik Regular", sans-serif;
+    color: #707070;
+    line-height: 1.5;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    max-width: 100%;
+  }
+
+  .ReadMoreButton {
+    margin-left: 10px;
+    cursor: pointer;
+    color: var(--primary);
+  }
+
+  .ActionButtonMainWrapper {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    flex-wrap: wrap;
+
+    button {
+      font-size: 14px;
+      max-width: 100%;
+    }
+  }
+
+  .ProgressPercentage {
+    font-size: 32px;
+    font-family: "Grpahik Semibold", sans-serif;
+    text-align: center;
+  }
+
+  .ProgressCol {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin: 0 auto;
+    text-align: center;
+    width: 80%;
+  }
+
+  .taskProgressbar {
+    width: 100%;
+    border-radius: 30px !important;
+  }
+
+  .ProgressBar {
+    width: 100%;
+    background-color: #d9d9d9;
+    height: 12px;
+    border-radius: 30px !important;
+  }
+
+  .ProgressBarDone {
+    height: 12px;
+    border-radius: 30px 0px 0px 30px;
+    background-color: #A2809E;
+  }
+
+  /* Tablet and smaller desktop */
+  @media (max-width: 1400px) {
+    .ActionButtonMainWrapper {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .ProgressPercentage {
+      font-size: 28px;
+      text-align: center;
+    }
+
+    .CourseTitle {
+      font-size: 16px;
+    }
+
+    .CourseDescription {
+      font-size: 13px;
+    }
+  }
+
+  @media (max-width: 1250px) and (min-width: 992px) {
+    .CourseDetailMain {
+      display: flex;
+      align-items: start;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .Seperator {
+      padding-left: 20px;
+    }
+    .ActionButtonMainWrapper {
+      margin-left: 0;
+    }
+
+    .CourseTitle {
+      font-size: 16px;
+    }
+
+    .CourseDescription {
+      font-size: 13px;
+    }
+  }
+
+  /* Tablet */
+  @media (max-width: 991px) {
+    .ActionButtonMainWrapper {
+      display: flex;
+      flex-direction: row;
+
+      button {
+        font-size: 13px;
+        padding: 6px 12px;
+      }
+    }
+
+    .CourseDetailMain {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .ProgressCol {
+      width: 40%;
+      display: flex !important;
+    }
+
+  .addGapSmallScreen {
+    gap: 10px;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    box-sizing: border-box;
+  }
+
+    .ProgressBar {
+      height: 10px;
+    }
+
+    .ProgressBarDone {
+      height: 10px;
+    }
+
+    .CourseTitle {
+      font-size: 16px;
+    }
+
+    .CourseHeading {
+      font-size: 12px;
+    }
+
+    .CourseDescription {
+      font-size: 13px;
+    }
+
+    .InstructorName {
+      font-size: 13px;
+    }
+
+    .ProgressPercentage {
+      font-size: 24px;
+    }
+
+    .CourseDuration {
+      font-size: 12px;
+      padding: 6px;
+    }
+  }
+
+  /* Hide separator from 768px and below */
+  @media (max-width: 768px) {
+    .Seperator {
+      padding-left: 0;
+      border-left: none;
+    }
+  }
+
+  /* Mobile */
+  @media (max-width: 600px) {
+    .CardDetailMainWrapper {
+      padding: 15px 0px;
+      margin-left: 0;
+      margin-right: 0;
+    }
+
+    .ActionButtonMainWrapper {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-top: 12px;
+
+      button {
+        font-size: 12px;
+        padding: 8px 12px;
+        width: 100%;
+      }
+    }
+
+    .ProgressCol {
+      width: 100%;
+      display: flex !important;
+      margin-top: 16px;
+    }
+
+    .CourseTitle {
+      font-size: 14px;
+      margin: 6px 0px;
+    }
+
+    .CourseHeading {
+      font-size: 11px;
+      margin-left: 0;
+      margin-bottom: 4px;
+    }
+
+    .CourseDescription {
+      font-size: 12px;
+      margin-bottom: 12px;
+    }
+
+    .CourseDetailMain {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 12px;
+      margin-top: 12px;
+    }
+
+    .InstructorDetailMainWrapper {
+      width: 100%;
+    }
+
+    .InstructorName {
+      font-size: 12px;
+    }
+
+    .InstructorType {
+      font-size: 10px;
+    }
+
+    .LessonDuration {
+      font-size: 10px;
+    }
+
+    .LessonCount {
+      font-size: 10px;
+    }
+
+    .ProgressPercentage {
+      font-size: 20px;
+    }
+
+    .InstructorImageMain {
+      width: 32px;
+      height: 32px;
+    }
+
+    .CourseDuration {
+      font-size: 11px;
+      padding: 5px;
+    }
+
+    .ProgressBar {
+      height: 8px;
+    }
+
+    .ProgressBarDone {
+      height: 8px;
+    }
+
+    .Seperator {
+      padding-left: 0;
+      border-left: none;
+      margin-top: 16px;
+    }
+
+    .ThumbnailMainWrapper {
+      margin-bottom: 16px;
+    }
+
+    .addGapSmallScreen {
+      gap: 16px;
+    }
+  }
+
+  /* Small Mobile */
+  @media (max-width: 468px) {
+    .CardDetailMainWrapper {
+      padding: 12px 0px;
+    }
+
+    .ActionButtonMainWrapper {
+      gap: 8px;
+      margin-top: 10px;
+
+      button {
+        font-size: 11px;
+        padding: 8px 10px;
+        width: 100%;
+      }
+    }
+
+    .CourseTitle {
+      font-size: 13px;
+      margin: 4px 0px;
+    }
+
+    .CourseHeading {
+      font-size: 10px;
+      margin-bottom: 4px;
+    }
+
+    .CourseDescription {
+      font-size: 11px;
+      margin-bottom: 10px;
+    }
+
+    .CourseDetailMain {
+      gap: 10px;
+      margin-top: 10px;
+    }
+
+    .InstructorName {
+      font-size: 11px;
+    }
+
+    .ProgressPercentage {
+      font-size: 18px;
+    }
+
+    .ProgressCol {
+      margin-top: 12px;
+    }
+
+    .InstructorImageMain {
+      width: 28px;
+      height: 28px;
+    }
+
+    .CourseDuration {
+      font-size: 10px;
+      padding: 4px;
+    }
+
+    .Seperator {
+      padding-left: 0;
+      border-left: none;
+      margin-top: 12px;
+    }
+
+    .ThumbnailMainWrapper {
+      margin-bottom: 12px;
+    }
+
+    .addGapSmallScreen {
+      gap: 12px;
+    }
+  }

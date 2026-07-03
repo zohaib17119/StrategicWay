@@ -1,0 +1,17 @@
+.licensesDropdownMain {
+    padding: 2px 20px;
+    border: 1px solid var(--gray);
+    border-radius: 10px;
+
+    .openPlac {
+        border-bottom: 1px solid var(--gray);
+    }
+
+    .licenseOption {
+        input.checkboxLicense {
+            min-height: unset !important;
+            width: 15px;
+            height: 15px;
+        }
+    }
+}

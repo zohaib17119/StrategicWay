@@ -1,0 +1,136 @@
+.TodayEventMainWrapper {
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin: 25px 0px;
+}
+
+.TodayEventLeftMain {
+    width: 5%;
+    height: 55px;
+    flex-shrink: 0;
+}
+
+.TodayEventLeftHeading {
+    font-size: var(--f20);
+    font-family: "Grpahik Bold", sans-serif;
+    font-weight: 700;
+}
+
+.TodayEventLeftHeadingLine {
+    hr {
+        width: 38px;
+        height: 4px;
+        flex-shrink: 0;
+        color: var(--primary);
+        border-radius: 10px;
+        margin: 0px;
+    }
+}
+
+
+.TodayEventMiddleMain {
+    width: 85%;
+}
+
+
+.ImageCardMain {
+    position: relative;
+    height: 57.5px;
+}
+
+.ImageCard {
+    position: absolute;
+    top: 5px;
+    left: 5px;
+    width: 28px;
+    height: 29px;
+    z-index: 0;
+}
+
+.ImageCard2 {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    width: 28px;
+    height: 29px;
+}
+
+.ImageCard3 {
+    position: absolute;
+    top: 25px;
+    left: 25px;
+    width: 28px;
+    height: 29px;
+}
+
+.EventDetailMain {
+    width: 100%;
+}
+
+.EventHeadingMainWrapper {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    font-size: var(--f16);
+    font-family: "Grpahik Medium", sans-serif;
+
+}
+
+.EventTimeDuration {
+    font-size: var(--f16);
+
+    font-family: "Grpahik Medium", sans-serif;
+}
+
+.EventTime {
+    color: #929292;
+    font-size: var(--f14);
+    font-family: "Grpahik Medium", sans-serif;
+
+}
+
+.DividerLine {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    hr {
+        width: 2px;
+        height: 65px;
+    }
+}
+
+.TodayEventRightMain {
+    width: 5%;
+}
+
+.TodayEventRightHeading {
+    font-size: var(--f16);
+    font-family: "Grpahik Medium", sans-serif;
+   
+}
+@media (max-width: 1800px) {
+    .TodayEventLeftMain {
+        width: 5%;
+    }
+    .TodayEventMiddleMain {
+        width: 83%;
+    }
+    .TodayEventRightMain {
+        width: 7%;
+    }
+  }
+@media (max-width: 1540px) {
+    .TodayEventLeftMain {
+        width: 5%;
+    }
+    .TodayEventMiddleMain {
+        width: 80%;
+    }
+    .TodayEventRightMain {
+        width: 10%;
+    }
+  }
+  

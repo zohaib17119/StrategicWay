@@ -1,0 +1,22 @@
+.tutor-modal-draggable-handle {
+  cursor: move;
+}
+
+.tutor-modal-draggable-active {
+  cursor: grabbing;
+  user-select: none;
+}
+/* Shows “move” cursor on the header (the drag handle) */
+.tutor-modal-draggable-handle {
+  cursor: move;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+/* Prevent text selection while actively dragging */
+.noSelect {
+  -webkit-user-select: none !important;
+  -moz-user-select: none !important;
+  -ms-user-select: none !important;
+  user-select: none !important;
+}

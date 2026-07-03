@@ -1,0 +1,28 @@
+.RewardAccessCardMain {
+    margin: 30px auto;
+    padding: 15px 30px;
+
+    .cardContentHeading {
+        margin-left: 20px;
+        p {
+            color: var(--primary);
+            font-family: "Grpahik Regular", sans-serif;
+
+            span {
+                color: var(--grey);
+                font-size: var(--f22);
+            }
+        }
+    }
+
+    .cardContentBtn {
+        div {
+            justify-content: flex-end;
+        }
+        label{
+            color: var(--grey);
+            font-size: var(--f22);
+            font-family: "Grpahik Regular", sans-serif;
+        }
+    }
+}

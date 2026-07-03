@@ -1,0 +1,198 @@
+.dots {
+  button {
+    line-height: 10px;
+    margin: 0;
+    box-shadow: none !important;
+
+    &:focus {
+      box-shadow: none !important;
+    }
+  }
+
+  .dotIcon {
+    background-color: transparent !important;
+    color: var(--dark-gray) !important;
+    padding: 0;
+    border: none;
+    box-shadow: none;
+    outline: none;
+    font-size: var(--f14);
+
+    &::after {
+      display: none;
+    }
+  }
+
+  .dropdownMenu {
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    box-shadow: 0px 3px 6px #00000029;
+    min-width: 15px !important;
+
+    a {
+      font-size: var(--f16);
+      color: var(--eirie-black) !important;
+      font-family: "Grpahik Regular", sans-serif;
+
+      &:active {
+        background-color: transparent;
+      }
+    }
+
+  }
+}
+
+.WorkspaceCardMainWrapper {
+  display: flex;
+  gap: 20px;
+  width: 100%;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0px 4px 10px 0px rgba(0, 0, 0, 0.10);
+  cursor: pointer;
+  height: 150px;
+}
+
+.WorkspaceCardMainWrapper:hover {
+  box-shadow: none;
+  background-color: var(--light-white);
+}
+
+.WorkspaceCardMainGrayBG {
+  background-color: var(--light-white);
+}
+
+.WorkspaceNameWidthLinit {
+  max-width: 240px;
+  height: 30px;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.WorkspaceNameWidthLinitOpen {
+  max-width: 340px;
+  height: 30px;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.WorkspaceDescWidthLinit {
+  height: 45px;
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  text-overflow: ellipsis;
+}
+
+.WorkspaceDescWidthLinitOpen {
+  height: 45px;
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  text-overflow: ellipsis;
+}
+
+.leftPortion {
+  flex-grow: 1;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+  width: 40px !important;
+}
+
+// flex-wrap d-flex align-items-center
+
+.rightPortion {
+  max-width: 80px;
+  flex-shrink: 0;
+  text-align: right;
+  min-width: 10px;
+}
+
+.AvatarWrkspace {
+  min-width: 70px;
+}
+
+
+.WorkspaceHeading {
+  font-size: var(--f12);
+  color: var(--primary);
+  text-transform: uppercase;
+  font-family: "Grpahik Medium", sans-serif !important;
+
+}
+
+.WorkspacetabTopHeading {
+  margin-top: 0px;
+}
+
+.WorkspaceName {
+  font-size: var(--f24) !important;
+  font-family: "Grpahik SemiBold", sans-serif !important;
+}
+
+.WorkspaceDescription {
+  font-size: var(--f16);
+  font-family: "Grpahik Regular", sans-serif !important;
+  color: var(--gray);
+  margin: 0px 0px 5px 0px;
+  padding: 0px;
+}
+
+.WorkspaceTime {
+  font-size: var(--f12);
+  font-family: "Grpahik Medium", sans-serif !important;
+  color: var(--gray);
+}
+
+.customDropdownContainer {
+  position: relative;
+  display: inline-block;
+
+  .customDropdown {
+    display: flex;
+    align-items: center;
+    background-color: white;
+    border-radius: 100px;
+    padding: 5px 15px;
+    cursor: pointer;
+    border: 1px solid var(--black);
+    align-items: center;
+    justify-content: right;
+  }
+
+  .dropdownMenuItemsPerPage {
+    position: absolute;
+    top: 100%;
+    left: 13px;
+    background-color: white;
+    box-shadow: 0px 3px 6px #00000029;
+    border-radius: 10px;
+    z-index: 1000;
+    width: 72%;
+
+    .dropdownItem {
+      padding: 5px 20px;
+      cursor: pointer;
+      color: var(--black);
+      font-size: 14px !important;
+      font-family: "Grpahik Regular", sans-serif;
+
+      &:hover {
+        background-color: #f0f0f0;
+      }
+    }
+  }
+}
+
+@media (max-width: 840px) and (min-width: 768px) {
+  .joinedUsers {
+    width: 120px !important;
+    height: 26px !important;
+    overflow: hidden !important;
+  }
+}

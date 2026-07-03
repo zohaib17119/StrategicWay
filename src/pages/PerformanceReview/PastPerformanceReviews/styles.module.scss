@@ -1,0 +1,31 @@
+.TableMainWrapper {
+    width: 100%;
+    margin: 15px 0px 15px 0px;
+    padding: 0px 0px 0px 15px;
+  
+    table {
+      width: 100%;
+  
+      thead {
+        border-bottom: 2px solid #f2f2f2;
+  
+        tr {
+          th {
+            padding: 15px 0px;
+          }
+        }
+      }
+  
+      tbody {
+        tr {
+          border-bottom: 2px solid #f2f2f2;
+  
+          td {
+            padding: 15px 0px;
+  
+          }
+        }
+  
+      }
+    }
+  }

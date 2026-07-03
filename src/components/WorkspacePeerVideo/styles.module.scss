@@ -1,0 +1,278 @@
+.myAvatar {
+    position: relative;
+    background: linear-gradient(145deg, rgba(93, 111, 113, 0.9) 0%, rgba(80, 102, 108, 0.88) 45%, rgba(72, 96, 102, 0.92) 100%);
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(8px) saturate(110%);
+    -webkit-backdrop-filter: blur(8px) saturate(110%);
+
+    &::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: radial-gradient(circle at 20% 15%, rgba(255, 255, 255, 0.12), transparent 42%);
+        pointer-events: none;
+    }
+}
+
+.mainVideo {
+    height: 70vh;
+    width: 100%;
+    object-fit: cover;
+}
+
+// ===== VIDEO CONTAINER WITH SPEAKING INDICATOR =====
+
+.videoContainer {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    border-radius: 10px 10px 0px 0px;
+
+    &.speaking {
+        box-shadow: 0 0 0 4px #2394ae;
+        padding: 0px;
+        &::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            pointer-events: none;
+            box-shadow: 0 0 0 0 rgba(35, 148, 174, 0.6);
+            animation: meetPulse 1.5s ease-out infinite;
+        }
+    }
+}
+
+// ===== AVATAR WITH SPEAKING INDICATOR =====
+
+.avatarWithIndicator {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+}
+
+.avatarWrapper {
+    position: relative;
+    display: inline-flex;
+    border-radius: 50%;
+    
+    &.speaking {
+        box-shadow: 0 0 0 4px #2394ae;
+        padding: 0px;
+        &::after {
+        content: "";
+        position: absolute;
+        inset: -2px; 
+        border-radius: 50%;
+        pointer-events: none;
+        box-shadow: 0 0 0 0 rgba(35, 148, 174, 0.6);
+        animation: meetPulse 1.5s ease-out infinite;
+        }
+    }
+}
+
+.slideImage {
+    position: relative;
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    overflow: hidden; // Keep overflow hidden to clip the image
+    border: 3px solid #fff;
+    box-shadow: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+    img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        border-radius: 50%;
+        display: block;
+    }
+}
+
+.initialsAvatar {
+    width: 100%;
+    height: 100%;
+    background: var(--primary, #2394ae);
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    font-weight: 600;
+    border-radius: 50%;
+}
+
+// ===== ANIMATIONS =====
+
+@keyframes meetPulse {
+  0% {
+    box-shadow: 0 0 0 10px rgba(35, 148, 174, 0.6);
+  }
+  70% {
+    box-shadow: 0 0 0 20px rgba(35, 148, 174, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 30px rgba(35, 148, 174, 0);
+  }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: scale(0.8);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+// ===== MUTED ICON STYLES =====
+
+.videoMutedIcon {
+    position: absolute;
+    bottom: 5px;
+    right: 16px;
+    background-color: var(--secondary);
+    color: #fff;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+    border: 2px solid #fff;
+    z-index: 10;
+    animation: fadeIn 0.3s ease-in-out;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+
+    svg {
+        width: 14px;
+        height: 14px;
+    }
+}
+
+.mutedIconAvatar {
+    position: absolute;
+    bottom: 0; // Position at the edge
+    right: 0; // Position at the edge
+    background-color: var(--secondary);
+    color: #fff;
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    border: 2px solid #fff;
+    z-index: 20; // Very high z-index to stay on top
+    animation: fadeIn 0.3s ease-in-out;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+    
+    svg {
+        width: 12px;
+        height: 12px;
+    }
+}
+
+// ===== RESPONSIVE ADJUSTMENTS =====
+
+@media (min-width: 1200px) {
+    .slideImage {
+        width: 80px;
+        height: 80px;
+    }
+
+    .initialsAvatar {
+        font-size: 24px;
+    }
+
+    .mutedIconAvatar {
+        width: 28px;
+        height: 28px;
+        font-size: 14px;
+        bottom: 0;
+        right: 0;
+
+        svg {
+            width: 14px;
+            height: 14px;
+        }
+    }
+
+
+}
+
+@media (max-width: 1000px) {
+    .mutedIconAvatar {
+        width: 22px;
+        height: 22px;
+        font-size: 11px;
+        bottom: 0;
+        right: 0;
+
+        svg {
+            width: 11px;
+            height: 11px;
+        }
+    }
+}
+
+@media (max-width: 768px) {
+    .slideImage {
+        width: 70px;
+        height: 70px;
+    }
+
+    .initialsAvatar {
+        font-size: 18px;
+    }
+
+    .mutedIconAvatar {
+        width: 20px;
+        height: 20px;
+        font-size: 10px;
+        bottom: 0;
+        right: 0;
+    }
+
+    .videoMutedIcon {
+        width: 28px;
+        height: 28px;
+        font-size: 12px;
+        bottom: 12px;
+        right: 12px;
+    }
+}
+
+@media (max-width: 767px) {
+    .mutedIconAvatar {
+        width: 20px;
+        height: 20px;
+        font-size: 9px;
+        bottom: 1px;
+        right: 1px;
+    }
+
+    .initialsAvatar {
+        font-size: 16px;
+    }
+}

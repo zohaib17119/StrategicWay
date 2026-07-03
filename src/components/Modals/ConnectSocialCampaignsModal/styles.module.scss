@@ -1,0 +1,345 @@
+
+.SocialCampaignListMainWrapper{
+  height: calc(100vh - 650px);
+  overflow-y: scroll;
+}
+.SocialCampaignCardMain {
+  padding: 20px 25px 13px 25px;
+  position: relative;
+  margin: 10px 0px;
+  background-color: #ffffff;
+  border-radius: 17px;
+  box-shadow: 0px 4px 10px 0px #0000001A;
+  width: 100%;
+}
+
+.SocialCampaignCard {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.alignTheDiv{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  width: 100%;
+}
+
+
+.LeftSideContentMain {
+  width: 400px;
+}
+
+.CampaignStatus {
+  font-size: var(--f12);
+  color: var(--primary);
+  font-family: "Grpahik Regular", sans-serif;
+
+}
+
+.CampaginName {
+  font-size: var(--f20);
+  font-family: "Grpahik Regular", sans-serif;
+
+}
+
+.CampaginDueDate {
+  font-size: var(--f12);
+  color: var(--gray);
+  font-family: "Grpahik Regular", sans-serif;
+}
+
+.MiddleContentMain {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.CampaignInteractions {
+  font-size: var(--f20);
+  font-family: "Grpahik Regular", sans-serif;
+}
+
+.RightSideContentMain {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.EditIcon {
+  color: var(--primary);
+  font-size: var(--f26);
+  cursor: pointer;
+}
+
+.DeleteIcon {
+  color: var(--black);
+  font-size: var(--f20);
+  cursor: pointer;
+}
+.NotFound {
+  font-size: var(--f16);
+  font-family: "Grpahik Regular", sans-serif;
+  margin: 10px 0px;
+  text-align: center;
+}
+
+.CampaignProcessing {
+  opacity: 0.8;
+  background: linear-gradient(90deg, #f5f5f5 0%, #e8e8e8 50%, #f5f5f5 100%);
+  background-size: 200% 100%;
+  animation: shimmer 2s infinite;
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+/* Responsive modal sizing */
+.responsiveModal {
+  width: 90%;
+  max-width: 900px;
+}
+
+.modalTitle {
+  font-size: var(--f22) !important;
+  word-break: break-word;
+}
+
+.modalBody {
+  // padding handled via Bootstrap class, overrides below per breakpoint
+}
+
+.modalFooter {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: flex-end;
+}
+
+@media (max-width: 576px) {
+  .responsiveModal {
+    width: 95%;
+    max-width: 100%;
+  }
+  .modalTitle {
+    font-size: var(--f18) !important;
+  }
+  .alignTheDiv {
+    flex-direction: column;
+    align-items: flex-start !important;
+  }
+  .CampaginName {
+    font-size: var(--f16);
+  }
+  .CampaignInteractions {
+    font-size: var(--f14);
+  }
+}
+
+@media (max-width: 480px) {
+  .responsiveModal {
+    width: 98%;
+    max-width: 100%;
+    margin: 8px auto;
+  }
+  .modalTitle {
+    font-size: var(--f16) !important;
+  }
+  .modalBody {
+    padding-left: 12px !important;
+    padding-right: 12px !important;
+  }
+  .CampaginName {
+    font-size: var(--f14);
+  }
+  .MiddleContentMain {
+    flex-wrap: wrap;
+  }
+  .modalFooter {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 380px) {
+  .responsiveModal {
+    width: 100%;
+    max-width: 100%;
+    margin: 4px auto;
+  }
+  .modalTitle {
+    font-size: var(--f15) !important;
+  }
+  .modalBody {
+    padding-left: 10px !important;
+    padding-right: 10px !important;
+  }
+  .SocialCampaignCardMain {
+    padding: 12px 12px 10px 12px;
+  }
+  .CampaginName {
+    font-size: var(--f13);
+  }
+  .modalFooter {
+    flex-direction: column;
+    align-items: stretch;
+    padding: 8px 12px;
+    button, a {
+      width: 100%;
+    }
+  }
+}
+
+@media (max-width: 300px) {
+  .responsiveModal {
+    width: 100%;
+    max-width: 100%;
+    margin: 2px auto;
+  }
+  .modalTitle {
+    font-size: var(--f14) !important;
+  }
+  .modalBody {
+    padding-left: 8px !important;
+    padding-right: 8px !important;
+    max-height: 350px !important;
+  }
+  .SocialCampaignCardMain {
+    padding: 10px 8px 8px 8px;
+  }
+  .CampaginName {
+    font-size: var(--f12);
+  }
+  .CampaignInteractions {
+    font-size: var(--f12);
+  }
+  .alignTheDiv {
+    gap: 8px;
+  }
+  .modalFooter {
+    flex-direction: column;
+    align-items: stretch;
+    padding: 6px 8px;
+    button, a {
+      width: 100%;
+    }
+  }
+}
+
+.ProcessingStatus {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--yellow);
+  font-weight: 500;
+}
+
+.ClockIcon {
+  animation: spin 2s linear infinite;
+}
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.ProcessingMessage {
+  font-size: 12px;
+  color: #666;
+  margin-top: 4px;
+  font-style: italic;
+}
+
+.ProcessingStats {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  
+  p {
+    font-size: 12px;
+    color: #999;
+    margin: 0;
+  }
+}
+
+.LoadingDots {
+  display: flex;
+  gap: 4px;
+  
+  span {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    animation: pulse 1.5s infinite ease-in-out;
+    
+    &:nth-child(1) {
+      animation-delay: -0.32s;
+    }
+    
+    &:nth-child(2) {
+      animation-delay: -0.16s;
+    }
+  }
+}
+
+@keyframes pulse {
+  0%, 80%, 100% {
+    transform: scale(0);
+    opacity: 1;
+  }
+  40% {
+    transform: scale(1);
+    opacity: 0.5;
+  }
+}
+
+.DisabledIcon {
+  opacity: 0.3;
+  cursor: not-allowed !important;
+  pointer-events: none;
+  
+  &:hover {
+    opacity: 0.3;
+    transform: none;
+  }
+}
+
+.EditIcon, .DeleteIcon {
+  position: relative;
+  
+  &:hover:before {
+    content: attr(title);
+    position: absolute;
+    bottom: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #333;
+    color: white;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 12px;
+    white-space: nowrap;
+    z-index: 10;
+    opacity: 1;
+  }
+}
+@media (max-width: 993px) {
+  .alignTheDiv{
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+}

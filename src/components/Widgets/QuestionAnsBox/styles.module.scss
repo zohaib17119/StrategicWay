@@ -1,0 +1,50 @@
+.QuestionBoxMainWrapper {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 20px;
+    padding: 20px 0;
+}
+
+.StrategyIcon {
+    width: 55px;
+    display: flex;
+    justify-content: center;
+    margin-top: 15px;
+
+    img {
+        width: 40px;
+    }
+    @media (max-width:600px) {
+        display: none;
+    }
+}
+
+.QuestionBoxMain {
+    width: calc(100% - 55px);
+
+    @media (max-width:600px) {
+        width: 100%;
+    }
+}
+
+.QuestionHeadingMain {
+    padding: 20px 30px;
+    margin: 0 0 20px;
+    background-color: #efefef;
+    filter: drop-shadow(0 3px 6px #efefef);
+}
+
+.QuestionBoxText {
+    margin: 0 0 20px;
+
+    p {
+        padding: 10px 30px;
+        font-size: var(--f16);
+        font-family: "Grpahik Regular", sans-serif;
+        color: var(--eirie-black);
+        white-space: pre-line;
+    }
+}
+
+

@@ -1,0 +1,52 @@
+.custom-content-class {
+  border-radius: 25px;
+}
+.custom-input-field {
+  border: none;
+  border-bottom: 1px solid #ced4da;
+}
+.custom-input-field:focus {
+  color: #212529;
+  background-color: #fff;
+  outline: 0;
+  box-shadow: none;
+}
+.custom-input-field:disabled,
+.custom-input-field[readonly] {
+  background-color: transparent;
+  opacity: 1;
+}
+.custom-input-area:focus {
+  color: #212529;
+  background-color: #fff;
+  border: none;
+  outline: 0;
+  box-shadow: none;
+}
+
+.interviewScheduleModal h4 {
+  text-align: left;
+  font-family: "Grpahik Medium", sans-serif;
+  font-size: var(--f16);
+}
+.interviewScheduleModal input {
+  font-family: "Grpahik Regular", sans-serif;
+  font-size: var(--f14);
+}
+.interviewScheduleModal textarea {
+  font-family: "Grpahik Regular", sans-serif;
+  font-size: var(--f14);
+}
+.interviewScheduleModal .Next-btn {
+  padding: 10px 50px;
+  font-size: var(--f16);
+}
+.modalIcon {
+  width: 180px;
+  height: 180px;
+  margin: 0 auto 20px;
+}
+.modalIcon img {
+  width: 100%;
+  height: 100%;
+}

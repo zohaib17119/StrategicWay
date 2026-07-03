@@ -1,0 +1,39 @@
+  .customDropdownContainer {
+    position: relative;
+    display: inline-block;
+
+    .customDropdown {
+      display: flex;
+      align-items: center;
+      background-color: white;
+      border-radius: 100px;
+      padding: 5px 15px;
+      cursor: pointer;
+      border: 1px solid var(--black);
+      align-items: center;
+      justify-content: right;
+    }
+
+    .dropdownMenuItemsPerPage {
+      position: absolute;
+      top: 100%;
+      left: 13px;
+      background-color: white;
+      box-shadow: 0px 3px 6px #00000029;
+      border-radius: 10px;
+      z-index: 1000;
+      width: 72%;
+
+      .dropdownItem {
+        padding: 5px 20px;
+        cursor: pointer;
+        color: var(--black);
+        font-size: 14px !important;
+        font-family: "Grpahik Regular", sans-serif;
+
+        &:hover {
+          background-color: #f0f0f0;
+        }
+      }
+    }
+  }

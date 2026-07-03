@@ -1,0 +1,102 @@
+.DataMatchingTable {
+    padding: 20px;
+    border-radius: 10px;
+    background-color: var(--white);
+    box-shadow: 0px 0px 10px 0px rgba(0, 0, 0, 0.1);
+    margin: 20px 0px;
+    max-height: 300px;
+    overflow-y: scroll;
+    overflow-x: auto;
+
+    table {
+        thead {
+            tr {
+                th {
+                    color: var(--gray);
+                    font-size: var(--f18);
+                    font-family: "Grpahik Light", sans-serif !important;
+                    border-bottom: 1px solid #e0e0e0;
+                    font-style: italic;
+                }
+            }
+        }
+
+        tbody {
+            tr {
+                border-bottom: 1px solid #e0e0e0;
+
+                td {
+                    font-family: "Grpahik Regular", sans-serif !important;
+                    font-size: var(--f18);
+                }
+                .oneLineText{
+                    display: block;
+                    max-width: 300px;
+                    white-space: nowrap;
+                    overflow: hidden;
+                    text-overflow: ellipsis;
+                }
+            }
+        }
+    }
+}
+
+@media (max-width: 768px) {
+    .DataMatchingTable {
+        padding: 15px;
+        table thead tr th {
+            font-size: var(--f16);
+        }
+        table tbody tr td {
+            font-size: var(--f16);
+        }
+        table tbody tr .oneLineText {
+            max-width: 200px;
+        }
+    }
+}
+
+@media (max-width: 576px) {
+    .DataMatchingTable {
+        padding: 12px;
+        table thead tr th {
+            font-size: var(--f14);
+        }
+        table tbody tr td {
+            font-size: var(--f14);
+        }
+        table tbody tr .oneLineText {
+            max-width: 150px;
+        }
+    }
+}
+
+@media (max-width: 480px) {
+    .DataMatchingTable {
+        padding: 10px 8px;
+        table thead tr th {
+            font-size: var(--f12);
+        }
+        table tbody tr td {
+            font-size: var(--f12);
+        }
+        table tbody tr .oneLineText {
+            max-width: 120px;
+        }
+    }
+}
+
+@media (max-width: 300px) {
+    .DataMatchingTable {
+        padding: 8px 6px;
+        table thead tr th {
+            font-size: 11px;
+        }
+        table tbody tr td {
+            font-size: 11px;
+        }
+        table tbody tr .oneLineText {
+            max-width: 80px;
+        }
+    }
+}

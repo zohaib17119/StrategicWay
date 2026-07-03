@@ -1,0 +1,248 @@
+.renderAvatarMainRedBg {
+    position: relative;
+    max-width: 100%;
+    overflow: hidden;
+    justify-content: center;
+    cursor: pointer;
+    justify-content: center!important;
+    background-color: var(--teamPlayersBgColorRed);
+
+    img {
+        position: absolute;
+        bottom: -2px;
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+    }
+
+    p {
+        color: #fff;
+    }
+}
+
+.renderAvatarMainBlueBg {
+    position: relative;
+    max-width: 100%;
+    overflow: hidden;
+    justify-content: center;
+    cursor: pointer;
+    justify-content: center!important;
+    background-color: var(--teamPlayersBgColorBlue);
+
+    img {
+        position: absolute;
+        bottom: -2px;
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+    }
+
+    p {
+        color: #fff;
+    }
+}
+
+.removeBgRenderAvatarMain {
+    max-width: 100%;
+    overflow: hidden;
+    justify-content: center;
+    cursor: pointer;
+    justify-content: center!important;
+    
+    img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    p {
+        color: #fff;
+    }
+}
+.renderAvatarMainDarkRedBg{
+    position: relative;
+    max-width: 100%;
+    overflow: hidden;
+    justify-content: center;
+    cursor: pointer;
+    justify-content: center!important;
+    background-color: var(--darkRed);
+
+    img {
+        position: absolute;
+        bottom: -2px;
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+    }
+
+    p {
+        color: #fff;
+    }
+}
+
+.xlarge {
+    width: 150px;
+    height: 150px;
+
+    p {
+        font-size: var(--f28);
+    }
+}
+.x-large {
+    width: 140px;
+    height: 140px;
+
+    p {
+        font-size: var(--f40);
+    }
+}
+
+.large {
+    width: 100px;
+    height: 100px;
+
+    p {
+        font-size: var(--f21);
+    }
+}
+
+.medium {
+    width: 80px;
+    height: 80px;
+
+    p {
+        font-size: var(--f24);
+    }
+}
+.medium-2 {
+    width: 70px;
+    height: 70px;
+
+    p {
+        font-size: var(--f22);
+    }
+}
+.medium-3 {
+    width: 63px;
+    height: 63px;
+
+    p {
+        font-size: var(--f22);
+    }
+}
+
+.x-small-2 {
+    width: 40px;
+    height: 40px;
+
+    p {
+        font-size: var(--f10);
+    }
+    img{
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+    }
+}
+
+.small {
+    width: 60px;
+    height: 60px;
+
+    p {
+        font-size: var(--f20);
+    }
+    img{
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+}
+.m-small-1 {
+    width: 50px;
+    height: 50px;
+
+    p {
+        font-size: var(--f16);
+    }
+    img{
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+}
+
+.m-small {
+    width: 45px;
+    height: 45px;
+
+    p {
+        font-size: var(--f16);
+    }
+    img{
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+}
+
+.x-small {
+    width: 30px;
+    height: 30px;
+
+    p {
+        font-size: var(--f8);
+    }
+    img{
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+    }
+}
+
+.very-small {
+    width: 25px;
+    height: 25px;
+}
+
+.xx-small{
+    width: 25px;
+    height: 25px;
+    p{
+        font-size: var(--f10);
+    }
+}
+
+.round {
+    border-radius: 50%;
+}
+
+.primary {
+    background-color: var(--primary);
+}
+
+.secondary {
+    background-color: var(--secondary);
+}
+
+.yellow {
+    background-color: var(--yellow);
+}
+.red{
+    background-color: var(--red);
+}
+
+.black {
+    background-color: var(--black);
+}
+.gray{
+    background-color: var(--gray);
+}
+
+@media(max-width:1350px){
+    .renderAvatarMain.profileBox.medium-3{
+        width: 40px;
+        height: 40px;
+    }
+}

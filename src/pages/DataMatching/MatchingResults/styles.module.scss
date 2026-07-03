@@ -1,0 +1,68 @@
+.matchingResults {
+
+    color: black;
+    margin: 20px 0;
+    border-radius: 8px;
+
+    .header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        background-color: #1e3a5f;
+        padding: 10px 30px;
+
+       
+
+        .exportButton {
+            background-color: #00bcd4;
+            color: #ffffff;
+            border: none;
+            padding: 8px 16px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 0.875rem;
+            font-weight: bold;
+
+            &:hover {
+                background-color: #0097a7;
+            }
+        }
+    }
+
+    .details {
+        margin-top: 16px;
+        padding: 10px 30px;
+
+        .detailRow {
+            display: flex;
+
+            div {
+                width: 50%;
+            }
+        }
+
+        .label {
+            font-size: 14px;
+            color: #757575;
+            display: block;
+            font-family: 'Grpahik Regular', sans-serif !important;
+            font-weight: 400;
+            margin-top: 10px;
+        }
+
+        .value {
+            font-size: 16px;
+            color: #212121;
+            font-family: 'Grpahik Medium', sans-serif !important;
+            font-weight: 500;
+        }
+    }
+
+    .summary {
+        margin-top: 16px;
+        display: flex;
+        justify-content: space-between;
+    }
+
+
+}

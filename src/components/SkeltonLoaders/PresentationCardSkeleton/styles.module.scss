@@ -1,0 +1,16 @@
+.PresentationCard {
+  
+  .imageSkeleton {
+    display: block !important;
+    line-height: 1 !important;
+  }
+
+  .headingSkeleton {
+    flex-grow: 1;
+    max-width: 320px;
+  }
+
+  .descSkeleton {
+    max-width: 320px;
+  }
+}

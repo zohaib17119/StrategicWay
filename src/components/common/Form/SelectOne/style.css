@@ -1,0 +1,2433 @@
+/* Size Variants - Moved to top for higher priority */
+.react-select-container[class*="x-small"] .react-select__control {
+  min-height: 40px !important;
+  height: 40px !important;
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.7rem !important;
+}
+
+.react-select-container[class*="small"] .react-select__control {
+  min-height: 44px !important;
+  height: 44px !important;
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.75rem !important;
+}
+
+.react-select-container[class*="medium"] .react-select__control {
+  min-height: 48px !important;
+  height: 48px !important;
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.8rem !important;
+}
+
+.react-select-container[class*="large"] .react-select__control {
+  min-height: 56px !important;
+  height: 56px !important;
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.875rem !important;
+}
+
+.react-select-container[class*="x-small"] .react-select__value-container {
+  padding: 10px 14px !important;
+}
+
+.react-select-container[class*="small"] .react-select__value-container {
+  padding: 12px 16px !important;
+}
+
+.react-select-container[class*="medium"] .react-select__value-container {
+  padding: 14px 18px !important;
+}
+
+.react-select-container[class*="large"] .react-select__value-container {
+  padding: 16px 20px !important;
+}
+
+/* Selected values rendered below the control (multi-select) */
+.react-select-selected-below {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.react-select-selected-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  max-width: 100%;
+  padding: 6px 10px;
+  border-radius: 999px;
+  background: var(--light-white);
+  border: 1px solid var(--gray);
+}
+
+.react-select-selected-chip__label {
+  color: var(--black);
+  font-family: Grpahik Regular;
+  font-size: 0.85rem;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  max-width: 260px;
+}
+
+.react-select-selected-chip__remove {
+  border: 0;
+  background: transparent;
+  color: var(--gray);
+  font-size: 1rem;
+  line-height: 1;
+  padding: 0 2px;
+  cursor: pointer;
+}
+
+.react-select-selected-chip__remove:hover {
+  color: var(--primary);
+}
+
+
+/* App Layout Styles */
+.appContainer {
+  min-height: 100vh;
+  background-color: #f9fafb;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.appContent {
+  width: 100%;
+  max-width: 20rem;
+}
+
+.appCard {
+  background-color: white;
+  border-radius: 0.5rem;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  padding: 1.5rem;
+}
+
+/* Responsive Design - Mobile First */
+
+/* Extra Small Devices (phones, 320px and up) */
+@media (max-width: 480px) {
+  .appContainer {
+    padding: 0.25rem;
+    align-items: flex-start;
+    padding-top: 1rem;
+    min-height: 100vh;
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .appCard {
+    padding: 0.75rem;
+    margin: 0;
+    border-radius: 0;
+    box-shadow: none;
+  }
+
+  .appTitle {
+    font-family: 'Grpahik Regular', sans-serif;
+    font-size: 1.25rem;
+    margin-bottom: 1rem;
+    text-align: center;
+  }
+
+  .sectionContainer {
+    gap: 1rem;
+  }
+
+  .sectionTitle {
+    font-family: 'Grpahik Regular', sans-serif;
+    font-size: 0.9rem;
+  }
+
+  .selectWrapper {
+    margin-bottom: 0.75rem;
+  }
+
+  .selectWrapper .label {
+    font-family: 'Grpahik Regular', sans-serif;
+    font-size: 0.75rem;
+    margin-bottom: 0.3rem;
+  }
+
+  .react-select-container .react-select__control {
+    min-height: 44px;
+    font-family: 'Grpahik Regular', sans-serif;
+    font-size: 14px;
+  }
+
+  .react-select-container .react-select__placeholder {
+    font-family: 'Grpahik Regular', sans-serif;
+    font-size: 14px;
+  }
+
+  .react-select-container .react-select__single-value {
+    font-family: 'Grpahik Regular', sans-serif;
+    font-size: 14px;
+  }
+
+  .react-select-container .react-select__input {
+    font-family: 'Grpahik Regular', sans-serif;
+    font-size: 14px;
+  }
+
+  .selectWrapper .optionItem {
+    gap: 0.4rem;
+  }
+
+  .selectWrapper .optionItem .logo {
+    width: 1rem;
+    height: 1rem;
+  }
+
+  .selectWrapper .optionItem .image {
+    width: 1.5rem;
+    height: 1.5rem;
+  }
+
+  .selectWrapper .optionItem .text {
+    font-family: 'Grpahik Regular', sans-serif;
+    font-size: 0.75rem;
+  }
+
+  .react-select-container .react-select__menu {
+    max-height: 120px;
+    border-radius: 4px;
+    margin-top: 0.25rem;
+  }
+
+  /* Reduce control height for extra small devices */
+  .react-select-container .react-select__control {
+    min-height: 32px !important;
+    height: 32px !important;
+  }
+
+  .react-select-container .react-select__value-container {
+    padding: 0.25rem 0.5rem !important;
+
+  }
+
+
+  /* Reduce padding for all variants on extra small devices */
+  .react-select-container .react-select__option,
+  .react-select-container.squared .react-select__option,
+  .react-select-container.round .react-select__option,
+  .react-select-container.bottomOutline .react-select__option,
+  .react-select-container.withoutOutLine .react-select__option {
+    padding: 0.1rem 0.2rem !important;
+    /* 1.6px × 3.2px - Slightly more left-right */
+    font-family: 'Grpahik Regular', sans-serif;
+    font-size: 0.8rem;
+    margin: 0 !important;
+    line-height: 1.2 !important;
+  }
+
+  /* Specific variant overrides for extra small devices */
+  .react-select-container.round .react-select__option {
+    padding: 0.1rem 0.2rem !important;
+  }
+
+  .react-select-container.bottomOutline .react-select__option {
+    padding: 0.1rem 0.2rem !important;
+  }
+
+  .react-select-container.withoutOutLine .react-select__option {
+    padding: 0.1rem 0.2rem !important;
+  }
+
+  /* Override existing variant styles for mobile - Extra specific selectors */
+  .react-select-container.bottomOutline .react-select__menu .react-select__option {
+    padding: 0.1rem 0.2rem !important;
+    font-family: 'Grpahik Regular', sans-serif;
+    font-size: 0.8rem !important;
+    margin: 0 !important;
+    line-height: 1.2 !important;
+  }
+
+  .react-select-container.withoutOutLine .react-select__menu .react-select__option {
+    padding: 0.1rem 0.2rem !important;
+    font-family: 'Grpahik Regular', sans-serif;
+    font-size: 0.8rem !important;
+    margin: 0 !important;
+    line-height: 1.2 !important;
+  }
+
+  /* Even more specific overrides */
+  .react-select-container.bottomOutline .react-select__menu-list .react-select__option {
+    padding: 0.1rem 0.2rem !important;
+    font-family: 'Grpahik Regular', sans-serif;
+    font-size: 0.8rem !important;
+    margin: 0 !important;
+    line-height: 1.2 !important;
+  }
+
+  .react-select-container.withoutOutLine .react-select__menu-list .react-select__option {
+    padding: 0.1rem 0.2rem !important;
+    font-family: 'Grpahik Regular', sans-serif;
+    font-size: 0.8rem !important;
+    margin: 0 !important;
+    line-height: 1.2 !important;
+  }
+}
+
+/* Small Devices (landscape phones, 481px and up) */
+@media (min-width: 481px) and (max-width: 768px) {
+  .appContainer {
+    padding: 0.5rem;
+    align-items: flex-start;
+    padding-top: 1.5rem;
+    min-height: 100vh;
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .appCard {
+    padding: 1rem;
+    margin: 0;
+    border-radius: 0.25rem;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  }
+
+  .appTitle {
+    font-family: 'Grpahik Regular', sans-serif;
+    font-size: 1.5rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .sectionContainer {
+    gap: 1.5rem;
+  }
+
+  .sectionTitle {
+    font-family: 'Grpahik Regular', sans-serif;
+    font-size: 1rem;
+  }
+
+  /* Reduce control height for small devices */
+  .react-select-container .react-select__control {
+    min-height: 36px !important;
+    height: 36px !important;
+  }
+
+  .react-select-container .react-select__value-container {
+    padding: 0.3rem 0.6rem !important;
+  }
+
+
+  .selectWrapper {
+    margin-bottom: 1rem;
+  }
+
+  .selectWrapper .label {
+    font-family: 'Grpahik Regular', sans-serif;
+    font-size: 0.8rem;
+    margin-bottom: 0.4rem;
+  }
+
+  .react-select-container .react-select__control {
+    min-height: 46px;
+    font-family: 'Grpahik Regular', sans-serif;
+    font-size: 15px;
+  }
+
+  .react-select-container .react-select__placeholder {
+    font-family: 'Grpahik Regular', sans-serif;
+    font-size: 15px;
+  }
+
+  .react-select-container .react-select__single-value {
+    font-family: 'Grpahik Regular', sans-serif;
+    font-size: 15px;
+  }
+
+  .react-select-container .react-select__input {
+    font-family: 'Grpahik Regular', sans-serif;
+    font-size: 15px;
+  }
+
+  .selectWrapper .optionItem {
+    gap: 0.5rem;
+    padding: 0.4rem 0;
+  }
+
+  .selectWrapper .optionItem .logo {
+    width: 1.25rem;
+    height: 1.25rem;
+  }
+
+  .selectWrapper .optionItem .image {
+    width: 1.75rem;
+    height: 1.75rem;
+  }
+
+  .selectWrapper .optionItem .text {
+    font-family: 'Grpahik Regular', sans-serif;
+    font-size: 0.8rem;
+  }
+
+  .react-select-container .react-select__menu {
+    max-height: 150px;
+    border-radius: 6px;
+    margin-top: 0.5rem;
+  }
+
+  .react-select-container .react-select__option {
+    padding: 0.6rem 0.5rem;
+    font-family: 'Grpahik Regular', sans-serif;
+    font-size: 0.85rem;
+  }
+}
+
+/* Medium Devices (tablets, 769px and up) */
+@media (min-width: 769px) and (max-width: 1024px) {
+  .appContainer {
+    padding: 1rem;
+    align-items: center;
+  }
+
+  .appCard {
+    padding: 1.5rem;
+    border-radius: 0.5rem;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  }
+
+  .appTitle {
+    font-family: 'Grpahik Regular', sans-serif;
+    font-size: 1.75rem;
+    margin-bottom: 2rem;
+  }
+
+  .sectionContainer {
+    gap: 2rem;
+  }
+
+  .sectionTitle {
+    font-family: 'Grpahik Regular', sans-serif;
+    font-size: 1.125rem;
+  }
+
+  .selectWrapper .label {
+    font-family: 'Grpahik Regular', sans-serif;
+    font-size: 0.875rem;
+    margin-bottom: 0.5rem;
+  }
+
+  .react-select-container .react-select__control {
+    min-height: 42px;
+    font-family: 'Grpahik Regular', sans-serif;
+    font-size: 0.875rem;
+  }
+
+  .selectWrapper .optionItem {
+    gap: 0.75rem;
+  }
+
+  .selectWrapper .optionItem .logo {
+    width: 1.5rem;
+    height: 1.5rem;
+  }
+
+  .selectWrapper .optionItem .image {
+    width: 2rem;
+    height: 2rem;
+  }
+
+  .selectWrapper .optionItem .text {
+    font-family: 'Grpahik Regular', sans-serif;
+    font-size: 0.875rem;
+  }
+
+  .react-select-container .react-select__menu {
+    max-height: 200px;
+    border-radius: 8px;
+  }
+
+  .react-select-container .react-select__option {
+    padding: 0.75rem 1rem;
+    font-family: 'Grpahik Regular', sans-serif;
+    font-size: 0.875rem;
+  }
+}
+
+/* Large Devices (desktops, 1025px and up) */
+@media (min-width: 1025px) {
+  .appContainer {
+    padding: 1.5rem;
+    align-items: center;
+  }
+
+  .appCard {
+    padding: 2rem;
+    border-radius: 0.5rem;
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+  }
+
+  .appTitle {
+    font-family: 'Grpahik Regular', sans-serif;
+    font-size: 2rem;
+    margin-bottom: 2.5rem;
+  }
+
+  .sectionContainer {
+    gap: 2.5rem;
+  }
+
+  .sectionTitle {
+    font-family: 'Grpahik Regular', sans-serif;
+    font-size: 1.25rem;
+  }
+
+  .selectWrapper .label {
+    font-family: 'Grpahik Regular', sans-serif;
+    font-size: 0.9rem;
+    margin-bottom: 0.6rem;
+  }
+
+  .react-select-container .react-select__control {
+    min-height: 44px;
+    font-family: 'Grpahik Regular', sans-serif;
+    font-size: 0.9rem;
+  }
+
+  .selectWrapper .optionItem {
+    gap: 0.875rem;
+    padding: 0.3rem 0;
+  }
+
+  .selectWrapper .optionItem .logo {
+    width: 1.75rem;
+    height: 1.75rem;
+  }
+
+  .selectWrapper .optionItem .image {
+    width: 2.25rem;
+    height: 2.25rem;
+  }
+
+  .selectWrapper .optionItem .text {
+    font-family: 'Grpahik Regular', sans-serif;
+    font-size: 0.9rem;
+  }
+
+  .react-select-container .react-select__menu {
+    max-height: 250px;
+    border-radius: 10px;
+  }
+
+  .react-select-container .react-select__option {
+    padding: 1rem 1.25rem;
+    font-family: 'Grpahik Regular', sans-serif;
+    font-size: 0.9rem;
+  }
+}
+
+.appTitle {
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 1.875rem;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.sectionContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.sectionTitle {
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: #1f2937;
+}
+
+/* Select Component Styles */
+.selectWrapper {
+  position: relative;
+  width: 100%;
+}
+
+.selectWrapper .label {
+  display: block;
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--gray);
+  margin-bottom: 0.5rem;
+}
+
+/* Responsive Select Styles */
+@media (max-width: 768px) {
+  .selectWrapper {
+    margin-bottom: 0.5rem;
+  }
+
+  .selectWrapper .label {
+    font-family: 'Grpahik Regular', sans-serif;
+    font-size: 0.8rem;
+    margin-bottom: 0.4rem;
+  }
+}
+
+.selectWrapper .optionItem {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.25rem 0;
+  max-width: 100%;
+  overflow: hidden;
+}
+
+.selectWrapper .optionItem .logo {
+  width: 1.5rem;
+  height: 1.5rem;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.selectWrapper .optionItem .image {
+  width: 2rem;
+  height: 2rem;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.selectWrapper .optionItem .text {
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.875rem;
+  color: #111827;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  flex: 1;
+}
+
+/* Responsive Option Styles */
+@media (max-width: 768px) {
+  .selectWrapper .optionItem {
+    gap: 0.5rem;
+  }
+
+  .selectWrapper .optionItem .logo {
+    width: 1.25rem;
+    height: 1.25rem;
+  }
+
+  .selectWrapper .optionItem .image {
+    width: 1.75rem;
+    height: 1.75rem;
+  }
+
+  .selectWrapper .optionItem .text {
+    font-family: 'Grpahik Regular', sans-serif;
+    font-size: 0.8rem;
+  }
+}
+
+/* Size Variants - More specific for select box */
+.react-select-container.x-small .react-select__control {
+  height: 24px !important;
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.7rem !important;
+}
+
+.react-select-container.x-small .react-select__value-container {
+  padding: 2px 6px !important;
+}
+
+.react-select-container.x-small .react-select__input {
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.7rem !important;
+}
+
+.react-select-container.x-small .react-select__placeholder {
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.7rem !important;
+}
+
+.react-select-container.x-small .react-select__single-value {
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.7rem !important;
+}
+
+.react-select-container.small .react-select__control {
+  min-height: 28px !important;
+  height: 28px !important;
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.75rem !important;
+}
+
+.react-select-container.small .react-select__value-container {
+  padding: 4px 8px !important;
+  width: 100%;
+  height: 100%;
+  overflow-y: auto;
+}
+
+.react-select-container.small .react-select__input {
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.75rem !important;
+}
+
+.react-select-container.small .react-select__placeholder {
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.75rem !important;
+}
+
+.react-select-container.small .react-select__single-value {
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.75rem !important;
+}
+
+.react-select-container.medium .react-select__control {
+  min-height: 32px !important;
+  height: 32px !important;
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.8rem !important;
+}
+
+.react-select-container.medium .react-select__value-container {
+  padding: 6px 10px !important;
+}
+
+.react-select-container.medium .react-select__input {
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.8rem !important;
+}
+
+.react-select-container.medium .react-select__placeholder {
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.8rem !important;
+}
+
+.react-select-container.medium .react-select__single-value {
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.8rem !important;
+}
+
+.react-select-container.large .react-select__control {
+  min-height: 38px !important;
+  height: 38px !important;
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.875rem !important;
+}
+
+.react-select-container.large .react-select__value-container {
+  padding: 8px 12px !important;
+}
+
+.react-select-container.large .react-select__input {
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.875rem !important;
+}
+
+.react-select-container.large .react-select__placeholder {
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.875rem !important;
+}
+
+.react-select-container.large .react-select__single-value {
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.875rem !important;
+}
+
+
+/* Size variant option styles - More specific selectors */
+.react-select-container.x-small .react-select__menu .react-select__option {
+  padding: 4px 8px !important;
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.6rem !important;
+}
+
+.react-select-container.small .react-select__menu .react-select__option {
+  padding: 6px 10px !important;
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.75rem !important;
+}
+
+.react-select-container.medium .react-select__menu .react-select__option {
+  padding: 8px 12px !important;
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.8rem !important;
+}
+
+.react-select-container.large .react-select__menu .react-select__option {
+  padding: 10px 14px !important;
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.875rem !important;
+}
+
+/* Size variant menu styles */
+.react-select-container.x-small .react-select__menu {
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.6rem !important;
+}
+
+.react-select-container.small .react-select__menu {
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.75rem !important;
+}
+
+.react-select-container.medium .react-select__menu {
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.8rem !important;
+}
+
+.react-select-container.large .react-select__menu {
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.875rem !important;
+}
+
+/* Size variant placeholder styles */
+.react-select-container.x-small .react-select__placeholder {
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.6rem !important;
+}
+
+.react-select-container.small .react-select__placeholder {
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.75rem !important;
+}
+
+.react-select-container.medium .react-select__placeholder {
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.8rem !important;
+}
+
+.react-select-container.large .react-select__placeholder {
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.875rem !important;
+}
+
+/* Size variant single value styles */
+.react-select-container.x-small .react-select__single-value {
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.6rem !important;
+}
+
+.react-select-container.small .react-select__single-value {
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.75rem !important;
+}
+
+.react-select-container.medium .react-select__single-value {
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.8rem !important;
+}
+
+.react-select-container.large .react-select__single-value {
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.875rem !important;
+}
+
+
+/* Default Variant */
+.selectWrapper.default {
+  margin-bottom: 1.5rem;
+}
+
+.selectWrapper.default .label {
+  color: var(--gray);
+  font-weight: 500;
+}
+
+/* Default variant base styles */
+.react-select-container.squared .react-select__control {
+  border: 1px solid #d1d5db !important;
+  border-radius: 6px !important;
+  box-shadow: none !important;
+  min-height: auto !important;
+  height: auto !important;
+  overflow: hidden !important;
+}
+
+.react-select-container.squared .react-select__control:hover {
+  border-color: #9ca3af;
+}
+
+.react-select-container.squared .react-select__control--is-focused {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 1px #3b82f6;
+}
+
+.react-select-container.squared .react-select__value-container {
+  overflow: hidden !important;
+  max-width: 100% !important;
+}
+
+.react-select-container.squared .react-select__placeholder {
+  color: #9ca3af;
+}
+
+.react-select-container.squared .react-select__single-value {
+  color: #374151;
+}
+
+.react-select-container.squared .react-select__option {
+  padding: 12px;
+  color: #374151;
+}
+
+.react-select-container.squared .react-select__option:hover {
+  background-color: #f9fafb;
+}
+
+.react-select-container.squared .react-select__option--is-selected {
+  background-color: var(--primary);
+  color: white;
+}
+
+.react-select-container.squared .react-select__option--is-selected:hover {
+  background-color: var(--primary);
+  color: white;
+}
+
+.react-select-container.squared .react-select__option--is-focused:not(.react-select__option--is-selected) {
+  background-color: #f9fafb;
+}
+
+/* Filter Variant */
+.selectWrapper.filter .label {
+  color: var(--gray);
+  font-weight: 500;
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.875rem;
+  margin-bottom: 0.5rem;
+}
+
+/* Bottom Outline Variant */
+.selectWrapper.bottomOutline .label {
+  color: var(--gray);
+  font-weight: 500;
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.875rem;
+  margin-bottom: 0.5rem;
+}
+
+/* Without Outline Variant */
+.selectWrapper.withoutOutLine .label {
+  color: var(--gray);
+  font-weight: 500;
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.875rem;
+  margin-bottom: 0.5rem;
+}
+
+/* React Select Custom Styles */
+.react-select-container .react-select__control {
+  min-height: 42px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  box-shadow: none;
+  transition: border-color 0.15s ease-in-out;
+  width: 100%;
+}
+
+/* Responsive React Select Styles */
+@media (max-width: 768px) {
+  .react-select-container .react-select__control {
+    min-height: 48px;
+    font-family: 'Grpahik Regular', sans-serif;
+    font-size: 16px;
+    /* Prevents zoom on iOS */
+  }
+
+  .react-select-container .react-select__placeholder {
+    font-family: 'Grpahik Regular', sans-serif;
+    font-size: 16px;
+  }
+
+  .react-select-container .react-select__single-value {
+    font-family: 'Grpahik Regular', sans-serif;
+    font-size: 16px;
+  }
+
+  .react-select-container .react-select__input {
+    font-family: 'Grpahik Regular', sans-serif;
+    font-size: 16px;
+  }
+}
+
+.react-select-container .react-select__control:hover {
+  border-color: #9ca3af;
+}
+
+.react-select-container .react-select__control--is-focused {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 1px #3b82f6;
+}
+
+/* Filter variant specific styles */
+.react-select-container.round .react-select__control {
+  min-height: 48px !important;
+  border: 1px solid #d1d5db !important;
+  border-radius: 1.5rem !important;
+  background-color: white !important;
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.875rem !important;
+  color: #374151 !important;
+  transition: border-color 0.15s ease-in-out !important;
+  cursor: pointer !important;
+}
+
+.react-select-container.round .react-select__control:hover {
+  border-color: #9ca3af !important;
+}
+
+.react-select-container.round .react-select__control--is-focused {
+  border-color: #3b82f6 !important;
+  box-shadow: 0 0 0 1px #3b82f6 !important;
+}
+
+.react-select-container.round.onboardingSelect .react-select__control--is-focused {
+  border-color: none !important;
+  box-shadow: none !important;
+}
+body .react-select-container.round.onboardingSelect .react-select__value-container {
+  padding: 10px 0px 10px 30px  !important;
+}
+body .react-select-container.round.onboardingSelect .react-select__control {
+  background-color: var(--white-ef)!important;
+  border: 0 !important;
+  text-align: left !important;
+  min-height: 60px !important;
+  border-radius: 50px !important;
+  padding-right: 10px !important;
+}
+.react-select-container.round .react-select__placeholder {
+  color: #6b7280 !important;
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.875rem !important;
+}
+
+.react-select-container.round .react-select__single-value {
+  color: #374151 !important;
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.875rem !important;
+}
+
+.react-select-container.round .react-select__dropdown-indicator {
+  color: #6b7280 !important;
+  transition: transform 0.15s ease-in-out !important;
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.875rem !important;
+}
+
+.react-select-container.round .react-select__dropdown-indicator:hover {
+  color: #374151 !important;
+}
+
+.react-select-container.round .react-select__control--menu-is-open .react-select__dropdown-indicator {
+  transform: rotate(180deg) !important;
+}
+
+.react-select-container.round .react-select__menu {
+  border-radius: 1rem !important;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05) !important;
+  border: 1px solid #e5e7eb !important;
+  z-index: 1000 !important;
+  margin-top: 0.25rem !important;
+  overflow: hidden !important;
+}
+
+.react-select-container.round .react-select__option {
+  padding: 0.75rem 1rem !important;
+  color: #374151 !important;
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.875rem !important;
+  cursor: pointer !important;
+  transition: background-color 0.15s ease-in-out !important;
+}
+
+.react-select-container.round .react-select__option:first-child {
+  border-top-left-radius: 1rem !important;
+  border-top-right-radius: 1rem !important;
+}
+
+.react-select-container.round .react-select__option:last-child {
+  border-bottom: none !important;
+  border-bottom-left-radius: 1rem !important;
+  border-bottom-right-radius: 1rem !important;
+}
+
+.react-select-container.round .react-select__option:hover {
+  background-color: #f9fafb !important;
+}
+
+.react-select-container.round .react-select__option--is-selected {
+  background-color: var(--primary) !important;
+  color: white !important;
+}
+
+.react-select-container.round .react-select__option--is-selected:hover {
+  background-color: var(--primary) !important;
+  color: white !important;
+}
+
+.react-select-container.round .react-select__option--is-focused:not(.react-select__option--is-selected) {
+  background-color: #f9fafb !important;
+}
+
+.react-select-container .react-select__value-container {
+  padding: 8px 12px;
+}
+
+.react-select-container .react-select__input {
+  margin: 0;
+  padding: 0;
+}
+
+.react-select-container .react-select__placeholder {
+  color: #9ca3af;
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 14px;
+}
+
+.react-select-container .react-select__single-value {
+  color: #111827;
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 14px;
+}
+
+.react-select-container .react-select__multi-value {
+  background-color: #f3f4f6;
+  border-radius: 6px;
+}
+
+.react-select-container .react-select__multi-value__label {
+  color: #374151;
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 14px;
+}
+
+.react-select-container .react-select__multi-value__remove {
+  color: #6b7280;
+  transition: all 0.15s ease-in-out;
+}
+
+.react-select-container .react-select__multi-value__remove:hover {
+  background-color: #e5e7eb;
+  color: #374151;
+}
+
+.react-select-container .react-select__menu {
+  border-radius: 8px;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  border: 1px solid #e5e7eb;
+  z-index: 1000;
+  overflow: hidden;
+}
+
+.react-select-container .react-select__menu-list {
+  max-height: 200px;
+  overflow-y: auto;
+  overflow-x: hidden;
+  -webkit-overflow-scrolling: touch;
+  padding: 0;
+  /* Hide scrollbar but keep functionality */
+  scrollbar-width: none;
+  /* Firefox */
+  -ms-overflow-style: none;
+  /* Internet Explorer 10+ */
+}
+
+.react-select-container .react-select__menu-list::-webkit-scrollbar {
+  display: none;
+  /* WebKit browsers (Chrome, Safari, Edge) */
+}
+
+/* Responsive Menu Styles */
+@media (max-width: 768px) {
+  .react-select-container .react-select__menu {
+    border-radius: 6px;
+    margin-top: 0.5rem;
+    overflow: hidden;
+  }
+
+  .react-select-container .react-select__menu-list {
+    max-height: 150px;
+    overflow-y: auto;
+    overflow-x: hidden;
+    -webkit-overflow-scrolling: touch;
+    /* Hide scrollbar but keep functionality */
+    scrollbar-width: none;
+    /* Firefox */
+    -ms-overflow-style: none;
+    /* Internet Explorer 10+ */
+  }
+
+  .react-select-container .react-select__menu-list::-webkit-scrollbar {
+    display: none;
+    /* WebKit browsers (Chrome, Safari, Edge) */
+  }
+
+  /* Reduce padding for all variants on mobile */
+  .react-select-container .react-select__option,
+  .react-select-container.squared .react-select__option,
+  .react-select-container.round .react-select__option,
+  .react-select-container.bottomOutline .react-select__option,
+  .react-select-container.withoutOutLine .react-select__option {
+    padding: 0.15rem 0.25rem !important;
+    font-family: 'Grpahik Regular', sans-serif;
+    font-size: 0.875rem;
+    margin: 0 !important;
+    line-height: 1.2 !important;
+  }
+
+  /* Specific variant overrides for small devices */
+  .react-select-container.round .react-select__option {
+    padding: 0.15rem 0.25rem !important;
+  }
+
+  .react-select-container.bottomOutline .react-select__option {
+    padding: 0.15rem 0.25rem !important;
+  }
+
+  .react-select-container.withoutOutLine .react-select__option {
+    padding: 0.15rem 0.25rem !important;
+  }
+
+  /* Override existing variant styles for mobile - Extra specific selectors */
+  .react-select-container.bottomOutline .react-select__menu .react-select__option {
+    padding: 0.15rem 0.25rem !important;
+    font-family: 'Grpahik Regular', sans-serif;
+    font-size: 0.875rem !important;
+    margin: 0 !important;
+    line-height: 1.2 !important;
+  }
+
+  .react-select-container.withoutOutLine .react-select__menu .react-select__option {
+    padding: 0.15rem 0.25rem !important;
+    font-family: 'Grpahik Regular', sans-serif;
+    font-size: 0.875rem !important;
+    margin: 0 !important;
+    line-height: 1.2 !important;
+  }
+
+  /* Even more specific overrides */
+  .react-select-container.bottomOutline .react-select__menu-list .react-select__option {
+    padding: 0.15rem 0.25rem !important;
+    font-family: 'Grpahik Regular', sans-serif;
+    font-size: 0.875rem !important;
+    margin: 0 !important;
+    line-height: 1.2 !important;
+  }
+
+  .react-select-container.withoutOutLine .react-select__menu-list .react-select__option {
+    padding: 0.15rem 0.25rem !important;
+    font-family: 'Grpahik Regular', sans-serif;
+    font-size: 0.875rem !important;
+    margin: 0 !important;
+    line-height: 1.2 !important;
+  }
+}
+
+.react-select-container .react-select__option {
+  padding: 12px;
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 14px;
+  transition: background-color 0.15s ease-in-out;
+}
+
+.react-select-container .react-select__option--is-selected {
+  background-color: var(--primary);
+  color: white;
+}
+
+.react-select-container .react-select__option--is-focused:not(.react-select__option--is-selected) {
+  background-color: #f3f4f6;
+}
+
+.react-select-container .react-select__option:hover {
+  background-color: #f3f4f6;
+}
+
+.react-select-container .react-select__option--is-selected:hover {
+  background-color: var(--primary);
+  color: white;
+}
+
+/* Ensure text in selected options is white for default variant */
+.react-select-container .react-select__option--is-selected .text {
+  color: white !important;
+}
+
+.react-select-container .react-select__option--is-selected:hover .text {
+  color: white !important;
+}
+
+.react-select-container .react-select__indicator-separator {
+  background-color: #d1d5db;
+}
+
+/* Hide indicator separator for filter variant */
+.react-select-container.round .react-select__indicator-separator {
+  display: none !important;
+}
+
+/* Hide indicator separator for bottomOutline variant */
+.react-select-container.bottomOutline .react-select__indicator-separator {
+  display: none !important;
+}
+
+/* Hide indicator separator for withoutOutLine variant */
+.react-select-container.withoutOutLine .react-select__indicator-separator {
+  display: none !important;
+}
+
+/* Bottom Outline Variant Styles */
+.react-select-container.bottomOutline .react-select__control {
+  min-height: 48px !important;
+  border: none !important;
+  border-bottom: 1px solid #d1d5db !important;
+  border-radius: 0 !important;
+  background-color: transparent !important;
+  box-shadow: none !important;
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.875rem !important;
+  color: #374151 !important;
+  cursor: pointer !important;
+}
+
+.react-select-container.bottomOutline .react-select__control:hover {
+  border: none !important;
+  border-bottom: 2px solid #9ca3af !important;
+}
+
+.react-select-container.bottomOutline .react-select__control--is-focused {
+  border: none !important;
+  border-bottom: 2px solid #3b82f6 !important;
+  box-shadow: none !important;
+}
+
+.react-select-container.bottomOutline .react-select__placeholder {
+  color: #6b7280 !important;
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.875rem !important;
+}
+
+.react-select-container.bottomOutline .react-select__single-value {
+  color: #374151 !important;
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.875rem !important;
+}
+
+.react-select-container.bottomOutline .react-select__dropdown-indicator {
+  color: #6b7280 !important;
+  transition: color 0.15s ease-in-out !important;
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.875rem !important;
+}
+
+.react-select-container.bottomOutline .react-select__dropdown-indicator:hover {
+  color: #374151 !important;
+}
+
+.react-select-container.bottomOutline .react-select__control--menu-is-open .react-select__dropdown-indicator {
+  transform: rotate(180deg) !important;
+}
+
+.react-select-container.bottomOutline .react-select__menu {
+  border-radius: 8px !important;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05) !important;
+  border: 1px solid #e5e7eb !important;
+  z-index: 1000 !important;
+  margin-top: 0.25rem !important;
+}
+
+.react-select-container.bottomOutline .react-select__option {
+  padding: 0.75rem 1rem !important;
+  color: #374151 !important;
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.875rem !important;
+  cursor: pointer !important;
+  transition: background-color 0.15s ease-in-out !important;
+}
+
+.react-select-container.bottomOutline .react-select__option:hover {
+  background-color: #f9fafb !important;
+}
+
+.react-select-container.bottomOutline .react-select__option--is-selected {
+  background-color: var(--primary) !important;
+  color: white !important;
+}
+
+.react-select-container.bottomOutline .react-select__option--is-selected:hover {
+  background-color: var(--primary) !important;
+  color: white !important;
+}
+
+.react-select-container.bottomOutline .react-select__option--is-focused:not(.react-select__option--is-selected) {
+  background-color: #f9fafb !important;
+}
+
+/* Without Outline Variant Styles */
+.react-select-container.withoutOutLine .react-select__control {
+  min-height: 48px !important;
+  border: none !important;
+  border-radius: 0 !important;
+  background-color: transparent !important;
+  box-shadow: none !important;
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.875rem !important;
+  color: #374151 !important;
+  cursor: pointer !important;
+}
+
+.react-select-container.withoutOutLine .react-select__control:hover {
+  border: none !important;
+  background-color: transparent !important;
+}
+
+.react-select-container.withoutOutLine .react-select__control--is-focused {
+  border: none !important;
+  background-color: transparent !important;
+  box-shadow: none !important;
+}
+
+.react-select-container.withoutOutLine .react-select__placeholder {
+  color: #6b7280 !important;
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.875rem !important;
+}
+
+.react-select-container.withoutOutLine .react-select__single-value {
+  color: #374151 !important;
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.875rem !important;
+}
+
+.react-select-container.withoutOutLine .react-select__dropdown-indicator {
+  color: #6b7280 !important;
+  transition: color 0.15s ease-in-out !important;
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.875rem !important;
+}
+
+.react-select-container.withoutOutLine .react-select__dropdown-indicator:hover {
+  color: #374151 !important;
+}
+
+.react-select-container.withoutOutLine .react-select__control--menu-is-open .react-select__dropdown-indicator {
+  transform: rotate(180deg) !important;
+}
+
+.react-select-container.withoutOutLine .react-select__menu {
+  border-radius: 8px !important;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05) !important;
+  border: 1px solid #e5e7eb !important;
+  z-index: 1000 !important;
+  margin-top: 0.25rem !important;
+}
+
+.react-select-container.withoutOutLine .react-select__option {
+  padding: 0.75rem 1rem !important;
+  color: #374151 !important;
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.875rem !important;
+  cursor: pointer !important;
+  transition: background-color 0.15s ease-in-out !important;
+}
+
+.react-select-container.withoutOutLine .react-select__option:hover {
+  background-color: #f9fafb !important;
+}
+
+.react-select-container.withoutOutLine .react-select__option--is-selected {
+  background-color: var(--primary) !important;
+  color: white !important;
+}
+
+.react-select-container.withoutOutLine .react-select__option--is-selected:hover {
+  background-color: var(--primary) !important;
+  color: white !important;
+}
+
+.react-select-container.withoutOutLine .react-select__option--is-focused:not(.react-select__option--is-selected) {
+  background-color: #f9fafb !important;
+}
+
+/* Ultra-specific size overrides for select box - Maximum priority */
+.react-select-container.x-small .react-select__control,
+.react-select-container.squared.x-small .react-select__control,
+.react-select-container.round.x-small .react-select__control,
+.react-select-container.bottomOutline.x-small .react-select__control,
+.react-select-container.withoutOutLine.x-small .react-select__control {
+  height: 24px !important;
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.7rem !important;
+}
+
+.react-select-container.small .react-select__control,
+.react-select-container.squared.small .react-select__control,
+.react-select-container.round.small .react-select__control,
+.react-select-container.bottomOutline.small .react-select__control,
+.react-select-container.withoutOutLine.small .react-select__control {
+  min-height: 28px !important;
+  height: 28px !important;
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.75rem !important;
+}
+
+.react-select-container.medium .react-select__control,
+.react-select-container.squared.medium .react-select__control,
+.react-select-container.round.medium .react-select__control,
+.react-select-container.bottomOutline.medium .react-select__control,
+.react-select-container.withoutOutLine.medium .react-select__control {
+  min-height: 32px !important;
+  height: 32px !important;
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.8rem !important;
+}
+
+.react-select-container.large .react-select__control,
+.react-select-container.squared.large .react-select__control,
+.react-select-container.round.large .react-select__control,
+.react-select-container.bottomOutline.large .react-select__control,
+.react-select-container.withoutOutLine.large .react-select__control {
+  min-height: 38px !important;
+  height: 38px !important;
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.875rem !important;
+}
+
+/* Fix for default variant size styles */
+.react-select-container.squared.x-small .react-select__control {
+  height: 24px !important;
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.7rem !important;
+  border: 1px solid #d1d5db !important;
+  border-radius: 6px !important;
+}
+
+.react-select-container.squared.small .react-select__control {
+  min-height: 28px !important;
+  height: 28px !important;
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.75rem !important;
+  border: 1px solid #d1d5db !important;
+  border-radius: 6px !important;
+}
+
+.react-select-container.squared.medium .react-select__control {
+  min-height: 32px !important;
+  height: 32px !important;
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.8rem !important;
+  border: 1px solid #d1d5db !important;
+  border-radius: 6px !important;
+}
+
+.react-select-container.squared.large .react-select__control {
+  min-height: 38px !important;
+  height: 38px !important;
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.875rem !important;
+  border: 1px solid #d1d5db !important;
+  border-radius: 6px !important;
+}
+
+/* Fix for filter variant size styles */
+.react-select-container.round.x-small .react-select__control {
+  height: 24px !important;
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.7rem !important;
+  border: 1px solid #d1d5db !important;
+  border-radius: 1.5rem !important;
+}
+
+.react-select-container.round.small .react-select__control {
+  min-height: 28px !important;
+  height: 28px !important;
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.75rem !important;
+  border: 1px solid #d1d5db !important;
+  border-radius: 1.5rem !important;
+}
+
+.react-select-container.round.medium .react-select__control {
+  min-height: 32px !important;
+  height: 32px !important;
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.8rem !important;
+  border: 1px solid #d1d5db !important;
+  border-radius: 1.5rem !important;
+}
+
+.react-select-container.round.large .react-select__control {
+  min-height: 38px !important;
+  height: 38px !important;
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.875rem !important;
+  border: 1px solid #d1d5db !important;
+  border-radius: 1.5rem !important;
+}
+
+/* Ultra-specific size overrides - Force override all existing styles */
+.react-select-container[class*="x-small"] .react-select__control {
+  min-height: 40px !important;
+  height: 40px !important;
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.7rem !important;
+}
+
+.react-select-container[class*="small"] .react-select__control {
+  min-height: 44px !important;
+  height: 44px !important;
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.75rem !important;
+}
+
+.react-select-container[class*="medium"] .react-select__control {
+  min-height: 48px !important;
+  height: 48px !important;
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.8rem !important;
+}
+
+.react-select-container[class*="large"] .react-select__control {
+  min-height: 56px !important;
+  height: 56px !important;
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.875rem !important;
+}
+
+/* Force override for value containers */
+
+
+
+
+.react-select-container[class*="large"] .react-select__value-container {
+  padding: 16px 20px !important;
+}
+
+.react-select-container .react-select__dropdown-indicator {
+  color: #6b7280;
+  transition: color 0.15s ease-in-out;
+  height: 100%;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Ultra-specific overrides for filter variant with sizes - Maximum priority */
+.react-select-container.round.x-small .react-select__control {
+  min-height: 40px !important;
+  height: 40px !important;
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.7rem !important;
+  border: 1px solid #d1d5db !important;
+  border-radius: 1.5rem !important;
+}
+
+.react-select-container.round.x-small .react-select__value-container {
+  padding: 10px 14px !important;
+}
+
+.react-select-container.round.x-small .react-select__placeholder {
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.7rem !important;
+}
+
+.react-select-container.round.x-small .react-select__single-value {
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.7rem !important;
+}
+
+.react-select-container.round.x-small .react-select__input {
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.7rem !important;
+}
+
+/* Ultra-specific overrides for default variant with sizes - Maximum priority */
+.react-select-container.squared.x-small .react-select__control {
+  min-height: 40px !important;
+  height: 40px !important;
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.7rem !important;
+  border: 1px solid #d1d5db !important;
+  border-radius: 6px !important;
+}
+
+.react-select-container.squared.x-small .react-select__value-container {
+  padding: 10px 14px !important;
+}
+
+.react-select-container.squared.x-small .react-select__placeholder {
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.7rem !important;
+}
+
+.react-select-container.squared.x-small .react-select__single-value {
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.7rem !important;
+}
+
+.react-select-container.squared.x-small .react-select__input {
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.7rem !important;
+}
+
+/* Ultra-specific overrides for filter variant with small size - Maximum priority */
+.react-select-container.round.small .react-select__control {
+  min-height: 44px !important;
+  height: 44px !important;
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.75rem !important;
+  border: 1px solid #d1d5db !important;
+  border-radius: 1.5rem !important;
+}
+.react-select-container.round.small .react-select__placeholder {
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.75rem !important;
+}
+
+.react-select-container.round.small .react-select__single-value {
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.75rem !important;
+}
+
+.react-select-container.round.small .react-select__input {
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.75rem !important;
+}
+
+/* Ultra-specific overrides for default variant with small size - Maximum priority */
+.react-select-container.squared.small .react-select__control {
+  min-height: 44px !important;
+  height: 44px !important;
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.75rem !important;
+  border: 1px solid #d1d5db !important;
+  border-radius: 6px !important;
+}
+.react-select-container.squared.small .react-select__placeholder {
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.75rem !important;
+}
+
+.react-select-container.squared.small .react-select__single-value {
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.75rem !important;
+}
+
+.react-select-container.squared.small .react-select__input {
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.75rem !important;
+}
+
+/* Ultra-specific overrides for filter variant with medium size - Maximum priority */
+.react-select-container.round.medium .react-select__control {
+  min-height: 48px !important;
+  height: 48px !important;
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.8rem !important;
+  border: 1px solid #d1d5db !important;
+  border-radius: 1.5rem !important;
+}
+
+.react-select-container.round.medium .react-select__value-container {
+  padding: 14px 18px !important;
+}
+
+.react-select-container.round.medium .react-select__placeholder {
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.8rem !important;
+}
+
+.react-select-container.round.medium .react-select__single-value {
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.8rem !important;
+}
+
+.react-select-container.round.medium .react-select__input {
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.8rem !important;
+}
+
+/* Ultra-specific overrides for default variant with medium size - Maximum priority */
+.react-select-container.squared.medium .react-select__control {
+  min-height: 48px !important;
+  height: 48px !important;
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.8rem !important;
+  border: 1px solid #d1d5db !important;
+  border-radius: 6px !important;
+}
+
+.react-select-container.squared.medium .react-select__value-container {
+  padding: 14px 18px !important;
+}
+
+.react-select-container.squared.medium .react-select__placeholder {
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.8rem !important;
+}
+
+.react-select-container.squared.medium .react-select__single-value {
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.8rem !important;
+}
+
+.react-select-container.squared.medium .react-select__input {
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.8rem !important;
+}
+
+/* Ultra-specific overrides for filter variant with large size - Maximum priority */
+.react-select-container.round.large .react-select__control {
+  min-height: 56px !important;
+  height: 56px !important;
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.875rem !important;
+  border: 1px solid #d1d5db !important;
+  border-radius: 1.5rem !important;
+}
+
+.react-select-container.round.large .react-select__value-container {
+  padding: 16px 20px !important;
+}
+
+.react-select-container.round.large .react-select__placeholder {
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.875rem !important;
+}
+
+.react-select-container.round.large .react-select__single-value {
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.875rem !important;
+}
+
+.react-select-container.round.large .react-select__input {
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.875rem !important;
+}
+
+/* Ultra-specific overrides for default variant with large size - Maximum priority */
+.react-select-container.squared.large .react-select__control {
+  min-height: 56px !important;
+  height: 56px !important;
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.875rem !important;
+  border: 1px solid #d1d5db !important;
+  border-radius: 6px !important;
+}
+
+.react-select-container.squared.large .react-select__value-container {
+  padding: 16px 20px !important;
+}
+
+.react-select-container.squared.large .react-select__placeholder {
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.875rem !important;
+}
+
+.react-select-container.squared.large .react-select__single-value {
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.875rem !important;
+}
+
+.react-select-container.squared.large .react-select__input {
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.875rem !important;
+}
+
+/* Ultra-specific overrides for bottomOutline variant with all sizes - Maximum priority */
+.react-select-container.bottomOutline.x-small .react-select__control {
+  min-height: 40px !important;
+  height: 40px !important;
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.7rem !important;
+  border: none !important;
+  border-bottom: 1px solid #d1d5db !important;
+}
+
+.react-select-container.bottomOutline.x-small .react-select__value-container {
+  padding: 10px 14px !important;
+}
+
+.react-select-container.bottomOutline.x-small .react-select__placeholder {
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.7rem !important;
+}
+
+.react-select-container.bottomOutline.x-small .react-select__single-value {
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.7rem !important;
+}
+
+.react-select-container.bottomOutline.x-small .react-select__input {
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.7rem !important;
+}
+
+.react-select-container.bottomOutline.small .react-select__control {
+  min-height: 44px !important;
+  height: 44px !important;
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.75rem !important;
+  border: none !important;
+  border-bottom: 1px solid #d1d5db !important;
+}
+
+.react-select-container.bottomOutline.small .react-select__value-container {
+  padding: 12px 16px !important;
+}
+
+.react-select-container.bottomOutline.small .react-select__placeholder {
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.75rem !important;
+}
+
+.react-select-container.bottomOutline.small .react-select__single-value {
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.75rem !important;
+}
+
+.react-select-container.bottomOutline.small .react-select__input {
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.75rem !important;
+}
+
+.react-select-container.bottomOutline.medium .react-select__control {
+  min-height: 48px !important;
+  height: 48px !important;
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.8rem !important;
+  border: none !important;
+  border-bottom: 1px solid #d1d5db !important;
+}
+
+.react-select-container.bottomOutline.medium .react-select__value-container {
+  padding: 14px 18px !important;
+}
+
+.react-select-container.bottomOutline.medium .react-select__placeholder {
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.8rem !important;
+}
+
+.react-select-container.bottomOutline.medium .react-select__single-value {
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.8rem !important;
+}
+
+.react-select-container.bottomOutline.medium .react-select__input {
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.8rem !important;
+}
+
+.react-select-container.bottomOutline.large .react-select__control {
+  min-height: 56px !important;
+  height: 56px !important;
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.875rem !important;
+  border: none !important;
+  border-bottom: 1px solid #d1d5db !important;
+}
+
+.react-select-container.bottomOutline.large .react-select__value-container {
+  padding: 16px 20px !important;
+}
+
+.react-select-container.bottomOutline.large .react-select__placeholder {
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.875rem !important;
+}
+
+.react-select-container.bottomOutline.large .react-select__single-value {
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.875rem !important;
+}
+
+.react-select-container.bottomOutline.large .react-select__input {
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.875rem !important;
+}
+
+/* Ultra-specific overrides for withoutOutLine variant with all sizes - Maximum priority */
+.react-select-container.withoutOutLine.x-small .react-select__control {
+  min-height: 40px !important;
+  height: 40px !important;
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.7rem !important;
+  border: none !important;
+  border-radius: 0 !important;
+}
+
+.react-select-container.withoutOutLine.x-small .react-select__value-container {
+  padding: 10px 14px !important;
+}
+
+.react-select-container.withoutOutLine.x-small .react-select__placeholder {
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.7rem !important;
+}
+
+.react-select-container.withoutOutLine.x-small .react-select__single-value {
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.7rem !important;
+}
+
+.react-select-container.withoutOutLine.x-small .react-select__input {
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.7rem !important;
+}
+
+.react-select-container.withoutOutLine.small .react-select__control {
+  min-height: 44px !important;
+  height: 44px !important;
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.75rem !important;
+  border: none !important;
+  border-radius: 0 !important;
+}
+
+.react-select-container.withoutOutLine.small .react-select__value-container {
+  padding: 12px 16px !important;
+}
+
+.react-select-container.withoutOutLine.small .react-select__placeholder {
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.75rem !important;
+}
+
+.react-select-container.withoutOutLine.small .react-select__single-value {
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.75rem !important;
+}
+
+.react-select-container.withoutOutLine.small .react-select__input {
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.75rem !important;
+}
+
+.react-select-container.withoutOutLine.medium .react-select__control {
+  min-height: 48px !important;
+  height: 48px !important;
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.8rem !important;
+  border: none !important;
+  border-radius: 0 !important;
+}
+
+.react-select-container.withoutOutLine.medium .react-select__value-container {
+  padding: 14px 18px !important;
+}
+
+.react-select-container.withoutOutLine.medium .react-select__placeholder {
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.8rem !important;
+}
+
+.react-select-container.withoutOutLine.medium .react-select__single-value {
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.8rem !important;
+}
+
+.react-select-container.withoutOutLine.medium .react-select__input {
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.8rem !important;
+}
+
+.react-select-container.withoutOutLine.large .react-select__control {
+  min-height: 56px !important;
+  height: 56px !important;
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.875rem !important;
+  border: none !important;
+  border-radius: 0 !important;
+}
+
+.react-select-container.withoutOutLine.large .react-select__value-container {
+  padding: 16px 20px !important;
+}
+
+.react-select-container.withoutOutLine.large .react-select__placeholder {
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.875rem !important;
+}
+
+.react-select-container.withoutOutLine.large .react-select__single-value {
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.875rem !important;
+}
+
+.react-select-container.withoutOutLine.large .react-select__input {
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: 0.875rem !important;
+}
+
+/* Responsive overrides for all size variants - Mobile First */
+@media (max-width: 480px) {
+
+  /* X-Small responsive */
+  .react-select-container[class*="x-small"] .react-select__control {
+    min-height: 32px !important;
+    height: 32px !important;
+    font-family: 'Grpahik Regular', sans-serif;
+    font-size: 0.6rem !important;
+  }
+
+  .react-select-container[class*="x-small"] .react-select__value-container {
+    padding: 8px 12px !important;
+  }
+
+  .react-select-container[class*="x-small"] .react-select__placeholder,
+  .react-select-container[class*="x-small"] .react-select__single-value,
+  .react-select-container[class*="x-small"] .react-select__input {
+    font-family: 'Grpahik Regular', sans-serif;
+    font-size: 0.6rem !important;
+  }
+
+  /* Small responsive */
+  .react-select-container[class*="small"] .react-select__control {
+    min-height: 36px !important;
+    height: 36px !important;
+    font-family: 'Grpahik Regular', sans-serif;
+    font-size: 0.65rem !important;
+  }
+  .react-select-container[class*="small"] .react-select__placeholder,
+  .react-select-container[class*="small"] .react-select__single-value,
+  .react-select-container[class*="small"] .react-select__input {
+    font-family: 'Grpahik Regular', sans-serif;
+    font-size: 0.65rem !important;
+  }
+
+  /* Medium responsive */
+  .react-select-container[class*="medium"] .react-select__control {
+    min-height: 40px !important;
+    height: 40px !important;
+    font-family: 'Grpahik Regular', sans-serif;
+    font-size: 0.7rem !important;
+  }
+
+  .react-select-container[class*="medium"] .react-select__value-container {
+    padding: 12px 16px !important;
+  }
+
+  .react-select-container[class*="medium"] .react-select__placeholder,
+  .react-select-container[class*="medium"] .react-select__single-value,
+  .react-select-container[class*="medium"] .react-select__input {
+    font-family: 'Grpahik Regular', sans-serif;
+    font-size: 0.7rem !important;
+  }
+
+  /* Large responsive */
+  .react-select-container[class*="large"] .react-select__control {
+    min-height: 44px !important;
+    height: 44px !important;
+    font-family: 'Grpahik Regular', sans-serif;
+    font-size: 0.75rem !important;
+  }
+
+  .react-select-container[class*="large"] .react-select__value-container {
+    padding: 14px 18px !important;
+  }
+
+  .react-select-container[class*="large"] .react-select__placeholder,
+  .react-select-container[class*="large"] .react-select__single-value,
+  .react-select-container[class*="large"] .react-select__input {
+    font-family: 'Grpahik Regular', sans-serif;
+    font-size: 0.75rem !important;
+  }
+}
+
+@media (min-width: 481px) and (max-width: 768px) {
+
+  /* X-Small responsive */
+  .react-select-container[class*="x-small"] .react-select__control {
+    min-height: 36px !important;
+    height: 36px !important;
+    font-family: 'Grpahik Regular', sans-serif;
+    font-size: 0.65rem !important;
+  }
+
+  .react-select-container[class*="x-small"] .react-select__value-container {
+    padding: 10px 14px !important;
+  }
+
+  .react-select-container[class*="x-small"] .react-select__placeholder,
+  .react-select-container[class*="x-small"] .react-select__single-value,
+  .react-select-container[class*="x-small"] .react-select__input {
+    font-family: 'Grpahik Regular', sans-serif;
+    font-size: 0.65rem !important;
+  }
+
+  /* Small responsive */
+  .react-select-container[class*="small"] .react-select__control {
+    min-height: 40px !important;
+    height: 40px !important;
+    font-family: 'Grpahik Regular', sans-serif;
+    font-size: 0.7rem !important;
+  }
+
+  .react-select-container[class*="small"] .react-select__value-container {
+    padding: 0 !important;
+  }
+
+  .react-select-container[class*="small"] .react-select__placeholder,
+  .react-select-container[class*="small"] .react-select__single-value,
+  .react-select-container[class*="small"] .react-select__input {
+    font-family: 'Grpahik Regular', sans-serif;
+    font-size: 0.7rem !important;
+  }
+
+  /* Medium responsive */
+  .react-select-container[class*="medium"] .react-select__control {
+    min-height: 44px !important;
+    height: 44px !important;
+    font-family: 'Grpahik Regular', sans-serif;
+    font-size: 0.75rem !important;
+  }
+
+  .react-select-container[class*="medium"] .react-select__value-container {
+    padding: 14px 18px !important;
+  }
+
+  .react-select-container[class*="medium"] .react-select__placeholder,
+  .react-select-container[class*="medium"] .react-select__single-value,
+  .react-select-container[class*="medium"] .react-select__input {
+    font-family: 'Grpahik Regular', sans-serif;
+    font-size: 0.75rem !important;
+  }
+
+  /* Large responsive */
+  .react-select-container[class*="large"] .react-select__control {
+    min-height: 48px !important;
+    height: 48px !important;
+    font-family: 'Grpahik Regular', sans-serif;
+    font-size: 0.8rem !important;
+  }
+
+  .react-select-container[class*="large"] .react-select__value-container {
+    padding: 16px 20px !important;
+  }
+
+  .react-select-container[class*="large"] .react-select__placeholder,
+  .react-select-container[class*="large"] .react-select__single-value,
+  .react-select-container[class*="large"] .react-select__input {
+    font-family: 'Grpahik Regular', sans-serif;
+    font-size: 0.8rem !important;
+  }
+}
+
+/* Ultra-specific responsive overrides for exact variant + size combinations */
+@media (max-width: 480px) {
+
+  /* Default variant responsive */
+  .react-select-container.squared.x-small .react-select__control,
+  .react-select-container.squared.small .react-select__control,
+  .react-select-container.squared.medium .react-select__control,
+  .react-select-container.squared.large .react-select__control {
+    min-height: 32px !important;
+    height: 32px !important;
+    font-family: 'Grpahik Regular', sans-serif;
+    font-size: 0.6rem !important;
+  }
+  .react-select-container.squared.hostandInvite .react-select__control{
+    height: auto !important;
+  }
+
+  .react-select-container.small .react-select__value-container {
+    padding: 0 10px !important;
+    height: 80%;
+  }
+  /* Filter variant responsive */
+  .react-select-container.round.x-small .react-select__control,
+  .react-select-container.round.small .react-select__control,
+  .react-select-container.round.medium .react-select__control,
+  .react-select-container.round.large .react-select__control {
+    min-height: 32px !important;
+    height: 32px !important;
+    font-family: 'Grpahik Regular', sans-serif;
+    font-size: 0.6rem !important;
+  }
+  /* BottomOutline variant responsive */
+  .react-select-container.bottomOutline.x-small .react-select__control,
+  .react-select-container.bottomOutline.small .react-select__control,
+  .react-select-container.bottomOutline.medium .react-select__control,
+  .react-select-container.bottomOutline.large .react-select__control {
+    min-height: 32px !important;
+    height: 32px !important;
+    font-family: 'Grpahik Regular', sans-serif;
+    font-size: 0.6rem !important;
+  }
+
+  .react-select-container.bottomOutline.x-small .react-select__value-container,
+  .react-select-container.bottomOutline.small .react-select__value-container,
+  .react-select-container.bottomOutline.medium .react-select__value-container,
+  .react-select-container.bottomOutline.large .react-select__value-container {
+    /* padding: 8px 12px !important; */
+    padding: 0 !important;
+  }
+
+  /* WithoutOutLine variant responsive */
+  .react-select-container.withoutOutLine.x-small .react-select__control,
+  .react-select-container.withoutOutLine.small .react-select__control,
+  .react-select-container.withoutOutLine.medium .react-select__control,
+  .react-select-container.withoutOutLine.large .react-select__control {
+    min-height: 32px !important;
+    height: 32px !important;
+    font-family: 'Grpahik Regular', sans-serif;
+    font-size: 0.6rem !important;
+  }
+
+  .react-select-container.withoutOutLine.x-small .react-select__value-container,
+  .react-select-container.withoutOutLine.small .react-select__value-container,
+  .react-select-container.withoutOutLine.medium .react-select__value-container,
+  .react-select-container.withoutOutLine.large .react-select__value-container {
+    padding: 8px 12px !important;
+  }
+  .react-select-container.chatselectcomp .react-select__value-container{
+    padding: 4px 8px !important;
+  }
+  .react-select-container.rewardsSelector.chatselectcomp .react-select__control{
+    height: 40px !important;
+  }
+}
+
+.react-select-container .react-select__dropdown-indicator:hover {
+  color: #374151;
+}
+
+.react-select-container .react-select__clear-indicator {
+  color: #6b7280;
+  transition: color 0.15s ease-in-out;
+}
+
+.react-select-container .react-select__clear-indicator:hover {
+  color: #374151;
+}
+
+.goalSelect {
+  width: 100%;
+}
+
+/* Multi select: chips inside control — value area wraps; caret stays on the right (control row nowrap) */
+.multipleLineSelectInput.react-select-container:not(.react-select-values-below) .react-select__control {
+  flex-wrap: nowrap !important;
+  align-items: flex-start !important;
+  min-height: 48px !important;
+  height: auto !important;
+  padding-top: 6px;
+  padding-bottom: 6px;
+  overflow: visible !important;
+}
+
+.multipleLineSelectInput.react-select-container:not(.react-select-values-below) .react-select__value-container {
+  flex: 1 1 0% !important;
+  min-width: 0 !important;
+  flex-wrap: wrap !important;
+  gap: 6px;
+  align-content: flex-start;
+  align-items: center;
+  height: auto !important;
+  overflow: visible !important;
+  padding: 0 8px 4px 12px !important;
+}
+
+.multipleLineSelectInput.react-select-container:not(.react-select-values-below) .react-select__multi-value {
+  margin: 0;
+}
+
+.multipleLineSelectInput.react-select-container:not(.react-select-values-below) .react-select__placeholder {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  flex: 1 1 0%;
+  min-width: 0;
+  margin: 0;
+  pointer-events: none;
+}
+
+.multipleLineSelectInput.react-select-container:not(.react-select-values-below) .react-select__input-container {
+  flex: 1 1 0% !important;
+  min-width: 0 !important;
+}
+
+.multipleLineSelectInput.react-select-container:not(.react-select-values-below) .react-select__indicators {
+  flex-shrink: 0 !important;
+  align-self: center !important;
+  padding: 5px 4px;
+}
+
+.multipleLineSelectInput.react-select-container:not(.react-select-values-below).squared .react-select__control,
+.multipleLineSelectInput.react-select-container:not(.react-select-values-below).round .react-select__control,
+.multipleLineSelectInput.react-select-container:not(.react-select-values-below).bottomOutline .react-select__control,
+.multipleLineSelectInput.react-select-container:not(.react-select-values-below).withoutOutLine .react-select__control,
+.multipleLineSelectInput.react-select-container:not(.react-select-values-below).small .react-select__control,
+.multipleLineSelectInput.react-select-container:not(.react-select-values-below)[class*="small"] .react-select__control {
+  min-height: 48px !important;
+}
+
+/* Selections rendered below control: one row — placeholder truncates, caret stays inline */
+.multipleLineSelectInput.react-select-container.react-select-values-below .react-select__control {
+  flex-wrap: nowrap !important;
+  align-items: center !important;
+  min-height: 48px !important;
+  height: auto !important;
+  padding-top: 0;
+  padding-bottom: 0;
+  overflow: hidden !important;
+}
+
+.multipleLineSelectInput.react-select-container.react-select-values-below .react-select__value-container {
+  flex-wrap: nowrap !important;
+  flex: 1 1 0% !important;
+  min-width: 0 !important;
+  align-items: center !important;
+  height: auto !important;
+  overflow: hidden !important;
+  padding: 0 8px 0 12px !important;
+  gap: 0;
+}
+
+.multipleLineSelectInput.react-select-container.react-select-values-below .react-select__placeholder {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  flex: 1 1 0%;
+  min-width: 0;
+  margin: 0;
+  pointer-events: none;
+}
+
+.multipleLineSelectInput.react-select-container.react-select-values-below .react-select__input-container {
+  flex: 1 1 0% !important;
+  min-width: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+.multipleLineSelectInput.react-select-container.react-select-values-below .react-select__indicators {
+  flex-shrink: 0 !important;
+  align-self: center !important;
+  padding: 5px 4px;
+}
+
+.multipleLineSelectInput.react-select-container.react-select-values-below.squared .react-select__control,
+.multipleLineSelectInput.react-select-container.react-select-values-below.round .react-select__control,
+.multipleLineSelectInput.react-select-container.react-select-values-below.bottomOutline .react-select__control,
+.multipleLineSelectInput.react-select-container.react-select-values-below.withoutOutLine .react-select__control,
+.multipleLineSelectInput.react-select-container.react-select-values-below.small .react-select__control,
+.multipleLineSelectInput.react-select-container.react-select-values-below[class*="small"] .react-select__control {
+  min-height: 48px !important;
+}

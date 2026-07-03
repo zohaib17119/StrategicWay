@@ -1,0 +1,59 @@
+@media (min-width: 576px) {
+    .w-600 .modal-dialog {
+        max-width: 600px;
+        margin: 1.75rem auto;
+    }
+
+
+    .w-800 .modal-dialog {
+        max-width: 800px;
+        margin: 1.75rem auto;
+    }
+}
+
+.no-padding-content {
+    padding: 0 !important;
+    border-radius: 10px !important;
+    overflow: hidden;
+}
+
+.no-modal-padding {
+    padding: 0 !important;
+}
+
+.no-modal-body-padding {
+    padding: 0 !important;
+}
+.custom-dark-backdrop {
+    background-color: rgba(0, 0, 0, 0.6) !important;
+  }
+  
+/* Draggable dialog layout */
+.rb-draggable-dialog {
+  position: fixed !important;
+  inset: unset !important;
+  margin: 0 !important;
+  z-index: 1056; /* above default backdrop (1050) but below toasts etc. */
+}
+
+/* Optional: show grab cursor on default header handle */
+.dragHandle {
+  cursor: move;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+/* Prevent accidental selection while dragging */
+.noSelect {
+  -webkit-user-select: none !important;
+  -moz-user-select: none !important;
+  -ms-user-select: none !important;
+  user-select: none !important;
+}
+
+/* Keep your existing size classes */
+.w-500 .modal-dialog { max-width: 500px; }
+.w-600 .modal-dialog { max-width: 600px; }
+.w-800 .modal-dialog { max-width: 800px; }
+
+/* Keep any existing styles you already had here (backdrops, paddings, etc.) */

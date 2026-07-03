@@ -1,0 +1,314 @@
+.crmTabsMain {
+    border: none;
+    margin-top: 50px;
+
+    li {
+        position: relative;
+
+        button {
+            border: none !important;
+            padding: 0 30px;
+            margin: 0;
+            background-color: transparent !important;
+        }
+    }
+
+    li:not(:last-child) {
+        &::before {
+            content: '';
+            width: 1px;
+            height: 90%;
+            background-color: var(--gray);
+            position: absolute;
+            top: 5%;
+            right: 0;
+        }
+    }
+}
+
+
+.ScollableDiv {
+    padding: 0 18px 50px 0;
+    display: flex;
+    justify-content: space-between;
+    overflow-x: scroll;
+    scrollbar-width: 100;
+    max-height: 40vh;
+
+    .table {
+        tr {
+            td {
+                vertical-align: middle;
+            }
+        }
+    }
+}
+
+@media (max-width: 1400px) {
+    .ScollableDiv {
+        max-height: 30vh;
+    }
+}
+
+@media (max-width: 678px) {
+    .ScollableDiv {
+        .table {
+            tr {
+                td {
+                    font-size: 11px;
+                }
+            }
+        }
+    }
+}
+
+.ScollableDivForList {
+    padding: 0 18px 50px 0;
+    display: flex;
+    justify-content: space-between;
+    overflow-x: hidden;
+    overflow-y: auto;
+    max-height: 55vh;
+
+    &::-webkit-scrollbar {
+        width: 4px; // Y-axis scrollbar width only
+    }
+
+    &::-webkit-scrollbar-track {
+        background: var(--grayHsl);
+        border-radius: 2px;
+    }
+
+    &::-webkit-scrollbar-thumb {
+        background: var(--gray);
+        border-radius: 2px;
+
+        &:hover {
+            background: #a8a8a8;
+        }
+    }
+
+    &::-webkit-scrollbar-button {
+        display: none;
+    }
+
+    &::-webkit-scrollbar-corner {
+        background: #f1f1f1;
+    }
+
+    .table {
+        tr {
+            td {
+                vertical-align: middle;
+            }
+        }
+    }
+}
+
+
+.currEngMain {
+    border-left: 2px solid #DBDBDB;
+}
+
+
+.seqCardsMain {
+    max-height: 400px;
+    overflow: auto;
+}
+
+.mainDivCRM {
+    max-height: calc(100vh - 150px);
+    overflow: auto;
+}
+
+.connectEmailDiv {
+    border-radius: 10px;
+    background: rgba(142, 183, 193, 0.30);
+    padding: 3px 20px;
+}
+
+
+.contactAddListTable {
+    max-height: 30vh;
+}
+
+
+.dealsDateFilterMain {
+    border-radius: 30px;
+    border: 1px solid var(--black);
+    position: relative;
+    padding: 0px 10px;
+    outline: none;
+    color: var(--black);
+    font-family: 'Grpahik Regular', sans-serif;
+    font-size: var(--f14);
+    min-width: 200px;
+
+    .dealsDatePickerComp {
+        padding: 0;
+        margin: 0;
+        outline: none;
+        border: none;
+        background-color: transparent;
+        height: 47px;
+
+        &::placeholder {
+            color: var(--black);
+        }
+    }
+
+    .datePickerDropDownIcon {
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+        right: 10px;
+        color: var(--black);
+        pointer-events: none;
+        font-size: var(--f14);
+    }
+}
+
+.flexDiv {
+    gap: 1rem;
+}
+
+.contactName {
+    text-overflow: ellipsis;
+    overflow: hidden;
+    white-space: nowrap;
+}
+
+// In your Styles.module.scss
+.errorScroll {
+    &::-webkit-scrollbar {
+        width: 6px;
+    }
+
+    &::-webkit-scrollbar-track {
+        background: #ffe3e3;
+    }
+
+    &::-webkit-scrollbar-thumb {
+        background: #ff8787;
+        border-radius: 3px;
+    }
+}
+
+@media (max-width: 1068px) {
+    .table {
+        .flexDiv {
+            gap: 5px !important;
+
+            span {
+                font-size: 11px;
+            }
+        }
+
+        td {
+            font-size: 12px;
+        }
+
+        .tableIcons {
+            gap: 5px !important;
+        }
+    }
+}
+
+@media (max-width: 770px) {
+    .table {
+        td {
+            padding: 5px;
+        }
+
+        .flexDiv {
+            display: block !important;
+
+            span {
+                font-size: 10px;
+            }
+
+
+        }
+    }
+
+    .crmTabsMain {
+        justify-content: center;
+    }
+
+    .crmTabsMain li button {
+
+        padding: 0 15px;
+        font-size: 18px !important;
+    }
+
+    .resposiveBtns {
+        display: flex;
+        justify-content: center;
+    }
+
+    .responisveDeal {
+        justify-content: center !important;
+    }
+
+    .responisveDeal {
+        .DealMain {
+            justify-content: center;
+            margin-top: 10px;
+        }
+    }
+
+    .connectEmailDiv {
+        justify-content: center !important;
+
+    }
+
+    .connectEmailDiv>span {
+
+        text-align: center;
+        margin: 10px 0;
+
+    }
+
+    .topHeading h4 {
+        font-size: 20px;
+        text-align: center;
+    }
+
+    .centerPara {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+
+}
+
+@media (max-width: 900px) {
+
+    p {
+        font-size: 12px !important;
+    }
+}
+
+@media (max-width: 991px) {
+    .centerPara {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+}
+
+.mainTableDiv {
+    position: relative;
+}
+
+.PageDiv {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 2px;
+    position: absolute;
+    bottom: -10px;
+    width: 100%;
+    background: #fff;
+}

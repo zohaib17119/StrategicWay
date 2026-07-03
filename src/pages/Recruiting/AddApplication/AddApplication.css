@@ -1,0 +1,477 @@
+.application_main_wrapper {
+  width: 95%;
+}
+
+.heading_font {
+  font-size: var(--f28) !important;
+}
+
+.application_inner_wrapper {
+  width: 100%;
+  display: flex;
+}
+
+.add_application_btn select {
+  border-radius: 25px;
+  width: 10vw;
+  padding: 5px;
+  border: none;
+  outline: none;
+  border: 1px solid grey;
+  display: flex;
+  justify-content: space-between;
+}
+.job_Applications {
+  width: 70%;
+  border-right: 1px solid lightgray;
+}
+.add_application_btn {
+  width: 100%;
+}
+.add_application_btn button {
+  height: 40px;
+  width: 200px;
+  border-radius: 30px;
+  border: none;
+  background-color: var(--primary);
+  color: white;
+  font-family: "Grpahik Regular", sans-serif;
+}
+.application_header {
+  width: 100%;
+  height: 70px;
+  display: flex;
+  align-items: center;
+}
+
+.application_header h2 {
+  font-family: "Grpahik Medium", sans-serif;
+}
+
+.Application_div {
+  height: 40px;
+  width: 40px;
+  background-color: var(--primary);
+  border-radius: 50%;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.application_status {
+  width: 80%;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  font-family: "Grpahik Regular", sans-serif;
+}
+
+.app_status_div {
+  width: 13px;
+  height: 13px;
+  margin-right: 10px;
+  border-radius: 50%;
+}
+
+.recommended_candidates {
+  width: 30%;
+  display: flex;
+  justify-content: center;
+  right: 0;
+}
+.recommended_inner_wrapper {
+  width: 90%;
+}
+.recommended_header {
+  width: 100%;
+  background-color: white;
+  z-index: 1;
+}
+.recommrnded_search {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.recommrnded_search .MuiPaper-elevation {
+  border-radius: 25px;
+}
+
+.recommrnded_search .MuiIconButton-root {
+  background-color: rgb(35, 148, 174);
+  position: relative;
+  color: white;
+  right: -3%;
+}
+
+.recommrnded_search .MuiIconButton-root :hover {
+  position: relative !important;
+  right: -3% !important;
+  color: black;
+  border-radius: 50%;
+  background-color: rgb(35, 148, 174);
+}
+
+.recommended_card_container {
+  height: 48vh;
+  overflow: scroll;
+}
+
+.recommended_title {
+  width: 100%;
+  height: 70px;
+  display: flex;
+  align-items: center;
+}
+.filter_sort {
+  width: 100%;
+  margin-bottom: 10px;
+}
+.filter_sort select {
+  width: 80px;
+  height: 30px;
+  border-radius: 30px;
+  margin-right: 10px;
+  outline: none;
+  padding: 0 5px;
+}
+.recommended_card {
+  width: 100%;
+  height: 150px;
+  box-shadow: -2px 5px 15px 5px #edededb5;
+  border-radius: 10px;
+}
+.r_card_header {
+  width: 100%;
+  height: 20%;
+}
+.r_card_header p {
+  color: var(--primary);
+  font-family: "Grpahik Medium", sans-serif;
+  text-transform: uppercase;
+}
+.recommended_user {
+  width: 100%;
+  height: 70%;
+  display: flex;
+}
+.devloper_image {
+  width: 25%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.devloper_image img {
+  width: 80%;
+  height: 80%;
+  border-radius: 50%;
+}
+.devloper_name {
+  width: 40%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.devloper_name h4 {
+  font-family: "Grpahik Semibold", sans-serif;
+  margin: 0;
+}
+.devloper_name span {
+  font-family: "Grpahik Semibold", sans-serif;
+  color: var(--primary);
+  font-size: var(--f18);
+}
+/* ================================================================================= */
+.addapplication_wrapper {
+  width: 95%;
+}
+.addjobs_hader {
+  width: 100%;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  font-family: "Grpahik Medium", sans-serif;
+}
+.jobs_input_container {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+}
+.inner_input_container {
+  width: 30%;
+  height: 100px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+}
+.inner_input_container input {
+  width: 100%;
+  margin-top: 5px;
+  padding: 5px 5px;
+  border-radius: 5px;
+  border: 1px solid lightgray;
+  outline: none;
+}
+.inner_input_container label {
+  font-family: "Grpahik Semibold", sans-serif;
+}
+.inner_input_container ::-webkit-input-placeholder {
+  font-size: var(--f15);
+  font-family: "Grpahik Light", sans-serif;
+}
+.inner_input_container select {
+  width: 90%;
+  margin-top: 5px;
+  padding: 5px 5px;
+  border-top-left-radius: 5px;
+  border-bottom-left-radius: 5px;
+  border: 1px solid lightgray;
+  outline: none;
+}
+
+.select_plus {
+  width: 100%;
+}
+.select_plus .sect_select {
+  height: 100%;
+}
+.select_plus button {
+  width: 8%;
+  height: 100%;
+  border-bottom-right-radius: 5px;
+  border-top-right-radius: 5px;
+  border-bottom: 1px solid lightgray;
+  border-top: 1px solid lightgray;
+  border-right: 1px solid lightgray;
+  margin: 0;
+}
+.jobs_description_title {
+  width: 100%;
+  height: 20%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.jobs_description_title span {
+  font-family: "Grpahik Semibold", sans-serif;
+}
+.Application_Upload_btn {
+  height: 43px;
+  width: 250px !important;
+  border-radius: 30px;
+  font-size: var(--f20);
+  border: none;
+  background-color: var(--secondary);
+  color: white;
+  font-family: "Grpahik Medium", sans-serif;
+  margin-bottom: 10px;
+}
+.Options_Selector_Btn{
+  cursor: pointer;
+  border: none;
+  background-color: var(--white);
+  color: var(--gray);
+  font-family: "Roboto Medium", sans-serif;
+  margin-bottom: 10px;
+  font-size: var(--f19);
+}
+.Options_Selector_Btn:hover{
+  color: var(--primary);
+}
+.Options_Selector_Btn.active{
+  color: var(--yellow);
+}
+
+
+.job_description_pad {
+  width: 100%;
+  height: 80%;
+  border-radius: 8px;
+}
+.description_pad_header {
+  width: 100%;
+  height: 15%;
+  padding: 10px 0;
+  border-bottom: 1px solid lightgray;
+  display: flex;
+}
+.pad_buttons1 {
+  height: 100%;
+  width: 10%;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+.pad_buttons2 {
+  height: 100%;
+  width: 10%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.pad_buttons3 {
+  height: 100%;
+  width: 10%;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+.list_btn {
+  margin: 0 5px;
+  font-size: var(--f16);
+}
+.jobs_submit_buttons {
+  width: 100%;
+  height: 100px;
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-end;
+}
+.job_cancle {
+  width: 100px;
+  height: 40px;
+  margin: 5px;
+  border: none;
+  background-color: white;
+  color: gray;
+}
+.Application_save {
+  width: 100px;
+  height: 40px;
+  margin: 5px;
+  border: none;
+  background-color: #bf161f;
+  color: white;
+  border-radius: 30px;
+}
+.marginLeftOfSecondbtnCoverLetter{
+  margin-left: 110px;
+}
+.PhoneInput {
+  width: 100%;
+}
+.error-message {
+  color: red;
+  font-size: var(--f10);
+  margin-top: 3px;
+  letter-spacing: 1px;
+}
+.createJobsForm .ApplicantFormTitles {
+  font-size: var(--f16);
+  font-family: 'Roboto Medium', sans-serif;
+}
+.createJobsForm input {
+  font-size: var(--f16);
+  font-family: 'Grpahik Regular', sans-serif;
+}
+.createJobsForm input::placeholder {
+  font-size: var(--f16);
+  font-family: 'Grpahik Regular', sans-serif;
+}
+.createJobsForm input[type="date"] {
+  font-size: var(--f16);
+  font-family: 'Grpahik Regular', sans-serif;
+}
+.createJobsForm .css-14lkghk-ValueContainer2 .css-1dimb5e-singleValue {
+  font-size: var(--f16);
+  font-family: "Grpahik Regular", sans-serif;
+}
+.createJobsForm .css-1jqq78o-placeholder{
+  font-size: var(--f16);
+  font-family: 'Grpahik Regular', sans-serif;
+}
+.createJobsForm .PhoneInputInput {
+  flex: 1;
+  min-width: 0;
+  padding: 0.37rem 0.75rem;
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.5;
+  color: #212529;
+  background-color: #fff;
+  background-clip: padding-box;
+  border: 1px solid #ced4da;
+  border-radius: 4px;
+}
+.selectCoverLetterTypeDropdown .dropdown-item:not(:last-child) {
+  border-bottom: 1px solid var(--borderBottomLines);
+}
+.selectCoverLetterTypeDropdown .primary.dropdown-toggle{
+  color: var(--black) !important;
+  background-color: var(--primary) !important;
+  border-color: var(--black) !important;
+}
+.selectCoverLetterTypeDropdown .dropdown-menu.show{
+  width: 100%;
+}
+.selectCoverLetterTypeDropdown .btn-primary{
+  color: var(--gray);
+  background-color: var(--white);
+  font-family: "Grpahik Regular", sans-serif;
+  font-size: var(--f16);
+  border: 1px solid #ced4da;
+  width: 100%;
+  border-radius: 10px;
+  padding: 10px 15px;
+  margin: 0;
+}
+.selectCoverLetterTypeDropdown.show>.btn-primary.dropdown-toggle{
+  color: var(--black);
+  background-color: var(--white);
+  border-color: var(--black);
+}
+.DropDownIcon{
+  color: var(--gray);
+}
+.selectCoverLetterTypeDropdown .btn-primary:hover{
+  color: var(--black);
+}
+.selectCoverLetterTypeDropdown .btn-primary:focus,.selectCoverLetterTypeDropdown .btn-primary:active{
+  color: var(--black);
+  box-shadow: var(--black);
+}
+.selectCoverLetterTypeDropdown .btn-primary:active:focus,.show>.btn-primary.dropdown-toggle:focus{
+  box-shadow: var(--black) !important;
+}
+.selectCoverLetterTypeDropdown .dropdown-toggle::after{
+  display: none;
+}
+@media (max-width: 1800px) {
+  .marginLeftOfSecondbtnCoverLetter{
+    margin-left: 150px;
+  }
+  
+}
+@media (max-width: 990px) {
+  .marginLeftOfSecondbtnCoverLetter{
+    margin-left: 0px;
+  }
+}
+
+@media (max-width: 550px) {
+  .Application_Upload_btn {
+    width: 200px !important;
+  }
+}
+
+.action_btn_font {
+  span {
+    font-family: 'Roboto Medium', sans-serif;
+    font-size: var(--f16);
+  }
+}
+
+.application__save__btn {
+  height: 40px;
+  width: 90px !important;
+}
+
+
+.addApplicationContainer {
+  height: calc(-195px + 100vh)
+}

@@ -1,0 +1,22 @@
+.playersSkeletonContainer {
+  display: flex;
+  justify-content: space-between;
+}
+
+.teamSkeleton {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  h3 {
+    margin-bottom: 20px;
+    text-align: center;
+  }
+
+  .playerSkeleton {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 20px;
+  }
+}

@@ -1,0 +1,28 @@
+.marginLeftInTasksHeading {
+    margin-left: 25px;
+}
+
+.taskCounterForSlider {
+    display: flex;
+    align-items: center;
+
+    .taskCounter {
+        h4 {
+            margin-right: 14px;
+            font-size: var(--f20);
+            height: 30px;
+            width: 30px;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+    }
+}
+
+.goals_slider_main {
+    display: block;
+    width: 90%;
+    margin: 0 15px;
+    margin: auto;
+}

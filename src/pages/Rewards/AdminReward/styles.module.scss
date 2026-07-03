@@ -1,0 +1,352 @@
+.rewardWapper{
+    margin-top: 35px;
+    height: 80vh;
+    overflow-y: auto;
+}
+.MainRewardWapper{
+    position: relative;
+    .backToTop{
+        position: absolute;
+        height: 45px;
+        width: 45px;
+        background-color: var(--primary);
+        color: var(--white);
+        bottom: 45px;
+        right:-20px;
+        cursor: pointer;
+        border-radius: 200px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: var(--f20); 
+        font-weight: 700;
+       }
+}
+.transactionsForm{
+    display: block;
+    width: 100%;
+    margin: 25px auto;
+    overflow: auto;
+    svg{
+        color: var(--primary);
+        font-size: var(--f24);
+    }
+    .formHeading{
+        span{
+            font-size: var(--f24);
+            font-weight: 700;
+            margin-right: 0.5rem;
+        }
+    }
+    .addPeopleIcon{
+        cursor: pointer;
+        border-radius: 5px;
+        margin-left: 0.8rem;
+        svg{
+            color: var(--secondary);
+        }
+    }
+    button{
+        min-width: auto;
+        width: 100%;
+    }
+    .recipient{
+        position: relative;
+    }
+    .pointsTosend{
+        span{
+            color: var(--primary)!important;
+        }
+    }
+    
+}
+
+.cardSelect {
+    select{
+        border: none;
+        max-width: 150px;
+        box-shadow: none;
+        border-bottom: 2px solid var(--secondary);
+        border-radius: 0;
+        cursor: pointer;
+        
+    }:focus{
+        box-shadow: none;
+        border-color:var(--secondary);
+    }
+}
+
+
+.PointsWrap {
+    display: flex;
+    justify-content: flex-end;
+    div{
+        padding: 0!important;
+        margin: 0!important;
+        margin-right: 0.5rem!important;
+    }
+}
+    
+.selectedUser_avatarMain{
+    box-shadow: 0 0px 16px 2px rgba(0, 0, 0, 0.05);
+    padding: 5px 10px;
+    border-radius: 100px;
+}
+
+.sendBtn{
+    display: flex;
+    justify-content: end;
+    button{
+        max-width: 156px;
+        margin-top: 10px;
+        font-size: var(--f14);
+        font-family: "Grpahik Regular", sans-serif;
+        height: 56px;
+    }
+}
+
+
+// scss for invite
+
+.workspaceUserMain {
+    position: relative;
+  
+    .userAvatarMain {
+        width: 60px;
+        height: 60px;
+        overflow: hidden;
+        border-radius: 50%;
+        justify-content: center;
+  
+        img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+    }
+  
+    p {
+        color: #000;
+    }
+  }
+  
+  
+  
+  .currentUserMain {
+  
+    &::after,
+    &::before {
+        content: '';
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+        position: absolute;
+        z-index: -1;
+    }
+  
+    &::before {
+        background-color: var(--secondary);
+        top: 0;
+        right: 0;
+    }
+  
+    &::after {
+        background-color: var(--yellow);
+        top: 25px;
+        left: -4px;
+    }
+  }
+  
+  .otherUserControlsDropdown,
+  .userControlsDropdown {
+    position: absolute;
+    top: 115%;
+    right: 0px;
+    border-radius: 10px;
+    padding: 15px;
+    opacity: 0;
+    visibility: 0;
+    display: none;
+    transition: all .4s ease-in-out;
+  
+    ul {
+        li {
+            margin: 5px 0;
+            font-size: var(--f16);
+            cursor: pointer;
+        }
+  
+        li {
+            &:last-child {
+                color: var(--secondary);
+            }
+        }
+    }
+  }
+  
+  .userControlsDropdown {
+    width: 180px;
+  }
+  
+  .userAddDropdown {
+    width: 100%;
+  }
+  
+  .otherUserControlsDropdown {
+    width: 250px;
+  
+    .volumeIcon {
+        justify-content: center;
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+        color: #fff;
+        font-size: var(--f22);
+    }
+  
+    .volumeOnIcon {
+        background-color: var(--primary);
+    }
+  
+    .volumeCloseIcon {
+        background-color: var(--gray);
+    }
+  }
+  
+  .otherUserControlsDropdown.show,
+  .userControlsDropdown.show {
+    opacity: 1;
+    visibility: visible;
+    display: block;
+    top: 100%;
+    z-index: 999;
+  }
+  
+  .workspaceMutedUser {
+    .userAvatarMain {
+        position: relative;
+        border: 2px solid var(--secondary);
+        padding: 2px;
+        background-color: var(--secondary);
+  
+        .muted_microphoneIcon {
+            position: absolute;
+            bottom: 0;
+            right: 10px;
+            background: var(--secondary);
+            padding: 2px;
+            font-size: var(--f16);
+            color: #fff;
+            width: 24px;
+            height: 24px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 30px;
+        }
+    }
+  }
+  
+  .workspaceSpeakingUser {
+    .userAvatarMain {
+        position: relative;
+        border: 2px solid var(--primary);
+        padding: 2px;
+        background-color: var(--primary);
+  
+        .microphoneIcon {
+            background: var(--primary);
+            position: absolute;
+            bottom: 0;
+            right: 10px;
+            padding: 2px;
+            font-size: var(--f16);
+            color: #fff;
+            width: 24px;
+            height: 24px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 30px;
+        }
+    }
+  }
+  
+  .addPeopleMain {
+    position:absolute;
+    right: 25px;
+    top: -55px;
+  
+    .addPeopleIcon {
+        color: var(--primary);
+        font-size: var(--f30);
+        height: 30px;
+        width: 30px;
+    }
+  }
+  
+  
+  .peer_name_wd {
+    max-width: 60px;
+  }
+  
+  .otherUserControlsDropdown {
+    input[type="range"] {
+        appearance: none;
+        height: 5px;
+        background: #000;
+        border-radius: 5px;
+        background-image: linear-gradient(#000, #000);
+    }
+  
+    input[type="range"].volumeCloseInput {
+        background: #e1e1e1;
+    }
+  
+    input[type="range"]::-webkit-slider-thumb {
+        appearance: none;
+        height: 20px;
+        width: 20px;
+        border-radius: 50%;
+        background: #fff;
+        box-shadow: 0 0 3px 0 #555;
+    }
+  }
+  
+  .userAddDropdown {
+    .inviteUsersList {
+        gap: 3px;
+        max-height: 400px;
+        overflow-y: auto;
+        .inviteUserImgName {
+            margin: 10px 0;
+            width: 75px;
+            .userAvatarMain {
+                margin: 0 auto;
+            }
+        }
+  
+        .selectedUser {
+            position: relative;
+  
+            &::before {
+                content: '';
+                width: 100%;
+                height: 100%;
+                border: 3px solid var(--primary);
+                border-radius: 50%;
+                position: absolute;
+                top: 0;
+                left: 0;
+            }
+  
+        }
+    }
+    .searchBar{
+        svg{
+            color: var(--white);
+        }
+    }
+  }
+  
+  

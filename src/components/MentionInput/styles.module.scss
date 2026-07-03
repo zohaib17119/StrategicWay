@@ -1,0 +1,251 @@
+.mentionInputWrapper {
+  position: relative;
+  width: 100%;
+  flex: 1;
+  min-width: 0;
+}
+
+.mentionTextarea {
+  outline: none;
+  border: none;
+  background-color: var(--dull-white);
+  font-size: var(--f16);
+  min-height: 40px;
+  max-height: 100px;
+  display: block;
+  width: 100%;
+  padding: 10px;
+  font-family: "Grpahik Regular", sans-serif;
+  resize: none;
+  overflow-y: hidden;
+  border-left: 2px solid var(--silver);
+  padding-left: 10px;
+  white-space: pre-wrap;
+  word-wrap: break-word;
+  line-height: 1.4;
+  box-sizing: border-box;
+  overflow-wrap: break-word;
+  word-break: break-word;
+  
+  /* Remove default contentEditable styling */
+  -webkit-user-modify: read-write-plaintext-only;
+  
+  /* Placeholder styling */
+  &:empty:before {
+    content: attr(data-placeholder);
+    color: var(--gray);
+    pointer-events: none;
+    display: block;
+  }
+  
+  /* Scrollbar styling */
+  &::-webkit-scrollbar {
+    width: 2px;
+  }
+
+  &::-webkit-scrollbar-thumb {
+    background-color: var(--gray);
+    border-radius: 10px;
+  }
+
+  &::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 10px;
+  }
+}
+
+/* Mention dropdown */
+.mentionDropdown {
+  position: absolute;
+  bottom: 115%;
+  left: 0;
+  right: 0;
+  background: white;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  max-height: 200px;
+  overflow-y: auto;
+  z-index: 1000;
+  margin-bottom: 5px;
+
+  &::-webkit-scrollbar {
+    width: 2px;
+  }
+
+  &::-webkit-scrollbar-thumb {
+    background-color: var(--gray);
+    border-radius: 3px;
+  }
+
+  &::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 3px;
+  }
+}
+
+/* Mention dropdown items */
+.mentionItem {
+  padding: 12px 16px;
+  cursor: pointer;
+  border-bottom: 1px solid #f0f0f0;
+  font-family: "Grpahik Regular", sans-serif;
+  font-size: var(--f14);
+  color: var(--black);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  transition: background-color 0.2s ease;
+
+  &:last-child {
+    border-bottom: none;
+  }
+
+  &:hover {
+    background-color: var(--Light-blue-bg);
+  }
+
+  &.loading,
+  &.noResults {
+    color: var(--gray);
+    font-style: italic;
+    cursor: default;
+    justify-content: center;
+
+    &:hover {
+      background-color: transparent;
+      color: var(--gray);
+    }
+  }
+}
+.mentionItemActive {
+  padding: 12px 16px;
+  cursor: pointer;
+  border-bottom: 1px solid #f0f0f0;
+  font-family: "Grpahik Regular", sans-serif;
+  font-size: var(--f14);
+  color: var(--black);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  transition: background-color 0.2s ease;
+  background-color: var(--Light-blue-bg);
+
+  &:last-child {
+    border-bottom: none;
+  }
+
+  &:hover {
+  }
+
+  &.loading,
+  &.noResults {
+    color: var(--gray);
+    font-style: italic;
+    cursor: default;
+    justify-content: center;
+
+    &:hover {
+      background-color: transparent;
+      color: var(--gray);
+    }
+  }
+}
+
+/* Mention avatar */
+.mentionAvatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  overflow: hidden;
+  flex-shrink: 0;
+
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+}
+
+.mentionAvatarInitial {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background-color: var(--primary);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 14px;
+  text-transform: uppercase;
+}
+
+/* Mention details */
+.mentionDetails {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.mentionName {
+  font-weight: 500;
+  font-size: var(--f14);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.mentionEmail {
+  font-size: var(--f12);
+  opacity: 0.7;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Updated ChatInputBoxMain to work with the new component */
+.ChatInputBoxMain {
+  display: flex;
+  width: 100%;
+  align-items: flex-end;
+  gap: 10px;
+  background-color: var(--dull-white);
+  padding: 10px;
+  border: 2px solid var(--silver);
+  border-radius: 10px;
+  min-height: 60px;
+  max-height: 140px;
+  
+  /* Ensure icons don't shrink */
+  .UploadButtonMainWrapper,
+  .EmojiIcon,
+  .SendButton {
+    flex-shrink: 0;
+  }
+  
+  .SendButton {
+    min-width: 40px;
+    min-height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+}
+
+/* MessageInputBox updated for new structure */
+.MessageInputBox {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+@media(max-width: 568px) {
+  .mentionTextarea {
+    padding: 12px 5px;
+    font-size: var(--f12);
+  }
+}

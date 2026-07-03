@@ -1,0 +1,523 @@
+.videoTxt {
+  display: flex;
+  margin: 15px 0;
+}
+
+.expvideo {
+  box-shadow: none;
+}
+
+.modules {
+  display: flex;
+  margin: 50px 0;
+
+  p {
+    font-size: var(--f14);
+    font-family: "Grpahik REgular", sans-serif;
+    color: var(--color-c9);
+  }
+}
+
+.pageHeadings {
+  font-size: var(--f32);
+  line-height: 48px;
+  color: var(--black);
+  margin: 20px 0;
+  font-family: "Grpahik Medium", sans-serif;
+}
+
+.CoursesliderMain {
+  position: relative;
+  display: flex;
+}
+
+.btn1 {
+  button {
+    width: 400px !important;
+  }
+}
+
+.btn2 {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+
+  button {
+    margin: 20px 0;
+  }
+}
+
+.inputf {
+  input {
+    border-bottom: 1px solid !important;
+    border-radius: 0;
+    margin: 15px 0;
+  }
+}
+
+.buttonDiv {
+  margin: 30px auto;
+
+  button {
+    max-width: 400px;
+    width: 100%;
+    margin: 0 auto;
+  }
+}
+
+.uploadfilescontainer.createcourse {
+  padding: 0 !important;
+
+  .dragfilearea {
+    border: 2px dashed var(--primary);
+    border-radius: 15px;
+    margin: 10px auto;
+    min-height: 220px;
+    width: 100%;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+  }
+}
+
+.postmodal {
+  .modaldialog {
+    max-width: 700px;
+    max-height: 420px !important;
+  }
+
+  .modalcontent {
+    height: 470px;
+    padding: 20px;
+    border-radius: 40px;
+  }
+
+  h5 {
+    font-size: var(--f26);
+  }
+
+  input#poptext {
+    height: 170px;
+    width: 100%;
+    padding: 10px;
+    background: #dcdfe4;
+    border-radius: 30px;
+    border: 0px;
+
+    &::placeholder {
+      color: var(--gray);
+      font-size: var(--f16);
+      vertical-align: top;
+    }
+  }
+}
+
+.icons {
+  img {
+    background: var(--primary);
+    padding: 10px;
+    height: 40px;
+    border-radius: 10px;
+    margin-right: 10px;
+    margin-bottom: 20px;
+  }
+}
+
+.buttons {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.buttons {
+  button {
+    width: 48% !important;
+    margin-right: 1%;
+  }
+}
+
+.blue {
+  color: var(--primary);
+  font-size: var(--f30);
+  margin: 10px;
+}
+
+.mt3 {
+  margin-top: 30px;
+}
+
+
+// Form CSS
+
+div {
+  div {
+    div {
+      .formFloating {
+        border: 0;
+        outline: none !important;
+      }
+
+      .formFloating {
+        >input {
+          border: 0;
+          border-bottom: 1px solid #ccc;
+          border-radius: 0;
+          padding: 0;
+          font-family: "Grpahik Regular", sans-serif;
+          font-size: var(--f14);
+          outline: none !important;
+        }
+
+        >label {
+          color: var(--primary);
+          font-size: var(--f16);
+          font-family: "Grpahik Medium", sans-serif;
+          padding-left: 0;
+        }
+
+        >.formControl {
+          &:focus {
+            outline: none;
+            box-shadow: none;
+
+            ~ {
+              label {
+                opacity: 1;
+              }
+            }
+          }
+
+          &:not(:placeholder-shown) {
+            outline: none;
+            box-shadow: none;
+
+            ~ {
+              label {
+                opacity: 1;
+              }
+            }
+          }
+        }
+
+        >.formSelect {
+          ~ {
+            label {
+              opacity: 1;
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+.videoIcon {
+  color: var(--primary);
+  font-size: var(--f30);
+  margin: 10px;
+
+  path {
+    color: var(--primary);
+    stroke: var(--primary);
+  }
+}
+
+
+
+
+
+
+
+
+
+.uploadedthumb {
+  .upinput {
+    z-index: 0;
+  }
+}
+
+
+.mainInpNext {
+  position: relative;
+}
+
+.selected_files_main {
+  margin: 10px 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 10px;
+
+  .uploadedImg_div {
+    position: relative;
+    width: 100px;
+    height: 100px;
+    display: inline-block;
+    padding: 10px;
+
+    .uploadedImg_view {
+      width: 90%;
+      height: 90%;
+      object-fit: contain;
+    }
+
+    svg {
+      position: absolute;
+      top: 10px;
+      right: 0;
+    }
+  }
+}
+
+
+
+.uploadfilescontainer.createcourse {
+  padding: 0 !important;
+
+  .dragfilearea {
+    border: 2px dashed var(--primary);
+    border-radius: 15px;
+    margin: 10px auto;
+    min-height: 220px;
+    width: 100%;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+  }
+}
+
+.postmodal {
+  .modaldialog {
+    max-width: 700px;
+    max-height: 420px !important;
+  }
+
+  .modalcontent {
+    height: 470px;
+    padding: 20px;
+    border-radius: 40px;
+  }
+
+  h5 {
+    font-size: var(--f26);
+  }
+
+  input#poptext {
+    height: 170px;
+    width: 100%;
+    padding: 10px;
+    background: #dcdfe4;
+    border-radius: 30px;
+    border: 0px;
+
+    &::placeholder {
+      color: var(--gray);
+      font-size: var(--f16);
+      vertical-align: top;
+    }
+  }
+}
+
+.icons {
+  img {
+    background: var(--primary);
+    padding: 10px;
+    height: 40px;
+    border-radius: 10px;
+    margin-right: 10px;
+    margin-bottom: 20px;
+  }
+}
+
+.buttons {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.buttons {
+  button {
+    width: 48% !important;
+    margin-right: 1%;
+  }
+}
+
+.blue {
+  color: var(--primary);
+  font-size: var(--f30);
+  margin: 10px;
+}
+
+.mt3 {
+  margin-top: 30px;
+}
+
+// Form CSS
+
+div {
+  div {
+    div {
+      .formFloating {
+        border: 0;
+        outline: none !important;
+      }
+
+      .formFloating {
+        >input {
+          border: 0;
+          border-bottom: 1px solid #ccc;
+          border-radius: 0;
+          padding: 0;
+          font-family: "Grpahik Regular", sans-serif;
+          font-size: var(--f14);
+          outline: none !important;
+        }
+
+        >label {
+          color: var(--primary);
+          font-size: var(--f16);
+          font-family: "Grpahik Medium", sans-serif;
+          padding-left: 0;
+        }
+
+        >.formControl {
+          &:focus {
+            outline: none;
+            box-shadow: none;
+
+            ~ {
+              label {
+                opacity: 1;
+              }
+            }
+          }
+
+          &:not(:placeholder-shown) {
+            outline: none;
+            box-shadow: none;
+
+            ~ {
+              label {
+                opacity: 1;
+              }
+            }
+          }
+        }
+
+        >.formSelect {
+          padding: 15px 0;
+          box-shadow: none;
+          font-size: var(--f14);
+          height: 70px;
+          padding-bottom: 0;
+          margin-bottom: 0;
+          line-height: 79px;
+          color: var(--black);
+          font-weight: 500;
+          font-family: "Grpahik Medium", sans-serif;
+
+          ~ {
+            label {
+              opacity: 1;
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+
+
+.uploadedv .upinput {
+  height: 630px;
+}
+
+.upinput {
+  border-radius: 10px;
+  border: 3px dashed var(--primary);
+  padding: 30px;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  min-height: 250px;
+  width: 100%;
+  justify-content: center;
+  flex-direction: column;
+  left: 0;
+  position: relative;
+  z-index: 10;
+  .videoIcon {
+    transform: translateY(-10px);
+  }
+
+  label {
+    padding: 10px;
+
+    display: table;
+    color: #fff;
+    background-color: var(--primary);
+    border: 2px solid var(--primary);
+    font-size: var(--f18);
+    padding: 10px 20px;
+    align-items: center;
+    justify-content: center;
+    color: var(--white);
+    border-radius: 50px;
+    text-align: center;
+    transition: all 0.5s ease-in-out;
+    font-family: "Grpahik Medium", sans-serif;
+    width: 400px !important;  /* button for edit module */
+    cursor: pointer;
+    transform: translateY(-10px);
+
+    svg {
+      margin-left: 5px;
+      margin-top: -3px;
+    }
+  }
+
+  input[type="file"] {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    opacity: 0;
+    cursor: pointer;
+    height: 100%;
+  }
+
+  &:after {
+    content: "or drag file";
+    position: absolute;
+    left: 50%;
+    top: 180px;
+    transform: translate(-50%, -50%);
+  }
+  @media (max-width: 750px) {
+
+    label{
+      width: 100% !important;
+    }
+  }
+}
+
+.clickToProceed{
+  display: block;
+  color: var(--primary);
+  text-decoration: underline;
+  text-align: center;
+  margin: 20px 0 40px;
+  width: fit-content;
+  text-transform: capitalize;
+  font-size: var(--f16);
+  cursor: pointer;
+  transition: color 0.5s ease-in-out;
+  &:hover{
+    color: var(--secondary);
+  }
+}

@@ -1,0 +1,80 @@
+.ModalIcon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    img {
+
+        width: 180px;
+        height: 180px;
+    }
+}
+
+.ConfirmationHeading {
+    margin: 20px 0px;
+    font-size: var(--f32);
+    text-align: center;
+    font-family: "Grpahik Bold", sans-serif;
+}
+
+.ConfirmationMessage {
+    font-size: var(--f16);
+    font-family: "Grpahik Regular", sans-serif;
+    text-align: center;
+    margin: 20px 0px;
+}
+
+.ConfirmationWarning {
+    font-size: var(--f16);
+    font-family: "Grpahik Regular", sans-serif;
+    text-align: center;
+    margin: 20px 0px;
+
+}
+
+.Modal {
+    max-width: 600px;
+}
+
+.ModalMainBody {
+    padding: 25px 50px;
+    border: none;
+    border-radius: 15px;
+}
+
+.ModalHeader {
+    border: none;
+    padding: 0px;
+    border-radius: 0;
+}
+
+.ModalTitle {
+    font-size: var(--f40);
+    font-family: "Grpahik Medium", sans-serif;
+}
+
+.ModalBody {
+    padding: 0px;
+}
+
+
+
+.Loader {
+    display: inline-block;
+    animation: spin infinite linear 500ms;
+    font-size: var(--f40);
+}
+
+@keyframes spin {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@media (max-width: 991px) {
+   
+}

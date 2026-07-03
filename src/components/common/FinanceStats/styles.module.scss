@@ -1,0 +1,309 @@
+.dashboardStatsWrapper {
+  width: 100%;
+  margin: 20px 0;
+}
+
+.statsCardsRow {
+  display: flex;
+//   gap: 16px;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+}
+
+.statCardCol {
+  padding: 0 8px;
+  margin-bottom: 16px;
+}
+
+.statCard {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 20px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+
+  &:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    transform: translateY(-2px);
+  }
+}
+
+.statCardHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 12px;
+}
+
+.statCardTitle {
+  font-size: 14px;
+  font-weight: 500;
+  color: #6b7280;
+  line-height: 1.4;
+}
+
+.statCardIcon {
+  font-size: 20px;
+  color: #9ca3af;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  
+  svg {
+    width: 20px;
+    height: 20px;
+  }
+}
+
+.statCardValue {
+  font-size: 32px;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 8px;
+  line-height: 1.2;
+}
+
+.statCardChange {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 12px;
+  font-weight: 500;
+
+  &.increase {
+    color: #10b981;
+  }
+
+  &.decrease {
+    color: #ef4444;
+  }
+}
+
+.changeIcon {
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.changeText {
+  color: #6b7280;
+}
+
+// Chart Section
+.chartSection {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.chartHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 24px;
+}
+
+.chartTitle {
+  font-size: 16px;
+  font-weight: 600;
+  color: #111827;
+  margin: 0 0 4px 0;
+}
+
+.chartSubtitle {
+  font-size: 14px;
+  color: #6b7280;
+  margin: 0;
+}
+
+.chartWrapper {
+  width: 100%;
+  min-height: 350px;
+}
+
+// Custom Tooltip
+.customTooltip {
+  background: rgba(255, 255, 255, 0.95);
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 12px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.tooltipLabel {
+  font-weight: 600;
+  color: #111827;
+  margin: 0 0 8px 0;
+  font-size: 13px;
+}
+
+.customTooltip p {
+  margin: 4px 0;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+// Responsive styles
+@media (max-width: 992px) {
+  .statCardCol {
+    flex: 0 0 50%;
+    max-width: 50%;
+    padding: 0 6px;
+  }
+
+  .chartSection {
+    padding: 20px;
+  }
+
+  .statCardValue {
+    font-size: 28px;
+  }
+
+  .statCardTitle {
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 768px) {
+  .dashboardStatsWrapper {
+    margin: 16px 0;
+  }
+
+  .statsCardsRow {
+    margin-bottom: 16px;
+  }
+
+  .statCardCol {
+    flex: 0 0 50%;
+    max-width: 50%;
+    padding: 0 4px;
+    margin-bottom: 12px;
+  }
+
+  .statCard {
+    padding: 16px;
+  }
+
+  .statCardValue {
+    font-size: 24px;
+  }
+
+  .statCardTitle {
+    font-size: 12px;
+  }
+
+  .statCardIcon {
+    font-size: 18px;
+
+    svg {
+      width: 18px;
+      height: 18px;
+    }
+  }
+
+  .chartSection {
+    padding: 16px;
+  }
+
+  .chartWrapper {
+    min-height: 280px;
+  }
+}
+
+@media (max-width: 576px) {
+  .dashboardStatsWrapper {
+    margin: 12px 0;
+  }
+
+  .statCardCol {
+    flex: 0 0 100%;
+    max-width: 100%;
+    padding: 0;
+    margin-bottom: 12px;
+  }
+
+  .statCard {
+    padding: 14px;
+    border-radius: 12px;
+  }
+
+  .statCardValue {
+    font-size: 22px;
+    margin-bottom: 6px;
+  }
+
+  .statCardTitle {
+    font-size: 11px;
+  }
+
+  .statCardIcon {
+    font-size: 16px;
+
+    svg {
+      width: 16px;
+      height: 16px;
+    }
+  }
+
+  .statCardChange {
+    font-size: 11px;
+    gap: 3px;
+  }
+
+  .changeIcon {
+    font-size: 12px;
+  }
+
+  .chartSection {
+    padding: 14px;
+    margin: 12px 0;
+  }
+
+  .chartHeader {
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 16px;
+  }
+
+  .chartTitle {
+    font-size: 14px;
+  }
+
+  .chartSubtitle {
+    font-size: 12px;
+  }
+
+  .chartWrapper {
+    min-height: 260px;
+  }
+}
+
+@media (max-width: 380px) {
+  .statCard {
+    padding: 12px;
+  }
+
+  .statCardValue {
+    font-size: 20px;
+  }
+
+  .statCardTitle {
+    font-size: 10px;
+  }
+
+  .statCardIcon {
+    font-size: 14px;
+
+    svg {
+      width: 14px;
+      height: 14px;
+    }
+  }
+
+  .statCardChange {
+    font-size: 10px;
+  }
+}

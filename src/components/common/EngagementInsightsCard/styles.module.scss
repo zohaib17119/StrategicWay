@@ -1,0 +1,33 @@
+.InsightCardMain {
+  border-radius: 17px;
+  box-shadow: 0px 4px 10px 0px rgba(0, 0, 0, 0.10);
+  padding: 10px 20px;
+  margin: 20px 0px 20px 0px;
+  width: 100%;
+  cursor: pointer;
+  transition: all .1s ease-in-out;
+
+}
+
+.InsightCardMain:hover {
+  box-shadow: 0px 4px 10px 0px rgba(0, 0, 0, 0.15);
+  background-color: #f2f2f1;
+}
+
+.FunctionHeading {
+  color: var(--primary);
+  margin-bottom: 0px !important;
+}
+
+
+.InsightsHeading {
+  color: black;
+  font-family: "Grpahik Regular", sans-serif !important;
+
+}
+
+.Date {
+  color: var(--gray);
+  font-size: var(--f16);
+  font-family: "Grpahik Regular", sans-serif;
+}

@@ -1,0 +1,30 @@
+.notePreview {
+  box-shadow: 0 0px 20px rgba(0, 0, 0, 0.05);
+  background-color: #0d6efd1f;
+
+  .noteHtmlContent {
+    max-height: 200px;
+    overflow: auto;
+
+    &::-webkit-scrollbar {
+      width: 8px;
+    }
+
+    /* Track */
+    &::-webkit-scrollbar-track {
+      background: #f1f1f1;
+    }
+
+    /* Handle */
+    &::-webkit-scrollbar-thumb {
+      background: var(--gray);
+      cursor: pointer;
+      border-radius: 10px;
+    }
+
+    /* Handle on hover */
+    &::-webkit-scrollbar-thumb:hover {
+      background: var(--gray2);
+    }
+  }
+}

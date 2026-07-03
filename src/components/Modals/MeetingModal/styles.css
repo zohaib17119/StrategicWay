@@ -1,0 +1,26 @@
+.custom-content-class {
+    border-radius: 25px;
+  }
+  .custom-input-field {
+    border: none;
+    border-bottom: 1px solid #ced4da;
+  }
+  .custom-input-field:focus {
+    color: #212529;
+    background-color: #fff;
+    outline: 0;
+    box-shadow: none;
+  }
+  .custom-input-field:disabled,
+  .custom-input-field[readonly] {
+    background-color: transparent;
+    opacity: 1;
+  }
+  .custom-input-area:focus {
+    color: #212529;
+    background-color: #fff;
+    border: none;
+    outline: 0;
+    box-shadow: none;
+  }
+  

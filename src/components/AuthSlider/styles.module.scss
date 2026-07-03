@@ -1,0 +1,43 @@
+.authSlider {
+  position: relative;
+  height: 100vh; // Make the container take full height of the screen
+}
+
+.imageLogo {
+  position: absolute;
+  top: 8%;
+  left: 8%;
+  max-width: 50%;
+  max-height: 50%;
+}
+.stretegicLogoStyle {
+  position: absolute;
+  top: 8%;
+  left: 8%;
+  max-width: 25%;
+  max-height: 25%;
+  filter: brightness(0) invert(1);
+}
+
+.backgroundImage {
+  width: 100%;
+  height: 100%;
+  background-size: cover;           /* same as object-fit: cover for bg */
+  background-position: center;
+  background-repeat: no-repeat;
+  background-blend-mode: color, normal; /* gradient blends with image */
+}
+
+@media (max-width: 768px) {
+  .imageLogo {
+    max-width: 70%;
+    max-height: 70%;
+  }
+}
+
+@media (max-width: 480px) {
+  .imageLogo {
+    max-width: 90%;
+    max-height: 90%;
+  }
+}

@@ -1,0 +1,149 @@
+.playerWrapper {
+  position: relative;
+  width: 100%;
+  margin: 0 auto;
+  background: #000;
+  border-radius: 12px;
+  overflow: hidden;
+  height: 100%;
+
+  .controls {
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.25s ease;
+  }
+
+  &:hover .controls {
+    opacity: 1;
+    visibility: visible;
+  }
+}
+
+.showControls {
+  .controls {
+    opacity: 1 !important;
+    visibility: visible !important;
+  }
+}
+
+.video {
+  width: 100%;
+  height: 100%;
+  display: block;
+  background: #000;
+}
+
+/* Controls layout */
+.controls {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: grid;
+  grid-template-columns: 1fr auto auto;
+  grid-template-rows: auto auto;
+  gap: 8px 12px;
+  padding: 10px 12px 12px;
+  background: linear-gradient(180deg,
+      rgba(0, 0, 0, 0) 0%,
+      rgba(0, 0, 0, 0.55) 60%,
+      rgba(0, 0, 0, 0.75) 100%);
+}
+
+/* Progress bar row spans all columns */
+.progressBar {
+  position: relative;
+  grid-column: 1 / 4;
+  height: 12px;
+  display: flex;
+  align-items: center;
+}
+
+.progressTrack {
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: rgba(255, 255, 255, 0.25);
+  border-radius: 999px;
+}
+
+.progressPlayed {
+  position: absolute;
+  left: 0;
+  height: 3px;
+  background: #fff;
+  border-radius: 999px;
+  pointer-events: none;
+}
+
+/* Range input sits on top, transparent */
+.progressInput {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 12px;
+  background: transparent;
+  cursor: pointer;
+  position: relative;
+  z-index: 2;
+  margin: 0;
+  padding: 0;
+}
+
+/* Thumb styling (WebKit) */
+.progressInput::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #fff;
+  border: none;
+  margin-top: -4.5px;
+  /* center over 3px track */
+}
+
+/* Thumb styling (Firefox) */
+.progressInput::-moz-range-thumb {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #fff;
+  border: none;
+}
+
+/* Remove default colored track on Firefox */
+.progressInput::-moz-range-track {
+  background: transparent;
+}
+
+/* Buttons + timer */
+.left,
+.right {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.controls button {
+  border: none;
+  outline: none;
+  background: rgba(255, 255, 255, 0.15);
+  color: #fff;
+  padding: 8px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+
+  &:hover {
+    background: rgba(255, 255, 255, 0.25);
+  }
+}
+
+.timer {
+  color: #fff;
+  font-variant-numeric: tabular-nums;
+  font-size: 14px;
+  opacity: 0.95;
+}

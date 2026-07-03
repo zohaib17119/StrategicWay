@@ -1,0 +1,104 @@
+/* body {
+  overflow: hidden !important;
+} */
+.back-icon {
+  width: 1vw;
+  margin-right: 15px;
+}
+.back-text {
+  color: rgb(175, 44, 41);
+  font-size: var(--f23);
+  cursor: pointer;
+}
+.jobs_preview_container {
+  min-width: 400px;
+  padding: 0px 50px;
+}
+.inner_input_container {
+  width: 100%;
+  height: 50px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+}
+.form-control{
+  border-radius: 10px;
+  padding: 8px 15px;
+}
+.jobs_assets_upload_buttons {
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  align-items: flex-start;
+}
+.jobs_submit_buttons {
+  width: 100%;
+  margin-top: 20px;
+  margin-left: -50px;
+  height: 100px;
+
+}
+.job_save {
+  height: 40px;
+  width: auto;
+  margin: 5px;
+  padding: 0px 35px;
+  border: none;
+  background-color: var(--primary);
+  color: white;
+  border-radius: 30px;
+}
+.adjust-overflow{
+  overflow-x: scroll;
+}
+.adjust-overflow .jobs_preview_container{
+  padding-right: 70px;
+}
+
+.preview_form::-webkit-scrollbar-track {
+  border-radius: 10px;
+  background-color: transparent;
+}
+.preview_form::-webkit-scrollbar {
+  width: 2px;
+  height: 10px;
+  background-color: transparent;
+}
+.preview_form::-webkit-scrollbar-thumb {
+  width: 100px;
+  border-radius: 10px;
+  background-color: var(--gray);
+}
+.preview_form::-webkit-scrollbar-thumb:hover {
+  background-color: var(--primary);
+}
+@media (max-width: 1200px) {
+
+  .back-icon {
+    width: 1.6vw;
+    margin-right: 15px;
+  }
+  .image-logo {
+    width: 16vw;
+  }
+  
+}
+@media (max-width: 800px) {
+
+  .back-icon {
+    width: 1.8vw;
+    margin-right: 15px;
+  }
+  
+  
+}
+@media (max-width: 600px) {
+
+  .back-icon {
+    width: 2.2vw;
+    margin-right: 15px;
+  }
+  
+}

@@ -1,0 +1,91 @@
+.AddGoalModal {
+  max-width: 500px;
+}
+
+.AddGoalModalBody {
+  padding: 30px;
+  border: none;
+  border-radius: 20px;
+}
+
+.SearchInput {
+  width: 100%;
+  border: none;
+  padding: 10px 5px;
+  font-size: var(--f16) !important;
+  border-bottom: 1px solid gray;
+  color: #000;
+  cursor: pointer;
+
+}
+
+.SearchInput::placeholder {
+  font-size: var(--f16) !important;
+}
+
+.UploadFileMain {
+  width: 100%;
+  height: 220px;
+  border-style: dashed;
+  border-color: var(--primary);
+  border-radius: 15px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin-top: 25px;
+  cursor: pointer;
+}
+
+.UploadFileText {
+  color: gray;
+  font-family: "Grpahik Light", sans-serif;
+  font-size: var(--f14) !important;
+}
+
+.UploadButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.562rem 1.75rem;
+  height: 1.875rem;
+  font-size: 1.25rem;
+  border-radius: 1.875rem;
+  background-color: var(--primary);
+  color: white;
+  border: none;
+  font-family: "Grpahik Regular", sans-serif;
+  cursor: pointer;
+  gap: 10px;
+
+}
+
+.UploadiFileMainWrapper {
+  margin-top: 15px;
+  width: 200px;
+  height: 170px;
+  margin-right: 10px;
+  display: inline-block;
+  position: relative;
+}
+
+.UploadiFileMainWrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.UploadiFileMainWrapper svg {
+  position: absolute;
+  top: 5px;
+  right: -5px;
+  background-color: var(--secondary);
+  color: #fff;
+  padding: 2px;
+  border-radius: 50%;
+  width: 20px;
+  cursor: pointer;
+  height: 20px;
+}
+
+

@@ -1,0 +1,397 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.arrow_container {
+  width: 160px;
+  height: 160px;
+  background-color: transparent;
+  position: absolute;
+  z-index: 9;
+  top: 67px;
+  left: 67px;
+}
+.diter{
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  input{
+    height: 30px;
+    width: 50%;
+    padding: 3px ;
+    border-radius: 5px;
+    border: 1px solid #868686;
+    padding-left: 5px;
+    font-size: var(--f12);
+    color: #000000;
+    font-weight: 500;
+    outline: none;
+  }
+}
+.arrow_wrapper {
+  width: 160px;
+  height: 160px;
+  background-color: transparent;
+  position: relative;
+  transition: all 0.4s;
+}
+
+.arrow {
+  width: 0;
+  height: 0;
+  border-left: 20px solid transparent;
+  border-right: 20px solid transparent;
+  border-bottom: 37px solid #ffffff;
+  position: absolute;
+  top: 38px;
+  left: -52px;
+  transform: rotate(270deg);
+}
+
+.nps_meter_value {
+  position: absolute;
+  z-index: 15;
+}
+
+.meter_element_rect_left {
+  position: absolute;
+  background: #000000;
+  width: 128px;
+  height: 65px;
+  top: 82px;
+  left: -48px;
+  transform: rotate(20deg);
+  border-top: 2px solid white;
+}
+
+.meter_element_rect_right {
+  position: absolute;
+  background: var(--primary);
+  width: 128px;
+  height: 65px;
+  top: 82px;
+  right: -48px;
+  transform: rotate(-20deg);
+  border-top: 2px solid white;
+}
+
+.meter_label {
+  font-size: 13px;
+  position: absolute;
+  color: #000000;
+}
+
+.Nps_one {
+  bottom: 0;
+  left: 50px;
+}
+
+.Nps_two {
+  bottom: 58%;
+  left: 3px;
+}
+
+.Nps_three {
+  bottom: 55%;
+  right: -85px;
+  color: #F5A41D !important;
+}
+
+.Nps_three .company_name {
+  color: #929292;
+  font-size: 14px;
+}
+
+.Nps_four {
+  bottom: 25%;
+  right: -60px;
+  color: #8EB7C1 !important;
+}
+
+.Nps_four .company_name {
+  font-size: 14px;
+  color: #929292 !important;
+}
+
+.Nps_five {
+  bottom: 0;
+  right: 50px;
+}
+
+.arrow_new {
+  position: absolute;
+  top: -8px;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 0;
+  height: 0;
+  border-left: 11px solid transparent;
+  border-right: 11px solid transparent;
+  border-bottom: 18px solid #fff;
+  /* Adjust the color and size as needed */
+  border-top: none;
+  z-index: 12;
+  box-shadow: 0px 1px 10px #0000000f;
+}
+
+.arrow_new_container {
+  width: 140px;
+  height: 140px;
+  background-color: white;
+  z-index: 10;
+  border-radius: 90%;
+  position: relative;
+
+  display: flex;
+  flex-direction: column;
+  align-content: center;
+  justify-content: center;
+  align-items: center;
+  border: 1px solid #efefef;
+  cursor: pointer;
+  transform: rotate(45deg);
+}
+
+.arrow-pointer {
+  position: relative;
+  width: 0;
+  height: 0;
+  border-left: 10px solid transparent;
+  /* Adjust the size of the arrow */
+  border-right: 10px solid transparent;
+  border-bottom: 15px solid #007bff;
+  /* Adjust the color of the arrow */
+
+  /* Optional: Set the position and adjust as needed */
+  margin-left: 50px;
+  margin-top: 20px;
+}
+
+.speed-0 {
+  transform: rotate(0deg);
+}
+
+.speed-50 {
+  transform: rotate(50deg);
+}
+
+.speedometer__container__center__circle {
+  z-index: 1;
+}
+
+.speedometer__container__wrapper {
+  width: 300px;
+  margin: auto;
+  border: 0px solid #fff;
+  border-radius: 50%;
+  position: relative;
+}
+
+.speedometer__container {
+  width: 240px;
+  height: 230px;
+  border: 0px solid #fff;
+  border-radius: 100%;
+  margin: 10px auto;
+  position: relative;
+}
+
+.speedometer__container__center__point {
+  width: 20px;
+  height: 20px;
+  background-color: black;
+  border-radius: 50%;
+  position: absolute;
+  top: 137px;
+  left: 137px;
+}
+
+.speedometer__container__center__wrapper {
+  width: 150px;
+  height: 150px;
+  background-color: white;
+  z-index: 10;
+  border-radius: 100%;
+  position: absolute;
+  top: 18%;
+  left: 20%;
+  display: flex;
+  flex-direction: column;
+  align-content: center;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+
+  h3 {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    font-size: var(--f40);
+    letter-spacing: -3.2px;
+    color: #000000;
+    line-height: 0.7;
+    font-weight: 500;
+  }
+
+  h2 {
+    text-align: center;
+    font-size: 26px;
+    letter-spacing: -1.3px;
+    color: #000000;
+  }
+}
+
+
+.cone_red {
+  width: 0px;
+  height: 0;
+  border-left: 90px solid transparent;
+  border-right: 90px solid transparent;
+  border-top: 145px solid #bb151d;
+  border-radius: 50%;
+  top: 7px;
+  left: -16px;
+  transform: rotate(318deg);
+  position: absolute;
+}
+
+.cone_yellow {
+  width: 0px;
+  height: 0;
+  border-left: 70px solid transparent;
+  border-right: 70px solid transparent;
+  border-top: 125px solid #f3a31f;
+  border-radius: 50%;
+  top: -5px;
+  right: 11px;
+  transform: rotate(23deg);
+  position: absolute;
+}
+
+.cone_blue {
+  width: 0px;
+  height: 0;
+  border-left: 70px solid transparent;
+  border-right: 70px solid transparent;
+  border-top: 125px solid #2494ac;
+  border-radius: 50%;
+  top: 70px;
+  right: -18px;
+  transform: rotate(120deg);
+  position: absolute;
+}
+
+.cone_black {
+  width: 0px;
+  height: 0;
+  border-left: 70px solid transparent;
+  border-right: 70px solid transparent;
+  border-top: 125px solid #000000;
+  border-radius: 50%;
+  top: 70px;
+  left: -18px;
+  transform: rotate(-120deg);
+  position: absolute;
+}
+
+.cone_white_bottom {
+  width: 0px;
+  height: 0;
+  border-left: 90px solid transparent;
+  border-right: 90px solid transparent;
+  border-top: 145px solid #fff;
+  border-radius: 50%;
+  top: 120px;
+  left: 60px;
+  transform: rotate(180deg);
+  position: absolute;
+  z-index: 0;
+}
+
+.circle-container {
+  height: 230px;
+  border-radius: 100%;
+  position: relative;
+  overflow: hidden;
+}
+
+.quarter_rec {
+  width: 34%;
+  height: 50%;
+  position: absolute;
+}
+
+.quarter_rec:nth-child(1) {
+  top: 50%;
+  left: -1px;
+  transform: translate(-1px, -1px);
+  background-color: var(--dark-secondary);
+  height: 25%;
+  z-index: 1;
+}
+.quarter_rec:nth-child(2) {
+  top: 0;
+  left: -1%;
+  transform: translate(-1px, -1px);
+  background-color: var(--secondary);
+  height: 100%;
+  width: 102%;
+}
+.quarter_rec:nth-child(3) {
+  bottom: 0%;
+  left: 0;
+  transform: translate(-1px, -1px);
+  background-color: var(--black);
+  height: 25%;
+}
+
+.quarter_rec:nth-child(4) {
+  bottom: 0%;
+  left: 50%;
+  transform: translate(-1px, -1px);
+  background-color: var(--primary);
+}
+
+/* Optional: Add styling for a 1px border between quarter_recs */
+.quarter_rec::after {
+  content: "";
+  position: absolute;
+  width: 2px;
+  height: 100%;
+  background-color: #fff;
+  /* Set the border color */
+}
+
+.quarter_rec::before {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 1px;
+  background-color: #fff;
+  /* Set the border color */
+}
+
+.score {
+  gap: 0.5rem;
+
+  .BulletLabel {
+    .scoreFontSize {
+      font-size: var(--f12);
+    }
+
+  }
+}
+
+@media (max-width: 1143px) {
+  .score {
+    gap: 0.3rem;
+
+    .BulletLabel {
+      .scoreFontSize {
+        font-size: var(--f10);
+      }
+    }
+  }
+}

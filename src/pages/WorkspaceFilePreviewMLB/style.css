@@ -1,0 +1,369 @@
+.workspacesfile_wapper {
+    width: 100% !important;
+}
+
+.workspace_file_main_wrapper {
+    display: flex;
+}
+
+.workspace_file_header {
+    width: 100%;
+}
+
+.inner_wepper {
+    width: 100%;
+    display: flex;
+}
+
+.workspacesfilepng_section {
+    width: 70%;
+}
+
+.workspacesfilepng_section img {
+    height: 550px;
+    object-fit: cover;
+}
+
+/* .workspaces_preview_main {
+    height: 60vh;
+    height: 540px;
+} */
+
+.workspaces_preview_main audio {
+    width: 100%;
+}
+
+.workspaces_preview_main video,
+.workspaces_preview_main img {
+    height: 100%;
+    width: 100%;
+    object-fit: contain;
+}
+
+.grid_main_div {
+    height: 60vh;
+    width: 50vw;
+    display: grid;
+}
+
+.grid_main_div form {
+    height: 100%;
+    width: 100%;
+    display: grid;
+    grid-template-columns: 16.66% 16.66% 16.66% 16.66% 16.66% 16.66%;
+    grid-template-rows: 16.66% 16.66% 16.66% 16.66% 16.66% 16.66%;
+    position: relative;
+}
+
+.grid_div {
+    height: 100%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.red_dot {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background-color: red;
+    border: 2px solid white;
+    position: fixed;
+
+}
+
+.red_dot>title {
+    width: 100px;
+    background-color: violet;
+}
+
+.tag_input {
+    width: 150px;
+    height: 25px;
+    padding: 0;
+    background-color: white;
+    border-radius: 5px;
+    color: gray;
+    outline: none;
+    border: none;
+
+}
+
+
+.workspacesfilepng_viewer {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+.workspacesfilepng_viewer .css-1ytufz-MuiAvatarGroup-root {
+    display: flex;
+    justify-content: start;
+}
+
+.workspacesfilepng_viewer .css-1ytufz-MuiAvatarGroup-root .css-sxh3gq-MuiAvatar-root-MuiAvatarGroup-avatar {
+    width: 25px !important;
+    height: 25px !important;
+    font-size: var(--f15);
+}
+
+.workspacesfilepng_viewer .css-1ytufz-MuiAvatarGroup-root .css-2s90m6-MuiAvatar-root {
+
+    width: 25px !important;
+    height: 25px !important;
+    font-size: var(--f15);
+}
+
+.viewer1 {
+    height: 1.875rem;
+    width: 1.875rem;
+    border-radius: 50%;
+    position: absolute;
+}
+
+.viewer2 {
+    height: 1.875rem;
+    width: 1.875rem;
+    border-radius: 50%;
+    margin-right: -10px;
+    position: relative;
+}
+
+.viewer2 img {
+    height: 100%;
+    width: 100%;
+    border-radius: 50%;
+}
+
+.viewer3 {
+    height: 1.875rem;
+    width: 1.875rem;
+    border-radius: 50%;
+    margin-right: -0.625rem;
+    position: relative;
+}
+
+.viewer3 img {
+    height: 100%;
+    width: 100%;
+    border-radius: 50%;
+}
+
+.viewer4 {
+    height: 1.875rem;
+    width: 1.875rem;
+    border-radius: 50%;
+    margin-right: -0.625rem;
+    position: relative;
+}
+
+.viewer4 img {
+    height: 100%;
+    width: 100%;
+    border-radius: 50%;
+}
+
+.viewer5 {
+    height: 1.875rem;
+    width: 1.875rem;
+    border-radius: 50%;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: black;
+}
+
+.viewer5 p {
+    color: white;
+}
+
+.workspacesfilepng_like svg {
+    font-size: var(--f24);
+    margin-right: 6px;
+}
+
+.workspace_file_zoom svg {
+    color: var(--white);
+    font-size: var(--f24);
+    margin-left: 5px;
+}
+
+.workspacesfile_fullScreen svg {
+    color: var(--white);
+    font-size: var(--f24);
+    margin-left: 6px;
+}
+
+.workspacesfile_download svg {
+    color: var(--white);
+    font-size: var(--f24);
+
+}
+
+
+.comment_section {
+    width: 30%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.comment_section a {
+    width: 95%;
+}
+
+.chat_Section {
+    margin-top: 20px;
+    width: 100%;
+}
+
+.calling_Section {
+    width: 300px;
+    height: 80px;
+    margin-top: 30px;
+    display: flex;
+    z-index: 0;
+}
+
+.call_img1 {
+    width: 50%;
+    height: 100%;
+}
+
+.call_img1 img {
+    width: 100%;
+    height: 100%;
+}
+
+.call_img2 {
+    width: 50%;
+    height: 100%;
+}
+
+.call_img2 img {
+    width: 100%;
+    height: 100%;
+}
+
+.annotation_tooltip {
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    background-color: red;
+}
+
+
+
+
+.add_cont_text svg {
+    color: var(--white);
+}
+
+.add_cont_text:hover {
+    color: var(--secondary);
+}
+
+.workspace_file_footer {
+    display: flex;
+    text-align: center;
+    align-items: center;
+    justify-content: space-between;
+    background-color: var(--black);
+    padding: 5px 30px;
+    min-height: 41px;
+}
+
+.workspace_file_footer p {
+    color: var(--white);
+    font-family: "Grpahik Medium", sans-serif;
+
+}
+
+.workSpacePrevHeader {
+    margin-bottom: 10px;
+}
+
+.workSpacePrevHeader .backToFiles {
+    color: var(--primary);
+
+}
+
+.workSpacePrevHeader .backToFiles svg {
+    color: var(--primary);
+}
+
+.contributor_avatar {
+    height: 29px;
+    width: 29px;
+
+    p {
+        font-size: var(--f12);
+    }
+}
+
+.customSwitchLabel {
+    width: 34px !important;
+    height: 19px !important;
+    background: #dcdfe4 !important;
+}
+
+.customSwitchLabelActive {
+    background: var(--primary) !important;
+}
+
+.customSwitchButtonClasses {
+    width: 14px !important;
+    height: 14px !important;
+}
+
+.annotation-wrapper>.react-transform-wrapper,
+.react-transform-component {
+    width: 100% !important;
+}
+
+/* .annotation-wrapper div{
+    height: 100%
+} */
+
+
+.modal-fullscreen-container {
+    text-align: center;
+    width: 100%;
+    height: 80vh;
+    object-fit: "cover";
+}
+
+.modal-image {
+    height: 100%
+}
+
+
+
+.bottomMenuOptionBtn .dropdown-toggle{
+    box-shadow: none;
+}
+.bottomMenuOptionBtn .dropdown-toggle::after{
+    display: none;
+}
+
+
+.workspaceAddNotesModalMain .modal-dialog{
+    max-width: 650px;
+}
+.text-icon {
+    border: 1px solid black;
+    padding: 0px 3px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 18px;
+    width: 21px;
+    margin-left: -5px;
+}
+
+
+.annotation-wrapper img{
+    height: 100% !important
+}

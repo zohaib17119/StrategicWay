@@ -1,0 +1,189 @@
+.EmployeeAuditBoxMainWrapper {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 20px;
+    padding: 20px 0;
+
+}
+
+.EmployeeAuditIcon {
+    width: 55px;
+    display: flex;
+    justify-content: center;
+    margin-top: 15px;
+
+    img {
+        width: 40px;
+    }
+    @media (max-width:600px) {
+        display: none;
+    }
+}
+
+.EmployeeAuditBoxMain {
+    width: calc(100% - 55px);
+
+    @media (max-width:600px) {
+        width: 100%;
+    }
+}
+
+.EmployeeAuditHeadingMain {
+    padding: 20px 30px;
+    margin: 0 0 20px;
+    background-color: #efefef;
+    filter: drop-shadow(0 3px 6px #efefef);
+}
+
+.EmployeeAuditQuestionBoxText {
+    margin: 0 0 20px;
+
+    p {
+        padding: 10px 30px;
+        font-size: var(--f16);
+        font-family: "Grpahik Regular", sans-serif;
+        color: var(--eirie-black);
+        white-space: pre-line;
+    }
+}
+
+.EmployeeAuditAnswerBoxMain {
+    margin: 10px 0px;
+    max-width: 300px;
+    flex: 0 0 100%;
+    width: 100%;
+    background: var(--white);
+    padding: 30px;
+    box-shadow: 0px 3px 6px #efefef;
+    border-radius: 11px;
+}
+
+.AnswerHeading {
+    text-align: center;
+    border-bottom: 1px solid #efefef;
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+}
+
+.RadioAnswerBox {
+    ul {
+        display: flex;
+        gap: 10px;
+        align-items: center;
+        padding: 10px 22px;
+    }
+
+    li {
+        display: inline-flex;
+        gap: 10px;
+        align-items: center;
+
+        label {
+            margin: 0;
+            font-size: var(--f14);
+            color: var(--gray);
+            padding: 0;
+            cursor: pointer;
+            font-family: "Grpahik Regular", sans-serif;
+        }
+    }
+}
+
+@media (max-width: 660px) {
+    .RadioAnswerBox {
+        ul {
+            gap: 4px;
+            padding: 10px 10px;
+        }
+
+        li {
+            gap: 8px;
+
+            label {
+                font-size: 12px;
+            }
+        }
+    }
+}
+
+@media (max-width: 620px) {
+    .RadioAnswerBox {
+        li {
+            label {
+                font-size: 10px;
+            }
+        }
+    }
+}
+
+@media (max-width: 600px) {
+    .RadioAnswerBox {
+        ul {
+            gap: 4px;
+            padding: 10px 2px;
+        }
+    }
+}
+
+.SubHeading {
+    font-size: var(--f16);
+    font-family: "Grpahik Regular", sans-serif;
+    color: var(--black);
+    margin: 0;
+    text-align-last: left;
+}
+
+.OuterContainerEmployeeAudit {
+    margin-left: 75px;
+    padding: 15px 60px;
+    background-color: #efefef;
+     @media (max-width:600px) {
+      margin: 0;  
+    }
+    @media (max-width:500px) {
+      padding: 15px 35px;  
+    }
+    @media (max-width:400px) {
+      padding: 15px 10px;  
+    }
+    @media (max-width:350px) {
+      margin-left: 0;
+    }
+}
+
+.EmployeeAuditAnswerBoxMainWrapper {
+    overflow-x: auto;
+    padding: 10px !important;
+    display: flex;
+    background-color: #efefef;
+    filter: drop-shadow(0 3px 6px #efefef);
+    gap: 20px;
+}
+
+@media (min-width: 1800px) {
+    .EmployeeAuditAnswerBoxMainWrapper {
+        justify-content: space-between;
+    }
+}
+
+.EmployeeAuditAnswerBoxMainWrapper::-webkit-scrollbar {
+    width: 2px;
+    height: 6px;
+
+}
+
+.EmployeeAuditAnswerBoxMainWrapper::-webkit-scrollbar-track {
+    border-radius: 10px;
+    background-color: var(--white);
+    margin: 0px 180px;
+}
+
+.EmployeeAuditAnswerBoxMainWrapper::-webkit-scrollbar-thumb {
+    background-color: var(--gray);
+    border-radius: 10px;
+}
+
+.EmployeeAuditAnswerBoxMainWrapper::-webkit-scrollbar-thumb:hover {
+    background-color: var(--primary) !important;
+}

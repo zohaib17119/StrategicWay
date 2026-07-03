@@ -1,0 +1,13 @@
+.mentorMenteeCardMain{
+    padding: 15px;
+    border-radius: 10px;
+    .mentorHeading{
+        text-transform: uppercase;
+    }
+    .mentorDetailMain{
+        gap: 10px;
+        .mentorNameDesg{
+            width: calc(100% - 80px);
+        }
+    }
+}

@@ -1,0 +1,42 @@
+
+.modalBody {
+  border-radius: 10px;
+  padding: 0.8rem;
+  .modal-body {
+    padding-top: 0;
+  }
+}
+.mainHEading{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 20px;
+}
+.convertSection {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  margin-bottom: 20px;
+}
+
+.dollarsInput,
+.pointsInput {
+  outline: none;
+  border: none;
+  border-bottom: 2px solid var(--gray);
+  width: 120px;
+}
+
+.equalsSign {
+  font-size: 1.5em;
+  margin-top: 40px;
+  margin-right: 30px;
+}
+
+.uploadPostBtn {
+  margin-top: 40px;
+  display: flex;
+  justify-content: space-around;
+}
+
+

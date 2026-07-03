@@ -1,0 +1,73 @@
+.chatSection {
+  width: 100%;
+  height: 200px; // Adjust height as needed
+  margin-bottom: 50px;
+  margin-top: 70px;
+
+  .chartContainer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 100%;
+  }
+
+  .chartList {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 100%;
+
+    .AlignTheDots {
+      display: flex;
+      align-items: center;
+      margin-bottom: 15px;
+
+      h4 {
+        max-width: 250px;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+    }
+
+    .chartColor1 {
+      width: 15px;
+      height: 15px;
+      background-color: var(--primary);
+      margin: 5px;
+      border-radius: 50%;
+    }
+
+    .chartColor2 {
+      width: 15px;
+      height: 15px;
+      background-color: #f5a41d;
+      margin: 5px;
+      border-radius: 50%;
+    }
+
+    .chartColor3 {
+      width: 15px;
+      height: 15px;
+      background-color: #000;
+      margin: 5px;
+      border-radius: 50%;
+    }
+
+    .chartColor4 {
+      width: 15px;
+      height: 15px;
+      background-color: #233849;
+      margin: 5px;
+      border-radius: 50%;
+    }
+
+    .f15 {
+      font-size: 15px;
+    }
+  }
+}
+
+.respCount {
+  min-height: 200px; // Adjust height as needed
+}

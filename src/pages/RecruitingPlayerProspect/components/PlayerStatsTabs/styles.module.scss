@@ -1,0 +1,32 @@
+.rating-tab-section {
+    .nav-tabs {
+        border-bottom: 1px solid #ddd;
+
+        .nav-link {
+            border: none;
+            border-bottom: 1px solid transparent;
+            margin-bottom: -1px;
+
+            &.active {
+                border-bottom: 2px solid blue;
+            }
+        }
+    }
+}
+.teamHeading{
+    text-transform: capitalize;
+    padding-bottom: 10px;
+}
+.InboxTaskTabMain {
+    margin-top: 5px;
+    background-color: white;
+    .InboxTaskNavigationMain {
+        display: flex;
+        align-items: end;
+        justify-content: space-between;
+        gap: 0px 9px;
+    }
+}
+.addPaddingLeftVideos{
+    padding-left: 20px;
+}

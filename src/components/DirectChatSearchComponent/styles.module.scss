@@ -1,0 +1,112 @@
+.DirectChatSearchMain {
+  display: flex;
+  align-items: center;
+  width: 100% !important;
+  padding: 10px 20px;
+  transition: all ease-in-out;
+  transition-duration: 100ms;
+}
+
+.DirectChatSearchMain:hover {
+  background-color: #F4F9FC;
+  border-radius: 10px;
+  width: 100% !important;
+}
+
+.SearchedIcon {
+  color: var(--gray) !important;
+  margin-left: 10px;
+}
+
+.ChatSearchInput {
+  margin-left: 10px;
+  width: 100% !important;
+
+  input {
+    display: block;
+    width: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: var(--f16);
+    font-family: 'Grpahik regular', sans-serif;
+  }
+
+  input[type="search"]::-ms-clear {
+    display: none;
+    width: 0;
+    height: 0;
+  }
+
+  input[type="search"]::-ms-reveal {
+    display: none;
+    width: 0;
+    height: 0;
+  }
+
+  input::-webkit-search-decoration,
+  input::-webkit-search-cancel-button,
+  input::-webkit-search-results-button,
+  input::-webkit-search-results-decoration {
+    display: none;
+  }
+
+  input::-ms-clear {
+    display: none;
+    width: 0;
+    height: 0;
+  }
+
+  input::-ms-reveal {
+    display: none;
+    width: 0;
+    height: 0;
+  }
+
+  input {
+    &::placeholder {
+      font-family: 'Grpahik regular', sans-serif;
+      font-weight: 400;
+      font-size: var(--f14);
+    }
+  }
+}
+
+@mixin keyframes($name) {
+  @keyframes #{$name} {
+    @content;
+  }
+}
+
+@mixin animate($animation, $duration, $method, $times) {
+  & {
+    animation: $animation $duration $method $times;
+  }
+}
+
+.loadingSpinner {
+  @include keyframes(rotateContinous) {
+    from {
+      transform: rotate(0deg);
+    }
+
+    to {
+      transform: rotate(360deg);
+    }
+  }
+
+  @include animate(rotateContinous, 2s, linear, infinite);
+}
+
+.DropdownBoxMain {
+  background-color: #ffffff;
+  box-shadow:0px 2px 28px -15px #07040473;
+  padding: 25px;
+  border-radius: 20px;
+}
+
+.NoResultFound {
+  text-align: center;
+  font-family: 'Grpahik regular', sans-serif;
+  font-size: var(--f14);
+}

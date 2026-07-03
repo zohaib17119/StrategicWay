@@ -1,0 +1,147 @@
+.campaign_brand_data {
+
+    .label {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        color: var(--white);
+        background-color: var(--secondary);
+        border: 2px solid var(--secondary);
+        border-radius: 50px;
+        text-align: center;
+        transition: all 0.5s ease-in-out;
+        font-family: "Grpahik Medium", sans-serif;
+        padding: 2px 10px;
+        font-size: var(--f12);
+    }
+
+
+
+}
+
+.chip {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--white);
+    background-color: var(--primary);
+    border: 2px solid var(--primary);
+    border-radius: 50px;
+    text-align: center;
+    transition: all 0.5s ease-in-out;
+    font-family: "Grpahik Medium", sans-serif;
+    padding: 2px 10px;
+    font-size: var(--f14);
+}
+
+.text_completed {
+    color: var(--green);
+}
+
+.subHeadingText {
+    font-size: 20px !important;
+}
+
+.addMarginTopForGraphFields {
+    margin-top: 100px
+}
+
+.alignTheDateWidgetsDate {
+    display: flex;
+    flex-direction: row;
+    align-items: end;
+    justify-content: flex-end;
+
+    .dateInpMain {
+        display: flex;
+        max-width: 260px;
+        overflow: hidden;
+        text-align: center;
+        position: relative;
+        justify-content: space-between;
+
+        .dateFormateStart,
+        .dateFormateEnd {
+            border: none;
+            background-color: transparent;
+            appearance: none;
+            font-size: 12px;
+            color: var(--primary);
+            font-family: "Grpahik Regular", sans-serif;
+        }
+
+        .dateFormateEnd {
+            margin-right: 23px;
+        }
+
+        .dateFormateStart {
+            margin-right: 25px;
+        }
+    }
+}
+
+.alignTheDateWidgetsIcon {
+    display: flex;
+    flex-direction: row;
+    align-items: end;
+    justify-content: flex-end;
+
+    .marginBottomOfDateIcon {
+        margin-bottom: 0.2rem;
+    }
+}
+
+.headingAndBtn {
+    display: flex;
+    align-items: center;
+}
+
+.headingAndBtnSideBarOpen {
+    display: flex;
+    align-items: center;
+    justify-content: start;
+
+}
+
+@media(max-width:991px) {
+    .headingAndBtn {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    .CreateGoalBtnWidth {
+        width: 300px !important;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+}
+
+
+@media(max-width:738px) {
+    .headingAndBtnSideBarOpen {
+        display: flex;
+        flex-direction: column;
+        align-items: start;
+        justify-content: start;
+    }
+
+}
+
+@media(max-width:530px) {
+    .headingAndBtn {
+        display: flex;
+        flex-direction: column;
+        align-items: start;
+        justify-content: start;
+    }
+}
+
+@media (max-width: 1669px) {
+    .alignTheDateWidgetsIcon {
+        .marginBottomOfDateIcon {
+            margin-bottom: 0.5rem;
+        }
+    }
+}

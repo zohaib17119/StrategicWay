@@ -1,0 +1,44 @@
+.MainSectionWrapper {
+  .PresentationMainSectionWrapper {
+    display: flex;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 1rem;
+    height: calc(100vh - 365px); /* Adjust height as needed */
+    overflow-y: auto; 
+    padding: 1rem;
+  }
+  .robiglow {
+    cursor: pointer;
+    position: relative;
+    width: 72px !important;
+    max-height: 72px !important;
+    background-size: 400%;
+    border-radius: 12px;
+    background-color: var(--primary);
+    z-index: 0;
+    border: 2px solid #fff;
+    filter: brightness(1);
+    margin-right: 10px;
+
+    img {
+      width: 70px !important;
+      height: 70px !important;
+    }
+  }
+}
+
+body .MainSectionWrapperBtn.MainSectionBtn {
+  button{
+    width: 524px;
+  }
+}
+
+@media(max-width:1650px){
+    body .MainSectionWrapperBtn.MainSectionBtn {
+      button{
+        width: 60%;
+        min-width: 277px;
+      }
+  }
+}

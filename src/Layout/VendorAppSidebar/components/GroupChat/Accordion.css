@@ -1,0 +1,45 @@
+.accordion-button {
+  padding: 0 !important;
+  background: transparent;
+  background-color: transparent;
+}
+
+.accordion-button::after {
+  background-size: 0.9em;
+  display: none;
+}
+
+.accordion-button:not(.collapsed) {
+  background-color: transparent !important;
+  color: black !important;
+  box-shadow: none !important;
+  padding: 0px !important;
+  margin: 0px !important;
+}
+
+.accordion-button {
+  background-color: transparent !important;
+  color: black !important;
+  box-shadow: none !important;
+  padding: 0px !important;
+  margin: 0px !important;
+}
+
+.accordion-button:not(.collapsed)::after {
+  margin-left: 0;
+}
+
+.accordion-button:focus {
+  border: none !important;
+  box-shadow: none;
+}
+
+.chevron {
+  font-size: 24px !important;
+  color: black !important;
+}
+
+.activeAccordian {
+  background-color: #F1F1F1 !important;
+  border-radius: 10px;
+}

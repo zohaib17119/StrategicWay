@@ -1,0 +1,39 @@
+.workspaceTabHeading {
+    border-bottom: 2px solid #000;
+    padding: 40px 0 0;
+    gap: 40px;
+
+    li {
+        all: unset;
+
+        button {
+            font-family: "Grpahik Regular", sans-serif;
+            letter-spacing: 0;
+            padding: 10px;
+            background-color: transparent !important;
+            border: none !important;
+            color: #000;
+            font-size: var(--f20);
+
+            &:hover {
+                color: var(--secondary);
+            }
+        }
+
+        button.active {
+            color: var(--secondary);
+        }
+    }
+}
+
+.searchBarAfterTabs{
+    position: absolute;
+    top: 18px;
+    right: 10px;
+    width: 350px;
+}
+.paginationWrapper {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+}

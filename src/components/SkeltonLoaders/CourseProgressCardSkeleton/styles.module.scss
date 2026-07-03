@@ -1,0 +1,72 @@
+.courseProgressCard {
+  background: #ffffff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  width: 100%;
+}
+
+.thumbnailWrapper {
+  position: relative;
+  width: 100%;
+  height: 200px;
+  overflow: hidden;
+}
+
+.completionBadge {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  border-radius: 20px;
+  padding: 6px 12px;
+}
+
+.courseDetails {
+  padding: 20px;
+}
+
+.courseInfo {
+  margin-bottom: 16px;
+}
+
+.courseLabel {
+  display: inline-block;
+  border-radius: 12px;
+  margin-bottom: 8px;
+}
+
+.courseTitle {
+  margin-top: 8px;
+}
+
+.instructorInfo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.instructorAvatar {
+  flex-shrink: 0;
+}
+
+.progressBarWrapper {
+  margin-bottom: 16px;
+}
+
+.progressBar {
+  border-radius: 10px;
+}
+
+.lessonProgress {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+  padding: 12px 0 0 0;
+}
+
+.continueButton {
+  border-radius: 30px;
+}
+

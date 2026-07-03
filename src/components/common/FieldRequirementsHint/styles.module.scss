@@ -1,0 +1,112 @@
+.wrap {
+  position: relative;
+  flex-shrink: 0;
+}
+
+.trigger {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  padding: 0;
+  border: 1px solid var(--gray);
+  border-radius: 50%;
+  background: var(--white);
+  color: var(--gray2);
+  cursor: pointer;
+  transition: border-color 0.15s ease, color 0.15s ease, background 0.15s ease, box-shadow 0.15s ease;
+
+  &:hover {
+    border-color: var(--primary);
+    color: var(--primary);
+  }
+
+  &:focus-visible {
+    outline: 2px solid var(--primary);
+    outline-offset: 2px;
+  }
+}
+
+.triggerOpen {
+  border-color: var(--primary);
+  color: var(--primary);
+  background: rgba(13, 148, 136, 0.06);
+}
+
+.triggerIssue {
+  border-color: var(--red);
+  color: var(--red);
+  background: rgba(220, 38, 38, 0.06);
+
+  &:hover {
+    border-color: var(--red);
+    color: var(--red);
+  }
+}
+
+.panel {
+  position: absolute;
+  top: calc(100% + 0.5rem);
+  right: 0;
+  z-index: 50;
+  min-width: min(18rem, calc(100vw - 2rem));
+  max-width: 20rem;
+  padding: 0.875rem 1rem;
+  background: var(--white);
+  border: 1px solid var(--white-ef);
+  border-radius: 0.75rem;
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.08);
+  text-align: left;
+}
+
+.panelTitle {
+  font-family: "Grpahik Regular", sans-serif;
+  font-size: var(--f14);
+  font-weight: 600;
+  color: var(--black);
+  margin: 0 0 0.625rem;
+  letter-spacing: 0.01em;
+}
+
+.list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.item {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+  font-family: "Grpahik Regular", sans-serif;
+  font-size: var(--f13);
+  line-height: 1.35;
+  margin-bottom: 0.4rem;
+  color: var(--black);
+
+  &:last-child {
+    margin-bottom: 0;
+  }
+}
+
+.itemMet {
+  color: var(--primary);
+}
+
+.itemUnmet span:last-child {
+  color: var(--red);
+}
+
+.icon {
+  flex-shrink: 0;
+  margin-top: 0.1rem;
+}
+
+@media (max-width: 400px) {
+  .panel {
+    right: auto;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+}

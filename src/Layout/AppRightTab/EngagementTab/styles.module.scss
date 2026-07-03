@@ -1,0 +1,126 @@
+.EngagementTabMainWrapper {
+    height: calc(100vh - 230px);
+    overflow: scroll;
+}
+
+.robiAIIcon {
+    display: flex;
+    align-items: center;
+    height: 40px;
+    width: 40px;
+}
+
+.FileOptions {
+    margin: 10px 0;
+    display: flex;
+    justify-content: space-between;
+    font-size: var(--f14);
+}
+
+.menuItem {
+    cursor: pointer;
+    border-right: 1px solid var(--gray);
+    padding-right: 10px;
+}
+
+.menuItem:hover {
+    color: var(--secondary);
+}
+
+.robiBlueGif {
+    width: 220px;
+    cursor: pointer;
+}
+
+.RobiAiloading {
+    animation: spin 3s linear infinite;
+}
+
+@keyframes spin {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.ProspectMainWrapper {
+    position: relative;
+    z-index: 1;
+}
+
+.ProspectMainWrapperWithLine::before {
+    content: "";
+    width: 2px;
+    height: calc(100% - 135px);
+    background-color: var(--white-ef);
+    position: absolute;
+    top: 0px;
+    left: 17px;
+    z-index: -1;
+}
+
+.ProspectCardMain {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+}
+
+.ProspectIconMain {
+    min-width: 40px;
+    min-height: 40px;
+    border-radius: 100px;
+    background-color: var(--secondary);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+
+    img {
+        min-width: 30px;
+        min-height: 30px;
+    }
+}
+
+.NotFound {
+    height: calc(100vh - 250px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    color: var(--black);
+    font-family: "Grpahik Regular", sans-serif;
+
+}
+
+.RecommendationScrollBar::-webkit-scrollbar-track,
+.AiRecommendationScrollBar::-webkit-scrollbar-track {
+    -webkit-box-shadow: inset 0 0 6px rgba(0, 0, 0, 0.3);
+    border-radius: 10px;
+    background-color: #F5F5F5;
+}
+
+.RecommendationScrollBar::-webkit-scrollbar,
+.AiRecommendationScrollBar::-webkit-scrollbar {
+    width: 4px;
+    background-color: #F5F5F5;
+}
+
+.RecommendationScrollBar::-webkit-scrollbar-thumb,
+.AiRecommendationScrollBar::-webkit-scrollbar-thumb {
+    border-radius: 10px;
+    -webkit-box-shadow: inset 0 0 6px rgba(0, 0, 0, .3);
+    background-color: #b3afaff3;
+}
+
+.RecommendationScrollBar {
+    height: calc(100vh - 300px) !important;
+}
+
+.AiRecommendationScrollBar {
+    height: calc(100vh - 520px) !important;
+    overflow-y: scroll;
+}

@@ -1,0 +1,126 @@
+.DropdownWrapper {
+  position: relative;
+  display: inline-block;
+  width: 200px;
+}
+
+.DropdownWrapper {
+  button{
+    display: flex;
+    margin: 0; 
+  }
+}
+
+/* Trigger Button */
+.DropdownTrigger {
+  align-items: center;
+  width: 100%;
+  cursor: pointer;
+  gap: 10px;
+  border: 1px solid var(--lightGray);
+  border-radius: 8px;
+  background: var(--white);
+  font-size: var(--f16);
+  font-family: "Graphik Regular", system-ui, sans-serif;
+  width: auto;
+}
+
+.DropdownLabel {
+  flex: 1;
+  text-align: left;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: var(--black);
+  font-family: 'Grpahik Medium', sans-serif;
+  margin-right: 8px;
+}
+
+.DropdownTrigger:hover {
+  border-color: var(--primary);
+  color: var(--primary);
+}
+
+/* Dropdown Menu */
+.DropdownMenu {
+  position: absolute;
+  top: calc(100% + 4px);
+  left: 0;
+  right: 0;
+  background: var(--white);
+  border: 1px solid var(--lightGray);
+  border-radius: 10px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+  max-height: 40vh;
+  overflow-y: auto;
+  z-index: 1000;
+}
+
+/* Scrollbar */
+.DropdownMenu::-webkit-scrollbar {
+  width: 6px;
+}
+.DropdownMenu::-webkit-scrollbar-thumb {
+  background: rgba(136, 136, 136, 0.3);
+  border-radius: 6px;
+}
+
+/* Items */
+.DropdownItem {
+  padding: 10px 12px;
+  font-size: var(--f16);
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.DropdownItem:hover {
+  background: var(--primary);
+  color: var(--white);
+}
+
+.isSelected {
+  background: var(--primary);
+  color: var(--white);
+}
+
+.DropdownEmpty {
+  padding: 10px 12px;
+  text-align: center;
+  color: var(--gray);
+}
+
+@media (max-width: 576px) {
+  .DropdownWrapper {
+    width: 100%;
+  }
+  .DropdownTrigger {
+    font-size: var(--f12);
+    padding: 8px 0;
+    margin: 0 !important;
+  }
+  .DropdownMenu {
+    max-height: 50vh;
+    border-radius: 8px;
+  }
+}
+@media (max-width: 468px) {
+  .DropdownWrapper {
+    width: 100%;
+  }
+  .DropdownTrigger {
+    font-size: var(--f12);
+    padding: 8px 0;
+    margin: 0 !important;
+  }
+  .DropdownMenu {
+    max-height: 30vh;
+    border-radius: 8px;
+  }
+  .DropdownItem {
+    font-size: var(--f12);
+    padding: 4px 5px;
+  }
+ .DropdownLabel {
+  margin-right: 0 !important;
+}
+
+}

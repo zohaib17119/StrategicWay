@@ -1,0 +1,19 @@
+
+.Loader {
+  min-height: 550px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.slidesCount {
+  text-align: center;
+
+  span {
+    padding: 0 10px;
+  }
+}
+.leftBoxesMain{
+  height: 100vh;
+  overflow: scroll;
+}

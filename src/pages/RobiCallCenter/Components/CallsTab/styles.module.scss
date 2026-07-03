@@ -1,0 +1,490 @@
+.callsTabContainer {
+  width: 100%;
+  padding: 0;
+}
+
+.header {
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+
+  @media (max-width: 768px) {
+    flex-direction: column;
+    align-items: flex-start !important;
+  }
+}
+
+.createCallBtn {
+  button {
+    padding: 6px 40px !important;
+    white-space: nowrap;
+
+    @media (max-width: 576px) {
+      padding: 6px 20px !important;
+      font-size: 14px;
+    }
+  }
+
+  p {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin: 0;
+
+    @media (max-width: 576px) {
+      font-size: 16px !important;
+    }
+  }
+
+  .syncText {
+    @media (max-width: 480px) {
+      display: none;
+    }
+  }
+}
+
+.tableWrapper {
+  width: 100%;
+  background: #fff;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  height: 30vh;
+  min-height: 300px;
+  display: flex;
+  flex-direction: column;
+
+  @media (max-width: 768px) {
+    min-height: 250px;
+  }
+
+  @media (max-width: 576px) {
+    min-height: 200px;
+  }
+}
+
+.scrollableDiv {
+  width: 100%;
+  height: 100%;
+  overflow-x: auto;
+  overflow-y: auto;
+  
+  // Custom scrollbar styling for vertical scroll
+  &::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+
+  &::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 4px;
+  }
+
+  &::-webkit-scrollbar-thumb {
+    background: #c1c1c1;
+    border-radius: 4px;
+    
+    &:hover {
+      background: #a8a8a8;
+    }
+  }
+
+  // Firefox scrollbar
+  scrollbar-width: thin;
+  scrollbar-color: #c1c1c1 #f1f1f1;
+}
+
+.table {
+  width: 100%;
+  min-width: 900px;
+  margin-bottom: 0;
+  border-collapse: separate;
+  border-spacing: 0;
+  
+  thead {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: #fff;
+     
+    
+    tr {
+      th {
+        border-top: 2px solid #f2f2f2;
+        border-bottom: 2px solid #f2f2f2 !important;
+      }
+    }
+  }
+
+  .th {
+    padding: 16px 12px;
+    text-align: left;
+    font-weight: 500;
+    white-space: nowrap;
+    vertical-align: middle;
+    font-size: var(--f20);
+
+    &:first-child {
+      padding-left: 20px;
+      border-top-left-radius: 8px;
+    }
+
+    &:last-child {
+      padding-right: 20px;
+      border-top-right-radius: 8px;
+    }
+  }
+
+  tbody {
+    tr {
+      transition: background-color 0.2s ease;
+      border-bottom: 1px solid #e9ecef;
+
+      &:hover {
+        background-color: #f8f9fa;
+      }
+
+      &:last-child {
+        border-bottom: none;
+      }
+    }
+  }
+
+  .td {
+    padding: 16px 12px;
+    vertical-align: middle;
+    white-space: nowrap;
+
+    &:first-child {
+      padding-left: 20px;
+    }
+
+    &:last-child {
+      padding-right: 20px;
+    }
+  }
+}
+
+.nameCell {
+  font-weight: 500;
+  color: #212529;
+  display: inline-block;
+  max-width: 150px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.recordingCell {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.actionLink {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+  transition: opacity 0.2s ease;
+  font-size: 14px;
+  white-space: nowrap;
+
+  &:hover {
+    opacity: 0.8;
+  }
+
+  svg {
+    font-size: 16px;
+  }
+}
+
+.deleteIcon {
+  cursor: pointer;
+  font-size: 16px;
+  transition: all 0.2s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6px;
+  border-radius: 4px;
+
+  &:hover {
+    background-color: rgba(220, 53, 69, 0.1);
+    transform: scale(1.1);
+  }
+}
+
+.noData {
+  padding: 40px 20px !important;
+  font-size: 16px;
+}
+
+.warning {
+  color: #dc3545;
+  font-weight: 500;
+}
+
+// Filter styles
+.status {
+  width: 100% !important;
+
+  @media (min-width: 769px) {
+    width: 90% !important;
+  }
+}
+
+.moonthFilter {
+  input {
+    width: 100% !important;
+
+    @media (min-width: 769px) {
+      width: 90% !important;
+    }
+  }
+}
+
+.SurveyInputMonthDate {
+  border-radius: 10px;
+  border: 1px solid #929292;
+  padding: 9px 15px;
+  font-size: var(--f16);
+  font-family: "Grpahik Regular", sans-serif;
+  width: 100%;
+  
+  @media (max-width: 576px) {
+    padding: 8px 12px;
+    font-size: 14px;
+  }
+}
+
+// Responsive adjustments
+@media (max-width: 1200px) {
+  .table {
+    min-width: 800px;
+  }
+
+  .nameCell {
+    max-width: 120px;
+  }
+}
+
+@media (max-width: 992px) {
+  .table {
+    min-width: 750px;
+  }
+
+  .th,
+  .td {
+    padding: 12px 10px;
+    font-size: 14px;
+  }
+
+  .recordingCell {
+    gap: 12px;
+  }
+}
+
+@media (max-width: 768px) {
+  .table {
+    min-width: 700px;
+  }
+
+  .th,
+  .td {
+    padding: 10px 8px;
+    font-size: 13px;
+
+    &:first-child {
+      padding-left: 12px;
+    }
+
+    &:last-child {
+      padding-right: 12px;
+    }
+  }
+
+  .nameCell {
+    max-width: 100px;
+  }
+
+  .actionLink {
+    font-size: 13px;
+
+    svg {
+      font-size: 14px;
+    }
+  }
+}
+
+@media (max-width: 576px) {
+  .table {
+    min-width: 650px;
+  }
+
+  .th,
+  .td {
+    padding: 8px 6px;
+    font-size: 12px;
+  }
+
+  .nameCell {
+    max-width: 80px;
+  }
+
+  .recordingCell {
+    gap: 8px;
+  }
+
+  .actionLink {
+    font-size: 12px;
+
+    svg {
+      font-size: 13px;
+    }
+
+    span {
+      display: none; // Hide text on very small screens, show only icons
+    }
+  }
+
+  .deleteIcon {
+    font-size: 14px;
+    padding: 4px;
+  }
+}
+
+// Additional styles from RobiCallsTable
+.AddScrollbarInTable {
+  padding: 0px 15px 0px 0px;
+  overflow-x: scroll;
+  scrollbar-width: 100;
+  min-width: 600px;
+  margin-top: 10px;
+  margin-left: 20px;
+}
+
+.AddScrollbarInTable::-webkit-scrollbar-track {
+  border-radius: 10px;
+  background-color: transparent;
+}
+
+.AddScrollbarInTable::-webkit-scrollbar {
+  width: 100px;
+  height: 10px;
+  background-color: transparent;
+}
+
+.AddScrollbarInTable::-webkit-scrollbar-thumb {
+  width: 100px;
+  border-radius: 10px;
+  background-color: var(--gray);
+}
+
+.AddScrollbarInTable::-webkit-scrollbar-thumb:hover {
+  background-color: var(--primary);
+}
+
+.AlignTheIconAndHeading {
+  display: flex;
+  align-items: center;
+}
+
+.StatusFilterCircle {
+  height: 10px;
+  width: 10px;
+  border-radius: 50%;
+  background-color: var(--primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Roboto Medium", sans-serif;
+  font-size: var(--f14);
+  margin-right: 8px;
+}
+
+.TableMainWrapper {
+  width: 100%;
+  margin: 15px 0px 15px 0px;
+  overflow-x: auto;
+
+  table {
+    width: 100%;
+    min-width: 900px;
+
+    @media (max-width: 768px) {
+      min-width: 700px;
+    }
+
+    @media (max-width: 576px) {
+      min-width: 600px;
+    }
+
+    thead {
+      border-top: 2px solid #f2f2f2;
+      border-bottom: 2px solid #f2f2f2;
+
+      tr {
+        th {
+          padding: 15px 10px;
+
+          @media (max-width: 768px) {
+            padding: 12px 8px;
+          }
+
+          @media (max-width: 576px) {
+            padding: 10px 6px;
+          }
+        }
+      }
+    }
+
+    tbody {
+      tr {
+        border-bottom: 2px solid #f2f2f2;
+
+        td {
+          padding: 15px 10px;
+
+          @media (max-width: 768px) {
+            padding: 12px 8px;
+          }
+
+          @media (max-width: 576px) {
+            padding: 10px 6px;
+          }
+        }
+      }
+    }
+  }
+}
+
+.endCol {
+  text-align: right;
+
+  @media (max-width: 768px) {
+    text-align: left;
+  }
+}
+
+// Print styles
+@media print {
+  .createCallBtn,
+  .deleteIcon {
+    display: none;
+  }
+
+  .tableWrapper {
+    box-shadow: none;
+    height: auto;
+  }
+
+  .scrollableDiv {
+    overflow: visible;
+    height: auto;
+  }
+
+  .table {
+    min-width: 100%;
+  }
+}

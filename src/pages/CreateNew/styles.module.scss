@@ -1,0 +1,29 @@
+.ButtonMainWrapper {
+    max-width: 80%;
+    button {
+        margin-bottom: 8px;
+        font-size: var(--f20) !important;
+        display: flex;
+    }
+}
+
+.faPlus {
+    font-size: larger !important;
+}
+
+.InlineTheCompoenet {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+.DeleteIcon {
+    cursor: pointer;
+    color: #BF161F;
+    font-size: x-large;
+}
+
+.ArrowIcon {
+    cursor: pointer;
+    font-size: larger;
+}

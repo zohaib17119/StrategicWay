@@ -1,0 +1,125 @@
+.flexDiv {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 0 0 40px;
+  > button {
+    display: inline-flex;
+    max-width: 30%;
+    flex: 0 0 30%;
+    padding: 5px 0;
+  }
+}
+
+.videoTxt {
+  display: flex;
+  margin: 30px 0;
+}
+
+
+
+.expvideo video {
+  border-radius: 0;
+}
+
+.learningCreatTxt {
+  .course_details {
+    font-size: var(--f14);
+    font-family: "Grpahik Regular", sans-serif;
+    line-height: 18px;
+    color: var(--gray45);
+  }
+}
+
+.videoTxt {
+  padding: 0;
+  margin: 0;
+
+  > div {
+    padding: 0;
+    margin: 0;
+
+    > div {
+      padding-left: 0 !important;
+    }
+  }
+}
+
+.green {
+  .heading6 {
+    color: var(--primary);
+  }
+}
+
+
+.GroupMain img {
+  max-width: 150px;
+}
+.noVideoImgThumbnail {
+  > div {
+    > video {
+      object-fit: contain;
+    }
+  }
+}
+
+.askMian {
+  position: relative;
+  padding: 15px;
+  height: 70px;
+  border: 2px solid gray;
+  border-radius: 10px;
+  > button {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    right: 15px;
+    margin: 0;
+  }
+  textarea {
+    width: calc(100% - 160px);
+    resize: none;
+    outline: none;
+    border: none;
+    &::-webkit-scrollbar{
+      display: none;
+    }
+  }
+  
+}
+
+
+
+.qaMain {
+  display: flex;
+}
+
+.customBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #929292;
+  border-radius: 50px;
+  text-align: center;
+  transition: all 0.5s ease-in-out;
+  font-family: "Grpahik Regular", sans-serif;
+  border: 1px solid #92929247;
+  padding: 10px 30px;
+  font-size: var(--f18);
+  min-width: 170px;
+}
+
+.flexBtns {
+  display: flex;
+  justify-content: space-between;
+  margin: 40px 0;
+  border-top: 1px solid #92929247;
+  border-bottom: 1px solid #92929247;
+  padding: 40px 0;
+}
+.txtall {
+  margin-left: 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}

@@ -1,0 +1,60 @@
+.TaskListMainWrapper {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  padding: 5px 10px;
+  border-bottom: 1px solid #00000012;
+  cursor: pointer;
+}
+
+.TaskListMainWrapper:hover {
+  background-color: #F4F9FC;
+
+}
+
+.TaskName {
+  font-size: 15px;
+  font-family: "Grpahik Medium", sans-serif !important;
+  margin: 5px 5px 0px 0px;
+}
+
+.TaskDueDate {
+  font-size: 13px;
+  font-family: "Grpahik Medium", sans-serif !important;
+  color: var(--CourseDesColor);
+}
+
+.TaskProgress {
+  font-size: 14px;
+  font-family: "Grpahik Medium", sans-serif !important;
+  margin: 5px 0px;
+
+}
+
+@media (max-height: 950px) {
+  .TaskName {
+    font-size: 14px;
+  }
+
+  .TaskDueDate {
+    font-size: 12px;
+  }
+
+  .TaskProgress {
+    font-size: 13px;
+  }
+}
+
+@media (max-height: 850px) {
+  .TaskName {
+    font-size: 12px;
+  }
+
+  .TaskDueDate {
+    font-size: 10px;
+  }
+
+  .TaskProgress {
+    font-size: 11px;
+  }
+}

@@ -1,0 +1,126 @@
+.interview_que_main {
+  width: 100%;
+  height: 60vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  overflow: scroll;
+}
+.interview_que_main::-webkit-scrollbar {
+  display: none;
+}
+
+.question_inputbox {
+  width: 100%;
+  height: 50px;
+  margin-top: 20px;
+  display: flex;
+}
+
+.question_inputbox input {
+  width: 75%;
+  height: 35px;
+  padding-left: 5px;
+}
+
+.question_inputbox button {
+  margin: 0px 0px 0 10px;
+  height: 35px;
+  width: 20%;
+  border: none;
+  border-radius: 30px;
+  background-color: #bf161f;
+  color: white;
+}
+
+.question_inputbox input::-webkit-input-placeholder {
+  font-size: var(--f15);
+}
+
+.question_wrapper {
+  width: 90%;
+    display: flex;
+    border-bottom: 1px solid lightgray;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 0;
+}
+
+.chackbox_div input {
+  transform: scale(1.2);
+}
+
+.question_div {
+  width: 95%;
+}
+
+.question_div span {
+  font-size: var(--f14);
+  font-family: "Grpahik Regular", sans-serif;
+}
+@media (max-width: 1520px) {
+  .question_div span {
+    font-size: var(--f13);
+    font-family: "Grpahik Regular", sans-serif;
+  }
+  .question_inputbox {
+    width: 100%;
+    height: 50px;
+    margin-top: 20px;
+    display: flex;
+  }
+
+  .question_inputbox input {
+    width: 75%;
+    height: 30px;
+    padding-left: 5px;
+  }
+
+  .question_inputbox button {
+    margin: 0px 0px 0 10px;
+    height: 30px;
+    width: 20%;
+    border: none;
+    border-radius: 30px;
+    background-color: #bf161f;
+    color: white;
+    font-size: var(--f13);
+  }
+
+  .question_inputbox input::-webkit-input-placeholder {
+    font-size: var(--f12);
+  }
+}
+@media (max-width: 1150px) {
+  .question_div span {
+    font-size: var(--f12);
+    font-family: "Grpahik Regular", sans-serif;
+  }
+  .question_inputbox {
+    width: 100%;
+    height: 50px;
+    margin-top: 20px;
+    display: flex;
+  }
+
+  .question_inputbox input {
+    width: 75%;
+    height: 25px;
+    padding-left: 5px;
+  }
+
+  .question_inputbox button {
+    margin: 0px 0px 0 10px;
+    height: 25px;
+    width: 17%;
+    border: none;
+    border-radius: 30px;
+    background-color: #bf161f;
+    color: white;
+    font-size: var(--f11);
+  }
+
+  .question_inputbox input::-webkit-input-placeholder {
+    font-size: var(--f10);
+  }
+}

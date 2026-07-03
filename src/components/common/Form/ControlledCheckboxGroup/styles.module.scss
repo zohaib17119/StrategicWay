@@ -1,0 +1,22 @@
+.radioGroup_main {
+  .radiogroup_optionsMain {
+    width: 100%;
+    padding: 10px 15px;
+    border: 1px solid var(--gray);
+    border-radius: 10px;
+    input {
+      width: 20px;
+      height: 20px;
+      cursor: pointer;
+    }
+    .primary {
+      accent-color: var(--primary);
+    }
+    .secondary {
+      accent-color: var(--secondary);
+    }
+  }
+  .borderLess {
+    border: none;
+  }
+}

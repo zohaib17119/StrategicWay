@@ -1,0 +1,275 @@
+.HeaderMainWrapper {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: var(--secondary);
+  padding: 0px 15px 0px 15px;
+  height: 55px;
+}
+
+.SidebarButton {
+  cursor: pointer;
+  width: 30px;
+  height: 15px;
+
+  img {
+    width: 100%;
+    height: 100%;
+  }
+}
+
+.stretegicLogo {
+  max-width: 130px;
+
+  img {
+    max-width: 100%;
+  }
+}
+
+.RightSideHeaderWrapper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.SearchIcon {
+  color: var(--white);
+  height: 20px !important;
+  min-width: 15% !important;
+  border-radius: 50% !important;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  svg {
+    height: 20px;
+    width: 20px;
+    color: var(--white);
+
+    :hover {
+      color: var(--white);
+    }
+  }
+
+  :hover {
+    color: var(--white);
+    background-color: var(--primary);
+    border-radius: 50%;
+    padding: 2px;
+  }
+}
+
+.CalendarIcon {
+  svg {
+    color: var(--white);
+    font-size: 22px;
+    position: relative;
+    cursor: pointer;
+  }
+}
+
+.BellIcon {
+  position: relative;
+
+  svg {
+    color: var(--white);
+    font-size: 22px;
+    position: relative;
+    cursor: pointer;
+  }
+
+  .TotalMessageCount {
+    position: absolute;
+    z-index: 1;
+    bottom: -4px;
+    right: -10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 18px;
+    height: 18px;
+    border-radius: 100%;
+    font-family: "Grpahik Regular", sans-serif;
+    font-size: var(--f10);
+    color: var(--white);
+    background-color: var(--yellow);
+  }
+}
+
+.SupportIcon {
+  svg {
+    color: var(--white);
+    font-size: 22px;
+    position: relative;
+    cursor: pointer;
+  }
+
+}
+
+.MoreTabIcon {
+  svg {
+    color: var(--white);
+    font-size: 22px;
+    position: relative;
+    cursor: pointer;
+  }
+}
+
+
+@media (max-width: 1024px) {
+
+  .stretegicLogo {
+    max-width: 100px;
+
+    img {
+      max-width: 100%;
+    }
+  }
+
+  .SidebarButton {
+    cursor: pointer;
+    width: 24px;
+    height: 12px;
+
+    img {
+      width: 100%;
+      height: 100%;
+    }
+  }
+
+  .RightSideHeaderWrapper {
+    gap: 10px;
+  }
+
+  .SearchIcon {
+    color: var(--white);
+    height: 20px !important;
+    min-width: 25% !important;
+    border-radius: 50% !important;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    svg {
+      height: 16px;
+      width: 16px;
+
+    }
+  }
+
+  .CalendarIcon {
+    svg {
+      font-size: 18px;
+    }
+  }
+
+  .BellIcon {
+    position: relative;
+
+    svg {
+      font-size: 18px;
+    }
+  }
+
+  .SupportIcon {
+    svg {
+      font-size: 18px;
+    }
+  }
+
+  .MoreTabIcon {
+    svg {
+      font-size: 18px;
+    }
+  }
+
+  .ProfileImage {
+    div {
+      height: 25px;
+      width: 25px;
+    }
+  }
+
+}
+
+@media (max-width: 767px) {}
+
+@media (max-width: 400px),
+(max-height: 700px) {
+  .stretegicLogo {
+    max-width: 100px;
+
+    img {
+      max-width: 100%;
+    }
+  }
+
+  .SidebarButton {
+    cursor: pointer;
+    width: 24px;
+    height: 12px;
+
+    img {
+      width: 100%;
+      height: 100%;
+    }
+  }
+
+  .RightSideHeaderWrapper {
+    gap: 10px;
+  }
+
+  .SearchIcon {
+    color: var(--white);
+    height: 20px !important;
+    min-width: 25% !important;
+    border-radius: 50% !important;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    svg {
+      height: 16px;
+      width: 16px;
+
+    }
+  }
+
+  .CalendarIcon {
+    svg {
+      font-size: 18px;
+    }
+  }
+
+  .BellIcon {
+    position: relative;
+
+    svg {
+      font-size: 18px;
+    }
+  }
+
+  .SupportIcon {
+    svg {
+      font-size: 18px;
+    }
+  }
+
+  .MoreTabIcon {
+    svg {
+      font-size: 18px;
+    }
+  }
+
+  .ProfileImage {
+    div {
+      height: 25px;
+      width: 25px;
+    }
+  }
+}

@@ -1,0 +1,34 @@
+.editorTopInp {
+    border: 1px solid #dfe3ec;
+    background: #ffffff;
+    width: calc(100% - 100px);
+    padding: 2px 15px;
+}
+
+.editorFormLabel {
+    min-width: 80px;
+    color: #a0a9c5;
+}
+
+.sendBtn {
+    padding: 10px 20px;
+    font-size: var(--f20);
+    color: #c6ccdc;
+    border: 1px solid #dfe3ec;
+    border-radius: 40px;
+    transition: all .5s ease-in-out;
+    background: var(--primary);
+    color: #fff;
+}
+
+.sendBtn:hover {
+    scale: 1.05;
+}
+
+.RobiAIEmailEditorMain {
+    border: 2px solid #dfe3ec;
+    border-radius: 0.5rem;
+    background: #f9f9fb;
+    box-shadow: 0 0.5rem 1.5rem 0 rgba(12, 19, 44, 0.13);
+    padding: 15px;
+}

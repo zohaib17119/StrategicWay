@@ -1,0 +1,92 @@
+.floatingInputMain,
+.floatingSelectMain {
+  display: flex;
+  flex-direction: column-reverse;
+  margin: 5px 0;
+
+  .floatingLabel {
+    color: var(--primary);
+    font-size: var(--f24);
+    opacity: 0;
+    transition: opacity 0.2s ease-out;
+  }
+
+  .floatingSelect,
+  .floatingInput {
+    width: 100%;
+    border: 0;
+    outline: none;
+    border-bottom: 1px solid #ccc;
+    font-size: var(--f20);
+    color: var(--gray);
+    padding: 5px 0;
+    font-family: "Grpahik Light", sans-serif !important;
+
+    &::placeholder {
+      color: var(--primary);
+    }
+
+    &:focus,
+    &:not(:placeholder-shown) {
+      &::placeholder {
+        color: transparent;
+      }
+
+      +.floatingLabel {
+        opacity: 1;
+      }
+    }
+  }
+
+  .floatingInput.grayLabel {
+    &::placeholder {
+      color: var(--gray);
+      font-family: "Grpahik Light", sans-serif;
+    }
+
+    &:focus,
+    &:not(:placeholder-shown) {
+      &::placeholder {
+        color: transparent;
+      }
+
+      +.floatingLabel {
+        opacity: 1;
+      }
+    }
+  }
+
+  .floatingSelect {
+    -moz-appearance: none;
+    -webkit-appearance: none;
+    appearance: none;
+    option {
+      font-size: var(--f20);
+      padding: 10px;
+    }
+  }
+}
+.changeThePlacehoderFont .floatingInputMain,
+.floatingSelectMain {
+  .floatingSelect,
+  .floatingInput {
+      font-family: 'Grpahik Regular', sans-serif !important;
+      font-size: var(--f20);
+      color: var(--black);
+
+  }
+}
+.floatingSelectMain {
+  position: relative;
+
+  .downIcon {
+    position: absolute;
+    top: 50%;
+    right: 10px;
+    color: var(--primary);
+    width: 15px;
+    height: 10px;
+    font-size: var(--f20);
+    pointer-events: none;
+  }
+}

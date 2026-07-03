@@ -1,0 +1,436 @@
+.interviewspace_main_wrapper {
+    width: 95%;
+    display: flex;
+}
+
+.listeners_container{
+    margin-top: 50px;
+}
+
+.speaker_main {
+    margin-left: 10px;
+    font-family: "Grpahik Regular", sans-serif;
+    font-size: var(--f14);
+    margin-bottom: 10px;
+    display: flex;
+  }
+
+  .leave_btn{
+    margin-top: 100px;
+  }
+
+  .speaker_user_img {
+    height: 100%;
+    margin-right: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .speaker_user_img  img {
+    height: 75px;
+    width: 75px;
+    border-radius: 50%;
+  }
+
+.gray-line::before {
+    content: "";
+    display: block;
+    height: 1px;
+    background-color: gray;
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+  }
+
+.interviewer_question_section {
+    width: 65%;
+    border-right: 1px solid lightgray;
+}
+
+.interview_header {
+    width: 95%;
+    height: 70px;
+    display: flex;
+}
+
+.interview_name {
+    width: 50%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+}
+
+.interview_name h2 {
+    font-family: "Grpahik Medium", sans-serif;
+}
+
+.interviewer {
+    width: 25%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+}
+
+.interviewer1 {
+    height: 50px;
+    width: 50px;
+    margin-left: 5px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.interviewer2 {
+    height: 50px;
+    width: 50px;
+    margin-left: 5px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: lightgrey;
+}
+
+.interview_end_btn {
+    width: 25%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.interview_end_btn button {
+    width: 150px;
+    height: 40px;
+    border-radius: 30px;
+    background-color: #bf161f;
+    color: white;
+    border: none;
+    font-family: "Grpahik Regular", sans-serif;
+}
+
+.interview_question {
+    width: 95%;
+    height: 30px;
+    display: flex;
+    align-items: center;
+}
+
+.interview_question span {
+    margin: 5px;
+    font-family: "Grpahik Regular", sans-serif;
+}
+
+.interview_screen {
+    width: 95%;
+    height: 560px;
+}
+
+/* .interview_screen img {
+    width: 100%;
+    height: 100%;
+} */
+
+.interview_footer {
+    width: 95%;
+    display: flex;
+}
+
+.notes {
+    width: 50%;
+    height: 200px;
+}
+
+.notes_header {
+    width: 100%;
+    height: 25%;
+    display: flex;
+    align-items: center;
+
+}
+
+.notes_header h3 {
+    font-family: "Grpahik Medium", sans-serif;
+}
+
+.notes_input {
+    width: 90%;
+    height: 75%;
+}
+
+.notes_input textarea {
+    width: 100%;
+    height: 100%;
+    padding: 10px;
+}
+
+.notes_input textarea::-webkit-input-placeholder {
+    font-size: var(--f15);
+    font-family: "Grpahik Regular", sans-serif;
+    color: gray;
+}
+
+.candidate_rating {
+    width: 50%;
+    height: 200px;
+}
+
+.candidate_header {
+    width: 100%;
+    height: 25%;
+    display: flex;
+    align-items: center;
+
+}
+
+.candidate_header h3 {
+    font-family: "Grpahik Medium", sans-serif;
+}
+
+.candidate_stars {
+    color: #f5ab30;
+    margin: 0;
+    padding: 0;
+}
+
+.interviewer_profile_section {
+    width: 35%;
+    display: flex;
+    justify-content: center;
+}
+
+.inner_interview {
+    width: 95%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.profile_header {
+    width: 100%;
+    height: 110px;
+    display: flex;
+}
+
+.profile_user_image {
+    width: 30%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.user_image_div {
+    width: 70px;
+    height: 70px;
+    background-color: var(--primary);
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.profile_user {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+}
+
+.profile_user h3 {
+    margin: 0;
+}
+
+.profile_tabs {
+    width: 100%;
+}
+
+.profile_tabs ul {
+    width: 100%;
+    display: flex;
+    padding: 0;
+}
+
+.profile_tabs ul li {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: "Grpahik Regular", sans-serif;
+    padding: 0 15px;
+}
+
+.profile_tabs ul li:nth-child(-n+2) {
+    border-right: 1px solid gray;
+}
+
+.profile_tabs ul li a {
+    text-decoration: none;
+    color: gray;
+}
+
+.profile_containt {
+    width: 100%;
+}
+
+.profile_user_image .css-1u578xr-MuiAvatar-root {
+    width: 60px !important;
+    height: 60px !important;
+}
+
+.interviewer1 .MuiAvatar-root {
+    width: 100% !important;
+    height: 100% !important;
+}
+
+@media(max-width:1416px) {
+    .profile_tabs ul li {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-family: "Grpahik Regular", sans-serif;
+        padding: 0 10px;
+    }
+}
+
+@media(max-width:1470px) {
+    .interview_name h2 {
+        font-size: var(--f25) !important;
+        font-family: "Grpahik Medium", sans-serif;
+    }
+
+    .notes_header h3 {
+        font-size: var(--f22) !important;
+        font-family: "Grpahik Medium", sans-serif;
+    }
+
+    .candidate_header h3 {
+        font-size: var(--f22) !important;
+        font-family: "Grpahik Medium", sans-serif;
+    }
+
+    .profile_user h3 {
+        margin: 0;
+        font-size: var(--f22) !important;
+    }
+}
+
+@media(max-width:1350px) {
+    .interviewer1 {
+        height: 40px;
+        width: 40px;
+        margin-left: 5px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .interviewer2 {
+        height: 40px;
+        width: 40px;
+        margin-left: 5px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background-color: lightgrey;
+    }
+    .interview_end_btn button {
+        width: 140px;
+        height: 35px;
+        border-radius: 30px;
+        background-color: #bf161f;
+        color: white;
+        border: none;
+        font-size: var(--f15);
+        font-family: "Grpahik Regular", sans-serif;
+    }
+}
+
+@media(max-width:1297px) {
+    .profile_tabs ul li {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-family: "Grpahik Regular", sans-serif;
+        padding: 0 5px;
+    }
+}
+
+@media(max-width:1120px) {
+    .interview_name h2 {
+        font-size: var(--f20) !important;
+        font-family: "Grpahik Medium", sans-serif;
+    }
+
+    .notes_header h3 {
+        font-size: var(--f20) !important;
+        font-family: "Grpahik Medium", sans-serif;
+    }
+
+    .candidate_header h3 {
+        font-size: var(--f20) !important;
+        font-family: "Grpahik Medium", sans-serif;
+    }
+
+    .profile_user h3 {
+        margin: 0;
+        font-size: var(--f18) !important;
+    }
+}
+
+@media(max-width:1178px) {
+    .profile_tabs ul li {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-family: "Grpahik Regular", sans-serif;
+        font-size: var(--f14);
+    }
+}
+
+@media(max-width:1097px) {
+    .profile_tabs ul li {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-family: "Grpahik Regular", sans-serif;
+        font-size: var(--f12);
+    }
+    .interviewer1 {
+        height: 35px;
+        width: 35px;
+        margin-left: 5px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    .interviewer2 {
+        height: 35px;
+        width: 35px;
+        margin-left: 5px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background-color: lightgrey;
+    }
+    .interview_end_btn button {
+        width: 130px;
+        height: 30px;
+        border-radius: 30px;
+        background-color: #bf161f;
+        color: white;
+        border: none;
+        font-size: var(--f13);
+        font-family: "Grpahik Regular", sans-serif;
+    }
+
+}

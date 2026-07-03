@@ -1,0 +1,85 @@
+.FunctionDropdownMainWrapper {
+    position: relative;
+}
+
+.FunctionDropDownHeaderWrapper {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+    font-size: var(--f16) !important;
+    font-family: "Grpahik Regular", sans-serif !important;
+}
+
+.FunctionDropDownHeaderWrapper:hover {
+    color: var(--primary);
+}
+
+.FunctionDropDownBodyWrapper {
+    position: absolute;
+    box-shadow: 0px 0px 15px 2px #00000069;
+    border-radius: 10px;
+    background-color: var(--white);
+    max-height: 25vh !important;
+    overflow-y: scroll;
+    overflow-x: hidden;
+    top: 30px;
+    left: 0px;
+    z-index: 999999999;
+    width: max-content;
+}
+
+.FunctionDropDownBodyWrapper::-webkit-scrollbar {
+    width: 5px;
+    height: 10px;
+}
+
+.FunctionDropDownBodyWrapper::-webkit-scrollbar-thumb {
+    background: rgba(136, 136, 136, 0.278);
+    border-radius: 50px;
+}
+
+.FunctionDropDownBodyWrapper::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+.FuncationDropDownMenuMain {
+    display: flex;
+    column-gap: 10px;
+    align-items: center;
+    padding: 5px 10px;
+
+    input {
+        min-height: auto !important;
+        padding: 0px !important;
+    }
+}
+
+.FunctionDropDownMenuHeading {
+    cursor: pointer;
+    font-size: var(--f16) !important;
+    color: var(--black) !important;
+    font-family: Grpahik Medium !important;
+}
+
+.FunctionDropDownResetButton {
+    cursor: pointer;
+    font-size: var(--f16) !important;
+    color: var(--black) !important;
+    font-family: Grpahik Medium !important;
+    text-align: center;
+}
+
+.FunctionDropDownResetButton:hover {
+    color: var(--white) !important;
+    background-color: var(--primary);
+}
+
+.FunctionDropDownNoFuncationFound {
+    font-size: var(--f16) !important;
+    color: var(--black) !important;
+    font-family: Grpahik Medium !important;
+    text-align: center;
+    max-height: 15vh !important;
+    padding: 10px;
+}

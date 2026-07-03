@@ -1,0 +1,172 @@
+.MultiSelectBoxWrapper {
+  padding: 25px;
+
+  .selectDropdown {
+    position: relative;
+
+    .selectboxDisplay {
+      border: 1px solid var(--gray);
+      background-color: var(--white);
+      width: 100%;
+      padding: 5px 10px;
+      border-radius: 8px;
+      font-size: var(--f18);
+      color: var(--black);
+      font-family: "Grpahik Regular", sans-serif;
+      display: flex;
+      align-items: center;
+      position: relative;
+
+      .searchIcon {
+        display: inline-block;
+        width: 40px;
+
+        button {
+          height: unset;
+          padding: 5px 10px;
+          font-size: var(--f16);
+        }
+      }
+
+      .selectedItem {
+        display: inline-block;
+        width: 85%;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+
+        input {
+          display: block;
+          width: 100%;
+          border: none;
+          outline: none;
+        }
+      }
+
+      .dropdownIcon {
+        position: absolute;
+        top: 53%;
+        transform: translateY(-50%);
+        right: 65px;
+        cursor: pointer;
+      }
+
+      .plusIcon {
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+        right: 0px;
+        height: 100%;
+        width: 45px;
+        color: var(--gray);
+        font-size: var(--f26);
+        font-family: "Grpahik Regular", sans-serif;
+        border-left: 1px solid var(--gray);
+        cursor: pointer;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+      }
+    }
+
+    .dropdownMenu {
+      background-color: var(--white);
+      position: absolute;
+      top: 47px;
+      left: 0;
+      width: 100%;
+      max-height: 150px;
+      overflow-y: auto;
+      box-shadow: 0 5px 6px 3px #00000069;
+      border-radius: 10px;
+      padding: 10px 20px;
+      display: none;
+      z-index: 999;
+    }
+
+    .show.dropdownMenu {
+      display: block;
+    }
+
+    .dropdownMenu::-webkit-scrollbar {
+      width: 5px;
+      height: 10px;
+    }
+
+    .dropdownMenu::-webkit-scrollbar-thumb {
+      background: rgba(136, 136, 136, 0.278);
+      border-radius: 50px;
+    }
+
+    .dropdownMenu::-webkit-scrollbar-track {
+      background: #f1f1f1;
+    }
+
+  }
+
+  .selectList {
+    input {
+      appearance: none;
+      width: 20px;
+      height: 20px;
+      border-radius: 5px;
+      vertical-align: text-bottom;
+      border: 2px solid #707070;
+      cursor: pointer;
+    }
+
+    input:checked {
+      background-color: #707070;
+      background-image: url("https://stgstretegic.blob.core.windows.net/dashboard-assets/assets/images/Checkmark.png");
+      background-size: 90%;
+      background-repeat: no-repeat;
+      background-position: center;
+    }
+
+    span {
+      font-size: var(--f20);
+      color: var(--black);
+      font-family: "Grpahik Regular", sans-serif;
+      margin-left: 10px;
+      cursor: pointer;
+    }
+  }
+
+  .selectedList {
+    padding: 20px 0;
+    min-height: 6vh;
+
+    li {
+      margin: 10px 0;
+    }
+  }
+}
+
+.saveBtn {
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+  cursor: pointer;
+}
+
+.User_StrategyBox {
+  .headingBox {
+    background: transparent;
+    margin: 0;
+    padding: 0 30px;
+
+    >h4 {
+      padding-bottom: 0;
+      font-size: var(--f24);
+    }
+  }
+}
+.mainWrapper{
+  padding-left: 75px;
+}
+@media (max-width: 600px) {
+   .strategyImg {
+    display: none !important;
+   }
+}

@@ -1,0 +1,362 @@
+.addjob_wrapper {
+  width: 95%;
+}
+.addjobs_hader {
+  width: 100%;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  font-family: "Grpahik Medium", sans-serif;
+}
+.jobs_input_container {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+}
+.inner_input_container {
+  width: 30%;
+  height: 100px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.select_plus {
+  width: 100%;
+  line-height: 5px;
+}
+.select_plus .sect_select {
+  width: 100%;
+  height: 100%;
+}
+.select_plus button {
+  width: 8%;
+  height: 100%;
+  border-bottom-right-radius: 5px;
+  border-top-right-radius: 5px;
+  border-bottom: 1px solid lightgray;
+  border-top: 1px solid lightgray;
+  border-right: 1px solid lightgray;
+  margin: 0;
+}
+
+.inner_input_container input {
+  width: 100%;
+  margin-top: 5px;
+  padding: 5px 5px;
+  border-radius: 5px;
+  border: 1px solid lightgray;
+  outline: none;
+}
+.inner_input_container label {
+  font-family: "Grpahik Semibold", sans-serif;
+}
+.inner_input_container ::-webkit-input-placeholder {
+  font-size: var(--f18);
+  font-family: "Grpahik Light", sans-serif;
+}
+.inner_input_container select {
+  width: 90%;
+  margin-top: 5px;
+  padding: 5px 5px;
+  border-top-left-radius: 5px;
+  border-bottom-left-radius: 5px;
+  border: 1px solid lightgray;
+  outline: none;
+}
+.jobs_description {
+  width: 100%;
+  height: 355px;
+}
+.jobs_description_title {
+  width: 100%;
+  height: 20%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.jobs_description_title span {
+  font-family: "Grpahik Semibold", sans-serif;
+}
+
+.job_description_pad {
+  width: 100%;
+  height: 80%;
+  border: 1px solid lightgray;
+  border-radius: 8px;
+}
+.description_pad_header {
+  width: 100%;
+  height: 15%;
+  padding: 10px 0;
+  border-bottom: 1px solid lightgray;
+  display: flex;
+}
+.pad_buttons1 {
+  height: 100%;
+  width: 10%;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+.pad_buttons2 {
+  height: 100%;
+  width: 10%;display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.pad_buttons3 {
+  height: 100%;
+  width: 10%;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+.job_application_question {
+  width: 100%;
+}
+.job_interview_question {
+  margin-top: 20px;
+  width: 100%;
+}
+.job_interview_question span {
+  font-family: "Grpahik Semibold", sans-serif;
+}
+.list_btn {
+  margin: 0 5px;
+  font-size: var(--f16);
+}
+.job_interview_header {
+  width: 100%;
+  height: 40px;
+  display: flex;
+  align-items: center;
+}
+.interview_question1 {
+  width: 100%;
+  height: 50px;
+  display: flex;
+}
+.application_subheader span {
+  font-family: "Grpahik Regular", sans-serif;
+}
+.que_no {
+  width: 10%;
+  display: flex;
+  align-items: center;
+}
+.que_no span {
+  font-family: "Grpahik Regular", sans-serif;
+}
+.que {
+  width: 85%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.que ::-webkit-input-placeholder {
+  font-size: var(--f18);
+  color: lightgray;
+  font-family: "Grpahik Light", sans-serif;
+}
+.que input {
+  width: 100%;
+  padding-left: 8px;
+  border: 1px solid lightgray;
+  outline: none;
+  font-family: "Grpahik Light", sans-serif;
+  border-radius: 5px;
+}
+.que_cancle {
+  width: 5%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.que_cancle_btn {
+  color: lightgray;
+  cursor: pointer;
+  font-size: var(--f20);
+}
+.preview_application {
+  width: 20%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.preview_application p {
+  margin: 0;
+  padding: 0;
+  color: var(--primary);
+  font-family: "Grpahik SemiBold", sans-serif;
+}
+.add_application_question {
+  width: 13%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.add_application_question p {
+  margin: 0;
+  padding: 0;
+  color: var(--primary);
+  font-family: "Grpahik Regular", sans-serif;
+  cursor: pointer;
+}
+.add_question {
+  width: 13%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.add_question p {
+  margin: 0;
+  padding: 0;
+  color: var(--primary);
+  font-family: "Grpahik Regular", sans-serif;
+  cursor: pointer;
+}
+
+.jobs_submit_buttons {
+  width: 100%;
+  height: 100px;
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-end;
+}
+.job_preview {
+  width: 100px;
+  height: 40px;
+  margin: 5px;
+  border: none;
+  background-color: rgb(233, 167, 33);
+  color: #fff;
+  border-radius: 30px;
+}
+.job_cancle {
+  width: 100px;
+  height: 40px;
+  margin: 5px;
+  border: none;
+  background-color: white;
+  color: gray;
+}
+.job_save {
+  width: 100px;
+  height: 40px;
+  margin: 5px;
+  border: none;
+  background-color: var(--primary);
+  color: white;
+  border-radius: 30px;
+}
+
+/* ==============Job Employee Details================ */
+.jobemployeedetails {
+  width: 95%;
+}
+.jobemployeedetails_ch {
+  width: 30%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px;
+}
+.employee_details {
+  width: 50%;
+}
+.employee_description {
+  width: 10%;
+  color: #bbbbbb;
+  font-size: var(--f18);
+  padding: 10px;
+  font-family: "Grpahik Light", sans-serif;
+}
+.__employee__ {
+  width: 20%;
+  font-size: var(--f20);
+  padding: 10px;
+  font-weight: 400;
+  font-family: "Grpahik Regular", sans-serif;
+}
+.employee_description_tr {
+  border-bottom: 1px solid #bbbbbb4a;
+}
+.job_job_decription_cont {
+  display: flex;
+}
+.job_job_decription {
+  width: 18%;
+  color: #bbbbbb;
+  font-size: var(--f18);
+  padding: 10px;
+  font-family: "Grpahik Light", sans-serif;
+}
+.__employee__det {
+  width: 70%;
+  font-size: var(--f20);
+  padding: 10px;
+  font-weight: 400;
+  overflow-x: visible;
+  font-family: "Grpahik Regular", sans-serif;
+}
+.error-message {
+  color: var(--red);
+  font-size: var(--f16);
+  /* margin: 3px 0px;
+  letter-spacing: 1px; */
+  letter-spacing: 1px;
+  padding-top: 8px;
+}
+.error-msg div{
+  color: var(--red);
+  font-size: var(--f16);
+  margin-top: 0;
+}
+.invalid-feedback{
+  display: block;
+  font-size: var(--f16);
+  color: var(--red);
+}
+
+.createJobsForm .jobsFormTitles {
+  font-size: var(--f16);
+  font-family: 'Roboto Medium', sans-serif;
+}
+.createJobsForm input {
+  font-size: var(--f16);
+  font-family: 'Grpahik Regular', sans-serif;
+}
+.createJobsForm input[type="date"] {
+  font-size: var(--f16);
+  font-family: 'Grpahik Regular', sans-serif;
+}
+.createJobsForm .css-1dimb5e-singleValue{
+  font-size: var(--f16);
+  font-family: 'Grpahik Regular', sans-serif;
+}
+.createJobsForm .css-14lkghk-ValueContainer2 .css-1dimb5e-singleValue {
+  font-size: var(--f16);
+  font-family: "Grpahik Regular", sans-serif;
+}
+.createJobsForm .css-1jqq78o-placeholder{
+  font-size: var(--f16);
+  font-family: 'Grpahik Regular', sans-serif;
+}
+.jobCreatorChecks {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  margin: 25px 0;
+}
+.jobCreatorChecks .checksWrapper {
+  margin-bottom: 15px;
+  margin-left: 15px;
+}
+.interviewQuests .row {
+  align-items: center;
+}
+.questNum {
+  font-family: "Grpahik Light", sans-serif;
+}

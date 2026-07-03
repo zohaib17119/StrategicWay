@@ -1,0 +1,83 @@
+.inner_interview {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .profile_header {
+    width: 100%;
+    display: flex;
+    margin-bottom: 25px;
+    margin-block: 15px;
+    padding-inline: 15px;
+  }
+  
+  .profile_user_image {
+    width: 25%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 10px;
+  }
+  
+  .profile_user {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+  
+  .profile_user h3 {
+    margin: 0;
+    font-size: var(--f18) !important;
+    font-family: "Grpahik Regular", sans-serif;
+  }
+  .profile_user span {
+    font-family: "Grpahik Regular", sans-serif;
+    font-size: var(--f10);
+  }
+  .profile_tabs {
+    width: 100%;
+  }
+  
+  .profile_tabs ul {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    padding: 0;
+  }
+  
+  .profile_tabs ul li {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: "Grpahik Regular", sans-serif;
+    padding: 0 9px;
+    font-size: var(--f18);
+    color: var(--eirie-black);
+  }
+  
+  .profile_tabs ul li:nth-child(-n + 2) {
+    border-right: 1px solid gray;
+  }
+  
+  .profile_tabs ul li a {
+    text-decoration: none;
+    color: gray;
+  }
+  
+  .profile_containt {
+    width: 100%;
+  }
+  
+  .profile_user_image .css-1u578xr-MuiAvatar-root {
+    width: 60px !important;
+    height: 60px !important;
+  }
+  
+  .active {
+    color: var(--eirie-black);
+    font-size: var(--f18);
+    font-family: "Grpahik Semibold", sans-serif;
+  }

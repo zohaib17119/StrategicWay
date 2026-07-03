@@ -1,0 +1,85 @@
+.collapseToggle {
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 15px;
+  min-width: 15px;
+  background: white;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  z-index: 10;
+  box-shadow: -2px 0 8px rgba(0, 0, 0, 0.1);
+
+  &:hover {
+    background: #f4f9fc;
+  }
+
+  &:active {
+    transform: scale(0.95);
+  }
+
+  &.collapsed {
+    left: 25px;
+    right: auto;
+  }
+
+  &.expanded {
+    left: 25px;
+    right: auto;
+  }
+
+  // Tablet screens
+  @media (max-width: 1024px) {
+    width: 35px;
+    min-width: 35px;
+
+    &:hover {
+      width: 38px;
+      min-width: 38px;
+    }
+  }
+
+  // Mobile screens - hide the toggle
+  @media (max-width: 768px) {
+    display: none;
+  }
+}
+
+.iconWrapper {
+  position: absolute;
+  width: 18px;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.3s ease;
+  background: white;
+  box-shadow: -2px 0 4px rgba(0, 0, 0, 0.1);
+  border-radius: 35%;
+  padding: 4px;
+  right: 1px;
+  top: 0px;
+
+  &:hover {
+    background: #f4f9fc;
+  }
+
+  @media (max-width: 1024px) {
+
+
+    @media (max-width: 1024px) {
+      width: 24px;
+      height: 24px;
+      padding: 3px;
+    }
+  }
+}
+  .robiIcon {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.1));
+  }

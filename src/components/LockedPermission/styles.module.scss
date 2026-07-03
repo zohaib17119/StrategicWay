@@ -1,0 +1,44 @@
+.tooltipContainer {
+  position: relative;
+}
+
+.disablePeople {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  opacity: 0.4;
+  position: relative;
+  min-height: 70px;
+  padding-top: 10px;
+  cursor: not-allowed;
+}
+
+.icons {
+  font-size: var(--f40, 40px);
+  width: 40px;
+  height: 40px;
+}
+
+
+.lockIcon {
+  position: absolute;
+  top: 0;
+  right: 0;
+  font-size: var(--f15, 15px);
+}
+
+/* Responsive styles */
+@media (max-width: 1450px) {
+  .listItem {
+    gap: 5px;
+    padding: 6px 2px;
+    margin: 2px 0;
+  }
+
+  .icons {
+    font-size: var(--f30, 30px);
+    width: 30px;
+    height: 30px;
+  }
+}

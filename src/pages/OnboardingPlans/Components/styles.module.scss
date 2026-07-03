@@ -1,0 +1,171 @@
+
+.mainHeading{
+    .firstHeading h4{
+        font-weight: 700 ;
+        margin-bottom: 15px;
+        text-align: center;
+    }
+    .secondHeading h4{
+        font-weight: 700;
+        margin-bottom: 15px;
+        text-align: center;
+    }
+}
+.RobiCardBorder{
+    border: 3px solid var(--primary);
+}
+.packageCard {
+    border-radius: 10px;
+    padding: 20px 15px;
+    padding-bottom: 0px;
+    box-shadow: 0 0 10px 0 rgba(0, 0, 0, 0.1);
+    text-align: center;
+    .mainCard{
+        position: relative;
+    }
+    .name {
+        display: flex;
+        justify-content: center;
+        h4{
+            font-weight: 600  !important;
+        }
+    }
+    .subtext{
+        h4{
+            margin: 10px 0 ;
+            font-size: 18px !important;
+        }
+    }
+    .perMonth h4:first-child{
+        font-weight: 600;
+    }
+    .price > h4{
+        font-weight: 700;
+    }
+    .consultingMinutes h4{
+        padding: 15px;
+        font-size: 18px !important ;
+        font-weight: 600;
+        background: #a3e1f144;
+        border-radius: 10px;
+    }
+    .featuresList{
+        width: 100%;
+        margin: 10px auto;
+        border-bottom: 1px solid silver;
+        padding: 10px 0 10px 10px ;
+        overflow-y: auto;
+        .featuresItem{
+            display: flex;
+            align-items: center;
+            margin-bottom: 5px;
+            
+            h3{
+                color: black;
+                font-weight: 500;
+                text-align: start;
+            }
+            .checkIcon{
+                color: var(--primary);
+                margin-right: 5px;
+                font-size: 22px;
+            }
+        }
+    }
+    .button{
+        margin: 15px auto 0 auto;
+        display: flex;
+        justify-content: center;
+        button{
+          width: 210px;
+          height: 40px;
+        }
+    }
+    
+}
+// module table starts here
+.mainTable{
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 0 10px 0 rgba(0, 0, 0, 0.1);
+    .topHeading{
+        h4{
+            font-weight: 700;
+            margin-bottom: 15px;
+            text-align: center;
+        }
+    }
+    .moduleTable {
+        width: 100%;
+        margin-top: 20px;
+        border-collapse: collapse;
+        background: transparent;
+        tr{
+            background-color: transparent;
+        }
+        th, td {
+          padding: 10px;
+          text-align: left;
+          border: 1px solid #ddd;
+        }
+      
+        th {
+          background-color: transparent;
+          h4{
+            font-weight: 600;
+            text-align: left !important;
+          }
+        }
+      
+        th, td {
+            padding: 10px;
+            text-align: left;
+            border: none;
+            border-top: 2px solid #929292;
+            border-bottom: 2px solid #929292;
+          }
+        
+          th {
+            background-color: transparent;
+            padding: 10px 20px;
+            
+          }
+        td{
+            padding: 20px ;
+            .priceTd{
+                display: flex;
+                align-items: center;
+                height: 100%;
+                gap: 10px;
+                button{
+                    width: 106px;
+                    height: 36px;
+                }
+            }
+            h4{
+                font-weight: 500;
+                text-align: left !important;
+            }
+
+        }
+       
+        
+          tbody tr:nth-child(even) {
+            background-color: #d9d9d952;
+          }
+        
+          tbody tr:hover {
+            background-color: #f1f1f1;
+          }
+        
+          .btn {
+            padding: 5px 10px;
+            font-size: 14px;
+          }
+      
+        .btn {
+          padding: 5px 10px;
+          font-size: 14px;
+        }
+      }
+}

@@ -1,0 +1,116 @@
+import { Dropdown } from "react-bootstrap";
+import { ImAttachment } from "react-icons/im";
+import Styles from "./styles.module.scss";
+import { HiOutlineVideoCamera } from "react-icons/hi";
+import { AiOutlineAudio } from "react-icons/ai";
+import { useState, useRef } from "react";
+import { toast } from "react-toastify";
+import AudioWave from "./AudioWave";
+
+const AudioAttachmentMenu = ({ menuToggle }: { menuToggle: Function }) => {
+  const [recordingDuration, setRecordingDuration] = useState(0);
+  const mediaStream = useRef(null);
+  const mediaRecorder = useRef(null);
+  const chunks = useRef([]);
+  const startTime = useRef(null);
+  const pauseTime = useRef(null); // Add a useRef for pause time
+  const [isRecording, setIsRecording] = useState(false);
+
+  let timer;
+
+  const startRecording = async () => {
+    try {
+      const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+      mediaStream.current = stream;
+      mediaRecorder.current = new MediaRecorder(stream);
+
+      updateRecordingDuration('start');
+
+      mediaRecorder.current.onstop = () => {
+        const recordedBlob = new Blob(chunks.current, { type: 'audio/mp3' });
+        const file = new File([recordedBlob], 'recorded_audio.mp3', {
+          type: 'audio/mp3',
+        });
+        menuToggle('audio', file);
+        resetRecording();
+        updateRecordingDuration('stop');
+      };
+
+      if (pauseTime.current !== null) {
+        startTime.current += Date.now() - pauseTime.current; // Adjust start time if resumed from pause
+        pauseTime.current = null;
+      } else {
+        startTime.current = Date.now();
+      }
+
+      mediaRecorder.current.start();
+
+      mediaRecorder.current.ondataavailable = (e) => {
+        if (e.data.size > 0) {
+          chunks.current.push(e.data);
+        }
+      };
+    } catch (error) {
+      toast.error('Error accessing microphone');
+    }
+  };
+
+  const stopRecording = () => {
+    if (mediaRecorder.current) {
+      if (mediaRecorder.current.state === 'recording') {
+        mediaRecorder.current.stop();
+      } else if (mediaRecorder.current.state === 'paused') {
+        mediaRecorder.current.resume(); // Resume recording first
+        mediaRecorder.current.onresume = () => { // Add a handler for when recording is resumed
+          mediaRecorder.current.stop(); // Stop recording after resuming
+        };
+      }
+    }
+  
+    if (mediaStream.current) {
+      mediaStream.current.getTracks().forEach((track) => track.stop());
+    }
+  };
+
+  const updateRecordingDuration = (durationStatus) => {
+    if(durationStatus == 'start') {
+      timer = setInterval(() => {
+        setRecordingDuration(recordingDuration => recordingDuration + 1);
+      }, 1000);
+    } else if(durationStatus == 'stop') {
+      clearInterval(timer);
+    }
+  };
+
+  const resetRecording = () => {
+    setRecordingDuration(0);
+    startTime.current = null;
+    pauseTime.current = null;
+    chunks.current = [];
+  };
+  const minutes = Math.floor(recordingDuration / 60);
+  const seconds = recordingDuration % 60;
+
+
+  return (
+    <div className={Styles.RecordingAudioMainWrapper}>
+        {isRecording && (<div className={Styles.RecoredWave}>
+          <AudioWave />
+          <div>{`${minutes < 10 ? '0' + minutes : minutes}:${seconds < 10 ? '0' + seconds : seconds}`}</div>
+        </div>)}
+        <div onClick={() => {
+          if (isRecording) {
+            stopRecording()
+            setIsRecording(false)
+          } else {
+            startRecording()
+            setIsRecording(true)
+          }
+        }}>
+          <AiOutlineAudio className={`${Styles.MicIcon} ${isRecording ? Styles.Active : null}`} />
+        </div>
+      </div>
+  );
+};
+
+export default AudioAttachmentMenu;

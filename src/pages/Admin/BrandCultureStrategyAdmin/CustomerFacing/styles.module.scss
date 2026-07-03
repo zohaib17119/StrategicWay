@@ -1,0 +1,45 @@
+.BrandCultureHeader {
+    margin-left: 75px;
+    margin-top: 10px;
+
+    button {
+        span {
+            font-size: var(--f26);
+            color: var(--primary);
+            margin-bottom: 10px;
+        }
+    }
+}
+
+.RightLine {
+    position: relative;
+}
+
+.RightLine::before {
+    content: "";
+    width: 2px;
+    height: 98%;
+    background-color: var(--white-ef);
+    position: absolute;
+    top: 10px;
+    left: 25px;
+    z-index: -1;
+}
+
+.MainWrapper {
+    height: calc(100vh - 335px) !important;
+    overflow-y: scroll;
+}
+
+.PlanMainWrapper {
+    display: flex;
+    align-items: end;
+    gap: 20px;
+}
+
+@media (max-width: 1400px) {
+    .BrandCultureHeader {
+        margin-left: 0px;
+    }
+}
+

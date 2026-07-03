@@ -1,0 +1,152 @@
+h4.heading {
+  margin-bottom: 0px;
+  font-weight: 500;
+  line-height: 1.3;
+  font-family: "Grpahik Medium", sans-serif;
+}
+
+h4.heading1 {
+  font-size: var(--f40);
+}
+
+h4.heading2 {
+  font-size: var(--f32);
+}
+
+h4.heading3 {
+  font-size: var(--f26);
+}
+
+h4.heading4 {
+  font-size: var(--f20);
+}
+
+h4.heading5 {
+  font-size: var(--f15);
+}
+
+h4.heading6 {
+  font-size: var(--f12);
+}
+
+h4.heading7 {
+  font-size: var(--f10);
+}
+
+h4.heading8 {
+  font-size: var(--f16);
+}
+
+h4.heading9 {
+  font-size: var(--f45);
+}
+
+h4.heading-f24 {
+  font-size: var(--f24);
+}
+
+h4.HeadingWithRegularFont {
+  font-size: var(--f17);
+  font-family: "Grpahik Light", sans-serif;
+}
+
+h4.FontS28-FontFamSemibold {
+  font-size: var(--f28);
+  font-family: 'Grpahik Semibold', sans-serif;
+}
+
+h4.forlearningModuleMainHeading {
+  font-size: var(--f56);
+}
+
+.black {
+  color: var(--black);
+}
+
+.primary {
+  color: var(--primary);
+}
+
+.secondary {
+  color: var(--secondary);
+}
+
+.yellow {
+  color: var(--yellow);
+}
+
+.dullBlack {
+  color: var(--eirie-black);
+}
+
+.gray {
+  color: var(--gray);
+}
+
+.bottom {
+  padding-bottom: 10px;
+  border-bottom: 2px solid #e8eaee;
+}
+
+.top {
+  padding-top: 10px;
+  border-top: 2px solid #e8eaee;
+}
+
+.grayText {
+  color: var(--gray);
+}
+
+.bottom {
+  padding-bottom: 10px;
+  border-bottom: 2px solid #e8eaee;
+}
+
+h4.reduceFontWeight {
+  font-family: "Grpahik Regular", sans-serif !important;
+}
+
+h4.p-0 {
+  padding: 0;
+}
+
+h4.pixelsPerfontFOnt {
+  font-size: var(--f40);
+  font-family: "Grpahik Medium", sans-serif;
+  margin-bottom: 40px;
+  width: 130%;
+}
+
+.oneline-text {
+  display: block;
+  max-width: 100%;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.paddingNoneForThechats {
+  padding: 0px !important;
+}
+
+.adjustThemarginTop {
+  padding: 0px !important;
+}
+
+.colorgray {
+  color: var(--gray);
+}
+
+.SocialLinkMarginTop {
+  margin-top: 25px !important;
+}
+
+.cwhite {
+  color: white !important;
+}
+
+@media(max-width:768px){
+  h4.heading1{
+    font-size: var(--f30);
+  }
+}

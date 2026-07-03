@@ -1,0 +1,76 @@
+.width_550 {
+  max-width: 550px;
+}
+.modalBody {
+  border-radius: 10px;
+  .modal-body {
+    padding-top: 0;
+  }
+}
+
+.uploadPostBtn {
+  display: flex;
+  align-items: center;
+  justify-content: end;
+}
+.myFileInputField{
+  border: none;
+  border-bottom: 1px solid var(--silver);
+}
+.WorkSpacesContainer {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 98%;
+  button {
+    height: 45px;
+    width: 98%;
+    min-width: auto;
+    border-radius: 23px;
+    border: none;
+    background-color: transparent;
+    color: var(--black);
+    font-family: "Grpahik Regular", sans-serif;
+    border: 1px solid var(--black);
+    display: flex;
+    align-items: center;
+  }
+}
+.dropdown-menu.show {
+  width: 98% !important;
+  overflow-x: hidden !important;
+}
+.UploadFileMain {
+  width: 100%;
+  height: 220px;
+  border-style: dashed;
+  border-color: var(--primary);
+  border-radius: 15px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin-top: 25px;
+  cursor: pointer;
+}
+.UploadButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.562rem 1.75rem;
+  height: 1.875rem;
+  font-size: 1.25rem;
+  border-radius: 1.875rem;
+  background-color: var(--primary);
+  color: white;
+  border: none;
+  font-family: "Grpahik Regular", sans-serif;
+  cursor: pointer;
+  gap: 10px;
+
+}
+.UploadFileText {
+  color: gray;
+  font-family: "Grpahik Light", sans-serif;
+  font-size: var(--f14) !important;
+}

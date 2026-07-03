@@ -1,0 +1,61 @@
+.eventContentWrapper {
+    background: linear-gradient(0deg, rgba(79, 173, 193, 1) 8%, rgba(35, 148, 174, 1) 59%);
+    border-radius: 20px;
+    padding: 20px 15px;
+    margin: 0px 15px 10px;
+    justify-content: space-between;
+
+    h4 {
+        color: var(--white);
+        font-size: var(--f26);
+        padding: 3px 0;
+    }
+
+    p {
+        color: var(--white);
+        font-size: var(--f16);
+        font-family: "Grpahik Regular", sans-serif;
+        
+        span {
+            font-size: var(--f16);
+            font-family: "Grpahik Regular", sans-serif;
+        }
+    }
+    .joinSpace{
+        margin-top: 60px;
+        Button{
+            width: 100%;
+            background-color: var(--white);
+            color: var(--primary);
+            font-size: var(--f22);
+            border: none;
+        }
+    }
+}
+.eventContentWrapper.secondary{
+    background: linear-gradient(0deg, rgb(243 247 248) 8%, rgb(232 232 232) 59%);
+    h4 {
+        color: var(--black);
+    }
+    p {
+        color: var(--black);
+        font-size: var(--f16);
+    }
+    .joinSpace{
+        button{
+            background-color: var(--black);
+            color: var(--white);
+        }
+    }
+}
+.eventContentWrapper.small{
+    margin: 10px 0px;
+    .eventContent{
+        width: 100%;
+        justify-content: end;
+        img{
+            margin-top: 10px;
+        }
+    }
+    
+}

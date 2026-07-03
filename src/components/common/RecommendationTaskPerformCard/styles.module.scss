@@ -1,0 +1,24 @@
+.TaskMainWrapper {
+  border-radius: 17px;
+  box-shadow: 0px 3px 6px #efefef;
+  padding: 20px;
+  margin: 20px 0px 20px 0px;
+  width: 100%;
+}
+
+.StatusHeading {
+  color: var(--primary);
+  margin-bottom: 10px !important;
+  text-transform: uppercase;
+}
+
+.TaskDetailMainWrapper {
+  display: flex;
+  width: 100%;
+  gap: 15px;
+}
+
+.TaskName {
+  font-size: var(--f16);
+  font-family: "Grpahik Regular", sans-serif;
+}

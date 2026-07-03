@@ -1,0 +1,43 @@
+.InteractiveAvatarMainWrapper {
+  width: 100%;
+}
+
+.CourseDetailMainHeading {
+  font-size: var(--f24);
+  font-family: "Grpahik Medium", sans-serif;
+}
+
+.ActionButtonsMainWrapper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.VideoPlayerWrapper {
+  margin: 10px 0px 15px 0px;
+  height: 500px;
+  width: 100%;
+}
+
+@media (max-width: 1550px) {
+  .VideoPlayerWrapper {
+    height: 450px;
+  }
+}
+
+@media (max-width: 1330px) {
+  .VideoPlayerWrapper {
+    height: 400px;
+  }
+}
+
+@media (max-width: 991px) {
+  .VideoPlayerWrapper {
+    height: 350px;
+  }
+}
+@media (max-width: 568px) {
+  .VideoPlayerWrapper {
+    height: 200px;
+  }
+}

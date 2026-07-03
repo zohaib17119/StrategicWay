@@ -1,0 +1,151 @@
+.packageItem {
+    background: white;
+    border-radius: 15px;
+    padding: 20px 0;
+    border: none;
+    border-top: 5px solid ;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+    min-height: 450px;
+}
+
+.packageItem {
+    margin-top: 10px;    
+    .packageName {
+        font-size: 24px;
+        font-weight: 500;
+        line-height: 26px;
+        text-align: center;
+        color: var(--primary);
+
+    }
+
+    .packagePrice {
+        font-size: 14px;
+        font-weight: 500;
+        line-height: 26px;
+        text-align: center;
+        color: #929292;
+
+    }
+
+    button{
+        padding: 8px 0  !important;
+    }
+    .packageUl, .description {
+        height: 220px;
+        overflow-y: auto;
+        margin: 20px 0;
+        text-align: left;
+        padding: 0 15px;
+        list-style: decimal;
+        
+
+        li {
+            font-size: 14px;
+            font-weight: 400;
+            line-height: 20px;
+            text-align: left;
+            color: #929292;
+            margin-bottom: 10px;
+        }
+    }
+    
+}
+.packageRow{
+    height:50vh;
+    overflow-y: auto;
+    overflow-x: hidden;
+    padding: 10px ;
+    &::-webkit-scrollbar {
+        width: 5px; /* Width of the scrollbar */
+      }
+    
+      &::-webkit-scrollbar-track {
+        background: #f1f1f1; /* Background of the scrollbar track */
+      }
+    
+      &::-webkit-scrollbar-thumb {
+        background: var(--primary); /* Color of the scrollbar thumb */
+        border-radius: 10px; /* Rounded corners for the scrollbar thumb */
+      }
+    
+      &::-webkit-scrollbar-thumb:hover {
+        background: #555; /* Color of the scrollbar thumb on hover */
+      }
+}
+@media (min-width: 2000px) {
+    .packageItem  {
+       min-height: 500px;
+    }
+    .packageItem .description {
+       height: 250px;
+    }
+}
+@media (max-width: 1800px) {
+    .packageItem .description ol{
+       padding: 0 10px;
+    }
+}
+@media (max-width: 1600px) {
+    .packageItem  {
+       min-height: 350px;
+    }
+    .packageItem .description {
+       height: 150px;
+    }
+}
+@media (max-width: 1440px) {
+    .packageItem  {
+       min-height: 300px;
+    }
+    .packageItem .packageName{
+        font-size: 20px;
+    }
+    .packageItem .description {
+       height: 120px;
+       margin: 5px 0;
+    }
+    .packageItem .description ol{
+        padding: 0;
+    }
+    .packageItem .description ol li {
+        font-size: 12px;
+    }
+}
+@media (max-width: 1300px) {
+    .packageItem  {
+       min-height: 280px;
+       padding: 10px 0;
+    }
+    .packageItem .packageName{
+        font-size: 18px;
+        margin-bottom: 5px;
+    }
+    .packageItem .packagePrice{
+        font-size: 12px;
+        margin-bottom: 5px;
+    }
+    .packageItem .description {
+       height: 110px;
+    }
+    .packageItem .description ol li {
+        font-size: 10px;
+    }
+}
+@media (max-width: 1200px) {
+    .packageItem  {
+       min-height: 250px;
+    }
+    .packageItem .card-body{
+        padding: 10px ;
+    }
+    .packageItem .packageName{
+        font-size: 16px;
+    }
+    .packageItem .description {
+       height: 100px;
+    }
+    .packageItem .description ol li {
+        font-size: 10px;
+    }
+}

@@ -1,0 +1,136 @@
+.selectOneMain_qambar .css-13cymwt-control,
+.selectOneMain_qambar .css-t3ipsp-control ,
+.selectOneMain_qambar .css-16xfy0z-control{
+  border-radius: 30px;
+  font-size: var(--f16);
+  box-shadow: none;
+  min-height: 40px;
+  text-transform: capitalize;
+  background-color: transparent;
+  border-color: var(--gray);
+}
+.selectOneMain_qambar .css-d7l1ni-option,
+.selectOneMain_qambar .css-10wo9uf-option{
+  text-transform: capitalize;
+}
+
+.rewardSearch .css-13cymwt-control ,
+.rewardSearch .css-t3ipsp-control {
+  min-height: 40px;
+  max-height: 34px;
+  width: 366px;
+  color: black;
+  font-family: "Grpahik Regular", sans-serif !important;
+  font-size: var(--f14);
+}
+.rewardSearch .css-13cymwt-control div div ,
+.rewardSearch .css-t3ipsp-control div div {
+  border-radius: 100px;
+  padding: 2px 4px;
+}
+.rewardSearch .css-13cymwt-control > div  ,
+.rewardSearch .css-t3ipsp-control > div  {
+  display: flex;
+  flex-wrap: nowrap;
+}
+
+
+.rewardSearch .css-13cymwt-control input,
+.rewardSearch .css-t3ipsp-control input{
+  width: 70px!important;
+}
+
+body .rewardSearch .css-art2ul-ValueContainer2 {
+  padding: 5px 0px;
+}
+body .rewardsSelector .css-art2ul-ValueContainer2 {
+  padding: 5px 15px !important;
+}
+
+body .rewardSearch .css-4xgw5l-IndicatorsContainer2 {
+  padding: 5px 10px;
+}
+
+body .rewardSearch .userImage img{
+  height: 20px;
+  width: 20px;
+  object-fit: cover;
+  overflow: hidden;
+  border-radius: 50px;
+  margin-right: 5px;
+  padding: 0;
+}
+/* //for squared variant  */
+.selectOneMain_qambar.squared .css-13cymwt-control,
+.selectOneMain_qambar.squared .css-t3ipsp-control {
+  border-radius: 10px;
+}
+
+/* //for bottomOutline variant  */
+.selectOneMain_qambar.bottomOutline .css-13cymwt-control,
+.selectOneMain_qambar.bottomOutline .css-t3ipsp-control {
+  border-radius: 0px;
+  border: none;
+  border-bottom: 1px solid var(--light-gray);
+}
+/* //for withoutOutLine variant  */
+.selectOneMain_qambar.withoutOutLine .css-13cymwt-control,
+.selectOneMain_qambar.withoutOutLine .css-t3ipsp-control {
+  border-radius: 0px;
+  border: none;
+}
+.changeTheFontSizeAndPadding .css-13cymwt-control,
+.changeTheFontSizeAndPadding .css-t3ipsp-control{
+  font-size: var(--f20);
+  padding: 5px;
+}
+.selectOneMain_qambar .css-t3ipsp-control:hover {
+  border-color: var(--primary);
+}
+.selectOneMain_qambar .css-hlgwow{
+  padding: 5px 20px;
+}
+.selectOneMain_qambar .css-1u9des2-indicatorSeparator {
+  display: none;
+}
+.selectOneMain_qambar .css-1xc3v61-indicatorContainer,
+.selectOneMain_qambar .css-15lsz6c-indicatorContainer {
+  padding: 8px 20px 8px 8px;
+}
+.selectOneMain_qambar .css-1xc3v61-indicatorContainer svg,
+.selectOneMain_qambar .css-15lsz6c-indicatorContainer svg {
+  width: 20px;
+  height: 20px;
+}
+.selectOneMain_qambar
+  .css-1nmdiq5-menu
+  .css-1jj59y3-MenuList2::-webkit-scrollbar {
+  display: none;
+}
+/* // selected from menu  */
+.selectOneMain_qambar .css-tr4s17-option {
+  background-color: var(--primary);
+}
+.selectOneMain_qambar .css-1nmdiq5-menu {
+  z-index: 99;
+}
+
+.selectOneMain_qambar.createCampaignPlaceholder .css-13cymwt-control,
+.selectOneMain_qambar.createCampaignPlaceholder .css-t3ipsp-control ,
+.selectOneMain_qambar.createCampaignPlaceholder .css-16xfy0z-control{
+   font-size: var(--f24);
+   font-family: 'Grpahik Regular', sans-serif;
+}
+.selectOneMain_qambar.designCampaignBidType .css-13cymwt-control,
+.selectOneMain_qambar.designCampaignBidType .css-t3ipsp-control ,
+.selectOneMain_qambar.designCampaignBidType .css-16xfy0z-control{
+    margin-top: 20px;
+   font-size: var(--f16);
+   font-family: 'Grpahik Regular', sans-serif;
+}
+.selectOneMain_qambar.designCampaignBidType .css-art2ul-ValueContainer2{
+  padding: 0 !important;
+} 
+.selectOneMain_qambar.addSpacesModal .css-1nmdiq5-menu{
+  width: 90%;
+}

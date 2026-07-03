@@ -1,0 +1,59 @@
+.recommendedCourseCard {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  width: 100%;
+}
+
+.cardHeader {
+  margin-bottom: 16px;
+}
+
+.categoryBadge {
+  border-radius: 12px;
+}
+
+.courseContent {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.courseTitle {
+  margin: 0;
+}
+
+.instructorInfo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.instructorAvatar {
+  flex-shrink: 0;
+}
+
+.instructorDetails {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.courseStats {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 12px 0;
+}
+
+.stat {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.viewButton {
+  border-radius: 30px;
+}
+

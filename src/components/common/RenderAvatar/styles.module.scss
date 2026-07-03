@@ -1,0 +1,202 @@
+.renderAvatarMain {
+    max-width: 100%;
+    overflow: hidden;
+    justify-content: center;
+    cursor: pointer;
+    justify-content: center !important;
+    z-index: 9;
+
+    img {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+    }
+
+    p {
+        color: #fff;
+    }
+}
+
+.xlarge {
+    width: 150px;
+    height: 150px;
+
+    p {
+        font-size: var(--f28);
+    }
+}
+
+.large {
+    width: 100px;
+    height: 100px;
+
+    p {
+        font-size: var(--f21);
+    }
+}
+
+.medium {
+    width: 80px;
+    height: 80px;
+
+    p {
+        font-size: var(--f24);
+    }
+}
+
+.medium-2 {
+    width: 70px;
+    height: 70px;
+
+    p {
+        font-size: var(--f22);
+    }
+}
+
+.medium-3 {
+    width: 63px;
+    height: 63px;
+
+    p {
+        font-size: var(--f22);
+    }
+}
+
+.x-small-2 {
+    width: 35px;
+    height: 35px;
+
+    p {
+        font-size: var(--f10);
+    }
+}
+
+.small {
+    width: 60px;
+    height: 60px;
+
+    p {
+        font-size: var(--f20);
+    }
+}
+
+.m-small {
+    width: 45px;
+    height: 45px;
+
+    p {
+        font-size: var(--f16);
+    }
+}
+
+.x-small {
+    width: 30px;
+    height: 30px;
+
+    p {
+        font-size: var(--f8);
+    }
+}
+
+.very-small {
+    width: 25px;
+    height: 25px;
+}
+
+.xx-small {
+    width: 25px;
+    height: 25px;
+
+    p {
+        font-size: var(--f10);
+    }
+}
+
+.round {
+    border-radius: 50%;
+}
+
+.primary {
+    background-color: var(--primary);
+}
+
+.secondary {
+    background-color: var(--secondary);
+}
+
+.yellow {
+    background-color: var(--yellow);
+}
+
+.black {
+    background-color: var(--black);
+}
+
+.gray {
+    background-color: var(--gray);
+}
+.avatar-cover img{
+    object-fit: cover !important; 
+}
+.userPic img{
+    object-fit: cover !important;
+}
+
+.bgprimary{
+    background-color: var(--primary);
+}
+.renderAvatarMain.assigneeAvatar{
+    img{
+        object-fit: cover !important; 
+    }
+}
+@media(max-width:1350px) {
+    .renderAvatarMain.profileBox.medium-3 {
+        width: 40px;
+        height: 40px;
+    }
+   
+}
+@media (max-width: 1068px) {
+    .renderAvatarMain.contactRsponsiveAvatar{
+        width: 40px !important;
+        height: 40px !important;
+    }
+}
+@media (max-width: 910px) {
+    .renderAvatarMain.contactRsponsiveAvatar{
+        width: 30px !important;
+        height: 30px !important;
+    }
+    .crmAvatar{
+        width: 40px !important;
+        height: 40px !important;
+    }
+}
+
+@media (max-width: 768px) {
+    .renderAvatarMain.chatAvatarResp{
+        width: 40px;
+        height: 40px;
+    }
+}
+
+.rounded-full{
+    border-radius: 100px;
+    overflow: hidden;
+}
+
+.loader {
+    width: 60%;
+    height: 60%;
+    border-radius: 50%;
+    border: 2px solid transparent;
+    border-top-color: currentColor;
+    animation: spin 0.8s linear infinite;
+  }
+  
+  @keyframes spin {
+    to {
+      transform: rotate(360deg);
+    }
+  }

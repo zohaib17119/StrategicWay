@@ -1,0 +1,32 @@
+.signUpMain {
+  flex-direction: column;
+  max-width: 500px;
+  margin: 0 auto;
+  text-align: center;
+  .w100 {
+    width: 100%;
+  }
+  .signUpForm {
+    padding-top: 5px;
+    > div {
+      display: block;
+      position: relative;
+      margin: 5px auto;
+    }
+  }
+}
+
+.dFlexRow {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+}
+
+.loginInps_main {
+  position: relative;
+  display: inline-block;
+  p {
+    text-align: left;
+    padding: 2px 15px;
+  }
+}

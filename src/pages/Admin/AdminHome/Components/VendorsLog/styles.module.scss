@@ -1,0 +1,220 @@
+.TableMainWrapper {
+  width: 100%;
+  margin: 15px 0px 15px 0px;
+  padding: 0px 0px 0px 15px;
+}
+
+.TableHeaderWrapper {
+  table {
+    width: 100%;
+    table-layout: fixed;
+
+    thead {
+      border-bottom: 2px solid #f2f2f2;
+
+      tr {
+        th {
+          padding: 15px 0px;
+          background-color: white;
+          text-align: left;
+          box-sizing: border-box;
+        }
+      }
+    }
+  }
+}
+
+.TableBodyWrapper {
+  max-height: 400px;
+  overflow-y: auto;
+  overflow-x: hidden;
+
+  table {
+    width: 100%;
+    table-layout: fixed;
+
+    tbody {
+      tr {
+        border-bottom: 2px solid #f2f2f2;
+
+        td {
+          padding: 15px 0px;
+          text-align: left;
+          box-sizing: border-box;
+        }
+      }
+    }
+  }
+
+  &::-webkit-scrollbar-track {
+    border-radius: 5px;
+    background-color: transparent;
+  }
+
+  &::-webkit-scrollbar {
+    width: 3px;
+    background-color: transparent;
+  }
+
+  &::-webkit-scrollbar-thumb {
+    border-radius: 10px;
+    background-color: var(--gray);
+  }
+
+  &::-webkit-scrollbar-thumb:hover {
+    background-color: var(--primary);
+  }
+}
+
+.TableHeaderWrapper {
+  padding-right: 10px;
+}
+
+.AlignTheIconAndHeading {
+  display: flex;
+  align-items: center;
+}
+
+.StatusFilterCircle {
+  height: 10px;
+  width: 10px;
+  border-radius: 50%;
+  background-color: var(--primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Roboto Medium', sans-serif;
+  font-size: var(--f14);
+  margin-right: 8px;
+}
+
+.itemSelect {
+  padding: 8px;
+  border-radius: 30px;
+  border: 1px solid var(--gray);
+  font-size: var(--f14);
+  margin-right: 8px;
+  width: 80px;
+}
+
+.TableMainWrapper {
+  width: 100%;
+  margin: 15px 0px 15px 0px;
+  padding: 0px 0px 0px 15px;
+
+  table {
+    width: 100%;
+
+    thead {
+      border-bottom: 2px solid #f2f2f2;
+
+      tr {
+        th {
+          padding: 15px 0px;
+        }
+      }
+    }
+
+    tbody {
+      tr {
+        border-bottom: 2px solid #f2f2f2;
+
+        td {
+          padding: 15px 0px;
+
+        }
+      }
+
+    }
+  }
+}
+
+.DateRange {
+  p {
+    font-size: var(--f16);
+    width: 240px;
+  }
+}
+
+.ViewScrollableBody {
+  max-height: 600px; 
+  overflow-y: auto;
+}
+
+.NoBreakText {
+  white-space: nowrap;
+}
+
+.mainDiv {
+  display: flex;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 10px 0px;
+  gap: 10px;
+}
+
+.leftDiv {
+  display: flex;
+  display: flex;
+  align-items: center;
+}
+
+.rightDiv {
+  display: flex;
+  display: flex;
+  align-items: center;
+  justify-content: end;
+  flex-wrap: wrap;
+}
+.rightDivSmall{
+  justify-content: start !important;
+  .middleLine{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    .rightButtons{
+      margin: 10px 0 !important;
+    }
+  }
+}
+.rightDateRange {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 15px;
+}
+
+.rightButtons {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin: 8px 0px 4px 20px;
+}
+
+.DateRangeInnerRight {
+  display: flex;
+  gap: 15px;
+}
+
+@media (max-width: 1000px) {
+  .mainDiv {
+    margin: 30px 0px;
+  }
+
+  .rightDateRange {
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    align-items: end;
+    gap: 10px;
+  }
+
+  .DateRangeInner {
+    max-width: 440px;
+  }
+}

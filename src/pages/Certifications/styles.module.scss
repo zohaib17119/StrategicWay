@@ -1,0 +1,86 @@
+.tabsMain {
+  ul {
+    background: var(--light-white);
+    border-radius: 40px;
+    display: flex;
+    justify-content: space-between;
+
+    li {
+      button {
+        border-radius: 40px !important;
+        width: 450px;
+        height: 48px;
+        font-size: var(--f24);
+        font-family: "Grpahik Medium", sans-serif;
+        text-transform: capitalize;
+        color: var(--black);
+        .active,
+        .show,
+        &:hover {
+          background-color: var(--primary) !important;
+          border-radius: 40px;
+          font-size: var(--f24);
+          font-family: "Grpahik Medium", sans-serif;
+          text-transform: capitalize;
+          color: var(--white);
+          transition: 0.5s ease all;
+        }
+      }
+
+      @media (max-width: 1700px) {
+
+        button{
+          width: 320px;
+        }
+        
+      }
+      @media (max-width: 1440px) {
+
+        button{
+          width: 300px;
+        }
+        
+      }
+      @media (max-width: 1200px) {
+
+        button{
+          width: 250px;
+        }
+        
+      }
+      @media (max-width: 1000px) {
+
+        button{
+          width: 200px;
+        }
+        
+      }
+      @media (max-width: 850px) {
+
+        button{
+          width: 150px;
+        }
+        
+      }
+      @media (max-width: 700px) {
+
+        button{
+          width: 100px;
+        }
+        
+      }
+    }
+  }
+
+  li button.active {
+    background-color: var(--primary) !important;
+  }
+}
+@media (max-width: 550px) {
+  .tabsMain {
+    ul {
+        justify-content: center;
+    }
+  }
+  
+}

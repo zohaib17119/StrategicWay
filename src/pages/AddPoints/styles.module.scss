@@ -1,0 +1,21 @@
+.pointValue{
+    font-size: var(--f20);
+    font-weight: 700;
+    font-family: "Grpahik Semibold", sans-serif;
+    span{
+        color: var(--primary);
+    }
+}
+.addPoint{
+    padding-left: 0;
+    button{
+        width: 100%;
+        margin-top: 2.4rem;
+    }
+}
+.payNow{
+    margin-left: auto;
+    button{
+        width: 100%;
+    }
+}

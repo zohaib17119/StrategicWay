@@ -1,0 +1,22 @@
+.inputField_main {
+  input {
+    display: block;
+    width: calc(100% - 50px);
+    border: none;
+    font-size: var(--f20);
+  }
+
+  span {
+    font-size: var(--f20);
+    width: 50px;
+    text-align: right;
+    color: var(--primary);
+    cursor: pointer;
+  }
+}
+
+.disabledInpMain {
+  input {
+    opacity: .7;
+  }
+}

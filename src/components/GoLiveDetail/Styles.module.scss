@@ -1,0 +1,258 @@
+.LiveVideo {
+  margin-top: 50px;
+  position: relative;
+
+  .LiveRedIcon {
+    width: 70px;
+    height: 45px;
+    background-color: red;
+    border-radius: 5px;
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    z-index: 11;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 21px;
+
+    &.blinking {
+      animation: blink 2s infinite;
+    }
+    
+    .ScreenShareIcon {
+      position: absolute;
+      bottom: 20px;
+      left: 20px;
+      font-size: 24px;
+      cursor: pointer;
+      transition: transform 0.3s ease-in-out;
+    }
+    
+    .ScreenShareIcon:hover {
+      transform: scale(1.2);
+    }
+    
+  }
+
+  .BottomBar {
+    display: flex;
+    position: fixed;
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: 20px;
+    width: 100%;
+    max-width: 350px;
+    height: 70px;
+    background-color: #8c9092e8;
+    border-top: 1px solid #dfe4ea; /* Google Meet has a border at the top */
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+    align-items: center;
+    justify-content: space-around;
+    padding: 0 15px;
+    border-radius: 50px;
+  
+    .BarBtn {
+      height: 50px;
+      width: 50px;
+      background-color: #1a73e8; 
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      font-size: 20px;
+      color: white;
+      transition: background-color 0.3s ease;
+  
+  
+      &:hover {
+        background-color: #1858b3; 
+      }
+    }
+  
+    .ScreenShareIcon {
+      font-size: 24px;
+    }
+  
+    .InlineIconAndSelecter {
+      position: relative; /* Added to position the dropdown */
+      display: flex;
+      align-items: center;
+  
+      .IconStyling {
+        height: 50px;
+      width: 50px;
+      background-color: #1a73e8; 
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      font-size: x-large;
+      color: white;
+      transition: background-color 0.3s ease;
+      }
+  
+      .dropdown {
+        position: absolute;
+        top: 100%; /* Position the dropdown below the icon */
+        left: 0;
+        display: none;
+        background-color: #ffffff;
+        border: 1px solid #dfe4ea;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        z-index: 1;
+      }
+     
+  
+      &:hover .dropdown {
+        display: block;
+      }
+    }
+  
+    .widerDropdown {
+      width: 400px; /* Adjust the width as needed */
+    }
+  
+    .cameraDropdown,
+    .microphoneDropdown {
+      text-align: center;
+    }
+  
+    .CameraSelect {
+      margin-right: 10px;
+    }
+  
+    /* .MicrophoneSelect {
+      margin-top: 10px;
+    } */
+  }
+  .BottomBar .InlineIconAndSelecter:hover .dropdown {
+    top: -65%;
+    left: -10%; /* Adjust this value based on your preference */
+  }
+  
+  
+  
+  
+
+  .AdjustTheLiveVideoSize {
+    width: 100%;
+    aspect-ratio: 2 / 1;
+    background-color: black;
+  }
+  .CameraScreen {
+    width: 20%;
+    aspect-ratio: 2/1;
+    position: absolute;
+    bottom: 30px;
+    left: 40px;
+    box-shadow: 5px 3px 26px var(--gray);
+    overflow: hidden;
+    border-radius: 10px;
+    transition: transform 0.3s ease-in-out;
+}
+
+/* Add a hover effect for the CameraScreen */
+.CameraScreen:hover {
+    transform: scale(1.05); 
+}
+
+/* Add styles for the video element inside CameraScreen */
+.MainUserScreen video,
+.CameraScreen video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 10px; /* Apply the same border radius as the parent */
+}
+
+
+  .AlginTheIamgeAndName {
+    display: flex;
+  }
+}
+
+@keyframes blink {
+  0% {
+    opacity: 1;
+  }
+
+  50% {
+    opacity: 0;
+  }
+
+  100% {
+    opacity: 1;
+  }
+}
+
+.postshead {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 0;
+}
+
+.userImg {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  overflow: hidden;
+}
+
+.SmallImg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.postOwner {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  cursor: pointer;
+
+  h4 {
+    font-size: var(--f20);
+  }
+
+  p {
+    font-size: var(--f15);
+    color: #b2b2b2;
+  }
+
+  span {
+    font-size: var(--f20);
+    color: #b2b2b2;
+  }
+}
+
+
+/* Styles.module.scss */
+
+.waitMessageContainer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 60vh;
+  padding: 10px;
+}
+
+.waitForMeetingHeading {
+  text-align: center;
+  font-family: 'Grpahik Medium', sans-serif;
+  border-radius: 10px;
+
+  .headingPart1{
+      color: var(--primary);
+  }
+  .headingPart2{
+    color: var(--secondary);
+  }
+  .headingPart3{
+    color: var(--yellow);
+  }
+
+}

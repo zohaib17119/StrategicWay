@@ -1,0 +1,17 @@
+.colored_box_container {
+    width: 70px;
+    height: 70px;
+    margin-right: 10px;
+    display: inline-block;
+    vertical-align: middle;
+    margin-bottom: 10px;
+    border-radius: 3px;
+    box-shadow: 0px 0px 2px 1px #80808078;
+}
+
+.colored_box_text {
+    margin-left: 20px;
+    vertical-align: middle;
+    font-size: var(--f18);
+    color:var(--eirie-black)
+}

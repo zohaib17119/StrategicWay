@@ -1,0 +1,58 @@
+.mainContainer {
+    padding: 20px;
+    box-shadow: 0 0px 10px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+
+    h5 {
+        font-weight: 500;
+        font-size: 20px;
+        line-height: 100%;
+        letter-spacing: 0%;
+        text-transform: capitalize;
+
+    }
+
+    .readyToBill {
+        margin-top: 20px;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+
+        .card {
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+            transition: transform 0.2s;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            width: 49%;
+            padding: 20px;
+            border-radius: 8px;
+            border: 1px solid #ddd;
+            font-family: 'Grpahik Medium', sans-serif;
+
+            p {
+                font-weight: 400;
+                font-size: 16px;
+                font-family: 'Grpahik Regular', sans-serif;
+              
+
+            }
+
+            .name {
+                font-weight: 500 !important;
+                font-size: 18px !important;
+                line-height: 100%;
+                letter-spacing: 0%;
+
+            }
+
+            &:hover {
+                transform: translateY(-4px);
+                box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            }
+        }
+
+
+    }
+}

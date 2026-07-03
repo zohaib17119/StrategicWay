@@ -1,0 +1,17 @@
+.RadioBtn {
+    display: inline-flex;
+    align-items: center;
+    cursor: pointer;
+
+    label {
+        padding-left: 5px;
+        text-transform: capitalize;
+        cursor: pointer;
+    }
+
+    input[type="radio"] {
+        accent-color: var(--secondary);
+        width: 15px;
+        height: 15px;
+    }
+}

@@ -1,0 +1,17 @@
+.infoModalMain{
+    p{
+        margin-bottom: 1.5rem;
+        font-size: var(--f18);
+        font-weight: 400;
+    }
+    button{
+        margin-left: auto;
+        display: block;
+    }
+}
+.width_800{
+    max-width: 800px;
+}
+.modalcontent{
+    border-radius: 20px;
+}

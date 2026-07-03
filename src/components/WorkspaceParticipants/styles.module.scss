@@ -1,0 +1,502 @@
+.plusFiveAvatars {
+    background-color: #000;
+    color: white;
+    border-radius: 50%;
+    height: 36px;
+    width: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    right: 10px;
+
+    @media (max-width: 768px) {
+        height: 35px;
+        width: 35px;
+        right: 0;
+    }
+
+    @media (max-width: 480px) {
+        height: 32px;
+        width: 32px;
+    }
+
+    p {
+        margin-bottom: 0;
+        font-size: 12px;
+
+        @media (max-width: 480px) {
+            font-size: 10px;
+        }
+    }
+
+}
+
+
+.workspaceMutedUser {
+    .userAvatarMain {
+        position: relative;
+        border: 1px solid var(--white);
+        padding: 2px;
+        background-color: var(--white);
+
+        .muted_microphoneIcon {
+            position: absolute;
+            bottom: 0;
+            right: -4px;
+            background: var(--secondary);
+            padding: 2px;
+            font-size: var(--f16);
+            color: #fff;
+            width: 18px;
+            height: 18px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 30px;
+            z-index: 10;
+        }
+    }
+}
+
+
+.workspaceUsersList {
+    justify-content: flex-end;
+    align-items: flex-start;
+
+    // Mobile responsive styles
+    @media (max-width: 768px) {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    .workspaceUserMain {
+        position: relative;
+        margin-left: 3px;
+
+        @media (max-width: 768px) {
+            margin-left: 0;
+        }
+
+        .userAvatarMain {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            justify-content: center;
+            border: 2px solid var(--primary);
+            background-color: var(--primary);
+
+            @media (max-width: 768px) {
+                width: 35px;
+                height: 35px;
+            }
+
+            @media (max-width: 480px) {
+                width: 32px;
+                height: 32px;
+            }
+
+            img {
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+                border-radius: 50%;
+            }
+        }
+
+    }
+
+
+
+    .currentUserMain.workspaceUserMain {
+
+        &::after,
+        &::before {
+            content: '';
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            position: absolute;
+            z-index: -1;
+        }
+
+
+        .userAvatarMain {
+            border: 2px solid var(--yellow);
+            background-color: var(--yellow);
+            padding: 0;
+            position: relative;
+
+            .currentuUserIcon {
+                position: absolute;
+                bottom: 0;
+                right: -4px;
+                background: var(--yellow);
+                padding: 2px;
+                font-size: var(--f16);
+                color: var(--black);
+                width: 18px;
+                height: 18px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                border-radius: 30px;
+                z-index: 10;
+            }
+        }
+    }
+
+    .otherUserControlsDropdown,
+    .userControlsDropdown {
+        position: absolute;
+        top: 115%;
+        right: 10px;
+        border-radius: 10px;
+        padding: 15px;
+        opacity: 0;
+        visibility: 0;
+        display: none;
+        transition: all .4s ease-in-out;
+
+        ul {
+            li {
+                margin: 5px 0;
+                font-size: var(--f16);
+                cursor: pointer;
+            }
+
+            li {
+                &:last-child {
+                    color: var(--secondary);
+                }
+            }
+        }
+    }
+
+    .userControlsDropdown {
+        width: 200px;
+
+        @media (max-width: 768px) {
+            width: 180px;
+            right: 0;
+        }
+
+        @media (max-width: 480px) {
+            width: 160px;
+        }
+    }
+
+    .userAddDropdown {
+        width: 800px;
+          @media (max-width: 1200px) {
+            width: 500px;
+            right: -100px;
+        }
+
+        @media (max-width: 768px) {
+            width: 90vw;
+            max-width: 400px;
+            top: 320px !important;
+        }
+
+        @media (max-width: 480px) {
+            width: 80vw;
+            top: 280px !important;
+            max-width: 300px;
+        }
+        @media (max-width: 380px) {
+            width: 80vw;
+            top: 280px !important;
+            max-width: 300px;
+            left: -20px !important;
+        }
+    }
+
+    .otherUserControlsDropdown {
+        width: 250px;
+
+        @media (max-width: 768px) {
+            width: 200px;
+        }
+
+        @media (max-width: 480px) {
+            width: 180px;
+        }
+
+        .volumeIcon {
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            color: #fff;
+            font-size: var(--f22);
+
+            @media (max-width: 768px) {
+                width: 35px;
+                height: 35px;
+                font-size: var(--f18);
+            }
+
+            @media (max-width: 480px) {
+                width: 32px;
+                height: 32px;
+                font-size: var(--f16);
+            }
+        }
+
+        .volumeOnIcon {
+            background-color: var(--primary);
+        }
+
+        .volumeCloseIcon {
+            background-color: var(--gray);
+        }
+    }
+    .otherUserControlsDropdown.show,
+    .userControlsDropdown.show {
+        opacity: 1;
+        visibility: visible;
+        display: block;
+        top: 100%;
+        z-index: 999;
+    }
+
+    .workspaceMutedUser {
+        .userAvatarMain {
+            position: relative;
+            border: 1px solid var(--white);
+            padding: 2px;
+            background-color: var(--white);
+
+            .muted_microphoneIcon {
+                position: absolute;
+                bottom: 0;
+                right: -4px;
+                background: var(--secondary);
+                padding: 2px;
+                font-size: var(--f16);
+                color: #fff;
+                width: 18px;
+                height: 18px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                border-radius: 30px;
+                z-index: 10;
+            }
+        }
+    }
+
+    .workspaceSpeakingUser {
+        .userAvatarMain {
+            position: relative;
+            border: 1px solid var(--primary);
+            padding: 2px;
+            background-color: var(--primary);
+
+            .microphoneIcon {
+                background: var(--primary);
+                position: absolute;
+                bottom: 0;
+                right: -4px;
+                padding: 2px;
+                font-size: var(--f16);
+                color: #fff;
+                width: 18px;
+                height: 18px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                border-radius: 30px;
+                z-index: 10;
+            }
+        }
+    }
+
+    .addPeopleMain {
+        background-color: var(--primary);
+
+        .addPeopleIcon {
+            color: #fff;
+            font-size: var(--f30);
+            height: 20px;
+            width: 18px;
+        }
+    }
+
+}
+
+.peer_name_wd {
+    max-width: 60px;
+    margin-top: 2px;
+}
+
+
+
+
+
+
+.otherUserControlsDropdown {
+    input[type="range"] {
+        appearance: none;
+        height: 5px;
+        background: #000;
+        border-radius: 5px;
+        background-image: linear-gradient(#000, #000);
+    }
+
+    input[type="range"].volumeCloseInput {
+        background: #e1e1e1;
+    }
+
+    input[type="range"]::-webkit-slider-thumb {
+        appearance: none;
+        height: 20px;
+        width: 20px;
+        border-radius: 50%;
+        background: #fff;
+        box-shadow: 0 0 3px 0 #555;
+    }
+
+}
+
+.userAddDropdown {
+    .inviteUsersListMain {
+        max-height: 400px;
+        overflow: auto;
+
+        @media (max-width: 768px) {
+            max-height: 300px;
+        }
+
+        @media (max-width: 480px) {
+            max-height: 250px;
+        }
+    }
+
+    .inviteUsersList {
+        .inviteUserImgName {
+            margin: 10px 0;
+            flex: 0 0 12%;
+
+            @media (max-width: 768px) {
+                flex: 0 0 20%;
+            }
+
+            @media (max-width: 480px) {
+                flex: 0 0 25%;
+            }
+
+            .userAvatarMain {
+                margin: 0 auto;
+            }
+        }
+
+        .selectedUser {
+            position: relative;
+
+            &::before {
+                content: '';
+                width: 100%;
+                height: 100%;
+                border: 3px solid var(--primary);
+                border-radius: 50%;
+                position: absolute;
+                top: 0;
+                left: 0;
+            }
+
+        }
+    }
+
+    .radioBoxWrapper {
+        padding: 10px 15px;
+        border-radius: 5px;
+
+        @media (max-width: 768px) {
+            padding: 8px 12px;
+            gap: 8px !important;
+        }
+
+        @media (max-width: 480px) {
+            padding: 6px 10px;
+            gap: 6px !important;
+        }
+    }
+}
+
+.recordingUserName {
+    position: absolute;
+    bottom: -18px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: var(--red);
+    color: #fff;
+    box-shadow: 0px 1px 2px var(--red);
+    padding: 2px 6px;
+    font-size: var(--f10);
+    border-radius: 4px;
+    white-space: nowrap;
+}
+
+.UserNameOnTooltip {
+    position: absolute;
+    top: -12px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: var(--primary);
+    color: #fff;
+    padding: 2px 6px;
+    font-size: var(--f10);
+    border-radius: 4px;
+    white-space: nowrap;
+
+    @media (max-width: 768px) {
+        font-size: 9px;
+        padding: 1px 4px;
+    }
+
+    @media (max-width: 480px) {
+        font-size: 8px;
+        padding: 1px 3px;
+    }
+}
+
+// Mobile-specific styles for better touch interaction
+@media (max-width: 768px) {
+    .workspaceUsersList {
+        .workspaceUserMain {
+            .userControlsDropdown,
+            .otherUserControlsDropdown {
+                position: absolute;
+                top: 135px;
+                left: 0 ;
+                transform: translate(-50%, -50%);
+                z-index: 9999;
+                box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+            }
+        }
+    }
+
+    .userAddDropdown {
+        position: fixed;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        z-index: 9999;
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+    }
+}
+.inviteUserName{
+    font-size: 14px;
+    @media (max-width: 480px) {
+        font-size: 10px !important;
+    }
+}
+
+@media (max-width: 560px) {
+   .shareScreen{
+    display: none;
+   }
+}

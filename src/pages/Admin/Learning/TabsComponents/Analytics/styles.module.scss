@@ -1,0 +1,707 @@
+.analytics {
+  padding: 24px;
+  min-height: 100vh;
+}
+
+.metricsGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  margin-bottom: 32px;
+}
+
+.metricCard {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  border: 1px solid #e5e7eb;
+  transition: all 0.2s ease;
+
+  &:hover {
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transform: translateY(-1px);
+  }
+}
+
+.metricHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.metricLabel {
+  font-size: 14px;
+  color: #6b7280;
+  font-weight: 500;
+}
+
+.metricIcon {
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+  background: #f3f4f6;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #6b7280;
+
+  svg {
+    transition: all 0.2s ease;
+  }
+}
+
+.metricValue {
+  font-size: 28px;
+  font-weight: 700;
+  color: #1f2937;
+  margin-bottom: 6px;
+  line-height: 1.2;
+}
+
+.metricChange {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+.trendIcon {
+  display: flex;
+  align-items: center;
+}
+
+.changeNumber {
+  &.positive {
+    color: #00A63E;
+  }
+
+  &.negative {
+    color: #E7000B;
+  }
+}
+
+.changeText {
+  color: #6b7280;
+}
+
+
+
+.chartCard {
+  background: white;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  border: 1px solid #e5e7eb;
+  height: 100%;
+}
+
+.chartHeader {
+  margin-bottom: 24px;
+
+  h3 {
+    font-size: 18px;
+    font-weight: 600;
+    color: #1f2937;
+    margin: 0 0 8px 0;
+  }
+
+  p {
+    font-size: 14px;
+    color: #6b7280;
+    margin: 0;
+  }
+}
+
+.chartHeaderContent {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  width: 100%;
+}
+
+.chartControls {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.avgBadge {
+  background-color: #fef3c7;
+  color: #d97706;
+  padding: 4px 8px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.courseDropdown {
+  padding: 6px 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  background: white;
+  font-size: 14px;
+  color: #374151;
+  cursor: pointer;
+
+  &:focus {
+    outline: none;
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(212, 180, 41, 0.1);
+  }
+}
+
+.chartContainer {
+  position: relative;
+}
+
+.legend {
+  display: flex;
+  gap: 20px;
+  margin-top: 16px;
+}
+
+.legendItem {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  color: #6b7280;
+}
+
+.legendDot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+
+.pieChartLegend {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 16px;
+}
+
+.gradesSummary {
+  display: flex;
+  justify-content: space-around;
+  padding: 20px 0;
+  border-top: 1px solid #f3f4f6;
+  margin-top: 20px;
+}
+
+.gradeItem {
+  text-align: center;
+}
+
+.gradeNumber {
+  font-size: 24px;
+  font-weight: 700;
+  color: #1f2937;
+  margin-bottom: 4px;
+}
+
+.gradeLabel {
+  font-size: 12px;
+  color: #6b7280;
+  font-weight: 500;
+}
+
+
+.recentActivity {
+  background: white;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  border: 1px solid #e5e7eb;
+  height: 100%;
+}
+
+.sectionHeader {
+  margin-bottom: 24px;
+
+  h3 {
+    font-size: 18px;
+    font-weight: 600;
+    color: #1f2937;
+    margin: 0 0 8px 0;
+  }
+
+  p {
+    font-size: 14px;
+    color: #6b7280;
+    margin: 0;
+  }
+}
+
+.activityList {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  height: 450px;
+  overflow-y: auto;
+}
+
+.activityItem {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 16px;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  background: white;
+  transition: all 0.2s ease;
+
+  &:hover {
+    background: #f9fafb;
+    border-color: #d1d5db;
+  }
+}
+
+.activityAvatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #F1F1F1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  font-weight: 600;
+  color: #374151;
+  flex-shrink: 0;
+}
+
+.activityContent {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.activityHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.activityNameStatus {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex: 1;
+}
+
+.activityName {
+  font-size: 16px;
+  font-weight: 600;
+  color: black;
+  margin: 0;
+}
+
+.activityTime {
+  font-size: 12px;
+  color: #6b7280;
+  white-space: nowrap;
+}
+
+.activityDescription {
+  font-size: 14px;
+  color: #6b7280;
+  line-height: 1.4;
+  font-weight: 300;
+}
+
+.activityStatus {
+  padding: 4px 8px;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 500;
+  text-transform: capitalize;
+
+  &.completion {
+    background: var(--primary);
+    color: white;
+  }
+
+  &.enrollment {
+    background: var(--secondary);
+    color: white;
+  }
+
+  &.submission {
+    background: white;
+    color: black;
+    border: 1px solid #e5e7eb;
+  }
+
+  &.start {
+    background: white;
+    color: black;
+    border: 1px solid #e5e7eb;
+  }
+}
+
+
+.topPerformers {
+  background: white;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  border: 1px solid #e5e7eb;
+  height: 100%;
+}
+
+.performersList {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.performerItem {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  background: white;
+  transition: all 0.2s ease;
+  gap: 5px;
+
+  &:hover {
+    background: #f9fafb;
+    border-color: #d1d5db;
+  }
+}
+
+.performerLeft {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex: 1;
+}
+
+.performerRankIcon {
+  width: 20px;
+  height: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+
+  .rankIcon {
+    font-size: 16px;
+  }
+
+  .firstPlace {
+    color: var(--primary);
+  }
+
+  .secondPlace {
+    color: #6b7280;
+  }
+
+  .thirdPlace {
+    color: #cd7c2f;
+  }
+
+  .rankNumber {
+    font-size: 12px;
+    font-weight: 600;
+    color: #6b7280;
+  }
+}
+
+.performerAvatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #f3f4f6;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  font-weight: 600;
+  color: #374151;
+  flex-shrink: 0;
+}
+
+.performerInfo {
+  flex: 1;
+}
+
+.performerName {
+  font-size: 14px;
+  font-weight: 600;
+  color: #1f2937;
+  margin-bottom: 4px;
+}
+
+.performerStats {
+  font-size: 12px;
+  color: #6b7280;
+}
+
+.performerBadge {
+  padding: 4px 8px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: normal;
+  word-wrap: break-word;
+  word-break: break-word;
+  overflow-wrap: break-word;
+
+  &.topThree {
+    background: white;
+    border: 1px solid var(--primary);
+    color: var(--primary);
+  }
+
+  &.otherRank {
+    background: white;
+    color: black;
+    border: 1px solid #e5e7eb;
+  }
+}
+
+.quickActions {
+  background: white;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  border: 1px solid #e5e7eb;
+  height: 100%;
+}
+
+.actionsGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.actionCard {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+
+  &:hover {
+    background: #f9fafb;
+    border-color: var(--secondary);
+  }
+}
+
+.actionIcon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+  transition: all 0.2s ease;
+
+  svg {
+    transition: all 0.2s ease;
+  }
+}
+
+.actionCard:hover .actionIcon {
+  background: rgba(0, 0, 0, 0.1);
+}
+
+.actionContent {
+  flex: 1;
+}
+
+.actionTitle {
+  font-size: 14px;
+  font-weight: 600;
+  color: #1f2937;
+  margin-bottom: 4px;
+}
+
+.actionDescription {
+  font-size: 12px;
+  color: #6b7280;
+}
+
+@media (max-width: 1200px) {
+  .metricsGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+
+}
+
+@media (max-width: 1200px) and (min-width: 992px) {
+  .performerItem {
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+  }
+
+}
+
+@media (max-width : 1150px) and (min-width: 992px) {
+  .actionsGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .analytics {
+    padding: 10px 0 ;
+  }
+
+  .chartHeader {
+    h3 {
+      font-size: 12px;
+    }
+
+    p {
+      font-size: 12px;
+    }
+
+  }
+
+  .activityName {
+    font-size: 14px;
+  }
+
+  .activityStatus {
+    font-size: 10px;
+    padding: 2px 6px;
+  }
+
+  .activityTime {
+    font-size: 10px;
+  }
+
+  .activityDescription {
+    font-size: 10px;
+  }
+
+  .metricValue {
+    font-size: 22px;
+  }
+
+
+  .performerName {
+    font-size: 12px;
+  }
+
+  .performerStats {
+    font-size: 10px;
+  }
+
+  .metricLabel {
+    font-size: 12px;
+  }
+
+  .metricChange {
+    font-size: 11px;
+  }
+
+  .metricsGrid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+}
+
+@media (max-width: 678px) {
+  .performerItem {
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  .actionsGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .activityItem {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .activityHeader {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+  }
+
+  .activityDescription {
+    justify-content: center;
+  }
+
+  .activityNameStatus {
+    align-items: center;
+    gap: 5px;
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 576px) {
+  .performerStats {
+    white-space: normal;
+    word-wrap: break-word;
+    word-break: break-word;
+    overflow-wrap: break-word;
+  }
+
+  .performerBadge {
+    padding: 4px 6px;
+    font-size: 10px;
+  }
+
+  .activityAvatar {
+    width: 30px;
+    height: 30px;
+    font-size: 12px;
+  }
+
+  .legendItem {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 12px;
+    color: #6b7280;
+  }
+
+  .legendDot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+  }
+
+  .pieChartLegend {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 16px;
+  }
+
+}
+
+@media (max-width: 530px) {
+  .pieChartLegend {
+    gap: 5px;
+    margin-top: 16px;
+  }
+
+  .legendItem {
+    gap: 4px;
+    font-size: 10px;
+  }
+}

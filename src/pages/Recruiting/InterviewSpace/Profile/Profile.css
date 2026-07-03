@@ -1,0 +1,46 @@
+.Profile_main {
+  width: 100%;
+  height: 500px;
+}
+
+.profile_inner {
+  width: 100%;
+  height: 60px;
+  display: flex;
+  border-bottom: 1px solid lightgray;
+  font-family: "Grpahik Semibold", sans-serif;
+}
+
+.profile_lable {
+  width: 40%;
+  display: flex;
+  align-items: center;
+}
+
+.profile_lable span {
+  margin-left: 20px;
+  color: rgb(178, 175, 175);
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: var(--f15);
+}
+
+.profile_description {
+  width: 60%;
+  display: flex;
+  align-items: center;
+  font-family: "Grpahik Regular", sans-serif;
+}
+.profile_description span {
+  margin-left: 10px;
+  font-family: 'Grpahik Regular', sans-serif;
+  font-size: var(--f15);
+}
+@media (max-width: 1290px) {
+  .profile_lable span {
+    margin-left: 10px;
+    color: rgb(178, 175, 175);
+  }
+  .profile_description span {
+    margin-left: 5px;
+  }
+}

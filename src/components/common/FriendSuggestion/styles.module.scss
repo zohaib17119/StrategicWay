@@ -1,0 +1,29 @@
+.FriendSuggestion {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 10px 0;
+  .userImg {
+    width: 70px;
+    min-width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 0.5px solid var(--off-white);
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+  }
+  .userDetails{
+    h4{
+      font-size: var(--f14);
+      line-height: normal;
+    }
+    p{
+      font-size: var(--f10);
+      color: var(--light-gray);
+    }
+  }
+}

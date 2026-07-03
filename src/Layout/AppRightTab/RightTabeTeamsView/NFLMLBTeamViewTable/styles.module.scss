@@ -1,0 +1,40 @@
+.dropdownTable {
+  width: 100%;
+  max-width: 500px;
+  margin: 5px auto;
+  font-family: Arial, sans-serif;
+}
+
+.sectionHeader {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px;
+  cursor: pointer;
+
+  span {
+    transform: translateY(2px);
+  }
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+
+  tr {
+    cursor: pointer;
+  }
+
+  th,
+  td {
+    text-align: left;
+    padding: 8px;
+  }
+
+  th {
+    border-bottom: 1px solid var(--gray);
+  }
+
+  tbody tr:last-child td {
+    border-bottom: none;
+  }
+}

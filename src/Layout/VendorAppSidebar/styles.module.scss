@@ -1,0 +1,1238 @@
+.SidebarMain {
+  display: flex;
+  flex-direction: row;
+  height: calc(100vh - 55px);
+  background-color:var(--secondary);
+
+}
+
+.NoTaskMessage {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: var(--f16);
+  font-family: "Grpahik Regular", sans-serif !important;
+  color: var(--gray);
+  margin-top: 20px;
+}
+
+.SidebarNavigationMain {
+  background-image: url("https://stgstretegic.blob.core.windows.net/dashboard-assets/NewDesignAssests/sidebarImage.png");
+  background-repeat: no-repeat;
+  object-fit: cover;
+  color: #ffffff;
+  width: 90px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-size: 100% 100%;
+}
+
+.SidebarNavigation {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100%;
+
+  .SidebarNavigationIconMain {
+    height: 90%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+
+    span {
+      padding: 0px !important;
+
+      a {
+        display: flex !important;
+        justify-content: center !important;
+        align-items: center !important;
+
+        li {
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          margin: 10px auto;
+          padding: 6px 6px;
+          width: 55px;
+          height: 55px;
+          border: 2px solid #fff;
+          border-radius: 12px;
+          transition: all 0.2s ease-in-out;
+
+          img {
+            width: 100% !important;
+            height: 100% !important;
+            object-fit: contain !important;
+            cursor: pointer !important;
+            transition: all 0.2s ease-in-out !important;
+          }
+        }
+      }
+    }
+
+    li:hover {
+      border: none;
+      transition: all 0.2s ease-in-out;
+      background-color: var(--primary);
+    }
+
+    li:not(:first-child) {
+      margin-top: 40px;
+    }
+  }
+
+  .LogoutMain {
+    span {
+      padding: 0px !important;
+
+      .Logout {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin: 10px auto;
+        padding: 6px 6px;
+        width: 55px;
+        height: 55px;
+        border: 2px solid #fff;
+        border-radius: 12px;
+        transition: all 0.2s ease-in-out;
+
+        img {
+          width: 100% !important;
+          height: 100% !important;
+          object-fit: contain !important;
+          cursor: pointer !important;
+          transition: all 0.2s ease-in-out !important;
+        }
+      }
+
+      .Logout:hover {
+        border: none;
+        transition: all 0.2s ease-in-out;
+        background-color: var(--primary);
+      }
+
+    }
+
+    height: 10%;
+    display: flex;
+    justify-content: center;
+  }
+}
+
+
+.NewSidebarRightMain.ShowRightSide.fixesRightSide {
+  position: fixed;
+  top: 65px;
+  left: 80px;
+}
+
+.NewSidebarRightMain.ShowRightSide {
+  display: block;
+  width: 270px;
+  height: calc(100vh - 55px);
+  z-index: 98;
+  border-top-left-radius: 10px;
+  font-family: "Grpahik Medium", sans-serif !important;
+  background-color:var(--secondary);
+
+  .NewSidebarRightInnerMain {
+    padding: 0px 0px;
+    background-color: #f4f9fc;
+    height: calc(100vh - 55px);
+    padding: 20px 0px 0px 0px;
+    border-top-left-radius: 10px;
+
+    .CompanyNameMain {
+      position: relative;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0px 20px 0px 20px;
+    }
+
+    .CompanyName {
+      text-transform: uppercase;
+      text-overflow: ellipsis;
+      width: 180px;
+      white-space: nowrap;
+      overflow: hidden;
+      font-size: var(--f18);
+    }
+
+    .CompanyNameThreeDots {
+      cursor: pointer;
+      font-size: var(--f20);
+      padding: 0px 5px 0px 5px;
+    }
+
+    .CompanyNameThreeDots:hover {
+      background-color: white;
+      border-radius: 100%;
+    }
+
+    .SidebarActionButtonMain {
+      button {
+        width: 100%;
+      }
+    }
+
+    .AppModulesMainWrapper {
+      height: auto;
+      flex-grow: 1;
+      overflow-y: scroll;
+      margin-top: 10px;
+    }
+
+    .AppModulesDropDownMain {
+      display: flex;
+      align-items: center;
+      padding: 2px 20px 2px 20px;
+      cursor: pointer;
+      &.disabled {
+        cursor: not-allowed; 
+        opacity: 0.8;
+      }
+
+    }
+
+    .ModuleImageMain {
+      margin: 0px 20px 0px 0px;
+
+      img {
+        transition: all 0.2s ease-in-out;
+        width: 25px;
+        height: 22px;
+        filter: invert(0%) sepia(0%) saturate(0%) hue-rotate(0deg) brightness(0%) contrast(10%);
+      }
+    }
+
+    .ModuleNameMain {
+      margin: 8px 0px 0px 0px;
+      display: flex;
+      justify-content: space-between;
+      width: 100%;
+
+      img {
+        transition: all 0.2s ease-in-out;
+      }
+    }
+
+
+
+    .AppModulesDropDownMain:hover {
+      .ModuleImageMain {
+        .iconImg {
+          filter: invert(0%) sepia(0%) saturate(0%) hue-rotate(0deg) brightness(0%) contrast(100%);
+        }
+      }
+
+      .ModuleNameMain {
+        .caretIcon {
+          filter: invert(0%) sepia(0%) saturate(0%) hue-rotate(0deg) brightness(0%) contrast(100%) !important;
+        }
+      }
+    }
+
+    .AppModulesDropDownMain.active {
+      .ModuleName {
+        color: var(--black);
+      }
+
+      .ModuleImageMain {
+        .iconImg {
+          filter: invert(0%) sepia(0%) saturate(0%) hue-rotate(0deg) brightness(0%) contrast(100%);
+        }
+      }
+
+      .ModuleNameMain {
+        .caretIcon {
+          transform: rotate(180deg);
+          filter: invert(0%) sepia(0%) saturate(0%) hue-rotate(0deg) brightness(0%) contrast(100%) !important;
+        }
+      }
+    }
+
+    .ModuleName {
+      font-size: var(--f20);
+      padding: 0px 15px 0px 0px;
+      color: var(--gray);
+    }
+
+    .ModuleName:hover {
+      transition: all 0.2s ease-in-out;
+      color: var(--black);
+    }
+    .disabled{
+      .ModuleName:hover {
+        transition: all 0.2s ease-in-out;
+        color: var(--gray);
+      }
+    }
+
+    .ModulesMenuMain {
+      padding: 4px 40px 4px 70px;
+      font-size: var(--f14);
+      color: var(--primary);
+      cursor: pointer;
+      .disabledModulesMenuName {
+        display: flex;
+        align-items: center;
+        padding: 8px;
+        justify-content: space-between;
+        cursor: not-allowed;
+        .disabledText{
+          color: var(--gray);
+        }
+      }
+    }
+
+    .ModulesMenuName {
+      padding: 4px 0px 4px 0px;
+
+    }
+
+    .ModulesMenuName:hover {
+      background-color: white;
+    }
+
+    .SubModuleName {
+      cursor: pointer !important;
+      color: var(--primary) !important;
+    }
+
+
+
+    .DragableInboxTaskMainWrapper {
+      position: relative;
+      display: flex;
+      transition: all 1s ease-in-out;
+      justify-content: center;
+    }
+
+    .DragableInboxTaskMainWrapper.DragableInboxTaskMainWrapperOpen {
+      position: absolute;
+      width: 270px;
+      background-color: white;
+
+      .DragableInboxTaskMain {
+        width: 100%;
+      }
+
+      .InboxTaskTabMain {
+        margin-top: 5px;
+        background-color: white;
+      }
+
+      .InboxTaskNavigationMain {
+        display: flex;
+        align-items: end;
+        justify-content: space-between;
+        gap: 0px 9px;
+      }
+
+      .InboxTaskNavigationName {
+        font-size: var(--f16) !important;
+      }
+
+      .TaskComponentScrollMain {
+        height: calc(60vh - 300px) !important;
+      }
+
+      .TaskSeeAllButton {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: var(--primary);
+        font-size: var(--f14);
+        font-family: "Graphik Regular", sans-serif !important;
+        cursor: pointer;
+      }
+
+    }
+
+    .DragableInboxTaskMainWrapper.DragableInboxTaskMainWrapperClose {
+      position: absolute;
+      width: 270px;
+      height: 12px;
+      bottom: 0;
+      background-color: white;
+
+      .DragableInboxTaskMain {
+        width: 100%;
+      }
+    }
+
+
+    .DrawerMain {
+      padding-top: 5px;
+      background-color: white;
+      width: 100%;
+
+      hr {
+        cursor: ns-resize;
+        width: 40%;
+        margin: auto;
+        height: 4px;
+        border-radius: 400px;
+        padding: 3px;
+      }
+    }
+  }
+}
+
+.NewSidebarRightMain.HideRightSide {
+  width: 50px;
+  height: calc(100vh - 55px);
+  border-top-left-radius: 20px;
+  font-family: "Grpahik Medium", sans-serif !important;
+
+  .NewSidebarRightInnerMain {
+    padding: 0px 0px;
+    background-color: #f4f9fc;
+    height: calc(100vh - 55px);
+
+    .CompanyNameMain {
+      position: relative;
+      padding: 20px 0px 0px 0px;
+      width: 70%;
+      margin: auto;
+
+      .CompanyNameThreeDots {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        cursor: pointer;
+        font-size: var(--f20);
+        padding: 5px 5px 5px 5px;
+        background-color: white;
+        border-radius: 100%;
+        width: 35px;
+        height: 35px;
+      }
+
+      .CompanyNameThreeDots:hover {
+        box-shadow: 0px 0px 5px 1px #6c757da8;
+      }
+    }
+
+    .SidebarActionButtonMain {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      padding: 20px 0px 0px 0px;
+      width: 65%;
+      margin: auto;
+
+      span {
+        margin: 0px !important;
+        padding: 0px !important;
+      }
+
+      .fixedLogoSize {
+        width: 35px;
+        height: 35px;
+      }
+
+      .TopCreateNewButton {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-color: var(--primary);
+        padding: 5px 5px 5px 5px;
+        border-radius: 100%;
+        font-size: var(--f20);
+        color: white;
+        cursor: pointer;
+      }
+
+      .TopCreateNewButton:hover {
+        padding: 5px 5px 5px 5px;
+        background-color: var(--dark-gray);
+        margin: 0px;
+      }
+
+      .UploadButton {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-color: white;
+        padding: 5px 5px 5px 5px;
+        border-radius: 100%;
+        font-size: var(--f20);
+        color: var(--primary);
+        border: 1px solid var(--primary);
+        cursor: pointer;
+      }
+
+      .UploadButton:hover {
+        padding: 5px 5px 5px 5px;
+        color: var(--dark-gray);
+        border: 1px solid var(--dark-gray);
+        margin: 0px;
+        box-shadow: 0px 0px 5px 1px #6c757da8;
+
+      }
+    }
+
+    .AppModulesMainWrapper {
+      position: relative;
+    }
+
+    .ModulesMenuMainWrapper {
+      background-color: #F4F9FC;
+      position: absolute;
+      top: auto !important;
+      bottom: auto;
+      left: 44px !important;
+      width: 180px;
+      z-index: 99;
+      border-radius: 0px 10px 10px 10px;
+      box-shadow: 0px 0px 5px 1px #6c757da8;
+    }
+
+    .AppModulesDropDownMain {
+      padding: 30px 0px 0px 0px;
+      width: 65%;
+      margin: auto;
+      position: relative;
+    }
+
+    .ModuleImageMain {
+      position: relative;
+      margin: 0px 0px 0px 0px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+
+      width: 35px;
+      height: 35px;
+      padding: 5px;
+      border-radius: 50%;
+      transition: all .5s ease-in-out;
+
+      img {
+        transition: all 0.2s ease-in-out;
+        max-width: 80%;
+        object-fit: contain;
+      }
+
+      .iconImg {
+        filter: invert(0%) sepia(0%) saturate(0%) hue-rotate(0deg) brightness(0%) contrast(100%);
+      }
+    }
+
+    .activeMenuIcon {
+      background: #fff;
+      box-shadow: rgba(108, 117, 125, 0.66) 0px 0px 5px 1px;
+    }
+
+    .ModuleImageMain:hover {
+      background: #fff;
+      box-shadow: rgba(108, 117, 125, 0.66) 0px 0px 5px 1px;
+    }
+
+    .ModuleNameMain {
+      margin: 8px 0px 0px 0px;
+      display: flex;
+      justify-content: space-between;
+      width: 100%;
+
+      img {
+        transition: all 0.2s ease-in-out;
+      }
+
+    }
+
+    .AppModulesDropDownMain:hover {
+      .ModuleImageMain {
+        .iconImg {
+          cursor: pointer;
+        }
+      }
+    }
+
+    .AppModulesDropDownMain.active {
+      .ModuleImageMain {
+
+
+        .iconImg {
+          filter: invert(0%) sepia(0%) saturate(0%) hue-rotate(0deg) brightness(0%) contrast(100%);
+        }
+      }
+    }
+
+    .ModuleName {
+      padding: 0px 20px;
+      cursor: pointer;
+      font-size: var(--f14);
+    }
+
+
+
+    .ModulesMenuName {
+      padding: 4px 20px;
+      cursor: pointer;
+
+      font-size: var(--f12);
+      color: var(--primary);
+    }
+
+    .ModulesMenuName:hover {
+      scale: 1.02;
+    }
+
+    .TaskMainWrapper {
+      position: relative;
+    }
+
+    .TaskMenuMainWrapper {
+      background-color: white;
+      position: absolute;
+      top: auto !important;
+      bottom: auto;
+      left: 44px !important;
+      width: 250px;
+      z-index: 99;
+      border-radius: 0px 10px 10px 10px;
+      box-shadow: 0px 0px 5px 1px #6c757da8;
+    }
+
+    .TaskNameMain {
+      margin: 8px 0px 0px 20px;
+      display: flex;
+      justify-content: space-between;
+      width: 100%;
+    }
+
+    .TaskName {
+      font-size: var(--f16) !important;
+    }
+
+    .TaskDropDownMain {
+      padding: 30px 0px 0px 0px;
+      width: 65%;
+      margin: auto;
+    }
+
+    .TaskDropDownMain.active {
+      .TaskImageMain {
+        .BackgroundCircle {
+          height: 35px;
+          width: 35px;
+          background-color: white;
+          position: absolute;
+          border-radius: 100%;
+          box-shadow: 0px 0px 5px 1px #6c757da8;
+
+        }
+
+        .iconImg {
+          filter: invert(0%) sepia(0%) saturate(0%) hue-rotate(0deg) brightness(0%) contrast(100%);
+        }
+      }
+    }
+
+    .TaskImageMain {
+      position: relative;
+      margin: 0px 0px 0px 0px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+
+
+      img {
+        cursor: pointer;
+        transition: all 0.2s ease-in-out;
+        min-width: 50%;
+        min-height: 50%;
+      }
+
+      .iconImg {
+        filter: invert(0%) sepia(0%) saturate(0%) hue-rotate(0deg) brightness(0%) contrast(100%);
+      }
+    }
+
+    .TaskMenuMain {
+      margin-top: 5px;
+    }
+
+    .TaskMenuScrollMain {
+      height: calc(60vh - 300px) !important;
+    }
+
+    .TaskSeeAllButton {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: var(--primary);
+      font-size: var(--f14);
+      font-family: "Graphik Regular", sans-serif !important;
+      cursor: pointer;
+    }
+
+    .InboxMainWrapper {
+      position: relative;
+    }
+
+    .InboxMenuMainWrapper {
+      background-color: white;
+      position: absolute;
+      top: auto !important;
+      bottom: auto;
+      left: 44px !important;
+      width: 270px;
+      z-index: 99;
+      border-radius: 0px 10px 10px 10px;
+      box-shadow: 0px 0px 5px 1px #6c757da8;
+    }
+
+    .InboxMenuMainChat{
+      bottom:0px !important;
+    }
+
+    .InboxDropDownMain {
+      padding: 30px 0px 0px 0px;
+      width: 65%;
+      margin: auto;
+
+    }
+
+    .InboxDropDownMain.active {
+      .InboxImageMain {
+
+        .BackgroundCircle {
+          height: 35px;
+          width: 35px;
+          background-color: white;
+          position: absolute;
+          border-radius: 100%;
+          box-shadow: 0px 0px 5px 1px #6c757da8;
+        }
+
+        .iconImg {
+          filter: invert(0%) sepia(0%) saturate(0%) hue-rotate(0deg) brightness(0%) contrast(100%);
+        }
+      }
+    }
+
+    .InboxImageMain {
+      position: relative;
+      margin: 0px 0px 0px 0px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+
+      img {
+        transition: all 0.2s ease-in-out;
+        min-width: 50%;
+        min-height: 50%;
+      }
+
+      .iconImg {
+        cursor: pointer;
+        filter: invert(0%) sepia(0%) saturate(0%) hue-rotate(0deg) brightness(0%) contrast(100%);
+      }
+    }
+
+    .InboxNameMain {
+      margin: 8px 0px 0px 24px;
+      display: flex;
+      justify-content: space-between;
+      width: 100%;
+    }
+
+
+    .InboxName {
+      font-size: var(--f16) !important;
+    }
+
+    .InboxMenuMain {
+      margin-top: 5px;
+    }
+
+
+    .TaskSeeAllButton {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: var(--primary);
+      font-size: var(--f14);
+      font-family: "Graphik Regular", sans-serif !important;
+      cursor: pointer;
+    }
+
+
+  }
+
+
+}
+
+@media (max-height: 950px) {
+
+  .SidebarNavigation {
+    ul {
+      span {
+        a {
+          li {
+            margin: 10px auto;
+            padding: 10px 6px;
+            width: 50px;
+            height: 50px;
+          }
+        }
+      }
+    }
+
+    .LogoutMain {
+      span {
+        .Logout {
+          margin: 10px auto;
+          padding: 10px 6px;
+          width: 50px;
+          height: 50px;
+        }
+      }
+    }
+  }
+
+  .NewSidebarRightMain.ShowRightSide {
+    .NewSidebarRightInnerMain {
+      .AppModulesDropDownMain {
+        display: flex;
+        align-items: center;
+        padding: 2px 20px;
+        cursor: pointer;
+  
+        &.disabled {
+          cursor: not-allowed;
+          opacity: 0.8;
+        }
+      }
+  
+      .ModuleImageMain {
+        margin: 0 10px 0 0;
+        display: flex;
+        align-items: center;
+  
+        img.iconImg {
+          transition: all 0.2s ease-in-out;
+          width: 22px;
+          height: 22px;
+          object-fit: contain;
+  
+          &.disabledIcon {
+            filter: grayscale(100%) opacity(0.5);
+          }
+        }
+      }
+  
+      .ModuleNameMain {
+        flex: 1;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        font-size: var(--f14);
+        transition: all .5s ease-in-out;
+      }
+  
+      .ModuleName {
+        font-size: var(--f18);
+        color: var(--gray);
+        flex-grow: 1;
+  
+        &.disabledText {
+          color: #999; 
+          pointer-events: none;
+        }
+      }
+  
+      .IconContainer {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+      }
+  
+      .lockIcon {
+        width: 16px;
+        height: 16px;
+        color: #999;
+        filter: grayscale(100%) opacity(0.5);
+      }
+  
+      .caretIcon {
+        transition: all 0.2s ease-in-out;
+        width: 16px;
+        height: 16px;
+  
+        &.disabledIcon {
+          filter: grayscale(100%) opacity(0.5);
+        }
+      }
+      .disabledIcon{
+        .caretIcon:hover{
+          transition: all 0.2s ease-in-out;
+          color: var(--gray) !important;
+        }
+      }
+  
+      .AppModulesDropDownMain:hover {
+        .ModuleImageMain {
+          .iconImg:not(.disabledIcon) {
+            filter: invert(0%) sepia(0%) saturate(0%) hue-rotate(0deg) brightness(0%) contrast(100%);
+          }
+        }
+  
+        .IconContainer {
+          .caretIcon:not(.disabledIcon) {
+            filter: invert(0%) sepia(0%) saturate(0%) hue-rotate(0deg) brightness(0%) contrast(100%) !important;
+          }
+        }
+  
+        .ModuleName:not(.disabledText) {
+          color: var(--black);
+        }
+      }
+  
+      .AppModulesDropDownMain.active {
+        .ModuleName {
+          color: var(--black);
+        }
+  
+        .ModuleImageMain {
+          .iconImg {
+            filter: invert(0%) sepia(0%) saturate(0%) hue-rotate(0deg) brightness(0%) contrast(100%);
+          }
+        }
+  
+        .IconContainer {
+          .caretIcon {
+            transform: rotate(180deg);
+            filter: invert(0%) sepia(0%) saturate(0%) hue-rotate(0deg) brightness(0%) contrast(100%) !important;
+          }
+        }
+      }
+    }
+  }
+}
+
+@media (max-height: 850px) {
+  .SidebarNavigation {
+    ul {
+      span {
+        a {
+          li {
+            margin: 10px auto;
+            padding: 8px 6px;
+            width: 45px;
+            height: 45px;
+          }
+        }
+      }
+    }
+
+    .LogoutMain {
+      span {
+        .Logout {
+          margin: 10px auto;
+          padding: 8px 6px;
+          width: 45px;
+          height: 45px;
+        }
+      }
+    }
+  }
+
+  .NewSidebarRightMain.ShowRightSide {
+    .NewSidebarRightInnerMain {
+      .CompanyName {
+        font-size: var(--f14);
+      }
+
+      .ModuleName {
+        font-size: var(--f16);
+      }
+
+      .ModulesMenuName {
+        padding: 4px 4px 4px 30px;
+        font-size: var(--f12);
+      }
+
+      .ModuleImageMain {
+        margin: 0px 10px 0px 0px;
+
+        img {
+          transition: all 0.2s ease-in-out;
+          width: 110%;
+          height: 100%;
+        }
+      }
+
+
+      .DragableInboxTaskMainWrapper.DragableInboxTaskMainWrapperOpen {
+        .InboxTaskNavigationName {
+          font-size: var(--f14) !important;
+        }
+      }
+    }
+  }
+}
+
+@media (max-height: 750px) {
+
+  .SidebarNavigation {
+    ul {
+      span {
+        a {
+          li {
+            margin: 10px auto;
+            padding: 8px 6px;
+            width: 45px;
+            height: 45px;
+          }
+        }
+      }
+    }
+
+    .LogoutMain {
+      span {
+        .Logout {
+          margin: 10px auto;
+          padding: 8px 6px;
+          width: 45px;
+          height: 45px;
+        }
+      }
+    }
+
+  }
+
+  .NewSidebarRightMain.ShowRightSide {
+    .NewSidebarRightInnerMain {
+      .CompanyName {
+        font-size: var(--f14);
+      }
+
+      .ModuleName {
+        font-size: var(--f14);
+      }
+
+      .ModuleImageMain {
+        margin: 0px 10px 0px 0px;
+
+        img {
+          transition: all 0.2s ease-in-out;
+          width: 100%;
+          height: 100%;
+        }
+      }
+
+      .DragableInboxTaskMainWrapper.DragableInboxTaskMainWrapperOpen {
+        .InboxTaskNavigationName {
+          font-size: var(--f14) !important;
+        }
+      }
+    }
+  }
+}
+
+@media (max-height: 650px) {
+
+  .SidebarNavigation {
+    ul {
+      span {
+        a {
+          li {
+            border: 1px solid #fff;
+            margin: 10px auto;
+            padding: 5px 6px;
+            width: 40px;
+            height: 40px;
+          }
+        }
+      }
+    }
+
+    .LogoutMain {
+      span {
+        .Logout {
+          border: 1px solid #fff;
+          margin: 10px auto;
+          padding: 5px 6px;
+          width: 40px;
+          height: 40px;
+        }
+      }
+    }
+
+  }
+
+}
+
+@media (max-height: 550px) {
+
+  .SidebarNavigation {
+    ul {
+      span {
+        a {
+          li {
+            border: 1px solid #fff;
+            margin: 10px auto;
+            padding: 5px 6px;
+            width: 35px;
+            height: 35px;
+          }
+        }
+      }
+    }
+
+    .LogoutMain {
+      span {
+        .Logout {
+          border: 1px solid #fff;
+          margin: 10px auto;
+          padding: 5px 6px;
+          width: 35px;
+          height: 35px;
+        }
+      }
+    }
+  }
+}
+
+.NewSidebarRightMain {
+  position: relative;
+  z-index: 99;
+
+
+  .NewSidebarRightInnerMain.sideBarInneropen {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    .DragableInboxTaskMainWrapper.DragableInboxTaskMainWrapperOpen {
+      position: static;
+      transition: none;
+      overflow: hidden;
+      min-height: 10px !important;
+    }
+  }
+}
+
+
+
+
+
+.DropdownMenu {
+  position: absolute;
+  top: 40px;
+  left: 25px;
+  background-color: white;
+  border-radius: 4px;
+  width: 320px;
+  z-index: 1000;
+  border-radius: 10px;
+
+  &:before {
+    content: '';
+    position: absolute;
+    top: -6px;
+    left: 210px;
+    transform: translateX(-50%);
+    border-left: 7px solid transparent;
+    border-right: 7px solid transparent;
+    border-bottom: 7px solid #706f6f;
+  }
+
+  .DropdownItem {
+    display: flex;
+    align-items: center;
+    padding: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    padding: 10px 20px;
+    border-bottom: 1px solid var(--silver);
+
+    &:last-child {
+      border-bottom: none;
+    }
+
+    &:hover {
+      background-color: #F4F9FC;
+    }
+
+    .TeamLogo {
+      width: 30px;
+      height: 30px;
+      margin-right: 10px;
+    }
+
+    .TeamInfo {
+      flex-grow: 1;
+      margin-left: 15px;
+
+      .TeamName {
+        font-weight: bold;
+      }
+
+      .TeamUrl {
+        color: #777;
+      }
+    }
+
+    .CheckIcon {
+      font-size: var(--16);
+      font-weight: 600;
+      color: var(--primary);
+    }
+  }
+}
+
+@media (max-width:1024px) {
+  .SidebarNavigationMain {
+    position: relative;
+    z-index: 99;
+  }
+
+  .NewSidebarRightMain.ShowRightSide {
+
+    z-index: 98;
+    position: absolute !important;
+    left: 84px !important;
+
+
+  }
+
+  .NewSidebarRightMain.ShowRightSide::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 100%;
+    width: calc(100vw - 354px);
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.2);
+    z-index: -1;
+  }
+}
+.disabledIcon {
+  filter: grayscale(100%);
+}
+.faIcon {
+  position: relative;
+}
+
+.faLockIcon {
+  font-size: 20px !important; 
+  position: absolute;
+  top: -10px;
+  right: -10px;
+  color: var(--gray) !important;
+  z-index: 1;
+}

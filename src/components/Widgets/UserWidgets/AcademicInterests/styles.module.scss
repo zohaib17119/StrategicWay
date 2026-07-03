@@ -1,0 +1,244 @@
+
+
+.headingBox {
+  padding: 0 20px;
+
+  h4 {
+    font-size: var(--f24);
+  }
+}
+
+
+
+
+
+
+.skills_list.mentorshipPageSkillsList {
+  padding: 30px 10px 30px 0;
+  position: relative;
+
+  li {
+    padding: 5px 0px;
+    justify-content: space-between;
+    color: var(--black);
+    border-bottom: 0.5px solid rgba(112, 112, 112, 0.4196078431);
+    margin: 0 5px;
+    background-color: transparent;
+    border-radius: 0;
+
+    span {
+      font-size: var(--f14);
+    }
+
+    .skillTitle {
+      padding-left: 5px;
+    }
+  }
+
+  button {
+    position: absolute;
+    bottom: -10px;
+    right: 10px;
+  }
+
+  .deSelectSkillIcon {
+    cursor: pointer;
+    transition: color .4s ease-in-out;
+    color: var(--secondary);
+  }
+
+  .mentorshipSkillsWrapper {
+    max-height: 200px;
+    overflow-y: auto;
+    padding-right: 10px;
+  }
+
+  .mentorshipSkillsWrapper::-webkit-scrollbar {
+    width: 5px;
+    height: 10px;
+  }
+
+  .mentorshipSkillsWrapper::-webkit-scrollbar-thumb {
+    background: rgba(136, 136, 136, 0.278);
+    border-radius: 50px;
+  }
+
+  .mentorshipSkillsWrapper::-webkit-scrollbar-track {
+    background: #f1f1f1;
+  }
+}
+
+.SkillsBoxMainWrapper {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 12px;
+  padding: 0px 0px 20px 0px;
+  margin-top: 20px;
+}
+
+.SkillsIcon {
+  width: 55px;
+  display: flex;
+  justify-content: center;
+
+  img {
+    width: 40px;
+  }
+}
+
+.SkillsBoxMain {
+  width: calc(100% - 55px);
+}
+
+.SkillsHeadingMain {
+  filter: drop-shadow(0 3px 6px #efefef);
+}
+
+.SkillsSelectBoxWrapper{
+  padding-left: 75px;
+}
+
+
+.searchIcon {
+  width: 45px;
+  height: 45px;
+  background-color: var(--primary);
+  border-radius: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  button {
+    color: var(--white);
+    font-size: var(--f16);
+  }
+}
+.MultiSelectBoxWrapper {
+  .selectDropdown {
+    position: relative;
+    padding-left: 20px;
+
+  }
+}
+.selectboxDisplay {
+  background-color: #f6f6f6;
+  width: 100%;
+  padding: 0 0 0 7px;
+  border-radius: 30px;
+  font-size: var(--f18);
+  color: var(--black);
+  font-family: "Grpahik Regular", sans-serif;
+  display: flex;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+}
+.selectedItem {
+  display: inline-block;
+  width: calc(100% - 40px);
+  overflow: hidden;
+  padding: 0 20px;
+
+  input {
+    display: block;
+    width: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+  }
+}
+.skillsList {
+  background-color: var(--white);
+  position: absolute;
+  top: 47px;
+  left: 0;
+  right: 0;
+  margin: 0 auto;
+  width: 95%;
+  max-height: 200px;
+  overflow-y: auto;
+  box-shadow: 0 5px 6px 3px rgb(0 0 0 / 41%);
+  border-radius: 10px;
+  padding: 20px;
+  display: none;
+  z-index: 999;
+
+  li {
+    font-size: var(--f16);
+    padding: 3px 0;
+    cursor: pointer;
+    transition: color .5s ease-in-out;
+
+    &:hover {
+      color: var(--primary);
+    }
+  }
+}
+
+.skillsList::-webkit-scrollbar {
+  width: 5px;
+  height: 10px;
+}
+
+.skillsList::-webkit-scrollbar-thumb {
+  background: rgba(136, 136, 136, 0.278);
+  border-radius: 50px;
+}
+
+.skillsList::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+.show_skillsList {
+  display: block;
+}
+
+.AddNewSkillHeading {
+  color: #929292;
+}
+
+.AddNewSkillValue {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: var(--f18);
+  font-family: "Grpahik Semibold", sans-serif;
+
+}
+.skills_list {
+  padding: 30px 30px 40px;
+  position: relative;
+
+  li {
+    background-color: var(--primary);
+    padding: 5px 15px;
+    color: var(--white);
+    border-radius: 20px;
+    width: fit-content;
+    span{
+      font-size: var(--f16);
+    }
+  }
+
+  button {
+    position: absolute;
+    bottom: 0;
+    right: 10px;
+  }
+
+
+  .deSelectSkillIcon {
+    cursor: pointer;
+    transition: color .4s ease-in-out;
+
+    &:hover {
+      color: var(--secondary);
+    }
+  }
+}
+
+@media (max-width:768px) {
+  .SkillsSelectBoxWrapper{
+    padding-left: 0;
+  }
+}

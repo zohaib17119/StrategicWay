@@ -1,0 +1,124 @@
+.searchContainer {
+    position: relative;
+    display: flex;
+    align-items: center;
+   
+    
+  
+    input {
+      border: 1px solid #e0e0e0;
+      border-radius: 10px;
+      padding:10px 35px;
+      margin-bottom: 10px;
+      transition: border 0.2s ease;
+      box-shadow: 0 0 5px rgba(0, 0, 0, 0.2);
+      background: linear-gradient(
+        90deg,
+        #ececec 25%,
+        #ececec 50%,
+        #ececec 75%
+      )
+    }
+  
+    .searchIcon {
+      position: absolute;
+      left: 10px;
+      color: #aaa;
+      font-size: 20px;
+      top:13px
+    }
+  
+    .clearIcon {
+      position: absolute;
+      right: 10px;
+      color: #aaa;
+      font-size: 14px;
+      top: 15px;
+      cursor: pointer;
+  
+      &:hover {
+        color: #000;
+      }
+    }
+  }
+
+.emailList {
+    height: 190px;
+    overflow-y: auto;
+    position: relative;
+
+    ::-webkit-scrollbar {
+        width: 4px;
+    }
+
+    ::-webkit-scrollbar-thumb {
+        background-color: #ccc;
+        border-radius: 10px;
+    }
+
+    ::-webkit-scrollbar-thumb:hover {
+        background-color: #aaa;
+    }
+
+    ::-webkit-scrollbar-track {
+        background-color: #f0f0f0;
+    }
+}
+
+
+.emailItem {
+    cursor: pointer;
+
+    .emailLabel {
+        cursor: pointer;
+    }
+}
+
+.emailItem {
+    border: 1px solid #e0e0e0;
+    border-radius: 10px;
+    padding: 10px;
+    margin-bottom: 10px;
+    cursor: pointer;
+    transition: border 0.2s ease;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.2);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    &:hover {
+        border: 1px solid var(--primary);
+    }
+}
+
+.selected {
+    border: 2px solid var(--primary);
+}
+
+.checkIcon {
+    color: var(--primary);
+    font-size: 16px;
+}
+  
+  .skeletonItem {
+    height: 30px; /* Height of each skeleton item */
+    background: linear-gradient(
+      90deg,
+      #e0e0e0 25%,
+      #f0f0f0 50%,
+      #e0e0e0 75%
+    ); /* Gradient for shimmer effect */
+    background-size: 200% 100%; /* Double the width for animation */
+    border-radius: 4px; /* Rounded corners */
+    animation: shimmer 1.5s infinite; /* Infinite shimmer animation */
+    margin-top: 15px;
+  }
+  
+  /* Shimmer animation */
+  @keyframes shimmer {
+    0% {
+      background-position: -200% 0;
+    }
+    100% {
+      background-position: 200% 0;
+    }
+  }

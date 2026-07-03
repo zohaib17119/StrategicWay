@@ -1,0 +1,125 @@
+// styles.module.scss
+.dashboardContainer {
+  padding: 20px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.robiContainer {
+  margin: 0 0 10px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.analysisGrid {
+  gap: 20px;
+}
+
+.analysisSection {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  min-height: 200px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+
+  &.error {
+    border: 1px solid #dc3545;
+  }
+}
+
+.analysisContent {
+  margin: 0;
+  color: #333;
+  line-height: 1.6;
+  font-family: "Grpahik Medium", sans-serif;
+  font-size: 16px;
+}
+
+.errorMessage {
+  color: #dc3545;
+  margin-bottom: 10px;
+  font-weight: 500;
+}
+
+.conclusionCol {
+  margin-bottom: 20px;
+}
+
+.scoreCardCol {
+  margin-top: 20px;
+}
+
+.componentRow {
+  align-items: stretch;
+  margin-bottom: 20px;
+
+  > div {
+    padding: 0 10px;
+
+    &:first-child {
+      padding-left: 0;
+    }
+
+    &:last-child {
+      padding-right: 0;
+    }
+  }
+}
+
+.headerRow {
+  align-items: center;
+}
+
+.backButtonCol {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.backBtn {
+  background-color: #6c757d; // Gray color
+  color: white;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 4px;
+
+  &:hover {
+    background-color: #5c636a;
+  }
+}
+
+// Responsive adjustments
+@media (max-width: 768px) {
+  .dashboardContainer {
+    padding: 10px;
+  }
+
+  .analysisSection {
+    padding: 15px;
+    min-height: 150px;
+  }
+
+  .robiContainer {
+    margin: 0 0 20px;
+    padding: 15px;
+  }
+
+  .componentRow {
+    > div {
+      padding: 0;
+      margin-bottom: 20px;
+    }
+  }
+
+  .headerRow {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .backButtonCol {
+    justify-content: center;
+    margin-top: 10px;
+  }
+}

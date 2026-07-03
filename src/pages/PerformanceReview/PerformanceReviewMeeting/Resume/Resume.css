@@ -1,0 +1,114 @@
+.resume_main {
+  width: 100%;
+  height: 50vh;
+  overflow: scroll;
+  box-shadow: -0.125rem 0.312rem 0.937rem 0.312rem #edededb5;
+}
+
+.resume_main::-webkit-scrollbar {
+  display: none;
+}
+
+.buttonc {
+  width: 95%;
+  height: 60px;
+  display: flex;
+  align-items: flex-end;
+}
+
+.buttonc button {
+  font-family: "Grpahik Regular";
+}
+
+.download_resume {
+  width: 130px;
+  height: 40px;
+  border-radius: 30px;
+  border: none;
+  background-color: var(--primary);
+  color: white;
+}
+
+.interview_calander {
+  height: 60vh;
+  overflow: scroll;
+}
+
+.rs__event__item .MuiPaper-elevation {
+  background-color: #fff9e9 !important;
+  border-left: 2px solid #f5a413;
+}
+
+.MuiTypography-subtitle2 {
+  color: black;
+}
+
+.MuiTypography-body1 {
+  color: black;
+}
+
+.rs__cell {
+  /* background-color: aqua; */
+  text-align: center;
+}
+
+.MuiModal-root .MuiPopover-paper {
+  width: 23vw !important;
+  background-color: #fff9e9 !important;
+  border-left: 2px solid #f5a413;
+  z-index: 0;
+}
+
+.css-u9arwz div {
+  background-color: #fff9e9 !important;
+}
+
+.MuiIconButton-sizeSmall svg {
+  color: black !important;
+}
+
+.rs__multi_day .MuiPaper-rounded {
+  background-color: #fff9e9 !important;
+  border-left: 2px solid #f5a413;
+}
+
+.css-1e6y48t-MuiButtonBase-root-MuiButton-root {
+  color: var(--primary) !important;
+}
+
+.rs__cell div .css-vkc4v8-MuiTypography-root {
+  color: var(--primary) !important;
+}
+
+.rs__cell .MuiAvatar-circular {
+  background-color: white !important;
+}
+
+.redirect_div {
+  padding: 6px 10px;
+  /* border: 1px solid blue; */
+  display: flex;
+  justify-content: space-between;
+}
+
+.redirect_div span {
+  font-family: "Graphik_Medium";
+  margin-right: 8px;
+}
+
+.redirect_div a button {
+  width: 60px;
+  height: 28px;
+  border-radius: 30px;
+  border: none;
+  color: white;
+  font-family: "Grpahik Regular";
+}
+
+.redirect_div :nth-child(2) button {
+  background-color: var(--primary);
+}
+
+.redirect_div :nth-child(3) button {
+  background-color: #bf161f;
+}

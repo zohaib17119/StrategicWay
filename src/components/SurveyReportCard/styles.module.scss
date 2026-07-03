@@ -1,0 +1,108 @@
+
+.surveyNumber {
+  font-size: var(--f30);
+  color: #000;
+
+  span {
+    display: block;
+    font-size: var(--f10);
+    text-transform: uppercase;
+    color: #000;
+    margin-top: -6px;
+  }
+}
+
+.surveyRatio {
+  margin-top: 10px;
+  font-size: var(--f12);
+
+  .arrowIcon {
+    transform: rotate(45deg);
+    font-size: var(--f16);
+    margin-right: 5px;
+  }
+
+  span {
+    color: #656565;
+  }
+}
+
+.surveyInfo {
+  position: absolute;
+  right: 20px;
+  top: 10px;
+  font-size: var(--f20);
+}
+
+
+// conditional Variants 
+
+
+.AdjustTheFontFamilyForTooltip {
+  font-family: "Grpahik Light", sans-serif !important;
+}
+
+.surveyBox {
+  border-radius: 17px;
+  box-shadow: 0 3px 6px #efefef;
+  padding: 7px 0 10px 10px;
+  position: relative;
+  width: 100%;
+  font-family: 'Grpahik Medium', sans-serif;
+  margin: 20px 0 10px;
+}
+
+.SurveyName {
+  max-width: 120px;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  white-space: nowrap;
+  text-transform: uppercase;
+  font-size: var(--f10) !important;
+  font-family: 'Grpahik Medium', sans-serif;
+  
+}
+
+.SurveyPercentage {
+  font-size: var(--f32) !important;
+  line-height: 40px;
+  color: var(--primary);
+}
+
+.SurveyStatus {
+  font-size: var(--f10) !important;
+  text-transform: uppercase;
+  font-family: 'Grpahik Medium', sans-serif;
+  color: black;
+
+}
+
+.secondary {
+  .SurveyName {
+    color: var(--secondary);
+  }
+
+  .surveyRatio {
+    color: var(--primary);
+  }
+}
+
+.primary {
+  .SurveyName {
+    color: var(--primary);
+  }
+
+  .surveyRatio {
+    color: var(--secondary);
+  }
+}
+
+.yellow {
+  .SurveyName {
+    color: var(--yellow);
+  }
+
+  .surveyRatio {
+    color: var(--primary);
+  }
+}

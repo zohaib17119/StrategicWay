@@ -1,0 +1,39 @@
+.MyRobiIcon {
+    display: flex;
+    align-items: center;
+
+    .robiglow {
+        cursor: pointer;
+        position: relative;
+        width: 72px !important;
+        max-height: 72px !important;
+        background-size: 400%;
+        border-radius: 12px;
+        background-color: var(--primary);
+        z-index: 0;
+        border: 2px solid #fff;
+        filter: brightness(1);
+        margin-right: 10px;
+
+        img {
+            width: 70px !important;
+            height: 70px !important;
+        }
+    }
+}
+.AlignTheIconAndHeading{
+    display: flex;
+    align-items: center;
+}
+.StatusFilterCircle {
+    height: 10px;
+    width: 10px;
+    border-radius: 50%;
+    background-color: var(--primary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Roboto Medium', sans-serif;
+    font-size: var(--f14);
+    margin-right: 8px;
+}

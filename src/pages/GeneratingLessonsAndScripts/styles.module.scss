@@ -1,0 +1,257 @@
+.GenerateLessonMainWrapper {
+  margin-top: 40px;
+}
+
+.CourseNameHeading {
+  color: var(--primary);
+  font-size: var(--f24);
+  font-family: "Grpahik Medium", sans-serif;
+    margin-left: 10px;
+
+}
+
+.CourseName {
+  font-size: var(--f22);
+  font-family: "Grpahik Regular", sans-serif;
+    margin-left: 10px;
+
+}
+
+.CourseDescriptionHeading {
+  color: var(--primary);
+  font-size: var(--f24);
+  font-family: "Grpahik Medium", sans-serif;
+}
+
+.CourseDescription {
+  font-size: var(--f22);
+  font-family: "Grpahik Regular", sans-serif;
+}
+
+.GeneratingLessonHeading {
+  color: var(--primary);
+  font-size: var(--f24);
+  font-family: "Grpahik Medium", sans-serif;
+}
+
+.flexDiv {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 0 0 40px;
+
+  >button {
+    display: inline-flex;
+    max-width: 30%;
+    flex: 0 0 30%;
+    padding: 5px 0;
+  }
+}
+
+.videoTxt {
+  display: flex;
+  margin: 30px 0;
+}
+
+.expvideo video {
+  border-radius: 0;
+}
+
+.learningCreatTxt {
+  .course_details {
+    font-size: var(--f14);
+    font-family: "Grpahik Regular", sans-serif;
+    line-height: 18px;
+    color: var(--gray45);
+  }
+}
+
+.videoTxt {
+  padding: 0;
+  margin: 0;
+
+  >div {
+    padding: 0;
+    margin: 0;
+
+    >div {
+      padding-left: 0 !important;
+    }
+  }
+}
+
+.green {
+  .heading6 {
+    color: var(--primary);
+  }
+}
+
+.GroupMain img {
+  max-width: 150px;
+}
+
+.noVideoImgThumbnail {
+  >div {
+    >video {
+      object-fit: contain;
+    }
+  }
+}
+
+.askMian {
+  position: relative;
+  padding: 15px;
+  height: 170px;
+  border: 2px solid gray;
+  border-radius: 10px;
+
+  >button {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    right: 15px;
+    margin: 0;
+  }
+
+  textarea {
+    width: calc(100% - 160px);
+    resize: none;
+    outline: none;
+    height: 100%;
+    border: none;
+
+    &::-webkit-scrollbar {
+      display: none;
+    }
+  }
+
+}
+
+
+
+.qaMain {
+  display: flex;
+}
+
+.customBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #929292;
+  border-radius: 50px;
+  text-align: center;
+  transition: all 0.5s ease-in-out;
+  font-family: "Grpahik Regular", sans-serif;
+  border: 1px solid #92929247;
+  padding: 10px 30px;
+  font-size: var(--f18);
+  min-width: 170px;
+}
+
+.flexBtns {
+  display: flex;
+  justify-content: space-between;
+  margin: 40px 0;
+  border-top: 1px solid #92929247;
+  border-bottom: 1px solid #92929247;
+  padding: 40px 0;
+}
+
+.txtall {
+  margin-left: 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+
+.Video {
+  position: relative;
+  background-color: var(--gray45);
+
+  img {
+    width: 100%;
+  }
+
+  .BtnWrap {
+    position: absolute;
+    bottom: 50px;
+    left: 0;
+    right: 0;
+    display: flex;
+    justify-content: center;
+  }
+}
+
+.containerLesson {
+  width: 100%;
+  height: 400px;
+  padding: 20px;
+  border-radius: 10px;
+  background-color: var(--primary);
+  display: flex;
+
+
+  .lessonItem {
+    width: 50px;
+    height: 50px;
+    border-radius: 100px;
+    background-color: var(--gray45);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    transition: transform 0.2s ease; // Add transition for smooth animation
+    z-index: 1;
+
+    h5 {
+      margin: 0;
+      color: white;
+    }
+
+    &:hover {
+      transform: scale(1.5); // Slightly enlarges the item
+    }
+
+    .titleBox {
+      position: absolute;
+      top: 60px; // Position it below the lessonItem
+      left: 100%;
+      transform: translateX(-50%); // Center it horizontally
+      padding: 5px;
+      background-color: var(--gray45);
+      border-radius: 5px;
+      text-align: center;
+      opacity: 0; // Initially hidden
+      visibility: hidden; // Ensure it's not clickable or taking space
+      transition: opacity 0.3s ease, visibility 0s 0.3s; // Smooth fade-in transition
+
+      p {
+        margin: 0;
+        color: white;
+        font-size: 12px;
+      }
+    }
+
+    &:hover .titleBox {
+      opacity: 1; // Make it visible on hover
+      visibility: visible; // Ensure it's visible when hovered
+      transition-delay: 0s; // Remove the visibility delay when hovered
+    }
+  }
+
+  .separator {
+    width: 50px;
+    height: 50px;
+    border-radius: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    .line {
+      width: 50px;
+      height: 10px;
+      background-color: rgb(129, 102, 102);
+    }
+  }
+}

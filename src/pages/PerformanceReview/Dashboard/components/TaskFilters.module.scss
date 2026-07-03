@@ -1,0 +1,23 @@
+.taskFilters {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+  align-items: center;
+
+  .filterItem {
+    min-width: 180px;
+
+    .select {
+      width: 100%;
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  .taskFilters {
+    .filterItem {
+      min-width: 100%;
+    }
+  }
+}

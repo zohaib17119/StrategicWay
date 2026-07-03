@@ -1,0 +1,8 @@
+.allCertificatesMain{
+    transition: all .5s ease-in-out;
+    &:hover{
+        cursor: pointer;
+        transform: scale(1.01);
+        opacity: 0.8;
+    }
+}

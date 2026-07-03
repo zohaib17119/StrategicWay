@@ -1,0 +1,53 @@
+.goalCounterForSlider{
+    position: relative;
+    cursor: pointer;
+    .goalCounter{
+      h4{
+        margin-right: 14px;
+        font-size: var(--f16);
+        height: 26px;
+        width: 26px;
+        border-radius: 50%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+      }
+    }
+  }
+
+
+
+  .marginLeftInTasksHeading {
+    margin-left: 20px;
+}
+
+.taskCounterForSlider {
+    display: flex;
+    align-items: center;
+
+    .taskCounter {
+        h4 {
+            margin-right: 14px;
+            font-size: var(--f20);
+            height: 30px;
+            width: 30px;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+    }
+}
+
+.goals_slider_main {
+    display: block;
+    width: 90%;
+    margin: 0 15px;
+}
+
+@media (max-width: 991px) {
+    .goals_slider_main {
+        width: 86%;
+    }
+}

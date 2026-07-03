@@ -1,0 +1,197 @@
+.LearningMainWrapper {
+  padding: 20px;
+}
+
+.LearningHeaderSection {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.LearningMainHeading {
+  font-size: var(--f56);
+  font-family: "Grpahik Medium", sans-serif;
+}
+
+.CheckProgressButton {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 24px;
+  background: var(--primary);
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  font-family: "Grpahik Medium", sans-serif;
+  cursor: pointer;
+  transition: all 0.2s ease;
+
+  svg {
+    flex-shrink: 0;
+  }
+
+  &:hover {
+    background: var(--secondary);
+    transform: translateY(-2px);
+  }
+
+  &:active {
+    transform: translateY(0);
+  }
+}
+
+.CreateModuleHeaderMain {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.CreateModuleHeading {
+  font-size: var(--f32);
+  line-height: 48px;
+  color: var(--black);
+  margin: 10px 0;
+  font-family: "Grpahik Medium", sans-serif;
+}
+
+.SeeAllButton {
+  display: flex;
+  align-items: center;
+  color: var(--primary);
+  text-align: right;
+  font-weight: 400;
+  font-size: var(--f20);
+  font-family: "Grpahik Regular", sans-serif;
+  cursor: pointer;
+
+  svg {
+    color: var(--primary);
+    fill: var(--primary);
+
+    path {
+      stroke: var(--primary);
+    }
+  }
+}
+
+.CoursesliderMain {
+  .Courseslider {
+    position: relative;
+
+    h3 {
+      font-size: var(--f20);
+      line-height: 1.3;
+      margin: 5px 0;
+      font-weight: 600;
+    }
+  }
+
+  .ThumbnailMainWrapper {
+    position: relative;
+
+  }
+
+  .ThumbnailImageMain {
+    width: 100%;
+    height: 300px;
+
+    img {
+      width: 100%;
+      height: 100%;
+    }
+  }
+
+  .ThumbnailCourseHeading {
+    position: absolute;
+    top: 20px;
+    color: white;
+    right: 80px;
+    font-size: var(--f26);
+    font-family: "Grpahik Medium", sans-serif;
+  }
+
+  .ThumbnailCourseName {
+    position: absolute;
+    top: 40px;
+    color: white;
+    right: 20px;
+
+  }
+
+  .ThumbnailCourseLession {
+    position: absolute;
+    bottom: 0;
+    color: white;
+    right: 20px;
+  }
+
+  .CourseDuration {
+    font-size: var(--f16);
+    font-family: "Grpahik Regular", sans-serif;
+    position: absolute;
+    bottom: 5px;
+    right: 5px;
+    color: var(--white);
+    background-color: rgba(0, 0, 0, 0.50);
+    padding: 10px;
+    border-radius: 10px;
+
+  }
+
+
+}
+
+.unfinishedModuleMainWrapper {
+  cursor: pointer;
+}
+
+.CourseDetailMainWrapper {
+  padding: 20px 0px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.CourseHeading {
+  color: var(--primary);
+  font-size: var(--f16);
+  font-family: "Grpahik Medium", sans-serif;
+  text-transform: uppercase;
+  margin-left: 10px;
+
+
+}
+
+.CourseName {
+  font-size: var(--f24);
+  font-family: "Grpahik SemiBold", sans-serif;
+  margin-left: 10px;
+
+}
+
+.CourseViews {
+  font-size: var(--f14);
+  color: var(--gray);
+  font-family: "Grpahik Regular", sans-serif;
+}
+
+@media (max-width: 768px) {
+  .LearningMainHeading {
+    font-size: var(--f32);
+  }
+
+  .CreateModuleHeading {
+    font-size: var(--f18);
+    line-height: 150%;
+  }
+}
+
+@media (max-width: 468px) {
+  .LearningMainWrapper {
+    padding: 0;
+  }
+}

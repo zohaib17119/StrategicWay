@@ -1,0 +1,26 @@
+:root {
+  --attachmentBgColor: #d8d8d8;
+}
+.wrapper {
+  display: flex;
+  justify-content: center; /* Center horizontally */
+  align-items: center; /* Center vertically */
+  background-color: black;
+  width: 100%;
+  height: 100vh;
+}
+.imageStyling {
+  width: 100%;
+  max-width: 100%;
+  height: 100%;
+  object-fit: contain;
+  border-radius: 5px;
+  margin-right: 6px;
+  background: white;
+}
+.documentsStyling {
+  width: 50%;
+  max-width: 100%;
+  height: 100%;
+  object-fit: contain;
+}

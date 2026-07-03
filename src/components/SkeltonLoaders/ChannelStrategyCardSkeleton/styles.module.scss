@@ -1,0 +1,36 @@
+.mainCard {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    border-radius: 10px;
+    box-shadow: 0 0px 20px rgb(0 0 0 / 5%);
+    padding: 20px;
+    background: #fff;
+    height: 250px;
+    margin: 10px 0px;
+}
+
+.label {
+    font-size: var(--f14);
+    font-family: "Grpahik Regular", sans-serif !important;
+    font-weight: 400;
+    width: 50%;
+}
+
+.value {
+    font-size: var(--f14);
+    font-family: "Grpahik Medium", sans-serif !important;
+    text-align: left;
+    font-weight: 500;
+    width: 50%;
+}
+
+@media (max-width: 991px) {
+    .label {
+        font-size: 12px;
+    }
+
+    .value {
+        font-size: 12px;
+    }
+}

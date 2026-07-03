@@ -1,0 +1,128 @@
+.contactRecommendationCard {
+  background-color: #ffffff;
+  box-shadow: 0px 3px 6px #EFEFEF, 0px 2px 6px #EFEFEF;
+  border-radius: 10px;
+}
+
+
+.contactRecommendationListMain {
+  height: calc(100vh - 250px);
+  overflow: auto;
+
+  .contactListScroll {
+    height: calc(100vh - 250px) !important;
+  }
+}
+
+// New styles for pixel-perfect design
+.contactCard {
+  margin-bottom: 16px;
+  padding: 0;
+  width: 400px;
+  border-radius: 12px;
+  box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.08);
+  border: 1px solid #f0f0f0;
+}
+
+.cardHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 16px 8px 16px;
+}
+
+.announceIcon {
+  width: 37px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #1f2937;
+  border-radius: 50%;
+  color: white;
+  font-size: 12px;
+  margin-right: 8px;
+}
+
+.cardContent {
+  padding: 0px 12px 0px 12px;
+}
+
+.profileSection {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.profileInfo {
+  flex: 1;
+  
+  .contactName {
+    font-size: 18px;
+    font-family: 'Grpahik Semibold', sans-serif;
+    color: var(--secondary);
+    margin: 0 0 4px 0;
+    line-height: 1.3;
+  }
+  
+  .jobTitle {
+    font-size: 14px;
+    color: var(--black);
+    font-family: 'Grpahik Regular', sans-serif;
+    margin: 0;
+    line-height: 1.4;
+    font-weight: 400;
+  }
+}
+
+.locationSection {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+  
+  .locationLabel {
+    font-size: 12px;
+    color: var(--black);
+    font-family: 'Grpahik Regular', sans-serif;
+    text-transform: uppercase;
+    font-weight: 400;
+  }
+  
+  .locationValue {
+    font-size: 14px;
+    color: var(--black);
+    font-family: 'Grpahik Medium', sans-serif;
+    font-weight: 500;
+  }
+}
+
+.cardFooter {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0px 16px 10px 16px;
+  button{
+    padding: 2px 10px 2px 10px !important;
+    font-family: 'Grpahik Regular', sans-serif;
+  }
+}
+.contactIcons {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  
+  > * {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--secondary);
+    cursor: pointer;
+    transition: color 0.2s ease;
+    
+    &:hover {
+      color: var(--primary);
+    }
+  }
+}

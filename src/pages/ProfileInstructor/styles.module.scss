@@ -1,0 +1,138 @@
+.tabsMain {
+  border-left: 1px solid var(--BoxShadowColor);
+  padding-left: 30px;
+  ul {
+    background: var(--light-white);
+    border-radius: 40px;
+    display: flex;
+    justify-content: space-between;
+
+    li {
+      button {
+        border-radius: 40px !important;
+        width: 250px;
+        height: 48px;
+        font-size: var(--f24);
+        font-family: "Grpahik Medium", sans-serif;
+        text-transform: capitalize;
+        color: var(--black);
+        .active,
+        .show,
+        &:hover {
+          background-color: var(--primary) !important;
+          border-radius: 40px;
+          font-size: var(--f24);
+          font-family: "Grpahik Medium", sans-serif;
+          text-transform: capitalize;
+          color: var(--white);
+          transition: 0.5s ease all;
+        }
+      }
+      @media (max-width: 1700px) {
+
+        button{
+          width: 320px;
+        }
+        
+      }
+      @media (max-width: 1440px) {
+
+        button{
+          width: 300px;
+        }
+        
+      }
+      @media (max-width: 1200px) {
+
+        button{
+          width: 250px;
+        }
+        
+      }
+      @media (max-width: 1000px) {
+
+        button{
+          width: 200px;
+        }
+        
+      }
+      @media (max-width: 850px) {
+
+        button{
+          width: 150px;
+        }
+        
+      }
+      @media (max-width: 700px) {
+
+        button{
+          width: 100px;
+        }
+        
+      }
+    }
+  }
+
+  li button.active {
+    background-color: var(--primary) !important;
+  }
+}
+
+.InstprofileCard{
+  box-shadow: 0px 0px 4px var(--BoxShadowColor);
+  border-radius: 12px;
+  padding: 30px;
+}
+
+.profileStart {
+  div {
+    div {
+      width: 100%;
+    }
+  }
+  span {
+    width: 30% !important;
+    height: 100% !important;
+    + span {
+      width: 60% !important;
+      height: 100% !important;
+      padding-bottom: 30px;
+      h4 {
+        font-size: var(--f24);
+      }
+      p {
+        font-family: "Grpahik Regular", sans-serif;
+      }
+    }
+  }
+  > div {
+    > span {
+      border: 1px solid var(--primary);
+      position: absolute;
+      left: 32%;
+      font-size: var(--f14);
+      text-align: center;
+      bottom: 10px;
+      height: 40px !important;
+      display: flex;
+      align-items: center;
+      justify-content: space-around;
+      color: var(--primary);
+      font-family: "Grpahik Medium", sans-serif;
+      box-shadow: 0px 0px 8px #00000029;
+      cursor: pointer;
+      width: 40% !important;
+      bottom: 0;
+      &:hover{
+        background-color: var(--primary);
+        color: var(--white);
+        opacity: 0.7;
+      }
+    }
+  }
+}
+
+p {
+  font-family: "Grpahik Regular", sans-serif;
+  color: var(--gray30);
+}

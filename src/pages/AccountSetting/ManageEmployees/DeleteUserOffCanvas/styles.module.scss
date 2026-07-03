@@ -1,0 +1,22 @@
+.deleteOffcanvas_main{
+    width: 600px;
+    .usersListMain{
+        height: 75vh;
+        overflow: auto;
+        input{
+            width: 20px;
+            height: 20px;
+            cursor: pointer;
+        }
+        .userRow{
+            padding: 12px 0;
+            border-bottom: 1px solid var(--white-ae);
+            .userDetails{
+                width: calc(100% - 150px);
+            }
+        }
+        .userListScroll{
+            height: 75vh !important;
+        }
+    }
+}

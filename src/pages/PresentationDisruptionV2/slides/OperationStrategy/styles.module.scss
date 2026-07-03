@@ -1,0 +1,1069 @@
+.slideMain {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    container-type: size;
+    position: relative;
+    background-color: var(--white);
+    h1{
+        font-size: 3cqw;
+    }
+    h2{
+        font-size: 2.5cqw;
+    }
+    h3{
+        font-size: 2cqw;
+    }
+    h4{
+        font-size: 1.3cqw;
+    }
+    h5{
+        font-size: 1cqw;
+    }
+    h1{
+        font-size: 0.5cqw;
+    }
+    .slideLogo {
+        width: 12%;
+        aspect-ratio: 16 / 9;
+        position: absolute;
+        top: 8%;
+        left: 8%;
+    }
+
+    .TitleContainer {
+        width: 90%;
+        margin: 1% 5% 0%;
+        border-bottom: 0.1cqw solid black;
+        aspect-ratio: 22 / 2;
+        position: absolute;
+        display: flex;
+        justify-content: left;
+        align-items: center;
+
+        .Title {
+            font-size: 3cqw; 
+            border-left: 0.5cqw solid var(--primary);
+            padding-left: 1.5%;
+            color: var(--secondary);
+        }
+    }
+
+    .BottomContainer {
+        display: flex;
+        justify-content: right;
+        align-items: center;
+        position: absolute;
+        bottom: 0px;
+        border-top: 0.1cqw solid black;
+        width: 90%;
+        margin: 1% 5% 0%;
+        aspect-ratio: 30 / 2;
+
+        h4 {
+            font-size: 1cqw; 
+            margin-right: 5%;
+            text-transform: capitalize;
+        }
+    }
+
+    .BulletContainer {
+        position: absolute;
+        top: 16cqh;
+        width: 90%;
+        aspect-ratio: 24/11;
+        margin: 0% 5%;
+        padding: 2% 0%;
+        display: flex;
+        flex-direction: column;
+        gap: 2cqh;
+
+        h3 {
+            font-size: 2cqw; 
+            font-family: 'Grpahik Medium', sans-serif;
+            color: var(--secondary);
+        }
+
+        ul {
+            li {
+                line-height: 3.8cqh;
+                font-size: 1.3cqw;
+                list-style-type: disc;
+                font-family: 'Grpahik Regular', sans-serif;
+                margin-left: 2cqw;
+
+            }
+        }
+        .BulletContainerImages{
+            margin-bottom: 0%;
+            display: flex;
+            justify-content: center;
+            gap: 5%;
+            .BulletImages{
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                flex-direction: column;
+                gap: 2cqw;
+                h3{
+                    text-transform: uppercase;
+                    font-size: 1cqw;
+                }
+                img{
+                    width: 9cqw;
+                    height: 16cqh;
+                }
+            }
+        }
+    }
+    .BulletContainerMB{
+        ul{
+            li{
+                margin-bottom: 2%;
+            }
+        }
+    }
+
+    .BulletContainerAlternative1 {
+        position: absolute;
+        top: 16cqh;
+        width: 90%;
+        aspect-ratio: 24/11;
+        margin: 0% 5%;
+        padding: 2% 0%;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        gap: 2cqh;
+
+        h3 {
+            font-size: 2cqw; 
+            font-family: 'Grpahik Medium', sans-serif;
+            color: var(--secondary);
+        }
+
+        ul {
+            li {
+                line-height: 3.8cqh;
+                font-size: 1.6cqw;
+                list-style-type: disc;
+                font-family: 'Grpahik Regular', sans-serif;
+                margin-left: 2cqw;
+
+            }
+        }
+        .BulletContainerImages{
+            margin-bottom: 0%;
+            display: flex;
+            justify-content: center;
+            gap: 5%;
+            .BulletImages{
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                flex-direction: column;
+                gap: 2cqw;
+                h3{
+                    text-transform: uppercase;
+                    font-size: 1cqw;
+                }
+                img{
+                    width: 9cqw;
+                    height: 16cqh;
+                }
+            }
+        }
+    }
+    .idealCustomer{
+        gap: 0;
+        .profile{
+            display: flex;
+            gap: 2cqw;
+            img{
+                width: 12cqw;
+            }
+            .ProfileContent{
+                width: 48cqw;
+                h3{
+                    font-size: 1.2cqw; 
+                    font-family: 'Grpahik Medium', sans-serif;
+                }
+                h4{
+                    font-size: 0.9cqw;
+                    color: var(--primary); 
+                    font-family: 'Grpahik Medium', sans-serif;
+                    padding-right: 5cqw;
+                    margin: 1% 0;
+                }
+                
+            }
+            .ProfileContentList{
+                margin-top: 1.5cqw;
+                display: flex;
+                width: 40cqw;
+                h4{
+                    font-size: 0.9cqw;
+                    font-family: 'Grpahik Medium', sans-serif;
+                    margin: 1% 0;
+                }
+                p{
+                    margin-bottom: 0.8cqw;
+                    font-family: 'Grpahik Regular', sans-serif;
+                }
+                .ProfileListWrapfirst{
+                    width: 40%;
+                }
+                .ProfileListWrap{
+                    width: 55%;
+                }
+            }
+        }
+        .Goals{
+            display: flex;
+            gap: 3cqw;
+            .GoalsContent{
+                margin-bottom: 2cqw;
+            }
+            .preferredContent{
+                padding: 1cqw 0;
+                display: flex;
+                justify-content: space-between;
+                gap: 8cqw;
+            }
+            .PreferIcon{
+                display: flex;
+                align-items: center;
+                gap: 2cqw;
+                margin-bottom: 0.6cqw;
+                span{
+                    font-family: 'Grpahik Regular', sans-serif;
+                    svg{
+                        font-size: 1.3cqw;
+                        font-family: 'Grpahik Regular', sans-serif;
+                    }
+                }
+            }
+        }
+        h3{
+            font-size: 1cqw; 
+            font-family: 'Grpahik Medium', sans-serif;
+            color: var(--secondary);
+            margin-bottom: 1%;
+        }
+        h4{
+            font-size: 0.9cqw; 
+            font-family: 'Grpahik Medium', sans-serif;
+            color: var(--secondary);
+        }
+        ul{
+            li{
+                font-size: 0.9cqw; 
+                font-family: 'Grpahik Regular', sans-serif;
+                margin-bottom: 0;
+                line-height: 2.3cqh;
+            }
+        }
+        p{
+            font-size: 0.9cqw!important; 
+            font-family: 'Grpahik Regular', sans-serif;
+        }
+        .challanges{
+            margin-top: 1%;
+        }
+    }
+    .KeywordRanking{
+        td{
+            color: var(--primary);
+            padding: 1.2cqw 1cqw;
+            font-size: 1.1cqw;
+            border: 1px solid var(--playerTableRowColor);
+        }
+        .firstRow{
+            background-color: var(--playerTableRowColor);
+        }
+
+        .firstcol{
+            background-color: var(--playerTableRowColor);
+        }
+    }
+    .CustomerBulletContainer{
+        ul{
+            margin-bottom: 3%;
+        }
+    }
+    .valueProposition{
+        ul{
+            margin-top: 6%;
+            margin-bottom: 6%;
+        }
+        .valueImgWrap{
+            justify-content: space-between;
+            display: flex;
+            img{
+                width: 50cqw;
+            }
+        }
+    }
+    .VisibilityDecisions{
+        .Visibilitylist{
+            overflow-y: scroll;
+            aspect-ratio: 17 / 2;
+            margin-right: 2cqw;
+        }
+        .Visibilitylist::-webkit-scrollbar-track {
+            border-radius: 1cqw;
+        }
+        .Visibilitylist::-webkit-scrollbar {
+            width: 0.19cqw;
+            height: 50px;
+            background-color: var(--very-light-gray);
+        }
+        .Visibilitylist::-webkit-scrollbar-thumb {
+            border-radius: 1cqw;
+            background-color: var(--gray);
+        }
+        .Visibilitylist::-webkit-scrollbar-thumb:hover {
+            background-color: var(--primary);
+        }
+    }
+    .salesStrategy{
+        h3{
+            font-size: 1.2cqw; 
+            font-family: 'Grpahik Medium', sans-serif;
+            span{
+                font-size: 1cqw; 
+                font-family: 'Grpahik Regular', sans-serif;
+            }
+        }
+        ul{
+            margin-bottom: 4%;
+        }
+        .valueImgWrap{
+            gap: 10cqw;
+            display: flex;
+            img{
+                width: 33cqw;
+            }
+        }
+        .salesList{
+            margin-top: 3%;
+            overflow-y: scroll;
+            aspect-ratio: 28/5;
+            padding-right: 0.2cqw;
+        }
+        .salesList::-webkit-scrollbar-track {
+            border-radius: 1cqw;
+        }
+        .salesList::-webkit-scrollbar {
+            width: 0.19cqw;
+            height: 50px;
+            background-color: var(--very-light-gray);
+        }
+        .salesList::-webkit-scrollbar-thumb {
+            border-radius: 1cqw;
+            background-color: var(--gray);
+        }
+        .salesList::-webkit-scrollbar-thumb:hover {
+            background-color: var(--primary);
+        }
+    }
+    .audienceIntelligence{
+        .chart{
+            width: 60%;
+            text-align: center;
+        }
+        .chartText{
+            width: 40%;
+            .audienceContent{
+                background-color: var(--playerTableRowColor);
+                padding: 1.2cqw;
+                text-align: center;
+                margin-bottom: 4%;
+                border-radius: 2%;
+                h3{
+                    font-size: 1.3cqw; 
+                    font-family: 'Grpahik Medium', sans-serif;
+                }
+                p{
+                    font-size: 1.2cqw; 
+                    font-family: 'Grpahik Regular', sans-serif;
+                    margin: 2% auto;
+                }
+            }
+        }
+    }
+    .trafficSources{
+        .chart{
+            width: 40%;
+        }
+        .chartText{
+            width: 60%;
+            .audienceContent{
+                background-color: var(--white);
+                border: 0.3cqw solid var(--playerTableRowColor);
+                border-radius: 1cqw;
+                 h3{
+                    font-size: 1.4cqw; 
+                    font-family: 'Grpahik Medium', sans-serif;
+                }
+                p{
+                    font-size: 1.2cqw; 
+                    font-family: 'Grpahik Regular', sans-serif;
+                    margin: 2cqw auto;
+                }
+            }
+            .chartTextInner{
+                display: flex;
+                gap: 2cqw;
+                .audienceContent{
+                    width: 50%;
+                }
+            }
+        }
+    }
+    .withOutBulletContainer{
+        gap: 2cqh;
+        h2{
+            font-size: 1.3cqw; 
+            font-family: 'Grpahik bold', sans-serif;
+            color: var(--secondary);
+            margin-bottom: 2%;   
+        }
+        h4{
+            font-size: 1.3cqw; 
+            font-family: 'Grpahik Medium', sans-serif;
+            color: var(--secondary);
+            margin-bottom: 2%; 
+        }
+        ul{
+            margin-bottom: 5%;
+            li{
+                list-style-type: none;
+            }
+        }
+    }
+
+    .BulletContainerInBoxes {
+        position: absolute;
+        top: 16cqh;
+        width: 90%;
+        margin: 0% 5%;
+        padding: 2% 0%;
+        display: flex;
+        gap: 2cqh;
+
+        .ChildBox {
+            width: 50%;
+            background-color: var(--playerTableRowColor);
+            border-radius: 2cqh;
+            display: flex;
+            flex-direction: column;
+            gap: 2cqh;
+
+            .ChildBoxTitleBox {
+                width: 100%;
+                height: 10cqh;
+                border-radius: 2cqh;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+
+                .ChildBoxTitle {
+                    font-size: 1.6cqw;
+                    color: var(--white);
+                }
+            }
+
+            .ChildBoxBulletContainer {
+                padding: 0 2cqw;
+                width: 100%;
+
+                li {
+                    font-size: 1.3cqw;
+                    font-family: 'Grpahik Regular', sans-serif;
+                    list-style-type: disc;
+                    margin: 1% 3% 8% 3%;
+                }
+
+                h3 {
+                    font-size: 1.3cqw;
+                    font-family: 'Grpahik Bold', sans-serif;
+                }
+            }
+
+        }
+    }
+    .MarketingStrategy{
+        display: block;
+        gap: initial;
+        .ChildBoxWrap{
+            display: flex;
+            gap: 2.5cqh;
+            aspect-ratio: 23/6;
+        }
+        .ChildBox{
+            .ChildBoxTitleBox{
+                border-radius: 0;
+                height: 6cqh;
+                .ChildBoxTitle {
+                    font-size: 1.2cqw;
+                }
+            }
+            .ChildBoxBulletContainer{
+                padding: 0 1.3cqw;
+                overflow-y: scroll;
+                ul{
+                    li{
+                        font-size: 1.1cqw;
+                        margin: 1% 3% 4% 3%;
+                    }
+                }
+            }
+            .ChildBoxBulletContainer::-webkit-scrollbar-track {
+                border-radius: 1cqw;
+            }
+            .ChildBoxBulletContainer::-webkit-scrollbar {
+                width: 0.19cqw;
+                height: 50px;
+                background-color: var(--very-light-gray);
+            }
+            .ChildBoxBulletContainer::-webkit-scrollbar-thumb {
+                border-radius: 1cqw;
+                background-color: var(--gray);
+            }
+            .ChildBoxBulletContainer::-webkit-scrollbar-thumb:hover {
+                background-color: var(--primary);
+            }
+        }
+        .ChildBoxFull{
+            width: 100%;
+            margin-top: 2%;
+            gap: 1cqh;
+            .ChildBoxBulletContainer{
+                display: flex;
+                padding: 0 1.3cqw;
+                aspect-ratio: 19/ 2;
+                overflow-y: scroll;
+                ul{
+                    width: 50%;
+                    li{
+                        font-size: 1.1cqw;
+                        margin: 1% 1% 1% 1%;
+                    }
+                }
+            }
+        }
+
+    }
+    .PhasedTransformation{
+        ul{
+            li{
+                color: var(--white);
+            }
+        }
+        .ChildBoxWrap{
+            gap: 0;
+        }
+        .ChildBox{
+            position: relative;
+            margin-top: 5cqh;
+            padding: 0 1.5cqw;
+            .personWalk{
+                position: absolute;
+                top: -9cqh;
+                left: 2cqh;
+                img{
+                    width: 4.8cqw;
+                }
+            }
+            .walk{
+                left: 7cqh;
+            }
+            .run{
+                left: 9cqh;
+            }
+            .personWalkborder{
+                position: absolute;
+                right: -4.5cqw;
+                height: 100%;
+                z-index: 1;
+                img{
+                    width: 5.38cqw;
+                }
+            }
+        }
+        .ChildBoxpadding{
+            padding: 0 4cqw;
+        }
+        .ChildBoxSecond{
+            border-bottom-left-radius: 0;
+            border-top-left-radius: 0;
+        }
+        .triangleShap{
+            border-top-right-radius: 0;
+            border-bottom-right-radius: 0;
+        }
+        .ChildBoxFull{
+            border-radius: 1cqw;
+            aspect-ratio: 31 / 2;
+            margin-top: 3cqh;
+            .ChildBoxTitleBox{
+                justify-content: flex-start;
+                .ChildBoxTitle{
+                    color: var(--black);
+                    span{
+                        font-family: 'Grpahik Regular', sans-serif;
+                    }
+                }
+        }
+        }
+    }
+    .BuildingRepeatable{
+        .ChildBoxWrap{
+            aspect-ratio: 15 / 2;
+            margin-bottom: 1cqw;
+        }
+        .ChildBoxFull{
+            .ChildBoxBulletContainer{
+                aspect-ratio: 23 / 2;
+            }
+        }
+    }
+    .CompetitorMonitoring{
+        .ChildBoxWrap{
+            aspect-ratio: 20 / 4;
+            h4{
+                font-size: 1.3cqw;
+            }
+            h5{
+                font-size: 1.2cqw;
+                font-family: 'Grpahik Regular', sans-serif;
+                margin-top: 0.6cqw;
+            }
+        }
+         .ChildBox{
+            .ChildBoxTitleBox{
+                height: 2cqh;
+            }
+        }
+    }
+    .SWOTAnalysis{
+        top: 30cqh;
+        .ChildBox {
+            position: relative;
+            padding-top: 12cqh;
+            .ChildBoximg{
+                width: 100%;
+                position: absolute;
+                top: -7cqh;
+                display: flex;
+                justify-content: center;
+                img{
+                    width: 8cqw;
+                }
+            }
+            .ChildBoxTitleBox {
+                height: auto;
+                .ChildBoxTitle {
+                    font-size: 1.6cqw;
+                    color: var(--black);
+                }
+            }
+            .ChildBoxBulletContainer{
+                ul{
+                    li{
+                        list-style-type: none;
+                        text-align: center;
+                    }
+                }
+            }
+        }
+    }
+    .KeyDecisions{
+        .ChildBoxWrap{
+            aspect-ratio: 10 / 4;
+        }
+        .boxParent{
+            width: 100%;
+            h3{
+                 font-size: 1.3cqw;
+                 margin-bottom: 2%;
+            }
+        }
+         .ChildBox {
+            border-radius: 0;
+            width: 100%;
+             .ChildBoxBulletContainer{
+                padding: 1cqw 1.3cqw;
+            }
+            .ChildBoxTitleBox {
+                .ChildBoxTitle {
+                    color: var(--black);
+                }
+            }
+         }
+    }
+    .MarketAndIndustry{
+        .halfBox{
+            background-color: var(--playerTableRowColor);
+            padding: 2cqw 1cqw;
+            width: 50%;
+            gap: 1cqw;
+            border-radius: 1.3cqw;
+            .ChildBoxWrap{
+                .ChildBox{
+                    background-color: var(--white);
+                    border-radius: 1.3cqw;
+                    h3{
+                        font-size: 1.3cqw; 
+                        font-family: 'Grpahik Medium', sans-serif; 
+                    }
+                    p{
+                        font-size: 1.3cqw; 
+                        font-family: 'Grpahik Regular', sans-serif;
+                        margin: 2cqw auto;
+                    }
+                    .ChildBoxBulletContainer{
+                        padding: 1cqw 1cqw;
+                    }
+                }
+            }
+            text-align: center;
+        }
+    }
+    .ConclusionAndStrategic{
+        .ChildBoxWrap{
+            display: flex;
+            flex-direction: column;
+            .ChildBox {
+                width: 100%;
+                background-color: var(--playerTableRowColor);
+                border-radius: 0;
+                border-left: 0.8cqw solid;
+                padding: 1.5cqw 0;
+                h4{
+                    font-family: 'Grpahik regular', sans-serif;
+                    margin: 1% 0;
+                    font-size: 1.3cqw;
+                }
+                .ChildBoxTitle{
+                    font-size: 1.6cqw; 
+                    font-family: 'Grpahik Medium', sans-serif;   
+                }
+            }
+        }
+    }
+    .OperationalExcellence{
+        .ChildBoxWrap{
+            .ChildBox {
+                padding: 0;               
+                .ChildBoxBulletContainer{
+                    display: flex;
+                    align-items: center;
+                    .ChildBoxTitle{
+                        min-height: 9.3cqh;
+                        width: 12cqw;
+                        font-size: 1.2cqw;
+                        margin-right: 3cqw;
+                        padding: 0 1cqw 0 0;
+                        box-shadow: 20px 0 22px 0px #92929229;
+                        display: flex;
+                        align-items: center;
+                    }   
+                }
+            }
+        }
+    }
+    .AutomatingWhat{
+        .ChildBoxWrap{
+            .ChildBox {
+                padding: initial;   
+                border: none;            
+            
+        .ChildBoxBulletContainer{
+            padding: 0;
+            display: flex;
+            align-items: center;
+            .ChildBoxTitle{
+                height: 11.5cqh;
+                background-color: var(--secondary);
+                color: var(--white);
+                padding: 2cqw 1cqw 2cqw 1cqw;
+                margin-right: 1cqw;
+                width: 22cqw;
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                margin-right: 1cqw;
+                clip-path: polygon(0 0, 85% 0, 100% 50%, 85% 100%, 0 100%);
+                img{
+                    max-width: 5cqw;
+                }
+            }
+            h4{
+                width: 65cqw;
+            }   
+        }
+        }
+        }
+    } 
+    .thestretegic{
+        .ChildBoxWrap{
+            gap: 1.2cqh;
+            .ChildBox {   
+                background-color: transparent;
+                border-bottom: 0.1cqh solid var(--gray);
+                padding-bottom: 1.4cqh;     
+        .ChildBoxBulletContainer{
+            .ChildBoxTitle{
+                width: 22cqw;
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                padding: 1.4cqw 1cqw 1.4cqw 1cqw;
+                clip-path: none;
+                img{
+                    max-width: 4cqw;
+                }
+            }
+            h4{
+                width: 78cqw;
+            }   
+        }
+        }
+        }
+    } 
+
+    .RecommandationIcons {
+
+        gap: 1cqh;
+        h2 {
+            font-size: 1.8cqw;
+            margin-bottom: 2%;
+        }
+
+        h3 {
+            font-family: 'Grpahik Regular', sans-serif;
+            display: flex;
+            gap: 1%;
+            margin-bottom: 1%;
+            align-items: center;
+
+            .icon {
+                background-color: var(--secondary);
+                border-radius: 100px;
+                color: var(--white);
+                height: 3.5cqw;
+                width: 3.5cqw;
+                padding: 0.7%;
+            }
+
+            span {
+                font-size: 1.6cqw;
+
+            }
+        }
+
+        .half {
+            margin-left: 1%;
+        }
+
+        .secondHalf {
+            margin-left: 4%;
+        }
+
+        .closing {
+            margin-left: 7%;
+        }
+
+
+    }
+
+    .RecommandationList {
+        margin-top: 4%;
+
+        h2 {
+            font-size: 1.6cqw;
+            font-family: 'Grpahik Medium', sans-serif;
+        }
+
+        ul {
+            li {
+                font-size: 1.6cqw;
+                font-family: 'Grpahik Medium', sans-serif;
+                list-style-type: disc;
+                margin: 1% 0 1% 2%;
+            }
+        }
+    }
+
+    .topHeading{
+        position: absolute;
+        top: 5%;
+        left: 8%;
+        width: 80%;
+        h2{
+            font-size: 1.3cqw;
+            text-transform: capitalize;
+        }
+    }
+
+
+    .heading1 {
+        position: absolute;
+        top: 25%;
+        left: 8%;
+        color: var(--secondary);
+        display: flex;
+        flex-direction: column;
+        gap: 6cqh;
+        
+        /* enable container queries */
+        h1 {
+            color: var(--secondary);
+            font-family: 'Grpahik Semibold', sans-serif;
+            font-size: 4cqw;
+            text-transform: capitalize;
+        }
+        
+        h2 {
+            color: var(--primary);
+            width: 60%;
+            margin-top: 3%;
+            font-size: 1.8cqw
+        }
+
+        h4 {
+            font-size: 1.4cqw
+        }
+    }
+
+    display: flex;
+
+    .QandALine {
+        width: 10cqw;
+        height: 100%;
+        background-color: var(--primary);
+        border-left: 1cqw solid var(--secondary);
+        text-align: center;
+        color: var(--white);
+        display: flex;
+        justify-content: center;
+        align-items: end;
+        h4{
+            font-size: 1.3cqw;
+            font-family: 'Grpahik Medium', sans-serif;
+            margin-bottom: 10%;
+        }
+    }
+    .QandALContent{
+        position: absolute;
+        left: 10cqw;
+        display: flex;
+        flex-direction: column;
+        gap: 3cqh;
+        width: 90cqw;
+        height: 100%;
+        background-color: var(--white);
+    }
+
+    .QandAMain {
+        padding: 1cqh 2cqw;
+        .HeadingTitle{
+            font-size: 2.4cqw;
+            border-left: 0.5cqw solid var(--primary);
+            padding-left: 1.5cqw;
+            color: var(--secondary);
+        }
+        .QandAMainList {
+            margin-top: 1cqw;
+            margin-left: 2cqw;
+            h2 {
+                font-size: 1.5cqw;
+                font-family: 'Grpahik Medium', sans-serif;
+                color: var(--primary);
+                margin: 2cqh 0 1cqh 0;
+            }
+
+            ul {
+                margin-left: 2cqw;
+                li {
+                    font-size: 1.3cqw;
+                    font-family: 'Grpahik Regular', sans-serif;
+                    list-style-type: disc;
+                }
+            }
+        }
+    }
+
+    .ThankyouMain{
+        color: var(--white);
+        width: 100%;
+        height: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 5% 3% 0% 3%;
+        background-color: var(--white);
+        .ThankyouBottomColor{
+            position: absolute;
+            bottom: 0;
+            width: 100%;
+            height: 40%;
+            background-color: var(--secondary);
+            z-index: 0;
+        }
+        .ThankyouContent{
+            background-color: var(--primary);
+            text-align: center;
+            display: flex;
+            height: 100%;
+            width: 100%;
+            border-top-left-radius: 2%;
+            border-top-right-radius: 2%;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 4cqh;
+            z-index: 1;
+            h2{
+                font-size: 6cqw;
+                font-family: 'Grpahik Medium', sans-serif;
+                
+            }
+            h3{
+                font-size: 1.4cqw;
+                font-family: 'Grpahik Regular', sans-serif;
+                width: 50cqw;
+            }
+            h4{
+                margin-top: 12%;
+                font-size: 1.3cqw;
+                font-family: 'Grpahik Regular', sans-serif;
+                width: 50cqw;
+            }
+        }
+    }
+
+}
+.ProactiveRisk{
+    color: var(--white);
+    background: linear-gradient(90deg, var(--primary) 0%, #1e70a0 100%);
+    .TitleContainer{
+        border-color: var(--white);
+        .Title{
+            color: var(--white);
+        }
+    }
+    .BottomContainer{
+        border-color: var(--white);
+    }
+    .BottomContainer{
+        h4{
+            color: var(--white);
+        }
+    }
+}
+

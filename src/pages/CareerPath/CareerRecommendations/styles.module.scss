@@ -1,0 +1,209 @@
+.MainWrapper {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    overflow-x: hidden;
+}
+
+.LeftSideMainWrapper {
+    width: 60%;
+}
+
+.RightSideMainWrapper {
+    width: 40%;
+
+}
+
+.MainHeading {
+    font-size: var(--f40);
+    color: #191919;
+    font-family: "Grpahik Medium", sans-serif !important;
+}
+
+.SubHeading {
+    font-size: var(--f40);
+    color: #191919;
+    font-family: "Grpahik Regular", sans-serif !important;
+}
+
+.CareerRecommendationMain {
+    overflow-y: scroll;
+    height: calc(100vh - 215px);
+}
+
+.BannerImageMainWrapper {
+    margin-top: 60px;
+    position: relative;
+    width: 463px;
+    height: 463px;
+
+    img {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+    }
+
+    .TopButton {
+        position: absolute;
+        top: 20px;
+        left: 36%;
+        transform: translate(-0%, -50%);
+        z-index: 1;
+        width: 100%;
+
+        button {
+            color: white;
+            background-color: rgba(0, 0, 0, 0.80);
+            font-size: var(--f16);
+            font-family: "Grpahik Regular", sans-serif !important;
+            padding: 5px 20px;
+            border-radius: 10px;
+        }
+    }
+
+    .RightButton {
+        position: absolute;
+        top: 67%;
+        left: 6%;
+        transform: translate(-10%, 0%);
+        z-index: 1;
+        width: 100%;
+
+        button {
+              color: white;
+            background-color: var(--primary);
+            font-size: var(--f16);
+            font-family: "Grpahik Regular", sans-serif !important;
+            padding: 5px 20px;
+            border-radius: 10px;
+        }
+    }
+
+    .Bottom1 {
+        position: absolute;
+        top: 40%;
+        left: 0;
+        transform: translate(-10%, 0%);
+        z-index: 1;
+        width: 100%;
+
+        button {
+            color: white;
+            background-color: rgba(0, 0, 0, 0.80);
+            font-size: var(--f16);
+            font-family: "Grpahik Regular", sans-serif !important;
+            padding: 5px 20px;
+            border-radius: 10px;
+
+        }
+    }
+
+    .Bottom2 {
+        position: absolute;
+        top: 15%;
+        left: 0%;
+        transform: translate(-10%, 0%);
+        z-index: 1;
+        width: 100%;
+
+        button {
+            color: white;
+            background-color: rgba(0, 0, 0, 0.80);
+            font-size: var(--f16);
+            font-family: "Grpahik Regular", sans-serif !important;
+            padding: 5px 20px;
+            border-radius: 10px;
+        }
+    }
+}
+
+.SelectedRecommendHeading {
+    margin-top: 15px;
+    font-size: 32px;
+    font-family: "Grpahik Medium", sans-serif !important;
+    width: 450px;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    overflow: hidden;
+}
+
+.SelectedRecommendDescription {
+    margin-top: 15px;
+    font-size: 16px;
+    font-family: "Grpahik Regular", sans-serif !important;
+    width: 450px;
+
+}
+
+.TopButton {
+    position: absolute;
+    top: 0;
+    z-index: 1;
+    width: 100%;
+}
+
+@media (max-height : 950px) {
+    .CareerRecommendationMain {
+        height: calc(100vh - 190px) !important;
+    }
+
+    .BannerImageMainWrapper {
+        margin-top: 60px;
+        position: relative;
+        width: 363px !important;
+        height: 363px !important;
+
+        img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+        }
+    }
+
+    .TopButton {
+        button {
+            font-size: var(--f12) !important;
+            padding: 10px !important;
+        }
+    }
+
+    .RightButton {
+
+        button {
+            font-size: var(--f12) !important;
+            padding: 10px !important;
+        }
+    }
+
+    .SelectedRecommendHeading {
+        margin-top: 15px !important;
+        font-size: 25px !important;
+        font-family: "Grpahik Medium", sans-serif !important;
+    }
+
+    .SelectedRecommendDescription {
+        margin-top: 15px !important;
+        font-size: 14px !important;
+
+    }
+
+}
+
+@media (max-height : 850px) {
+    .CareerRecommendationMain {
+        height: calc(100vh - 190px) !important;
+    }
+
+    .BannerImageMainWrapper {
+        margin-top: 60px;
+        position: relative;
+        width: 303px !important;
+        height: 303px !important;
+
+        img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+        }
+    }
+}

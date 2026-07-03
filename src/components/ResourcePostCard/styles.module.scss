@@ -1,0 +1,98 @@
+.postshead {
+    display: flex;
+    justify-content: space-between;
+    padding: 0 0 20px 0;
+}
+
+.postOwner {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    cursor: pointer;
+
+    h4 {
+        font-size: var(--f14);
+    }
+
+    p {
+        font-size: var(--f12);
+        color: #b2b2b2;
+    }
+
+    span {
+        font-size: var(--f20);
+        color: #b2b2b2;
+    }
+}
+
+.postContent {
+    p {
+        font-size: var(--f15);
+        font-family: "Grpahik Regular", sans-serif;
+        margin-bottom: 5px;
+    }
+}
+
+.userImg {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    overflow: hidden;
+}
+
+
+.SmallImg {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+.dflexSpaceBt {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 0;
+}
+
+
+.postActionBtns {
+    padding: 3px 0;
+
+    button {
+        min-width: 55px;
+    }
+}
+
+.coverImg{
+    width: 100%;
+    overflow: hidden;
+    height: 200px;
+    img{
+        height: 100%;
+        width: 100%;
+        object-fit: contain;
+    }
+}
+
+.postActionBtns{
+    button{
+        display: flex;
+        flex-direction: row-reverse;
+        font-size: var(--f14);
+        justify-content: space-between;
+        align-items: center;
+        gap: 5px;
+    }
+}
+
+.resourceCard{
+    box-shadow: 3px 4px 21px -10px grey;
+    border-radius: 20px;
+    margin-bottom: 20px;
+    overflow: hidden;
+
+    .postContentWrapper{
+        padding: 5px 20px 20px 20px;
+    }
+}

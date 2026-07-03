@@ -1,0 +1,111 @@
+body .loaderContainerStyle {
+  width: 100% !important;
+  height: calc(100vh - 145px) !important;
+}
+
+.grayBtn {
+  background-color: rgb(146, 146, 146) !important;
+  border-color: rgb(146, 146, 146) !important;
+}
+.tab-content {
+  font-size: var(--f26);
+  font-family: "Grpahik Regular", sans-serif;
+  margin-right: 10px;
+  color: var(--black);
+}
+.tab-active {
+  font-size: var(--f26);
+  font-family: "Grpahik Semibold", sans-serif;
+  color: var(--black);
+}
+.sub-description {
+  font-size: var(--f20);
+  font-family: "Grpahik Regular", sans-serif;
+  width: 100%;
+  min-width: 250px;
+}
+.sliderIconLeft {
+  width: 45px;
+  height: 45px;
+  color: #f5a41d;
+  position: absolute;
+  top: 35%;
+  left: -10px;
+  z-index: 9999;
+}
+.sliderIconRight {
+  width: 45px;
+  height: 45px;
+  color: #f5a41d;
+  position: absolute;
+  right:  -10px;
+  top: 35%;
+  z-index: 9999;
+}
+.carousel-images {
+  height: 450px;
+  object-fit: contain;
+}
+.thumbnail-images {
+  width: 100%;
+  height: 80px;
+  object-fit: contain;
+}
+.bannerSubHeadingText {
+  color: var(--primary);
+  font-size: var(--f16);
+}
+.carousel .slider-wrapper {
+  overflow: hidden;
+  margin: auto !important;
+  width: 90% !important;
+  
+}
+.carousel .slide img {
+  width: 90%;
+  vertical-align: top;
+  border: 0;
+}
+.slider-image-style-rim{
+  display: flex;
+  justify-content: center;
+  margin: auto;
+  width: 900px!important;
+}
+@media screen and (max-width: 1810px) {
+  .slider-image-style-rim{
+    width: 800px !important;
+  }
+}
+@media screen and (max-width: 1600px) {
+  .slider-image-style-rim{
+    width: 750px !important;
+  }
+}
+@media screen and (max-width: 1510px) {
+  .slider-image-style-rim{
+    width: 650px !important;
+  }
+}
+@media screen and (max-width: 950px) {
+  .slider-image-style-rim{
+    width: 550px !important;
+  }
+}
+@media screen and (max-width: 840px) {
+  .slider-image-style-rim{
+    width: 450px !important;
+  }
+}
+@media screen and (max-width: 750px) {
+  .slider-image-style-rim{
+    width: 200px !important;
+  }
+}
+.swiper-pagination-fraction,
+.swiper-pagination-custom,
+.swiper-horizontal>.swiper-pagination-bullets,
+.swiper-pagination-bullets.swiper-pagination-horizontal {
+  bottom: 0px;
+
+}

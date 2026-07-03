@@ -1,0 +1,527 @@
+.application_main_wrapper {
+  width: 95%;
+}
+
+
+.wc_search{
+  display: flex;
+  flex-direction: row;
+  justify-content:flex-end;
+}
+.AdjustTheWidthOfSearchCandidates{
+  width: 80%;
+  margin-right: 50px;
+}
+.application_inner_wrapper {
+  width: 100%;
+  display: flex;
+}
+.job_Applications {
+  width: 70%;
+  border-right: 1px solid lightgray;
+}
+.add_application_btn_For_Candidates select {
+    width: 100%;
+    height: 35px;
+    border-radius: 25px;
+    margin-right: 15px;
+    border: none;
+    outline: none;
+    padding: 5px 10px;
+    border: 1px solid #000000;
+}
+.add_application_btn_For_Candidates {
+  margin-bottom: 20px;
+}
+.addSomePaddingLeftInSecondDropDown{
+  margin-left: 80px;
+}
+
+.custom-fontSize {
+  font-size: var(--f18) !important;
+  font-family: "Grpahik Medium", sans-serif !important;
+}
+
+.add_application_btn_For_Candidates button {
+    height: 40px;
+    width: 300px;
+    border-radius: 30px;
+    border: none;
+    background-color: transparent;
+    color: black;
+    font-family: "Grpahik Regular", sans-serif;
+    border: 1px solid black;
+    display: flex;
+    align-items: center;
+}
+
+.application_header {
+  width: 100%;
+  height: 70px;
+  display: flex;
+  align-items: center;
+}
+.application_header h2 {
+  font-family: "Grpahik Medium", sans-serif;
+}
+.candidate_table {
+  padding: 10px 50px 10px 20px;
+  display: flex;
+  justify-content: space-between;
+  overflow-x: scroll;
+  scrollbar-width: 100;
+}
+
+.candidate_table::-webkit-scrollbar-track {
+  border-radius: 10px;
+  background-color: transparent;
+}
+.candidate_table::-webkit-scrollbar {
+  width: 100px;
+  height: 10px;
+  background-color: transparent;
+}
+.candidate_table::-webkit-scrollbar-thumb {
+  width: 100px;
+  border-radius: 10px;
+  background-color: var(--gray);
+}
+.candidate_table::-webkit-scrollbar-thumb:hover {
+  background-color: var(--primary);
+}
+.candidate_table table {
+  width: 100%;
+}
+.candidate_table table tr {
+  height: 50px;
+  box-shadow: 0px 1px lightgrey;
+}
+.candidate_table table tr th {
+  font-family: "Grpahik Regular", sans-serif;
+  color: #b4b4b4;
+  font-style: italic;
+  font-size: var(--f20);
+  font-weight: 400;
+}
+.StatusFilterCircle {
+  height: 35px;
+  width: 35px;
+  border-radius: 50%;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Roboto Medium', sans-serif;
+  font-size: var(--f14);
+}
+.candidate_table .job_title {
+  font-family: "Grpahik Medium", sans-serif;
+  text-transform: capitalize;
+  font-size: var(--f20);
+}
+.job_title a {
+  color: #000000;
+  text-decoration: none;
+}
+.SearchComponent input{
+  margin-top: 0px !important;
+  padding: 7px 30px;
+}
+
+.candidate_table .JobsEntities {
+  font-family: "Grpahik Regular", sans-serif;
+  font-size: var(--f20);
+}
+.application_status {
+  width: 100%;
+  height: 50px;
+  width: 150px;
+  font-family: "Grpahik Regular", sans-serif;
+  font-size: var(--f20);
+}
+.app_status_div {
+  width: 10px;
+  height: 10px;
+  margin-right: 10px;
+  border-radius: 50%;
+  display: inline-table;
+}
+.recommended_candidates {
+  width: 30%;
+  display: flex;
+  justify-content: center;
+  right: 0;
+}
+
+.recommended_inner_wrapper {
+  width: 90%;
+}
+.recommended_header {
+  width: 100%;
+  background-color: #ffffff;
+  z-index: 1;
+}
+.recommended_header .recommended_title h4 {
+  font-size: var(--f18);
+}
+
+.recommrnded_search {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.recommrnded_search .MuiPaper-elevation {
+  border-radius: 25px;
+}
+
+.recommrnded_search .MuiIconButton-root {
+  background-color: var(--primary);
+  position: relative;
+  color: #ffffff;
+  right: -3%;
+}
+
+.recommrnded_search .MuiIconButton-root :hover {
+  position: relative !important;
+  right: -3% !important;
+  color: #000000;
+  border-radius: 50%;
+  background-color: var(--primary);
+}
+.recommended_title {
+  width: 100%;
+  height: 70px;
+  display: flex;
+  align-items: center;
+}
+.recommended_title h4 {
+  font-size: var(--f24);
+}
+.filter_sort {
+  width: 100%;
+  margin-bottom: 10px;
+}
+.filter_sort select {
+  width: 70px;
+  height: 30px;
+  border-radius: 25px;
+  margin-right: 25px;
+  border: none;
+  outline: none;
+  padding: 0 5px;
+  border: 1px solid #b4b4b4;
+  font-size: var(--f11);
+}
+.recommended_card_container {
+  height: 48vh;
+  overflow: scroll;
+  padding: 0 5px;
+}
+.recommended_card_container::-webkit-scrollbar {
+  display: none;
+}
+.recommended_card {
+  width: 100%;
+  height: 150px;
+  border-radius: 10px;
+  margin: 20px 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding: 0 10px;
+  box-shadow: 1px 5px 10px 1px #edededb5;
+}
+.r_card_header {
+  width: 100%;
+  height: 20%;
+}
+.r_card_header p {
+  color: var(--primary);
+  font-family: "Grpahik Medium", sans-serif;
+  text-transform: uppercase;
+  font-size: var(--f12);
+  margin: 10px 0;
+}
+.recommended_user {
+  width: 100%;
+  height: 70%;
+  display: flex;
+  align-items: center;
+}
+.devloper_image img {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  object-fit: contain;
+  object-position: center;
+}
+.devloper_name {
+  width: 40%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  margin-left: 10px;
+}
+.devloper_name h4 {
+  font-family: "Grpahik Semibold", sans-serif;
+  margin: 0;
+  font-size: var(--f15);
+}
+.devloper_name span {
+  font-family: "Grpahik Semibold", sans-serif;
+  color: var(--primary);
+  font-size: var(--f12);
+  margin: 5px 0;
+}
+.devloper_apply {
+  width: 35%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+}
+.devloper_apply button {
+  width: 95%;
+  height: 30px;
+  border-radius: 30px;
+  margin-top: 0px;
+  border: none;
+  background-color: var(--primary);
+  color: #ffffff;
+  font-family: "Grpahik Regular", sans-serif;
+  font-size: var(--f9);
+}
+
+.addapplication_wrapper {
+  width: 95%;
+}
+.Application_Upload_btn {
+  height: 40px;
+  width: 180px;
+  border-radius: 30px;
+  border: none;
+  background-color: #bf161f;
+  color: #ffffff;
+  font-family: "Grpahik Regular", sans-serif;
+  margin-bottom: 10px;
+}
+.Application_save {
+  width: 100px;
+  height: 40px;
+  margin: 5px;
+  border: none;
+  background-color: #bf161f;
+  color: #ffffff;
+  border-radius: 30px;
+}
+
+.filteredropdown .dropdown-item:not(:last-child) {
+  border-bottom: 1px solid var(--borderBottomLines);
+}
+.filteredropdown .primary.dropdown-toggle{
+  color: var(--black) !important;
+  background-color: var(--white) !important;
+  border-color: var(--black) !important;
+}
+.filteredropdown .dropdown-menu.show{
+  width: 300px;
+  border-radius: 0px 0px 10px 10px;
+}
+.filteredropdown.show>.btn-primary.dropdown-toggle{
+  color: var(--black);
+  background-color: var(--white);
+  border-color: var(--black);
+  border-radius: 15px 15px 0px 0px !important;
+}
+.filteredropdown .btn-primary:hover{
+  color: var(--black);
+  background-color: var(--white);
+}
+.filteredropdown .btn-primary:focus,.filteredropdown .btn-primary:active{
+  color: var(--black);
+  box-shadow: var(--black);
+  background-color: var(--white);
+  border-color: var(--black);
+}
+.filteredropdown .btn-primary:active:focus,.show>.btn-primary.dropdown-toggle:focus{
+  box-shadow: var(--black) !important;
+}
+
+.filteredropdown .dropdown-toggle::after{
+  display: none;
+}
+
+.alignTheDotAndOption{
+    display: flex;
+    align-items: center;
+}
+.addSpacingBetweenDotsAndTitle{
+  margin-left: 10px;
+}
+@media (max-width: 1700px) {
+  .addSomePaddingLeftInSecondDropDown{
+    margin-left: 140px;
+  }
+}
+@media (max-width: 1515px) {
+  .recommended_title h4 {
+    font-size: var(--f22);
+  }
+  .addSomePaddingLeftInSecondDropDown{
+    margin-left: 140px;
+
+  }
+  .add_application_btn_For_Candidates button {
+      width: 280px;
+  }
+  .filteredropdown .dropdown-menu.show{
+    width: 280px;
+  }
+}
+@media (max-width: 1400px) {
+  .addSomePaddingLeftInSecondDropDown{
+    margin-left: 0px;
+  }
+  .add_application_btn_For_Candidates button {
+    width: 300px;
+  }
+  .filteredropdown .dropdown-menu.show{
+    width: 300px;
+  }
+}
+@media (max-width: 1389px) {
+  .recommended_title h4 {
+    font-size: var(--f20);
+  }
+}
+@media (max-width: 1262px) {
+  .recommended_title h4 {
+    font-size: var(--f18);
+  }
+}
+@media (max-width: 1136px) {
+  .recommended_title h4 {
+    font-size: var(--f16);
+  }
+}
+@media (max-width: 1218px) {
+  .filter_sort select {
+    width: 90px;
+    height: 30px;
+    border-radius: 25px;
+    margin-right: 20px;
+    border: none;
+    outline: none;
+    padding: 0 5px;
+    border: 1px solid #000000;
+  }
+}
+@media (max-width: 1218px) {
+  .filter_sort select {
+    width: 80px;
+    height: 30px;
+    border-radius: 25px;
+    margin-right: 15px;
+    border: none;
+    outline: none;
+    padding: 0 5px;
+    border: 1px solid #000000;
+  }
+}
+
+/* ============ */
+@media (max-width: 1430px) {
+  .devloper_name h4 {
+    font-family: "Grpahik Semibold", sans-serif;
+    margin: 0;
+    font-size: var(--f18);
+  }
+}
+@media (max-width: 1287px) {
+  .devloper_name h4 {
+    font-family: "Grpahik Semibold", sans-serif;
+    margin: 0;
+    font-size: var(--f16);
+  }
+}
+@media (max-width: 1144px) {
+  .devloper_name h4 {
+    font-family: "Grpahik Semibold", sans-serif;
+    margin: 0;
+    font-size: var(--f14);
+  }
+}
+@media (max-width: 1400px) {
+  .SearchComponent input{
+    margin-top: 4px !important;
+    padding: 9px 30px;
+  }
+  
+}
+@media (max-width: 1488px) {
+  .devloper_apply button {
+    width: 100%;
+    height: 30px;
+    border-radius: 30px;
+    margin-top: 20px;
+    border: none;
+    background-color: var(--primary);
+    color: white;
+    font-family: "Grpahik Regular", sans-serif;
+    font-size: var(--f9);
+  }
+}
+@media (max-width: 1383px) {
+  .devloper_apply {
+    width: 40%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+  }
+  .devloper_apply button {
+    width: 100%;
+    height: 30px;
+    border-radius: 30px;
+    margin-top: 20px;
+    border: none;
+    background-color: var(--primary);
+    color: #ffffff;
+    font-family: "Grpahik Regular", sans-serif;
+    font-size: var(--f9);
+  }
+}
+@media (max-width: 1060px) {
+  .devloper_apply {
+    width: 45%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+  }
+  .devloper_apply button {
+    width: 100%;
+    height: 30px;
+    border-radius: 30px;
+    margin-top: 20px;
+    border: none;
+    background-color: var(--primary);
+    color: #ffffff;
+    font-family: "Grpahik Regular", sans-serif;
+    font-size: var(--f9);
+  }
+}
+@media (max-width: 1111px) {
+
+}
+.job_pagination ul {
+  width: 100%;
+  height: 80px;
+  align-items: center;
+  display: flex !important;
+  justify-content: center;
+  font-family: "Grpahik Regular", sans-serif;
+}
+.job_pagination ul li button {
+  color: #b4b4b4;
+}

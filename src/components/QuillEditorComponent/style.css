@@ -1,0 +1,110 @@
+/* /////-----> QUILL EDITOR CSS  <-----///// */
+.quillEditor-qambar .ql-editor {
+    min-height: 150px;
+    max-height: 300px;
+    font-family: "Grpahik Regular", sans-serif;
+}
+
+.quillEditor-qambar .ql-editor p {
+    font-size: var(--f18);
+}
+
+.addFontsizeAndColor .ql-editor p {
+    font-size: var(--f20);
+    font-family: "Grpahik Regular", sans-serif;
+    color: var(--gray);
+}
+
+.quillEditor-qambar .ql-editor.ql-blank::before {
+    font-family: "Grpahik Medium", sans-serif;
+    font-size: var(--f16);
+}
+
+.addjustThefontsizeOfDescription .ql-editor p {
+    font-size: var(--f16);
+}
+
+.addjustThefontsizeOfDescription .ql-editor {
+    min-height: 200px;
+}
+
+.addjustThefontsizeOfDescription .ql-toolbar.ql-snow {
+    border-radius: 5px 5px 0px 0px;
+}
+
+.addjustThefontsizeOfDescription .ql-container.ql-snow {
+    border-radius: 0px 0px 5px 5px;
+}
+
+
+.quillEditorSize-rim .ql-editor {
+    min-height: 100px;
+    font-family: "Grpahik Regular", sans-serif;
+}
+
+.quillEditorSize-rim .ql-editor p {
+    font-size: var(--f18);
+}
+
+.addFontsizeAndColor .ql-editor p {
+    font-size: var(--f20);
+    font-family: "Grpahik Regular", sans-serif;
+    color: var(--gray);
+}
+
+.quillEditorSize-rim .ql-editor.ql-blank::before {
+    font-family: "Grpahik Medium", sans-serif;
+    font-size: var(--f16);
+}
+
+.quillEditorSize-rim .ql-snow .ql-tooltip{
+    left: 10px!important;
+}
+
+/***** style for custom check ******/
+
+.devSelfAssesment .ql-editor ul[data-checked] {
+  list-style-type: none;
+  padding-left: 0;
+  margin-left: 0;
+  padding-left: 36px;
+}
+
+.devSelfAssesment .ql-editor ul[data-checked] > li {
+  position: relative;
+  padding-left: 5px;
+  margin-bottom: 6px;
+  font-size: 14px;
+}
+
+.devSelfAssesment .ql-editor ul[data-checked] > li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 2px;
+  width: 15px;         
+  height: 15px;
+  border-radius: 4px;
+  border: 2px solid var(--primary);
+  background-color: transparent;
+  box-sizing: border-box;
+}
+
+.devSelfAssesment .ql-editor ul[data-checked="true"] > li {
+  font-weight: 600;
+}
+
+.devSelfAssesment .ql-editor ul[data-checked="true"] > li::before {
+  background-color: var(--primary);
+  border-color: var(--primary);
+}
+
+.devSelfAssesment .ql-editor ul[data-checked="true"] > li::after {
+  content: "✓";
+  position: absolute;
+  left: -18px;
+  top: 3px;
+  font-size: 12px;
+  color: #fff !important;
+  font-weight: bold;
+}

@@ -1,0 +1,110 @@
+.reconciliationSkeletonBox {
+  padding: 20px;
+  border-radius: 10px;
+  background-color: #ffffff;
+  box-shadow: 0px 0px 10px 0px rgba(0, 0, 0, 0.1);
+  margin-top: 40px;
+}
+
+.titleSkeleton {
+  width: 200px;
+  height: 28px;
+  background: linear-gradient(90deg, #e0e0e0 25%, #f0f0f0 50%, #e0e0e0 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+  border-radius: 4px;
+  margin-bottom: 16px;
+}
+
+.scrollWrapper {
+  width: 100%;
+}
+
+.headerTable {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+.boxHeading {
+  font-weight: 400;
+  font-style: italic;
+  font-size: 14px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #929292;
+  font-family: 'Grpahik Regular', sans-serif !important;
+  padding-bottom: 8px;
+}
+
+.headerSkeleton {
+  width: 80%;
+  height: 14px;
+  background: linear-gradient(90deg, #e0e0e0 25%, #f0f0f0 50%, #e0e0e0 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+  border-radius: 4px;
+}
+
+.scrollableBody {
+  height: 230px;
+  overflow-y: auto !important;
+  scrollbar-width: thin;
+  scrollbar-color: grey transparent !important;
+
+  &::-webkit-scrollbar {
+    width: 3px;
+  }
+
+  &::-webkit-scrollbar-thumb {
+    background-color: grey !important;
+    border-radius: 10px;
+  }
+
+  &::-webkit-scrollbar-track {
+    background: transparent !important;
+  }
+}
+
+.bodyTable {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+.boxData {
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 16px;
+  letter-spacing: 0%;
+  color: #000000;
+  padding: 10px 0;
+  border-bottom: 1px solid #DBDBDB;
+  height: 50px;
+  font-family: 'Grpahik Regular', sans-serif !important;
+}
+
+.cellSkeleton {
+  height: 14px;
+  background: linear-gradient(90deg, #e0e0e0 25%, #f0f0f0 50%, #e0e0e0 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+  border-radius: 4px;
+}
+
+.buttonSkeleton {
+  width: 80px;
+  height: 30px;
+  background: linear-gradient(90deg, #e0e0e0 25%, #f0f0f0 50%, #e0e0e0 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+  border-radius: 6px;
+  margin: 0 auto;
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}

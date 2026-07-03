@@ -1,0 +1,54 @@
+.playerProfile {
+  display: flex;
+  align-items: center;
+  .playerImageDisplay {
+    position: relative;
+    margin-right: 25px;
+    .playerImg {
+      height: 140px;
+      width: 140px;
+      position: relative;
+      overflow: hidden;
+      border-radius: 50%;
+      background: #1a2f5c;
+      img {
+        position: absolute;
+        bottom: 0;
+        object-fit: cover;
+        width: 100%;
+        height: 100%;
+      }
+    }
+    .playerRatingStar {
+      position: absolute;
+      bottom: 8px;
+      right: -2px;
+      padding: 4px;
+      border: 1px solid var(--gray);
+      border-radius: 50%;
+      background-color: var(--white);
+      .playerStarIcon {
+        font-size: var(--f25);
+        color: var(--yellow);
+      }
+    }
+  }
+}
+.shortStats {
+  border-radius: 15px;
+  border: 1px solid silver;
+  .statHeader {
+    background: #1a2f5c !important;
+    padding: 8px;
+    border-radius: 15px 15px 0 0;
+    h2 {
+      font-weight: 700 !important;
+    }
+  }
+  .statsData {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    padding: 10px 0;
+  }
+}

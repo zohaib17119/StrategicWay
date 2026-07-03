@@ -1,0 +1,68 @@
+.toggleButton_main{
+    display: inline-block;
+    width: 65px;
+    height: 30px;
+    background: var(--gray);
+    border-radius: 30px;
+    position: relative;
+    margin: 0;
+    span{
+        display: block;
+        width: 26px;
+        height: 26px;
+        border-radius: 50%;
+        background: #fff;
+        position: absolute;
+        top: 2px;
+        left: 3px;
+        transition: left .5s ease-in-out;
+    }
+}
+.green{
+    background-color: var(--dark-green);
+}
+.toggle_on{
+    background: var(--yellow);
+    span{
+        left: calc(100% - 29px);
+    }
+}
+
+.toggle_on.yellow{
+    background: var(--yellow);
+}
+.toggle_on.primary{
+    background: var(--primary);
+}
+.toggle_on.secondary{
+    background: var(--secondary);
+}
+.toggle_on.green{
+    background: var(--gray);
+}
+
+// for small variant 
+.toggleButton_main.small{
+    width: 50px;
+    height: 25px;
+    span{
+        width: 21px;
+        height: 21px;
+    }
+}
+.toggle_on.small{
+    span{
+        left: calc(100% - 23px);
+    }
+}
+
+@media(max-width:1650px){
+    .toggleButton_main.small{
+        width: 45px;
+        height: 25px;
+        span{
+            width: 20px;
+            height: 20px;
+        }
+    }
+}

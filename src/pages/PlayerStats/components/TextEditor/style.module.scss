@@ -1,0 +1,53 @@
+.TextEditorContainer {
+    position: relative;
+    width: 100%;
+    margin: 0 auto;
+    background: #F4F9FC;
+    height: 400px;
+    overflow-y: scroll;
+    border-radius: 10px 10px 0px 0px;
+  }
+  
+  .TextDisplay {
+    position: relative;
+    padding: 20px;
+    font-family: 'Inter', sans-serif;
+    font-size: 16px;
+    line-height: normal;
+    height: 100%;
+    border-radius: 10px;
+  }
+  
+  .TextDisplay ul {
+    list-style-type: none;
+    padding-left: 0;
+  }
+  .TextDisplay ul li{
+    margin-top: 15px;
+  }
+  .TextDisplay ul li::before {
+    content: "-";
+    padding-right: 8px;
+  }
+  
+  .editIcon {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    cursor: pointer;
+    color: var(--primary);
+    transition: all 0.5s;
+    font-size: 20px;
+    font-weight: 800;
+  }
+  .editIcon:hover{
+    background: white;
+  }
+  
+  .editorWrapper {
+    margin-top: 10px;
+  }
+  
+  .editorWrapper .ql-container {
+    height: 350px; 
+  }

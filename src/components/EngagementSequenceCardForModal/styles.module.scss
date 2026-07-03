@@ -1,0 +1,77 @@
+$AdjustTheLenghtOfProgressBar: 100px;
+
+.taskCard {
+  background-color: #ffffff;
+  box-shadow: 0px 3px 6px #EFEFEF, 0px 2px 6px #EFEFEF;
+  padding: 25px;
+  border-radius: 20px;
+  margin: 15px 0;
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  cursor: pointer;
+}
+
+.taskCard:hover {
+  box-shadow: none;
+  background-color: var(--light-white);
+
+}
+
+.taskCard.Active {
+  background-color: var(--light-white);
+  box-shadow: none;
+  padding: 25px;
+  border-radius: 20px;
+  margin: 15px 0;
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  cursor: pointer;
+}
+
+.SequenceStatus {
+  font-size: var(--f12);
+  color: var(--primary);
+  text-transform: uppercase;
+  font-family: "Grpahik Medium", sans-serif !important;
+
+}
+
+.SequenceName {
+  font-size: var(--f24) !important;
+  font-family: "Grpahik SemiBold", sans-serif !important;
+}
+
+.SequenceDescription {
+  font-size: var(--f16);
+  font-family: "Grpahik Regular", sans-serif !important;
+  color: var(--gray);
+  margin: 0px 0px 5px 0px;
+  padding: 0px;
+}
+
+.SequenceTime {
+  font-size: var(--f12);
+  font-family: "Grpahik Medium", sans-serif !important;
+  color: var(--gray);
+  margin-top: 10px;
+}
+
+.PauseIcon {
+  color: #494223;
+  cursor: pointer;
+}
+
+.PauseIcon:hover {
+  color: var(--primary);
+}
+
+.CrossIcon {
+  color: #494223;
+  cursor: pointer;
+}
+
+.CrossIcon:hover {
+  color: var(--primary);
+}

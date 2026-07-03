@@ -1,0 +1,198 @@
+.taskItem {
+  background: #fff;
+  // border: 1px solid #e0e0e0;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+  padding: 10px 25px;
+  margin-bottom: 12px;
+  transition: all 0.2s ease;
+  position: relative;
+  cursor: pointer;
+
+  &:hover {
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  }
+
+  .taskHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 16px;
+    margin-bottom: 12px;
+
+    .taskInfo {
+      display: flex;
+      gap: 12px;
+      flex: 1;
+
+      .taskNumber {
+        position: absolute;
+        left: -16px;
+        top: 30px;
+        .numberBadge {
+          width: 32px;
+          height: 32px;
+          border-radius: 50%;
+          background: var(--primary);
+          color: #fff;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          font-size: 14px;
+          font-weight: 600;
+          flex-shrink: 0;
+        }
+      }
+
+      .taskDetails {
+        flex: 1;
+
+        .category {
+          font-family: Inter;
+          font-weight: 500;
+          font-size: 14px;
+          line-height: 16px;
+          letter-spacing: 0px;
+          text-transform: uppercase;
+
+          color: #17a2b8;
+          text-transform: uppercase;
+          letter-spacing: 0.5px;
+          margin-bottom: 4px;
+        }
+
+        .taskTitle {
+          font-family: Inter;
+          font-weight: 400;
+          font-size: 20px;
+
+          line-height: 16px;
+          letter-spacing: 0px;
+
+          color: #1a1a1a;
+          margin-bottom: 4px;
+          display: flex;
+          align-items: center;
+          gap: 8px;
+
+          span {
+            font-weight: 600;
+          }
+
+          .checkmark {
+            color: #929292;
+            font-size: 16px;
+          }
+        }
+
+        .dueDate {
+          font-family: Inter;
+          font-weight: 400;
+          font-size: 14px;
+          line-height: 16px;
+          letter-spacing: 0px;
+          color: #929292;
+        }
+      }
+    }
+
+    .taskActions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+
+      .progressBar {
+        width: 300px;
+        height: 6px;
+        background: #f0f0f0;
+        border-radius: 4px;
+        overflow: hidden;
+
+        .progressFill {
+          height: 100%;
+          background: var(--primary);
+          transition: width 0.3s ease;
+        }
+      }
+
+      .progressText {
+        font-family: Inter;
+        font-weight: 400;
+        font-size: 14px;
+        line-height: 16px;
+        letter-spacing: 0px;
+        color: #1a1a1a;
+        min-width: 40px;
+        text-align: right;
+      }
+
+      .editBtn {
+        background: transparent;
+        border: none;
+        color: #17a2b8;
+        cursor: pointer;
+        padding: 4px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transition: all 0.2s ease;
+
+        &:hover {
+          color: #138496;
+        }
+      }
+    }
+  }
+
+  .assignee {
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    gap: 8px;
+
+
+    .assignedLabel {
+      font-family: Inter;
+      font-weight: 400;
+      font-size: 14px;
+      line-height: 16px;
+      letter-spacing: 0px;
+      color: #929292;
+    }
+
+    .assigneeInfo {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+
+      .assigneeAvatar {
+        width: 28px;
+        height: 28px;
+        border-radius: 50%;
+        object-fit: cover;
+      }
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  .taskItem {
+    .taskHeader {
+      flex-direction: column;
+
+      .taskActions {
+        width: 100%;
+        justify-content: space-between;
+
+        .progressBar {
+          flex: 1;
+          min-width: 120px;
+        }
+      }
+    }
+
+    .assignee {
+      padding-left: 0;
+    }
+  }
+}

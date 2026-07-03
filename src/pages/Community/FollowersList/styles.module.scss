@@ -1,0 +1,36 @@
+
+.connectionSearch {
+    border-bottom: 2px solid var(--color-c9);
+    padding: 20px 0px;
+    .connectionSearchInput {
+        border-left: 2px solid var(--color-c9);
+        padding-left: 20px;
+        input {
+            border: none;
+            padding: 5px;
+            width: 100%;
+        }
+    }
+
+}
+.connectionList{
+    height: 60vh;
+    overflow: auto;
+    .noFollowers{
+        display: flex;
+        color: var(--secondary);
+        font-size: var(--f20);
+        font-family: 'Roboto Medium', sans-serif;
+        margin-top: 20px;
+        transition: 0.2s ease-in;
+        justify-content: center;
+        align-items: center;
+    }
+}
+.loader {
+	display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 55vh;
+}
+

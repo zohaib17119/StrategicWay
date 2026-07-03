@@ -1,0 +1,87 @@
+.EmployeesMainWrapper {
+    height: calc(100vh - 400px);
+    overflow-y: scroll;
+}
+
+.EmployeesTableMainWrapper {
+    width: 100;
+
+    table {
+        width: 100%;
+
+        tbody {
+            tr {
+                font-family: "Grpahik Medium", sans-serif !important;
+                font-size: var(--f16);
+
+                td {
+                    padding: 10px 0px;
+
+                }
+            }
+        }
+    }
+}
+
+.UserInfoMain {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.UserImageMain {
+    max-width: 45px;
+    max-height: 45px;
+
+    img {
+        border-radius: 50%;
+        width: 45px;
+        height: 45px;
+        object-fit: fill;
+    }
+}
+
+.UserName {
+    font-family: "Grpahik Medium", sans-serif !important;
+
+}
+
+.ContactsIconsMain {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.EmailIconMain {
+    width: 27px;
+    height: 27px;
+    cursor: pointer;
+}
+
+.PhoneIconMain {
+    width: 27px;
+    height: 27px;
+    cursor: pointer;
+}
+
+.LinkedinIconMain {
+    width: 27px;
+    height: 27px;
+    cursor: pointer;
+}
+
+.Designation {
+    width: 200px;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    overflow: hidden;
+    font-family: "Grpahik Regular", sans-serif !important;
+}
+
+.CompanyName {
+    width: 200px;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    overflow: hidden;
+    font-family: "Grpahik Regular", sans-serif !important;
+}

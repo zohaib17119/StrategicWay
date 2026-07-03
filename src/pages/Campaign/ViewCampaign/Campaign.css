@@ -1,0 +1,819 @@
+body .loaderContainerStyle {
+  width: 100% !important;
+  height: calc(100vh - 145px) !important;
+}
+
+.bg_completed > .bg-completedClass {
+      background-color: var(--green) !important;
+}
+
+.create-new-campaigns {
+  width: 100%;
+  height: 100px;
+}
+
+.create-new-campaigns > Button {
+  padding: 13px 80px;
+}
+
+.campaign_dropdown {
+  font-family: "Grpahik Regular", sans-serif;
+  border-radius: 30px;
+  padding: 5px 7px !important;
+  outline: none;
+  color: var(--primary);
+  text-transform: capitalize;
+  font-size: var(--f20);
+  border: none;
+  text-decoration: underline;
+}
+
+.Create_btn {
+  padding: 0.5rem 5rem;
+  border-radius: 1.87rem;
+  background-color: var(--primary);
+  color: white;
+  font-size: 1.25rem;
+  font-family: "Grpahik Light", sans-serif;
+  font-weight: 600;
+}
+
+.nav-campaign-tabs {
+  padding: 6px;
+  background: #f1f1f1;
+  border-radius: 100px;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.nav-campaign-tabs ul {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-campaign-tabs li {
+  width: 25%;
+  list-style: none;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: var(--f24);
+  border-radius: 30px;
+  padding: 12px;
+}
+
+.nav-campaign-tabs li button {
+  border: none;
+  list-style: none;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1rem;
+  padding: 3px;
+  border-radius: 30px;
+  border-radius: 30px;
+  background: none;
+}
+
+.nav-campaign-tabs li :focus {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  background-color: var(--primary);
+  padding: 5px;
+  border-radius: 30px;
+}
+
+.nav-campaign-tabs a {
+  text-decoration: none;
+  color: black;
+}
+
+ul.campaign-tabs li button.active {
+  background-color: var(--primary);
+}
+
+.campaign-wraper {
+  width: 100%;
+  border-radius: 10px;
+  background-color: white;
+  box-shadow: 0px 0px 7px 0px #cfb9b9cc;
+}
+
+.campaign-top {
+  padding: 0px 40px;
+}
+
+.campaign-top .header {
+  height: 100px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.campaign-table {
+  width: 100%;
+}
+
+.campaign-table table .progress .Active {
+  background-color: #b17aa3;
+  width: 40%;
+}
+
+.campaign-table table .progress .Completed {
+  background-color: #649084;
+  width: 100%;
+}
+
+.upper_container {
+  height: 10vh;
+}
+
+.Sub_container {
+  margin-left: 23%;
+}
+
+.subHeadingText {
+  font-size: var(--f14);
+  font-family: "Graphik_Regular", sans-serif;
+}
+
+.customSwitchLabel {
+  width: 40px;
+  height: 20px;
+}
+
+.customSwitchButton {
+  width: 15px !important;
+  height: 15px !important;
+}
+
+/* Media Query */
+
+@media (max-width: 1440px) {
+  .campaign_header_user_data ul {
+    display: flex;
+    width: 15%;
+    justify-content: space-between;
+    margin: 0 !important;
+  }
+
+  .heading_search_container .MuiPaper-elevation {
+    border-radius: 25px;
+    width: 35%;
+    height: 40px;
+  }
+
+  .heading_search_container .MuiIconButton-root {
+    background-color: rgb(35, 148, 174);
+    position: relative;
+    color: white;
+    right: -2%;
+    height: 35px;
+    width: 35px;
+  }
+
+  .nav-campaign-tabs {
+    background: #f1f1f1;
+    width: 100%;
+    justify-content: space-between;
+    margin-bottom: 20px;
+    padding: 3px;
+  }
+
+  .nav-campaign-tabs li {
+    width: 25%;
+    list-style: none;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 30px;
+    padding: 12px;
+  }
+}
+
+.react-tabs__tab.react-tabs__tab--selected {
+  background-color: var(--primary);
+  color: white;
+  border: none !important;
+  outline: none;
+}
+
+.rs-btn-icon {
+  border: none;
+  background-color: var(--primary);
+  border-radius: 50%;
+  padding: 10px;
+}
+
+.MuiSvgIcon-root {
+  color: white;
+}
+
+@media (max-width: 1024px) {
+  .campaign_header_user_data ul {
+    display: flex;
+    width: 25%;
+    justify-content: space-between;
+    margin: 0 !important;
+  }
+
+  .heading_search_container .MuiPaper-elevation {
+    border-radius: 25px;
+    width: 35%;
+    padding: 0 !important;
+    height: 40px;
+  }
+
+  .heading_search_container .MuiIconButton-root {
+    background-color: rgb(35, 148, 174);
+    position: relative;
+    color: white;
+    right: -2%;
+    height: 35px;
+    width: 35px;
+  }
+}
+
+/* ==============================Contant.css=========================================== */
+/* main Component */
+.main_container {
+  width: 20%;
+}
+
+.abc {
+  border: 5px solid blue;
+}
+
+.content {
+  height: 100%;
+  color: black;
+  width: 75%;
+  margin-left: 23%;
+}
+
+.date_comp {
+  width: 50%;
+  display: flex;
+  align-items: center;
+}
+
+.date_comp h4 {
+  font-size: var(--f17);
+  color: gray;
+  font-family: "Grpahik Regular", sans-serif;
+}
+
+.date_filter_main_menu {
+  width: 27rem !important;
+}
+
+.datpick {
+  width: 23rem;
+}
+
+.date_input_fields {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  border: 1px solid #dbd2d2;
+  border-radius: 5px;
+}
+
+.date_input_fields > ::-webkit-input-placeholder {
+  font-size: 15px !important;
+}
+
+.dasshed__ {
+  font-size: var(--f25);
+}
+
+.cal_icon {
+  color: #f5a41d;
+  text-align: center;
+  align-items: center;
+  margin: 5px !important;
+}
+
+.date_input {
+  width: 170px;
+  border: none !important;
+  border-radius: 5px;
+  height: 50px;
+  padding: 5px;
+  outline: none;
+  text-align: center;
+}
+
+.rsd__select-container-month > label {
+  display: none;
+}
+
+.rsd__select-container-day > label {
+  display: none;
+}
+
+.rsd__select-container-year > label {
+  display: none;
+}
+
+.start_end_date {
+  font-weight: 600;
+  margin: 10px 0;
+  padding: 5px;
+  color: black;
+}
+
+.rsd__select-month {
+  font-size: var(--f15) !important;
+}
+
+.rsd__select-day {
+  font-size: var(--f15) !important;
+}
+
+.rsd__select-year {
+  font-size: var(--f15) !important;
+}
+
+.rsd__select-month {
+  border: none !important;
+  border-bottom: 1px solid grey !important;
+  margin: 0 10px;
+  font-size: var(--f18);
+  color: grey;
+  outline: none !important;
+}
+
+.rsd__select-day {
+  border: none !important;
+  border-bottom: 1px solid grey !important;
+  margin: 0 10px;
+  font-size: var(--f18);
+  color: grey;
+}
+
+.rsd__select-year {
+  border: none !important;
+  border-bottom: 1px solid grey !important;
+  margin: 0 10px;
+  font-size: var(--f18);
+  color: grey;
+}
+
+.bio-box {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 40px;
+  position: relative;
+}
+
+.list-user li {
+  list-style: none;
+}
+
+.main-top-nav ul {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  justify-content: flex-end !important;
+}
+
+.align-items-center {
+  align-items: center !important;
+}
+
+.filter-date {
+  padding: 12px 18px;
+  border: 1px solid #dbdbdb;
+  border-radius: 8px;
+  max-width: 380px;
+  width: 100%;
+  position: relative;
+}
+
+.wraper-filter {
+  display: flex;
+  align-items: center;
+  margin-top: 40px;
+}
+
+.campaign-table {
+  padding-top: 10px;
+}
+/* Campaign Scroll Bar Css */
+.CampaignScrollBarStyling {
+  padding: 20px 18px 30px 30px;
+  display: flex;
+  justify-content: space-between;
+  overflow-x: scroll;
+  scrollbar-width: 100;
+}
+
+.CampaignScrollBarStyling::-webkit-scrollbar-track {
+  border-radius: 10px;
+  background-color: transparent;
+}
+
+.CampaignScrollBarStyling::-webkit-scrollbar {
+  width: 100px;
+  height: 10px;
+  background-color: transparent;
+}
+
+.CampaignScrollBarStyling::-webkit-scrollbar-thumb {
+  width: 100px;
+  border-radius: 10px;
+  background-color: var(--gray);
+}
+
+.CampaignScrollBarStyling::-webkit-scrollbar-thumb:hover {
+  background-color: var(--primary);
+}
+
+.campaign-table table thead th {
+  font-size: var(--f20);
+  color: #000;
+  line-height: 30px;
+  font-family: "Grpahik Semibold", sans-serif;
+  background-color: #f1f1f1;
+  vertical-align: middle;
+  border: none;
+  padding: 20px;
+}
+
+.campaign-table table thead th span {
+  float: right;
+}
+
+.campaign-table table thead th span :hover {
+  transform: scale(1.1, 1.1);
+  transition: cubic-bezier(0.075, 0.82, 0.165, 1);
+}
+
+.tab-content > .active {
+  display: block;
+}
+
+.table > tbody {
+  vertical-align: inherit;
+}
+
+tbody,
+td,
+tfoot,
+th,
+thead,
+tr {
+  border-color: inherit;
+  border-style: solid;
+  border-width: 0;
+}
+
+.campaign-table table tbody tr {
+  border-bottom: 1px solid #dbdbdb;
+}
+
+.campaign-table table tbody td:first-child {
+  padding-left: 40px;
+  max-width: 270px;
+}
+
+.campaign-table table tbody td {
+  vertical-align: middle;
+  padding-top: 25px;
+  padding-bottom: 25px;
+}
+
+.table > :not(caption) > * > * {
+  padding: 0.5rem 0.5rem;
+  background-color: var(--bs-table-bg);
+  border-bottom-width: 1px;
+  box-shadow: inset 0 0 0 9999px var(--bs-table-accent-bg);
+}
+
+tbody,
+td,
+tfoot,
+th,
+thead,
+tr {
+  border-color: inherit;
+  border-style: solid;
+  border-width: 0;
+}
+
+.campaign-table table tbody td:first-child p {
+  font-family: "Grpahik Light", sans-serif;
+}
+
+.campaign-table table tbody td p {
+  font-size: var(--f12);
+  font-family: "Grpahik Regular", sans-serif;
+  color: #929292;
+}
+
+p {
+  margin: 0;
+  padding: 0;
+}
+
+.campaign-table table tbody td:nth-child(3) {
+  width: 360px;
+  padding-right: 40px;
+}
+
+.campaign-table table tbody td h4 {
+  font-size: 1rem !important;
+}
+
+.campaign-table table tbody td h4.status.Pending {
+  color: #f5a41d;
+}
+
+.campaign-table table tbody td h4.status {
+  text-decoration: underline;
+}
+
+.campaign-table table tbody td h4.status.Active {
+  color: var(--primary);
+}
+
+.campaign-table table tbody td h4.status {
+  text-decoration: underline;
+}
+
+.campaign-table table tbody td h4.status.Completed {
+  color: #649084;
+}
+
+.campaign-table table tbody td h4.status {
+  text-decoration: underline;
+}
+
+.campaign-table table .progress {
+  height: 20px;
+  border-radius: 16px;
+}
+
+.campaign-table table .progress.active .progress-bar {
+  background-color: #b17aa3;
+  width: 40%;
+}
+.campaign-table table .progress.completed .progress-bar {
+  background-color: #649084;
+}
+
+.select {
+  display: flex;
+  position: relative;
+}
+
+.Pagination {
+  justify-content: flex-end !important;
+  display: flex;
+  padding-left: 0;
+  list-style: none;
+  margin-top: 3rem !important;
+}
+
+.paginationBttns {
+  list-style: none;
+  font-family: Poppins;
+  font-style: normal;
+  font-weight: 500;
+  font-size: 1.3rem;
+  display: flex;
+  align-items: center;
+  grid-gap: 0.5rem;
+  gap: 0.5rem;
+  color: #929292;
+}
+
+.previousBttn {
+  color: #929292;
+}
+
+.nextBttn {
+  color: #000;
+}
+
+.paginationBttns {
+  border: none;
+  background: none;
+  color: #929292;
+  box-shadow: none;
+}
+
+.campaign-top .wraper-filter h4 {
+  font-size: var(--f20);
+  color: #929292;
+  margin-right: 20px;
+  font-family: "Grpahik Light", sans-serif;
+  margin-bottom: 0;
+}
+
+.campaign-top .filter-date {
+  padding: 12px 18px;
+  border: 1px solid #dbdbdb;
+  border-radius: 8px;
+  max-width: 380px;
+  width: 100%;
+  position: relative;
+}
+
+.campaign-top .filter-date button {
+  border: none;
+  outline: none;
+  background: none;
+  font-size: var(--f20);
+  font-family: "Grpahik Light", sans-serif;
+  color: #929292;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.campaign-table table thead th:first-child {
+  padding-left: 40px;
+  position: relative;
+}
+
+.main-top-nav > ul li {
+  margin-left: 30px;
+}
+
+img,
+svg {
+  vertical-align: middle;
+}
+
+body {
+  font-size: var(--f-16);
+  font-family: "Grpahik Medium", sans-serif;
+  color: #000000;
+}
+
+.notification-icon {
+  position: relative;
+}
+
+.notification-count {
+  position: absolute;
+  top: 5px;
+  left: 15px;
+  background-color: #bf161f;
+  width: 25px;
+  height: 25px;
+  text-align: center;
+  color: #fff;
+  line-height: 25px;
+  border-radius: 30px;
+  font-size: var(--f-12);
+}
+
+.campaign_footer {
+  width: 100%;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.rpb-item--active {
+  background-color: #fff !important;
+  border: 1px solid rgb(35, 148, 174) !important;
+  color: rgb(35, 148, 174) !important;
+}
+
+/* Media Query */
+
+@media (max-width: 1632px) {
+  .date_comp h4 {
+    font-size: var(--f17);
+  }
+
+  .date_input {
+    width: 150px;
+    border: none !important;
+    border-radius: 5px;
+    height: 45px;
+    padding: 5px;
+    outline: none;
+    text-align: center;
+  }
+}
+
+@media (max-width: 1452px) {
+  .date_input {
+    width: 130px;
+    border: none !important;
+    border-radius: 5px;
+    height: 35px;
+    padding: 5px;
+    outline: none;
+    text-align: center;
+  }
+}
+
+@media (max-width: 1170px) {
+  .date_comp {
+    width: 100%;
+  }
+}
+
+@media (max-width: 1195px) {
+  .campaign-table table thead th {
+    font-size: var(--f15);
+    color: #000;
+    line-height: 30px;
+    font-family: "Grpahik Semibold", sans-serif;
+    background-color: #f1f1f1;
+    vertical-align: middle;
+    border: none;
+    padding: 20px;
+  }
+
+  .campaign-table table tbody td h4 {
+    font-size: 0.75rem !important;
+  }
+}
+
+@media (max-width: 1080px) {
+  .campaign-table table thead th {
+    font-size: var(--f13);
+    color: #000;
+    line-height: 30px;
+    font-family: "Grpahik Semibold", sans-serif;
+    background-color: #f1f1f1;
+    vertical-align: middle;
+    border: none;
+    padding: 20px;
+  }
+
+  .campaign-table table tbody td h4 {
+    font-size: 0.75rem !important;
+  }
+}
+
+@media (max-width: 1042px) {
+  .campaign-table table thead th {
+    font-size: var(--f11);
+    color: #000;
+    line-height: 30px;
+    font-family: "Grpahik Semibold", sans-serif;
+    background-color: #f1f1f1;
+    vertical-align: middle;
+    border: none;
+    padding: 20px;
+  }
+
+  .campaign-table table tbody td h4 {
+    font-size: 0.75rem !important;
+  }
+}
+
+@media (max-width: 1440px) {
+  .date_comp h4 {
+    font-size: var(--f12);
+  }
+
+  .date_input_fields > ::-webkit-input-placeholder {
+    font-size: 15px !important;
+  }
+
+  .cal_icon {
+    color: #f5a41d;
+    text-align: center;
+    align-items: center;
+    margin: 5px !important;
+    font-size: var(--f18) !important;
+  }
+}
+
+@media (max-width: 1024px) {
+  .cal_icon {
+    color: #f5a41d;
+    text-align: center;
+    align-items: center;
+    margin: 5px !important;
+    font-size: var(--f18) !important;
+  }
+
+  .date_comp {
+    width: 100%;
+    display: flex;
+    align-items: center;
+  }
+
+  .date_comp h4 {
+    font-size: var(--f14);
+  }
+}

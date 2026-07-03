@@ -1,0 +1,35 @@
+.loginInps_main {
+  p {
+    text-align: left;
+    padding: 2px 15px;
+  }
+}
+
+.inputWithRequirementsHint {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 0.5rem;
+}
+
+.inputWithRequirementsHintInput {
+  flex: 1;
+  min-width: 0;
+}
+
+.dFlexRow {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+}
+
+.signUpMain {
+  .w100 {
+    width: 100%;
+  }
+  .signUpForm {
+    .terms {
+      margin-top: 20px;
+    }
+  }
+}

@@ -1,0 +1,91 @@
+.ChatMainWrapper {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  padding: 0.75rem 0.75rem 0.75rem 0.75rem;
+  padding-top: 0;
+  overflow: hidden;
+  box-sizing: border-box;
+  max-width: 100%;
+}
+
+.ChatHeading {
+  font-size: var(--f12) !important;
+  font-family: "Grpahik Medium", sans-serif;
+  font-weight: 600;
+  color: #1f2937;
+  margin: 0;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.ChatSearchWrapper {
+  margin: 0.5rem 0;
+  position: relative;
+  flex-shrink: 0;
+
+  .SearchLoader {
+    position: absolute;
+    right: 2rem;
+    top: 0.25rem;
+    z-index: 9;
+  }
+}
+
+.ChatContent {
+  flex: 1;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  box-sizing: border-box;
+  max-height: 350px;
+  max-width: 100%;
+}
+
+.loadingComMsg {
+  text-align: center;
+  color: #6b7280;
+  font-size: var(--f12);
+  padding: 1rem;
+  margin: 0;
+}
+
+// Responsive styles
+@media (max-width: 768px) {
+  .ChatMainWrapper {
+    padding: 0.5rem;
+  }
+  
+  .ChatHeading {
+    font-size: var(--f10) !important;
+    margin-bottom: 0.25rem;
+    padding: 0.25rem 0;
+  }
+  
+  .ChatSearchWrapper {
+    margin: 0.5rem 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .ChatMainWrapper {
+    padding: 0.25rem;
+  }
+  
+  .ChatHeading {
+    font-size: var(--f12) !important;
+  }
+}
+
+// Additional responsive styles for smaller screens
+@media (max-width: 360px) {
+  .ChatHeading {
+    font-size: var(--f10) !important;
+  }
+  
+  .ChatMainWrapper {
+    padding: 0.125rem;
+  }
+}

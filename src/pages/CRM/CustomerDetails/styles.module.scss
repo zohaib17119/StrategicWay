@@ -1,0 +1,16 @@
+.OverviewFieldRow{
+    padding: 20px 0;
+    border-bottom: 1px solid var(--gray);
+}
+.overviewAndEditMain{
+    padding: 20px 0;
+}
+@media (max-width: 770px) {
+    .responsiveName{
+        font-size: 20px !important;
+    }
+    .topHeading h4{
+        font-size: 20px;
+        text-align: center;
+    }
+}

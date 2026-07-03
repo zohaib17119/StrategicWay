@@ -1,0 +1,17 @@
+label {
+    color: var(--primary);
+    font-family: 'Grpahik Medium', sans-serif;
+    font-size: var(--f24) !important;
+}
+
+.FieldInput {
+    width: 100%;
+    border: none;
+    outline: none;
+    font-size: var(--f20);
+    font-family: "Grpahik Regular", sans-serif !important;
+    background: transparent;
+    border-bottom: 1px solid #929292;
+    margin: 5px 0 0;
+    display: block;
+}

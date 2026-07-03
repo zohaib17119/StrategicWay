@@ -1,0 +1,32 @@
+.progressbar {
+    border-radius: 30px;
+}
+
+.KeyResultValue {
+    font-family: "Grpahik regular", sans-serif !important;
+    text-transform: capitalize;
+    color: var(--gray);
+    font-size: var(--f20);
+}
+
+.PlusIcon {
+    cursor: pointer;
+    color: var(--primary);
+    font-size: var(--f25);
+}
+
+.FieldInput {
+    border: none;
+    outline: none;
+    width:130px !important;
+    font-size: var(--f20);
+    font-family: "Grpahik Regular", sans-serif !important;
+    color: var(--gray) !important;
+    background-color: white;
+}
+.ErrorMessage {
+    font-size: var(--f16);
+    color: var(--red);
+    font-family: "Grpahik Regular", sans-serif;
+    margin-top: 5px;
+}

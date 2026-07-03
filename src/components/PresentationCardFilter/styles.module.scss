@@ -1,0 +1,13 @@
+.cardSelect {
+    select{
+        border: none;
+        max-width: 150px;
+        box-shadow: none;
+        border-radius: 0;
+        cursor: pointer;
+        
+    }:focus{
+        box-shadow: none;
+        border-color:var(--secondary);
+    }
+}

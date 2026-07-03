@@ -1,0 +1,102 @@
+/* /////-----> QUILL EDITOR CSS  <-----///// */
+.quillEditor-qambar .ql-editor {
+    min-height: 150px;
+    font-family: "Grpahik Regular", sans-serif;
+}
+
+.quillEditor-qambar .ql-editor p {
+    font-size: var(--f18);
+}
+
+.addFontsizeAndColor .ql-editor p {
+    font-size: var(--f20);
+    font-family: "Grpahik Regular", sans-serif;
+    color: var(--gray);
+}
+
+.quillEditor-qambar .ql-editor.ql-blank::before {
+    font-family: "Grpahik Medium", sans-serif;
+    font-size: var(--f16);
+}
+
+.addjustThefontsizeOfDescription .ql-editor p {
+    font-size: var(--f16);
+}
+
+.addjustThefontsizeOfDescription .ql-editor {
+    min-height: 200px;
+}
+
+.addjustThefontsizeOfDescription .ql-toolbar.ql-snow {
+    border-radius: 5px 5px 0px 0px;
+}
+
+.addjustThefontsizeOfDescription .ql-container.ql-snow {
+    border-radius: 0px 0px 5px 5px;
+}
+
+
+.quillEditorSize-rim .ql-editor {
+    min-height: 100px;
+    font-family: "Grpahik Regular", sans-serif;
+}
+
+.quillEditorSize-rim .ql-editor p {
+    font-size: var(--f18);
+}
+
+.addFontsizeAndColor .ql-editor p {
+    font-size: var(--f20);
+    font-family: "Grpahik Regular", sans-serif;
+    color: var(--gray);
+}
+
+.quillEditorSize-rim .ql-editor.ql-blank::before {
+    font-family: "Grpahik Medium", sans-serif;
+    font-size: var(--f16);
+}
+
+.quillEditorSize-rim .ql-toolbar {
+    background-color: black;
+    border: none;
+}
+
+.quillEditorSize-rim .ql-toolbar button {
+    color: white;
+    background: transparent;
+    border: none;
+}
+
+.quillEditorSize-rim .ql-toolbar button:hover {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.quillEditorSize-rim .ql-container {
+    background-color: white;
+    color: black;
+}
+
+.quillEditorSize-rim .ql-editor {
+    min-height: 150px;
+}
+
+.quillEditorSize-rim .ql-editor {
+    caret-color: black;
+}
+
+.quillEditorSize-rim .ql-toolbar .ql-stroke {
+    stroke: white;
+}
+
+.quillEditorSize-rim .ql-toolbar .ql-fill {
+    fill: white;
+}
+
+.quillEditorSize-rim .ql-toolbar .ql-picker-label,
+.quillEditorSize-rim .ql-toolbar .ql-picker-options {
+    color: white;
+}
+
+.quillEditorSize-rim .ql-toolbar.ql-snow .ql-picker.ql-expanded .ql-picker-options {
+    background-color: var(--black);
+}

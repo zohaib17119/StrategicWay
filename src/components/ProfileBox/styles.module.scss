@@ -1,0 +1,204 @@
+.profileBox {
+  background-color: var(--white);
+  border: 2px solid #efefef;
+  max-width: 365px;
+  width: 100%;
+  position: absolute;
+  top: 70px;
+  right: 20px;
+  border-radius: 10px;
+  text-align: left;
+  padding: 35px 30px 25px 30px;
+  overflow: hidden;
+  z-index: 999;
+  box-shadow: 0px 0px 20px 25px #07263E14;
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.3s ease-in-out;
+  .userbox {
+    display: flex;
+    align-items: center;
+  }
+}
+.show.profileBox {
+  opacity: 1;
+  visibility: visible;
+}
+.userbox {
+  .userImgbox {
+    margin-right: 25px;
+  }
+  .userName {
+    h2 {
+      font-size: var(--f24);
+      color: var(--black);
+      margin: 0;
+    }
+    p {
+      font-size: var(--f16);
+      color: var(--gray);
+      text-transform: uppercase;
+      font-family: "Grpahik Regular", sans-serif;
+    }
+  }
+}
+.main-top-nav {
+  > ul {
+    li.profile-img {
+      img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        cursor: pointer;
+      }
+    }
+  }
+}
+.progressBox {
+  position: relative;
+  padding-bottom: 35px;
+  .progressTxt {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0 0;
+    p {
+      &:first-child {
+        font-size: var(--f24);
+        color: var(--black);
+      }
+      &:last-child {
+        font-size: var(--f20);
+        font-family: "Grpahik Regular", sans-serif;
+      }
+    }
+  }
+  .progress {
+    display: flex;
+    overflow: hidden;
+    font-size: var(--f12);
+    height: 10px;
+    border-radius: 100px;
+    background-color: #dcdfe4;
+    margin-top: 8px;
+    .progressBar {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      overflow: hidden;
+      color: var(--white);
+      text-align: center;
+      white-space: nowrap;
+      transition: width 0.6s ease;
+      background-color: var(--primary);
+      border-radius: 0px 40px 40px 0px;
+    }
+  }
+  &:after {
+    content: "";
+    width: 120%;
+    height: 1px;
+    background: #dcdfe4db;
+    position: absolute;
+    bottom: 0;
+    left: calc(0% - 30px);
+  }
+}
+.userProfileLinks {
+  padding-top: 24px;
+  h3 {
+    font-size: var(--f24);
+    color: var(--black);
+    margin-bottom: 12px;
+  }
+  ul {
+    li {
+      margin-left: 0;
+      margin-bottom: 10px;
+      .userLinks {
+        font-size: var(--f20) !important;
+        font-family: "Grpahik Regular", sans-serif;
+        color: var(--black);
+        transition: all 0.3s ease-in;
+      }
+    }
+  }
+}
+.logoutBtn {
+  margin-top: 20px;
+  button {
+    width: 100%;
+    height: 39px;
+    font-family: "Grpahik Regular", sans-serif;
+  }
+}
+//Robi Icon
+.myRobiIcon {
+      height: 1em;
+      width: 1em;
+}
+@media(max-width:1650px){
+  .profileBox{
+    padding: 15px 25px 10px 25px;
+    .userProfileLinks{
+      padding-top: 12px;
+    }
+    .progressBox{
+      padding-bottom: 18px;
+    }
+    .progressBox{
+      .progressTxt{
+        padding-top: 10px;
+      }
+    }
+    .userProfileLinks{
+      ul{
+        li{
+          a{
+            font-size: var(--f18);
+          }
+        }
+      }
+    }
+  }
+
+}
+
+@media(max-width:1350px){
+    .userProfileLinks{
+      h3{
+        margin-bottom: 6px;
+      }
+      ul{
+        li{
+          margin-bottom: 2px;
+        }
+      }
+    }
+    .logoutBtn{
+      margin-top: 0;
+      button{
+        height: 31px;
+      }
+    }
+    .profileBox{
+      max-width: 270px;
+      padding: 10px 15px 10px 15px;
+      .userProfileLinks{
+        padding-top: 10px;
+      }
+      .progressBox{
+        padding-bottom: 12px;
+      }
+      .progressBox{
+        .progressTxt{
+          padding-top: 10px;
+        }
+      }
+    }
+    .userbox {
+      .userImgbox {
+        margin-right: 8px;
+      }
+    }
+}

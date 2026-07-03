@@ -1,0 +1,15 @@
+.Video{
+    position: relative;
+    width: 100%;
+    img{
+      width: 100%;
+    }
+    .BtnWrap{
+        position: absolute;
+        bottom: 20px;
+        left: 0;
+        right: 0;
+        display: flex;
+        justify-content: center;
+    }
+  }

@@ -1,0 +1,324 @@
+.MainHeading {
+    font-size: var(--f24);
+    color: var(--black);
+    font-family: 'Grpahik Medium', sans-serif;
+    margin: 10px 0px;
+}
+
+@media (max-width: 768px) {
+    .MainHeading {
+        font-size: var(--f20);
+    }
+}
+
+@media (max-width: 576px) {
+    .MainHeading {
+        font-size: var(--f18);
+        margin: 8px 0px;
+    }
+}
+
+@media (max-width: 480px) {
+    .MainHeading {
+        font-size: var(--f16);
+        margin: 6px 0px;
+    }
+}
+
+.PostHeader {
+    border: 1px solid lightgray;
+    border-radius: 10px;
+    margin: 0px 3px;
+}
+
+.MetaAdSettingsAnchor {
+    scroll-margin-top: 120px;
+}
+
+.sameLine {
+    min-height: 42px;
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 4px;
+}
+
+.executionUnderRobiBtn {
+    padding: 8px 16px !important;
+    font-size: var(--f14) !important;
+    font-family: "Grpahik Regular", sans-serif !important;
+}
+
+
+.CampaignPlatform {
+    border-radius: 5px;
+    border: 1px solid #DBDBDB;
+    padding: 4px 10px;
+    transition: transform 0.2s ease;
+    position: relative;
+    cursor: pointer;
+    &:hover:not(.Disconnected):not(.Disabled) {
+        transform: translateY(-2px);
+    }
+
+}
+
+.Selected {
+    color: #fff;
+    background-color: var(--black);
+
+}
+
+.unSelected {
+    color: #DBDBDB;
+    border-color: #dee2e6;
+    background-color: white;
+  
+    &:hover {
+        border-color: #adb5bd;
+        background-color: #f8f9fa;
+    }
+}
+
+.ErrorText {
+    font-size: var(--f14);
+    color: var(--red);
+    font-family: "Grpahik Regular", sans-serif !important;
+
+}
+
+.TypeHead {
+    margin-bottom: 0px;
+}
+
+.ResponsiveTypes {
+    display: flex;
+    align-items: center;
+    gap: 2px;
+    margin-bottom: 2px;
+    height: 100px;
+}
+
+.LockedOverlay {
+    position: absolute;
+    top: -14px;
+    right: -10px;
+    z-index: 2;
+    background: white;
+    border-radius: 2px;
+    padding: 2px;
+    
+    .lockIcon {
+        width: 16px;
+        height: 16px;
+        display: block;
+    }
+}
+
+// Large laptops and desktops (1200px - 1400px)
+@media (max-width: 1400px) and (min-width: 1200px) {
+    .ResponsiveTypes {
+        flex-direction: column;
+        align-items: start;
+    }
+
+    .TypeHead {
+        margin-bottom: 5px;
+    }
+    
+    .LockedOverlay {
+        top: -13px;
+        right: -9px;
+        padding: 2px;
+        
+        .lockIcon {
+            width: 15px;
+            height: 15px;
+        }
+    }
+}
+
+// Medium laptops (992px - 1199px)
+@media (max-width: 1199px) and (min-width: 992px) {
+    .ResponsiveTypes {
+        flex-direction: column;
+        align-items: start;
+    }
+
+    .TypeHead {
+        margin-bottom: 5px;
+    }
+    
+    .LockedOverlay {
+        top: -12px;
+        right: -8px;
+        padding: 1px;
+        
+        .lockIcon {
+            width: 14px;
+            height: 14px;
+        }
+    }
+}
+
+// Small laptops and tablets (768px - 991px)
+@media (max-width: 991px) and (min-width: 768px) {
+    .ResponsiveTypes {
+        flex-direction: column;
+        align-items: start;
+    }
+
+    .TypeHead {
+        margin-bottom: 5px;
+    }
+    
+    .LockedOverlay {
+        top: -11px;
+        right: -7px;
+        padding: 1px;
+        
+        .lockIcon {
+            width: 12px;
+            height: 12px;
+        }
+    }
+}
+
+// Tablets (581px - 767px)
+@media (max-width: 767px) and (min-width: 581px) {
+    .CampaignPlatform {
+        padding: 5px 8px;
+    }
+    
+    .ResponsiveTypes {
+        flex-direction: column;
+        align-items: start;
+        height: auto;
+    }
+
+    .TypeHead {
+        margin-bottom: 5px;
+    }
+    
+    .LockedOverlay {
+        top: -10px;
+        right: -6px;
+        padding: 1px;
+        
+        .lockIcon {
+            width: 10px;
+            height: 10px;
+        }
+    }
+}
+
+// Mobile devices (≤580px)
+@media (max-width: 580px) {
+    .CampaignPlatform {
+        border-radius: 5px;
+        border: 1px solid #DBDBDB;
+        padding: 4px 6px;
+    }
+    
+    .ResponsiveTypes {
+        flex-direction: column;
+        align-items: start;
+        height: auto;
+        gap: 4px;
+    }
+
+    .TypeHead {
+        margin-bottom: 8px;
+    }
+    
+    .LockedOverlay {
+        top: -9px;
+        right: -5px;
+        padding: 1px;
+        
+        .lockIcon {
+            width: 8px;
+            height: 8px;
+        }
+    }
+}
+
+// Extra small devices (≤480px)
+@media (max-width: 480px) {
+    .CampaignPlatform {
+        padding: 3px 5px;
+    }
+    
+    .ResponsiveTypes {
+        gap: 6px;
+    }
+    
+    .LockedOverlay {
+        top: -8px;
+        right: -4px;
+        padding: 0.5px;
+        
+        .lockIcon {
+            width: 7px;
+            height: 7px;
+        }
+    }
+}
+
+// Very small devices (≤360px)
+@media (max-width: 360px) {
+    .CampaignPlatform {
+        padding: 2px 4px;
+    }
+    
+    .ResponsiveTypes {
+        gap: 8px;
+    }
+    
+    .LockedOverlay {
+        top: -7px;
+        right: -3px;
+        padding: 0.5px;
+        
+        .lockIcon {
+            width: 6px;
+            height: 6px;
+        }
+    }
+}
+
+// Micro devices (≤300px)
+@media (max-width: 300px) {
+    .MainHeading {
+        font-size: var(--f18);
+    }
+    
+    .CampaignPlatform {
+        padding: 2px 3px;
+        font-size: 11px;
+    }
+    
+    .ResponsiveTypes {
+        gap: 6px;
+    }
+    
+    .PostHeader {
+        margin: 0;
+    }
+    
+    .executionUnderRobiBtn {
+        font-size: 10px !important;
+        padding: 5px 6px !important;
+    }
+    
+    .LockedOverlay {
+        top: -6px;
+        right: -3px;
+        padding: 0.5px;
+        
+        .lockIcon {
+            width: 5px;
+            height: 5px;
+        }
+    }
+}

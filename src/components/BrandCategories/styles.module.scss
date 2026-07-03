@@ -1,0 +1,104 @@
+.mainCategories{
+    gap: 50px;
+    li{
+        font-size: var(--f26);
+        font-family: "Grpahik Semibold", sans-serif;
+        cursor: pointer;
+        color: var(--gray);
+        gap: 10px;
+    }
+    li.active{
+        color: var(--black);
+        
+    }
+
+    .iconDown{
+        font-size: var(--f20);
+        color: var(--primary);
+    }
+}
+.subCategories{
+    gap: 15px;
+    display: none;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 5px 0;
+    
+    li{
+        font-family: "Grpahik RegularItalic", sans-serif;
+        padding-right: 15px;
+        line-height: 1.1;
+        font-style: italic;
+        font-size: var(--f14);
+        cursor: pointer;
+        transition: transform 0.3s ease-in-out;
+        @media (max-width:1500px) {
+           padding-right: 8px;  
+        }
+    }
+    li:not(:last-child){
+        border-right: 2px solid #929292;
+    }
+    li:hover{
+        color: var(--primary);
+    }
+}
+.subCategories.active{
+    display: flex;
+}
+ul.active{
+    display: block;
+}
+ul.hide{
+    display: none;
+}
+.AddPaddingBetweenTheElemnts{
+    ul:nth-child(2){
+        padding-left: 140px;
+    }
+    ul:nth-child(3){
+        padding-left: 300px;
+    }
+}
+@media (max-width:1750px) {
+    .AddPaddingBetweenTheElemnts{
+        ul:nth-child(2){
+            padding-left: 120px;
+        }
+        ul:nth-child(3){
+            padding-left: 335px;
+        }
+    }
+}
+@media (max-width:1400px) {
+    .AddPaddingBetweenTheElemnts{
+        ul:nth-child(2){
+            padding-left: 135px;
+        }
+        ul:nth-child(3){
+            padding-left: 290px;
+        }
+    }
+}
+@media (max-width: 660px) {
+
+    .mainCategories{
+        gap: 20px
+    }
+}
+
+@media (max-width: 593px) {
+
+    .AddPaddingBetweenTheElemnts{
+        ul:nth-child(2){
+            padding-left: 0px;
+        }
+        ul:nth-child(3){
+            padding-left: 0px;
+        }
+    }
+    .mainCategories{
+        gap: 15px
+    }
+    
+}

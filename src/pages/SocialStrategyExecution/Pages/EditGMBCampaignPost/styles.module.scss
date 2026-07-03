@@ -1,0 +1,148 @@
+.leftPanel {
+    border: 1px solid lightgray;
+    border-radius: 6px;
+    padding: 15px 10px;
+    min-height: 650px;
+    overflow: auto;
+}
+
+.wrapper {
+    display: flex;
+    gap: 8px;
+}
+
+.leftBox {
+    width: 30%;
+    overflow: hidden;
+}
+
+.rightBox {
+    width: 70%;
+}
+
+.aiImageContainer {
+    height: 140px;
+    background-color: #f4f4f4;
+}
+
+.rightBox .textarea {
+    resize: none;
+    background-color: #f8f8f8;
+    border: 1px solid gray;
+    width: 100%;
+    padding: 6px;
+    color: gray;
+    border-radius: 6px;
+    font-size: var(--f14);
+}
+
+.belowBox .textarea {
+    resize: none;
+    background-color: #f8f8f8;
+    border: 1px solid gray;
+    padding: 6px;
+    border-radius: 6px;
+    font-size: var(--f14);
+    width: 100%;
+    color: black;
+}
+
+.noFocusOutline:focus {
+    outline: none !important;
+    box-shadow: none !important;
+}
+
+.rightPanel {
+    border: 1px solid lightgray;
+    border-radius: 6px;
+    padding: 15px 10px;
+    min-height: 650px;
+    overflow: auto;
+}
+
+.CompanyImgPreview {
+    padding: 0px 45px;
+}
+
+.previewAiImageContainer {
+    height: 250px;
+    background-color: #f4f4f4;
+}
+
+.separatorIcon {
+    width: 1px;
+    height: 20px;
+    background-color: #929292;
+    margin: 0 4px;
+}
+
+.iconSelected {
+    color: black;
+}
+
+.iconUnselected {
+    color: #DBDBDB;
+}
+
+@media (max-width: 768px) {
+    .wrapper {
+        flex-direction: column;
+    }
+    .leftBox {
+        width: 100%;
+    }
+    .rightBox {
+        width: 100%;
+    }
+    .leftPanel {
+        min-height: auto;
+    }
+    .rightPanel {
+        min-height: auto;
+    }
+    .CompanyImgPreview {
+        padding: 0px 20px;
+    }
+}
+
+@media (max-width: 576px) {
+    .leftPanel {
+        padding: 12px 8px;
+    }
+    .rightPanel {
+        padding: 12px 8px;
+    }
+    .CompanyImgPreview {
+        padding: 0px 10px;
+    }
+    .previewAiImageContainer {
+        height: 200px;
+    }
+}
+
+@media (max-width: 480px) {
+    .leftPanel {
+        padding: 10px 6px;
+    }
+    .rightPanel {
+        padding: 10px 6px;
+    }
+    .previewAiImageContainer {
+        height: 180px;
+    }
+    .CompanyImgPreview {
+        padding: 0px 5px;
+    }
+}
+
+@media (max-width: 300px) {
+    .leftPanel {
+        padding: 8px 4px;
+    }
+    .rightPanel {
+        padding: 8px 4px;
+    }
+    .previewAiImageContainer {
+        height: 150px;
+    }
+}

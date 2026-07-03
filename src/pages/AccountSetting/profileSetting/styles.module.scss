@@ -1,0 +1,67 @@
+.profilesettingform {
+  max-width: 700px;
+  margin-top: 30px;
+  .coltxt {
+    margin-top: 20px;
+    > div {
+      margin: 0;
+      border: 2px solid var(--black2);
+      border-radius: 10px;
+      padding: 5px;
+      input {
+        border-bottom: 0px;
+      }
+    }
+  }
+}
+.genderradiobox {
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.btn {
+  > div {
+    display: flex;
+    align-items: flex-end;
+    justify-content: flex-end;
+    margin-top: 20px;
+  }
+}
+
+
+///Modal Ui Update
+.welcomeBox {
+  display: flex;
+  flex-direction: column;
+  border-radius: 1px!important;
+}
+
+.TopHeadBanner {
+  display: flex;
+  justify-content: space-between;
+  background-image: var(--welcome-banner-image);
+  background-size: cover;
+  background-position: center;
+  padding: 1rem 2rem;
+}
+
+.welcomeHeading {
+  font-family: "Graphik Medium", sans-serif !important;
+}
+
+.welcomeInnerBox {
+  padding: 10px 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin: auto;
+}
+.crossIcon {
+  color: var(--white);
+  font-size: var(--f32);
+  transition: color .5s ease-in-out;
+  cursor: pointer;
+}
+

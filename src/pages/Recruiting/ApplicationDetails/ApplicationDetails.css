@@ -1,0 +1,158 @@
+.applicantJobDetailsTable{
+  display: flex;
+  margin-left: 150px;
+}
+
+.candidateContainer {
+  width: 100%;
+}
+.candidateEntitiesDetails {
+  display: flex;
+  align-items: center;
+  width: 100%;
+}
+
+.candidateEntitiesDetails h3 {
+  font-size: var(--f40);
+  font-family: "Grpahik Regular", sans-serif;
+  margin-left: 40px;
+}
+
+.candidateAvatar {
+  width: 120px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.candidateAvatar .MuiAvatar-root {
+  width: 80px;
+  height: 80px;
+}
+.candidateDetails table {
+  display: block;
+  margin-top: 20px;
+}
+.candidateDetails table .app_btns_con {
+  justify-content: flex-start;
+}
+.candidateDetails table .app_btns_cover,
+.candidateDetails table .app_btns_res {
+  font-family: "Grpahik Regular", sans-serif;
+  width: auto!important;
+}
+.candidateDescriptionTbaleRow {
+  border-bottom: 1px solid #bbbbbb4a;
+}
+.candidateDescription {
+  color: #bbbbbb;
+  font-size: var(--f20);
+  padding: 10px;
+  font-family: "Grpahik Regular", sans-serif;
+  min-width: 200px;
+}
+.__candidateEntities__ {
+  font-size: var(--f20);
+  padding: 10px;
+  font-weight: 400;
+  font-family: "Grpahik Regular", sans-serif;
+}
+.candidateDescriptionTbaleRow .form-select{
+  font-size: var(--f20);
+  font-family: "Grpahik Regular", sans-serif;
+  color: var(--gray);
+  border: none !important;
+
+}
+.offerletter_select {
+  width: auto;
+  height: 35px;
+  border-radius: 30px;
+  padding: 0 10px;
+}
+.app_btns_con {
+  display: flex;
+  align-items: center;
+  width: 420px;
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+.app_btns_cover {
+  border: none;
+  outline: none;
+  height: 48px;
+  border-radius: 25px;
+  background-color: var(--secondary);
+  color: white;
+  font-weight: 700;
+}
+.app_btns_res {
+  border: none;
+  outline: none;
+  height: 48px;
+  border-radius: 25px;
+  color: white;
+  font-weight: 700;
+  background-color: var(--primary);
+}
+.app_btns_cover a,
+.app_btns_res a{
+  text-decoration: none;
+  font-size: var(--f20);
+  font-family: 'Grpahik Regular', sans-serif;
+  color: var(--white);
+  padding: 10px 20px 20px 10px;
+}
+.editJobApplicationForm .css-1o6fpzh-control {
+  border: none !important;
+}
+.editJobApplicationForm input {
+  font-size: var(--f20);
+  font-family: "Grpahik Regular", sans-serif;
+  color: var(--gray);
+  border: none;
+}
+.editJobApplicationForm textarea {
+  font-size: var(--f20);
+  font-family: "Grpahik Regular", sans-serif;
+  color: var(--gray);
+  border: none;
+}
+@media (max-width: 1870px) {
+  .candidateAvatar .MuiAvatar-root {
+    width: 70px;
+    height: 70px;
+  }
+}
+@media (max-width: 1510px) {
+  .candidateDescription {
+    min-width: 120px;
+  }
+}
+
+@media (max-width: 1440px) {
+  .app_btns_cover {
+    border: none;
+    outline: none;
+    border-radius: 25px;
+    padding: 5px;
+    background-color: var(--secondary);
+    font-weight: 700;
+    font-size: var(--f18);
+  }
+  .app_btns_res {
+
+    border: none;
+    outline: none;
+    border-radius: 25px;
+    padding: 5px;
+
+    font-weight: 700;
+    font-size: var(--f18);
+    background-color: var(--primary);
+  }
+  .candidateAvatar .MuiAvatar-root {
+    width: 60px;
+    height: 60px;
+  }
+}

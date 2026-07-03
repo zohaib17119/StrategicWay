@@ -1,0 +1,42 @@
+.width_550 {
+  max-width: 550px;
+}
+.modalBody {
+  border-radius: 10px;
+  .modal-body {
+    padding-top: 0;
+  }
+}
+
+.uploadPostBtn {
+  display: flex;
+  align-items: center;
+  justify-content: end;
+}
+.myFileInputField{
+  border: none;
+  border-bottom: 1px solid var(--silver);
+}
+.WorkSpacesContainer {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 98%;
+  button {
+    height: 45px;
+    width: 98%;
+    min-width: auto;
+    border-radius: 23px;
+    border: none;
+    background-color: transparent;
+    color: var(--black);
+    font-family: "Grpahik Regular", sans-serif;
+    border: 1px solid var(--black);
+    display: flex;
+    align-items: center;
+  }
+}
+.dropdown-menu.show {
+  width: 98% !important;
+  overflow-x: hidden !important;
+}

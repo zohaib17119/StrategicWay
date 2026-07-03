@@ -1,0 +1,274 @@
+.RobiTextField {
+  display: flex;
+  width: 100%;
+  height: 100%;
+  align-items: center;
+  background-color: white;
+  border: none;
+  border-radius: 40px;
+  box-shadow: 2px 2px 2px 2px #e4e1e1;
+  padding: 0px 20px;
+}
+
+.RobiTextFieldSmall {
+  display: flex;
+  width: 100%;
+  height: 100% !important;
+  align-items: center;
+  background-color: white;
+  border: none;
+  border-radius: 40px;
+  box-shadow: 2px 2px 2px 2px #e4e1e1;
+  padding: 0px 20px;
+}
+
+.RobiIconBlack {
+  margin-right: 10px;
+  width: 50px;
+  height: 50px;
+  transition: ease-in-out;
+  transition-duration: 1s;
+}
+
+.RobiIconBlackSmall {
+  margin-right: 10px;
+  width: 25px;
+  height: 20px;
+  transition: ease-in-out;
+  transition-duration: 1s;
+}
+
+.InputField {
+  font-size: var(--f30);
+  display: block;
+  width: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  padding: 20px 10px;
+  font-family: 'Grpahik regular', sans-serif;
+  transition: ease-in-out;
+  transition-duration: 1s;
+}
+
+.InputFieldSmall {
+  font-size: var(--f16);
+  display: block;
+  width: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  padding: 10px;
+  font-family: 'Grpahik regular';
+  transition: ease-in-out;
+  transition-duration: 1s;
+}
+
+.input[type="search"]::-ms-clear {
+  display: none;
+  width: 0;
+  height: 0;
+}
+
+.input[type="search"]::-ms-reveal {
+  display: none;
+  width: 0;
+  height: 0;
+}
+
+.input::-webkit-search-decoration,
+.input::-webkit-search-cancel-button,
+.input::-webkit-search-results-button,
+.input::-webkit-search-results-decoration {
+  display: none;
+}
+
+.input::-ms-clear {
+  display: none;
+  width: 0;
+  height: 0;
+}
+
+.InputField::-ms-reveal {
+  display: none;
+  width: 0;
+  height: 0;
+}
+
+.InputField::-webkit-input-placeholder {
+  font-size: var(--f30);
+  color: var(--black);
+  font-family: 'Grpahik regular', sans-serif;
+}
+
+.RobiTextFieldSmall::-webkit-input-placeholder {
+  font-size: var(--f16);
+  color: var(--gray);
+  font-family: 'Grpahik regular';
+}
+
+.SubmitIcon {
+  font-size: 38px;
+  transition: ease-in-out;
+  transition-duration: 0.7s;
+  cursor: pointer;
+}
+
+.SubmitIcon:hover {
+  color: var(--primary);
+}
+
+.SubmitIconBlue {
+  font-size: 25px;
+  transition: ease-in-out;
+  transition-duration: 0.7s;
+  cursor: pointer;
+  color: var(--primary);
+}
+
+.SubmitIconBlue:hover {
+  color: var(--secondary);
+}
+
+.AudioIcon {
+  font-size: 38px;
+  transition: ease-in-out;
+  transition-duration: 0.7s;
+  cursor: pointer;
+}
+
+.AudioIcon:hover {
+  color: var(--primary);
+}
+
+.WaveIconActive {
+  color: var(--primary);
+}
+
+.SubmitIconActive {
+  color: var(--primary);
+}
+
+.DisabledIcon {
+  opacity: 0.5;
+  pointer-events: none;
+}
+
+.closeIcon {
+  text-align: right;
+  margin-bottom: 12px;
+  position: relative;
+  z-index: 12;
+
+  svg {
+    border-radius: 500px;
+    padding: 8px;
+    background-color: var(--black);
+    color: var(--white);
+    height: 45px;
+    width: 45px;
+    cursor: pointer;
+  }
+}
+
+@media (max-height: 991px) {
+  .RobiTextField {
+    padding: 0px 15px;
+  }
+
+  .InputField {
+    font-size: var(--f24);
+    padding: 15px 10px;
+  }
+
+  .InputField::-webkit-input-placeholder {
+    font-size: var(--f24);
+  }
+
+  .SubmitIcon,
+  .SubmitIconBlue {
+    font-size: 25px;
+  }
+
+  .AudioIcon {
+    font-size: 25px;
+  }
+
+  .RobiIconBlack {
+    margin-right: 10px;
+    width: 35px;
+  }
+
+  .RobiIconBlackSmall {
+    margin-right: 10px;
+  }
+}
+
+@media (max-height: 768px) {
+  .RobiTextField {
+    padding: 0px 10px;
+  }
+
+  .InputField {
+    font-size: var(--f22);
+    padding: 8px 8px;
+  }
+
+  .InputField::-webkit-input-placeholder {
+    font-size: var(--f22);
+  }
+
+  .SubmitIcon,
+  .SubmitIconBlue {
+    font-size: 20px;
+  }
+
+  .AudioIcon {
+    font-size: 20px;
+  }
+
+  .RobiIconBlack {
+    margin-right: 5px;
+    width: 30px;
+    height: 30px;
+  }
+
+  .RobiIconBlackSmall {
+    margin-right: 5px;
+
+  }
+}
+
+@media (max-height: 576px) {
+  .RobiTextField {
+    padding: 0px 10px;
+  }
+
+  .InputField {
+    font-size: var(--f18);
+    padding: 8px 8px;
+  }
+
+  .InputField::-webkit-input-placeholder {
+    font-size: var(--f18);
+  }
+
+  .SubmitIcon,
+  .SubmitIconBlue {
+    font-size: 15px;
+  }
+
+  .AudioIcon {
+    font-size: 15px;
+  }
+
+  .RobiIconBlack {
+    margin-right: 5px;
+    width: 20px;
+    height: 20px;
+  }
+
+  .RobiIconBlackSmall {
+    margin-right: 5px;
+  }
+}

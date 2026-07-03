@@ -1,0 +1,101 @@
+.DealOverviewFieldRow{
+    padding: 20px 0;
+    border-bottom: 1px solid var(--gray);
+}
+.delaOverviewAndEditMain{
+    padding: 20px 0;
+}
+
+
+
+
+// arrowDiv
+
+.arrowDiv {
+    display: inline-flex;
+    align-items: center;
+    background-color: #DBDBDB; /* Button background color */
+    color: white;
+    font-size: 18px;
+    font-family: Arial, sans-serif;
+    padding: 10px 30px;
+    text-align: center;
+    border: none;
+    cursor: pointer;
+    position: relative;
+    text-decoration: none;
+    width: 100%;
+    min-height: 60px;
+    flex-wrap: nowrap !important;
+}
+
+/* Left arrow */
+.arrowDivBefore:before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0;
+    transform: rotate(180deg);
+    border-top: 30px solid transparent;
+    border-bottom: 30px solid transparent;
+    border-right: 20px solid #fff;
+}
+
+/* Right arrow */
+.arrowDivAfter:after {
+    content: "";
+    position: absolute;
+    right: -20px;
+    top: 0;
+    border-top: 30px solid transparent;
+    border-bottom: 30px solid transparent;
+    border-left: 20px solid #DBDBDB;
+}
+
+// Active tabs css
+.activeTab1{
+    background-color: #000;
+}
+.activeTab1:after {
+    border-left-color: #000;
+}
+
+
+.activeTab2{
+    background-color: #233849;
+}
+.activeTab2:after {
+    border-left-color: #233849;
+}
+
+
+.activeTab3{
+    background-color: #1E70A0;
+}
+.activeTab3:after {
+    border-left-color: #1E70A0;
+}
+
+
+.activeTab4{
+    background-color: var(--primary);
+}
+.activeTab4:after {
+    border-left-color: var(--primary);
+}
+
+//Pending
+.activeTab5{
+    background-color: #f5a41d;
+}
+.activeTab5:after {
+    border-left-color: #f5a41d;
+}
+
+//Lost
+.activeTab6{
+    background-color: #bf161f;
+}
+.activeTab6:after {
+    border-left-color: #bf161f;
+}

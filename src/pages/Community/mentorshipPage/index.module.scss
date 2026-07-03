@@ -1,0 +1,15 @@
+.filterBtnsGroup {
+  display: flex;
+  gap: 20px;
+  padding-bottom: 20px;
+}
+
+.noticeText {
+  padding: 0;
+  color: gray;
+  font-size: var(--f18);
+}
+
+.acceptBtn {
+  font-size: var(--f30);
+}

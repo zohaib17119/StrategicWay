@@ -1,0 +1,43 @@
+.AddGoalModal {
+    max-width: 1000px;
+}
+
+.AddGoalModalBody {
+    padding: 40px;
+    border: none;
+    border-radius: 40px;
+}
+
+.ActionButtonWrapper {
+    display: flex;
+    justify-content: end;
+    gap: 20px;
+    align-items: center;
+
+    .CheckBoxMain {
+        display: flex;
+        gap: 10px;
+        align-items: center;
+
+        span {
+            font-size: var(--f16);
+            font-family: "Grpahik Regular", sans-serif;
+        }
+    }
+
+    button {
+        margin: 0px;
+        padding: 5px 10px;
+        font-size: var(--f20);
+    }
+}
+.RegularInput{
+    display: block;
+    width: 100%;
+    padding: 10px 15px;
+    border: 1px solid var(--GoLiveInputFieldsBGColor);
+    border-radius: 10px;
+    color: var(--black);
+    font-size: var(--f14);
+    font-family: "Grpahik Regular", sans-serif;
+}

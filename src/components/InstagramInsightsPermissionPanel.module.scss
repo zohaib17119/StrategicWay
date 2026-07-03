@@ -1,0 +1,267 @@
+.panel {
+  border: 1px solid #e8eaf0;
+  border-radius: 20px;
+  background: #ffffff;
+  overflow: hidden;
+  box-shadow: 0 12px 28px rgba(15, 23, 42, 0.06);
+}
+
+.hero {
+  background: linear-gradient(135deg, #fff8f1 0%, #f4f7ff 50%, #edf9f5 100%);
+  padding: 18px;
+  border-bottom: 1px solid #edf0f7;
+}
+
+.heroTop {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.heroTitle {
+  margin: 0;
+  font-size: 22px;
+  line-height: 1.2;
+  color: #18223a;
+  font-weight: 700;
+}
+
+.heroSub {
+  margin: 8px 0 0;
+  font-size: 13px;
+  color: #4d5875;
+}
+
+.handleBadge {
+  background: #ffffff;
+  color: #14213d;
+  border: 1px solid #dce3f2;
+  border-radius: 999px;
+  padding: 8px 14px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.body {
+  padding: 16px;
+}
+
+.controls {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  gap: 14px;
+  align-items: end;
+}
+
+.controlCard {
+  border: 1px solid #e8eaf0;
+  background: #fcfdff;
+  border-radius: 14px;
+  padding: 12px;
+}
+
+.label {
+  margin: 0 0 8px;
+  font-size: 12px;
+  color: #5e6782;
+  font-weight: 600;
+}
+
+.buttonRow {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.meta {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 10px;
+}
+
+.metaPill {
+  border: 1px solid #e5e8f1;
+  background: #ffffff;
+  color: #4d5875;
+  border-radius: 999px;
+  padding: 4px 10px;
+  font-size: 11px;
+}
+
+.errorBox {
+  margin-top: 12px;
+  border: 1px solid #ffd8d8;
+  background: #fff5f5;
+  color: #9d1c1c;
+  border-radius: 10px;
+  padding: 10px;
+  font-size: 12px;
+}
+
+.section {
+  margin-top: 16px;
+}
+
+.sectionHead {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.sectionTitle {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 700;
+  color: #1f2a44;
+}
+
+.kpiGrid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.kpiCard {
+  border: 1px solid #e7ebf5;
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 12px;
+}
+
+.kpiLabel {
+  color: #68728d;
+  font-size: 11px;
+  margin: 0;
+}
+
+.kpiValue {
+  color: #1a2440;
+  font-size: 22px;
+  margin: 6px 0 0;
+  font-weight: 700;
+}
+
+.empty {
+  color: #68728d;
+  font-size: 12px;
+  margin: 8px 0 0;
+}
+
+.mediaGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.mediaCard {
+  border: 1px solid #e7ebf5;
+  border-radius: 16px;
+  overflow: hidden;
+  background: #ffffff;
+}
+
+.mediaThumbWrap {
+  aspect-ratio: 1 / 1;
+  background: linear-gradient(180deg, #f6f7fb 0%, #eef2f9 100%);
+}
+
+.mediaThumb {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.thumbFallback {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #7a849f;
+  font-size: 12px;
+}
+
+.mediaBody {
+  padding: 10px;
+}
+
+.mediaTop {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 11px;
+  color: #68728d;
+}
+
+.mediaCaption {
+  margin: 8px 0;
+  font-size: 12px;
+  color: #2c3551;
+  line-height: 1.4;
+  min-height: 36px;
+}
+
+.metricChips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.chip {
+  border: 1px solid #dbe2f1;
+  background: #f8faff;
+  border-radius: 999px;
+  padding: 4px 8px;
+  font-size: 11px;
+  color: #35415d;
+}
+
+.mediaLink {
+  margin-top: 8px;
+  display: inline-block;
+  font-size: 11px;
+  color: #1d4ed8;
+  text-decoration: none;
+}
+
+.mediaLink:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 1100px) {
+  .kpiGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .mediaGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 760px) {
+  .controls {
+    grid-template-columns: 1fr;
+  }
+
+  .kpiGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .mediaGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    padding: 14px;
+  }
+
+  .body {
+    padding: 12px;
+  }
+}

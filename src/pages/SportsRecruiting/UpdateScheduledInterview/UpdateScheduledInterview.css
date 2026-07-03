@@ -1,0 +1,109 @@
+
+.schedule_interview_main_wrapper {
+    margin-top: 20px;
+    width: 35%;
+    padding: 0 30px;
+  }
+  .schedule_interview {
+    width: 100%;
+    height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .schedule_interview_form {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: 100%;
+  }
+  .schedule_interview_title {
+    font-family: "Grpahik Medium", sans-serif;
+    font-size: 1.8rem !important;
+  }
+  .schedule_interview_form label {
+    font-size: var(--f28);
+    font-family: "Grpahik Medium", sans-serif;
+  }
+  .wrapper_dropdown .sect_select {
+    height: 100%;
+    padding: 10px 0px;
+    border: none;
+    border-bottom: 1px solid #000;
+    font-size: var(--f14);
+    font-family: "Grpahik Regular", sans-serif;
+  }
+  .buttons {
+    width: 100%;
+  }
+  .Next-btn {
+    padding: 10px 20px;
+    border-radius: 30px;
+    border: none;
+    background-color: #bf161f;
+    color: aliceblue;
+    margin-right: 12px;
+    font-size: var(--f14);
+    font-family: "Grpahik Regular", sans-serif;
+  }
+  .Generate-Link-btn {
+    padding: 10px 22px;
+    border-radius: 30px;
+    border: none;
+    background-color: var(--primary);
+    color: aliceblue;
+    margin-right: 12px;
+    font-size: var(--f14);
+    font-family: "Grpahik Regular", sans-serif;
+  }
+  .Skip-btn {
+    font-size: var(--f14);
+    color: gray;
+    border: none;
+    background-color: white;
+    font-family: "Grpahik Regular", sans-serif;
+  }
+  .schedule_interview_form
+    > .MuiTextField-root
+    > .MuiInputBase-root
+    ::-webkit-input-placeholder {
+    font-family: "Grpahik Light", sans-serif;
+    font-size: var(--f15);
+  }
+  .date_time {
+    border-bottom: 1px solid gray;
+  }
+  .date_time input[type="date"],
+  .date_time input[type="time"] {
+    border: none;
+    background-color: var(--light-white);
+    margin: 4px 6px;
+    border-radius: 5px;
+    width: 120px;
+    color: var(--black);
+    padding: 8px 10px;
+    font-size: var(--f14);
+    font-weight: 100;
+  }
+  .field_wrapper {
+    margin: 20px 0px;
+  }
+  .error-message {
+    color: red;
+    font-size: var(--f13);
+    margin-top: 3px;
+    letter-spacing: 1px;
+  }
+  .css-6od3lo-MuiChip-label,
+  .css-1h51icj-MuiAutocomplete-root .MuiInput-root .MuiInput-input{
+    font-size: var(--f14) !important;
+    font-family: 'grpahik Regular', sans-serif;
+  }
+  .css-1h51icj-MuiAutocomplete-root .MuiInput-root .MuiInput-input{
+    color: var(--gray) !important;
+  }
+  
+  .css-1q60rmi-MuiAutocomplete-endAdornment {
+    display: none !important;
+  }
+  

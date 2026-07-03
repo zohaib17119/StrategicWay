@@ -1,0 +1,110 @@
+.signUpMain {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  max-width: 830px;
+  margin: 0 auto;
+  padding: 20px;
+  width: 100%; 
+
+  .w100 {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    justify-content: center;
+  }
+
+  .signUpForm {
+    padding: 20px 0;
+    width: 100%;
+    > div {
+      display: block;
+      position: relative;
+      margin: 0 auto;
+      width: 100%;
+    }
+  }
+
+  .sliderDotsContainer {
+    padding: 20px 0;
+    text-align: center;
+  }
+
+  .sliderDots {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin-bottom: 10px;
+  }
+
+  .dot {
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    background-color: silver;
+    border-radius: 50%;
+    transition: all 0.3s ease;
+  }
+
+  .activeDot {
+    width: 15px;
+    background-color: var(--primary);
+    border-radius: 4px;
+  }
+
+  .previousDot {
+    background-color: var(--gray45);
+  }
+
+  .privacyTermsSection {
+    position: sticky;
+    bottom: 110px;
+    top: 85%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+  }
+
+  .privacyLink,
+  .termsLink {
+    color: var(--black);
+    font-size: var(--f15);
+    text-decoration: none;
+    font-family: "Grpahik Semibold", sans-serif;
+    margin: 0 10px;
+    &:hover {
+      color: var(--primary);
+    }
+  }
+}
+
+// Media Queries
+@media (max-width: 1600px) {
+  .signUpMain {
+    padding: 15px;
+    .signUpForm {
+      padding: 15px 0;
+    }
+  }
+}
+
+@media (max-width: 1100px) {
+  .signUpMain {
+    max-width: 100%;
+    padding: 15px;
+  }
+}
+
+@media (max-width: 768px) {
+  .signUpMain {
+    padding: 10px;
+    .signUpForm {
+      padding: 10px 0;
+    }
+  }
+  
+  .sliderDots {
+    gap: 6px;
+  }
+}

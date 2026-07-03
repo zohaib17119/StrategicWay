@@ -1,0 +1,59 @@
+.MystatisticSlider{
+    display: block;
+    width: 92%;
+    margin: 0 10px;
+}
+.alignTheDateWidgetsIcon {
+  display: flex;
+  flex-direction: row;
+  align-items: end;
+  justify-content: flex-end;
+  .marginBottomOfDateIcon {
+    margin-bottom: 0.2rem;
+  }
+}
+.alignTheDateWidgetsDate {
+  display: flex;
+  flex-direction: row;
+  align-items: end;
+  justify-content: flex-end;
+
+  .dateInpMain {
+    display: flex;
+    max-width: 260px;
+    overflow: hidden;
+    text-align: center;
+    position: relative;
+    justify-content: space-between;
+    .dateFormateStart,
+    .dateFormateEnd {
+      border: none;
+      background-color: transparent;
+      appearance: none;
+      font-size: var(--f12);
+      color: var(--primary);
+      font-family: "Grpahik Regular", sans-serif;
+    }
+    .dateFormateEnd {
+      margin-right: 23px;
+    }
+    .dateFormateStart {
+      margin-right: 28px;
+    }
+  }
+}
+.hmStatBox {
+  border-radius: 17px;
+  box-shadow: 0 3px 6px #efefef;
+  padding: 16px;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+@media (max-width: 1669px) {
+  .alignTheDateWidgetsIcon {
+    .marginBottomOfDateIcon {
+      margin-bottom: 0.5rem;
+    }
+  }
+}

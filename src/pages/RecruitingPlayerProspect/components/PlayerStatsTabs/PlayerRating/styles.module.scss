@@ -1,0 +1,94 @@
+.ratingContainer {
+  width: 100%;
+  margin: 0 auto;
+  padding: 15px;
+}
+
+.ratingTable {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.ratingHeader {
+  text-align: left;
+  padding-bottom: 10px;
+  font-size: 18px;
+  font-family: "Grpahik Bold", sans-serif;
+}
+
+.emptyHeader {
+  width: 100%;
+}
+
+.ratingRow {
+  height: 50px;
+  border-bottom: 1px solid var(--silver);
+}
+
+.ratingLabel {
+  padding: 10px;
+  font-size: 18px;
+  font-family: "Grpahik Medium", sans-serif;
+}
+
+.ratingBar {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    margin-top: 15px;
+}
+
+.progress {
+  background-color: #f0f0f0;
+  height: 6px;
+  border-radius: 3px;
+  position: relative;
+  overflow: hidden;
+  width: 400px;
+}
+
+.progressFill {
+  background-color: var(--dark-secondary);
+  height: 100%;
+  border-radius: 3px;
+}
+
+.ratingScore {
+  text-align: right;
+  font-size: 18px;
+  font-family: "Grpahik Medium", sans-serif;
+}
+
+.overallRow {
+  background-color: var(--light-white);
+}
+
+.ratingLabelOverall {
+  padding: 10px;
+  font-size: 18px;
+  font-family: "Grpahik Medium", sans-serif;
+  color: var(--dark-secondary);
+}
+
+.ratingScoreOverall {
+  text-align: right;
+  color: var(--dark-secondary);
+  font-size: 18px;
+  font-family: "Grpahik Medium", sans-serif;
+}
+
+/* Responsive styles */
+@media (max-width: 600px) {
+  .ratingContainer {
+    padding: 0 10px;
+  }
+
+  .ratingLabel,
+  .ratingScore {
+    font-size: 12px;
+  }
+
+  .progress {
+    height: 4px;
+  }
+}

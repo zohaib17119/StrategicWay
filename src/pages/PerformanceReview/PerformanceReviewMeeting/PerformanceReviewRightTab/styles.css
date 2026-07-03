@@ -1,0 +1,283 @@
+.prRightTab {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 100%;
+  min-height: 0;
+}
+
+.prTabs {
+  width: 100%;
+}
+
+.prTabsBar {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 0 12px;
+}
+
+.prTabs ul {
+  width: 100%;
+  display: flex;
+  justify-content: flex-start;
+  padding: 0;
+  margin: 0;
+}
+
+.prTabs ul li {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Grpahik Regular";
+  padding: 0 12px;
+  font-size: var(--f18);
+  color: var(--eirie-black);
+}
+
+.prTabs ul li:nth-child(-n + 1) {
+  border-right: 1px solid gray;
+}
+
+.prActive {
+  color: var(--eirie-black);
+  font-size: var(--f18);
+  font-family: "Grpahik Semibold";
+}
+
+.prHeader {
+  width: 100%;
+  display: flex;
+  margin-bottom: 10px;
+  margin-top: 15px;
+  padding-inline: 15px;
+}
+
+.prUser {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.prUser h3 {
+  margin: 0;
+  font-size: var(--f18) !important;
+  font-family: "Grpahik Regular";
+}
+
+.prUser span {
+  font-family: "Grpahik Regular";
+  font-size: var(--f10);
+}
+
+.prContent {
+  width: 100%;
+  padding: 0 20px 12px;
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+}
+
+.prFieldRow {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 15px 0;
+  border-bottom: 1px solid #efefef;
+}
+
+.prFieldRow:last-child {
+  border-bottom: 0;
+}
+
+.prFieldLabel {
+  color: #6b6b6b;
+  font-size: var(--f12);
+}
+
+.prFieldValue {
+  color: #111;
+  font-size: var(--f12);
+  text-align: right;
+}
+
+.prScoresHeader {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0 8px;
+}
+
+.prShowToggle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: var(--f12);
+}
+
+.prShowToggle input {
+  width: 16px;
+  height: 16px;
+}
+
+.prShowAllToggle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: var(--f12);
+  white-space: nowrap;
+  margin: 0;
+}
+
+.prShowAllToggle input {
+  width: 16px;
+  height: 16px;
+}
+
+.prScoreDescription {
+  padding: 8px 0 0;
+}
+
+.prScoreIntro {
+  font-size: var(--f12);
+  font-family: "Grpahik Medium";
+  color: var(--eirie-black);
+  margin-bottom: 8px;
+}
+
+.prScoreScale p {
+  margin: 0 0 6px;
+  font-size: var(--f12);
+  color: #333;
+  line-height: 1.35;
+}
+
+.prScoreSection {
+  padding: 12px 0;
+  border-top: 1px solid #efefef;
+}
+
+.prSectionHeading {
+  font-size: var(--f14);
+  font-family: "Grpahik Semibold";
+  color: var(--eirie-black);
+  margin-bottom: 10px;
+}
+
+.prScoreTable {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.prQuestionBlock {
+  border-bottom: 1px solid #efefef;
+  padding-bottom: 10px;
+}
+
+.prQuestionBlock:last-child {
+  border-bottom: 0;
+  padding-bottom: 0;
+}
+
+.prScoreRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.prItemLabel {
+  font-size: var(--f14);
+  color: #111;
+  line-height: 1.3;
+}
+
+.prScoreCircle {
+  width: 34px;
+  height: 34px;
+  border-radius: 999px;
+  box-shadow: 0 0 0 2px rgba(0, 0, 0, 0.053) ;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: var(--f14);
+  font-family: "Grpahik Semibold";
+  color: var(--eirie-black);
+  background: white;
+  flex: 0 0 auto;
+}
+
+.prInlineCheckbox {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: var(--f12);
+  color: #6b6b6b;
+  margin: 6px 0 0;
+}
+
+.prInlineCheckbox input {
+  width: 14px;
+  height: 14px;
+}
+
+.prOverallRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding-top: 10px;
+  margin-top: 10px;
+  border-top: 1px solid #efefef;
+}
+
+.prOverallLabel {
+  font-size: var(--f14);
+  font-family: "Grpahik Semibold";
+  color: var(--eirie-black);
+}
+
+.prOverallValue {
+  font-size: var(--f14);
+  font-family: "Grpahik Semibold";
+  color: var(--eirie-black);
+  margin-right: 12px;
+}
+
+.prOverallCheckbox {
+  margin-top: 8px;
+}
+
+.prNotes {
+  margin-top: 12px;
+}
+
+.prNotesHeading {
+  font-size: var(--f14);
+  font-family: "Grpahik Semibold";
+  color: var(--eirie-black);
+  margin-bottom: 8px;
+}
+
+.prNotesBody {
+  font-size: var(--f12);
+  color: #111;
+}
+
+.prNotesLine {
+  margin-bottom: 4px;
+}
+
+.prNotesEmpty {
+  color: #6b6b6b;
+}
+
+.prNotesCheckbox {
+  margin-top: 8px;
+}

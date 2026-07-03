@@ -1,0 +1,103 @@
+.recommendationsMain {
+  border-radius: 17px;
+  box-shadow: 0px 3px 6px #efefef;
+  padding: 30px 20px 16px;
+  margin: 15px 5% 15px 1%;
+
+
+
+}
+
+.FunctionHeading {
+
+  color: var(--black);
+  text-transform: capitalize;
+}
+
+.ModuleHeading {
+  color: var(--primary);
+  margin-bottom: 10px !important;
+  font-size: var(--f12);
+  font-family: "Grpahik Regular", sans-serif;
+  text-transform: uppercase;
+
+
+}
+
+.RecommendationHeading {
+  color: var(--black);
+}
+
+.RecommendationDescription {
+  font-size: var(--f16);
+  font-family: "Grpahik Regular", sans-serif;
+}
+
+.recommendationsMain {
+  button {
+    margin: 0px;
+    margin-top: 10px;
+  }
+}
+
+.recommendationsMain.secondary {
+  h5 {
+    color: var(--secondary);
+  }
+}
+
+.RecommendationPerformTaskMainWrapper {
+  position: relative;
+  z-index: 1;
+}
+
+.RecommendationPerformTaskMainWrapperWithLine::before {
+  content: "";
+  width: 2px;
+  height: calc(100% - 50px);
+  background-color: var(--white-ef);
+  position: absolute;
+  top: -15px;
+  left: 8px;
+  z-index: -1;
+}
+
+.RecommendationPerformTaskCardMain {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+}
+
+.RecommendationPerformTaskIconMain {
+  min-width: 20px;
+  min-height: 20px;
+  border-radius: 100px;
+  background-color: var(--gray);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  padding: 2px;
+
+  .CheckIcon {
+    font-size: 10px;
+
+  }
+
+  .LoaderIcon {
+    animation: spin 1s linear infinite;
+
+  }
+
+  @keyframes spin {
+    to {
+      transform: rotate(360deg);
+    }
+  }
+
+  .PendingIcon {
+    font-size: 15px;
+
+  }
+}

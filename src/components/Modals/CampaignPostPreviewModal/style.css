@@ -1,0 +1,77 @@
+
+.color-modal-body {
+    padding: 20px;
+    width: 100%;
+    border-radius: 10px;
+  }
+  
+  .header-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .color-circle {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+  }
+  
+  .close-icon {
+    font-size: var(--f20);
+    cursor: pointer;
+  }
+  
+  .field-label {
+    margin-top: 16px;
+    font-size: var(--f16);
+  }
+  
+  .name-input {
+    width: 100%;
+    border-radius: 25px;
+    background-color: #e0e0e0;
+    border: none;
+    padding: 8px 16px;
+    margin-top: 6px;
+    font-size: 14px;
+  }
+  
+  .color-picker-wrapper {
+    width: 100%;
+    margin: 16px 0;
+  }
+  
+  .value-section {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+  
+  .pill {
+    display: inline-block;
+    background-color: #e0e0e0;
+    border-radius: 15px;
+    padding: 4px 12px;
+    margin-left: 2px;
+    font-size: 12px;
+    margin-top: 4px;
+  }
+  
+  .footer-actions {
+    display: flex;
+    justify-content: end;
+    margin-top: 20px;
+    
+  }
+  
+  .footer-actions .button {
+    background: none;
+    border: none;
+    font-size: 14px;
+    cursor: pointer;
+    padding: 0;
+  } 
+  .text-danger {
+    color: red;
+  }

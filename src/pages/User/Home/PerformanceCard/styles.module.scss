@@ -1,0 +1,112 @@
+.performanceCardMain {
+  padding: 22px 25px;
+  border-radius: 12px;
+
+  .percentageOfTask {
+    h4 {
+      font-size: var(--f30);
+    }
+  }
+
+  .customProgessBar {
+    height: 6px;
+    width: 80%;
+  }
+  .ProgressBar {
+    width: 80%;
+    background-color: #DBDBDB;
+    height: 6px;
+    border-radius: 20px;
+    transition: all 3s ease-in-out;
+  }
+  
+  .ProgressBarDone {
+    height: 6px;
+    border-radius: 20px;
+    transition: all 0.5s ease-in-out;
+  }
+}
+
+
+
+// Custom Css For User Dashboard
+.UserCompanyGoalsCard {
+  margin-top: 8px;
+  border: 2px solid var(--black);
+  padding: 18px 30px;
+  cursor: pointer;
+
+  .percentageOfTask {
+    h4 {
+      font-size: var(--f25);
+    }
+  }
+
+  .customProgessBar {
+    width: 70%;
+  }
+  .ProgressBar {
+    width: 70%;
+  }
+  
+}
+
+.UserCompanyGoalsCardNoborder {
+  border: 2px solid var(--white);
+  margin-top: 8px;
+  padding: 18px 30px;
+  cursor: pointer;
+
+  .percentageOfTask {
+    h4 {
+      font-size: var(--f25);
+    }
+  }
+
+  .customProgessBar {
+    width: 70%;
+  }
+  .ProgressBar {
+    width: 70%;
+  }
+}
+
+.UserPersonalGoalsCard {
+  margin-top: 8px;
+  border: 2px solid var(--primary);
+  padding: 18px 30px;
+  cursor: pointer;
+
+  .percentageOfTask {
+    h4 {
+      font-size: var(--f25);
+    }
+  }
+
+  .customProgessBar {
+    width: 70%;
+  }
+  .ProgressBar {
+    width: 70%;
+  }
+}
+
+.UserPersonalGoalsCardNoborder {
+  border: 2px solid var(--white);
+  margin-top: 8px;
+  padding: 18px 30px;
+  cursor: pointer;
+
+  .percentageOfTask {
+    h4 {
+      font-size: var(--f25);
+    }
+  }
+
+  .customProgessBar {
+    width: 70%;
+  }
+  .ProgressBar {
+    width: 70%;
+  }
+}

@@ -1,0 +1,64 @@
+.tabsNav {
+  margin: 5px 0;
+  border: 2px solid #efefef;
+  padding: 10px 0 0px;
+  border-left: 0;
+  border-right: 0;
+  .tab_button {
+      color: var(--black);
+      font-size: var(--f20);
+      cursor: pointer;
+    padding: 0 10px;
+    font-family: "Grpahik Regular", sans-serif;
+  }
+}
+
+.topBtns {
+  align-items: center;
+  justify-content: end;
+}
+.AllGoalstabsNav {
+  border-top: 0;
+}
+@media (max-width: 1400px) {
+  .topBtns {
+      align-items: start;
+      justify-content: start;
+  }
+
+}
+@media(max-width:1280px){
+  .tabsNav {
+    .tab_button {
+      padding: 5px 20px;
+    }
+  }
+}
+@media(max-width:980px){
+  .tabsNav {
+    .tab_button {
+      padding: 5px 10px;
+    }
+  }
+}
+
+.paginationWrapperGoal {
+position: absolute;
+right: 0;
+bottom: 0;
+}
+@media (max-width: 768px) {
+  .surveyParentScroll {
+  height: calc(100vh - 150px);
+  .surveyChildScroll{
+    height: calc(100vh - 235px);
+  }
+}
+@media (max-width: 468px) {
+  .surveyParentScroll {
+  height: calc(100vh - 180px);
+  .surveyChildScroll{
+    height: calc(100vh - 270px);
+  }
+}
+}}

@@ -1,0 +1,17 @@
+.ActionsMainWrapper {
+    height: calc(100vh - 400px);
+    overflow-y: scroll;
+}
+.ActionsMainWrapperScroll {
+    height: calc(100vh - 400px) !important;
+}
+
+.MessageText {
+    height: calc(100vh - 400px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: var(--f24);
+    font-family: "Grpahik Medium", sans-serif;
+ 
+}

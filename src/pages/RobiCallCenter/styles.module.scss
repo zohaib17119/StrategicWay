@@ -1,0 +1,128 @@
+.MainSectionWrapper {
+  padding: 0 10px;
+
+  .MyRobiHeaderMainWrapper {
+    height: 15vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+
+    .MyRobiIcon {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+
+      .robiglow {
+        cursor: pointer;
+        position: relative;
+        width: 72px !important;
+        max-height: 72px !important;
+        background-size: 400%;
+        border-radius: 12px;
+        background-color: var(--primary);
+        z-index: 0;
+        border: 2px solid #fff;
+        filter: brightness(1);
+        margin-right: 10px;
+
+        img {
+          width: 70px !important;
+          height: 70px !important;
+        }
+      }
+    }
+  }
+
+  .MyRobiMainSectionWrapper {
+    overflow-y: scroll;
+    height: calc(100vh - 260px);
+
+    .MainCallCardsBody {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      margin-top: 30px;
+      padding: 0 10px;
+
+      .MainCallCards {
+        flex: 1 1 calc(25% - 12px);
+        height: 104px;
+        padding: 20px;
+        text-align: center;
+        border-radius: 10px;
+        box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 10px;
+      }
+
+      @media (max-width: 1024px) {
+        .MainCallCards {
+          flex: 1 1 calc(50% - 8px); 
+        }
+      }
+      @media (max-width: 760px) {
+        .MainCallCards {
+          flex: 1 1 calc(50% - 4px); 
+        }
+      }
+    }
+  }
+
+  .tabsContainer {
+    margin-top: 24px;
+    width: 100%;
+  }
+
+  .tabsWrapper {
+    display: flex;
+    border-bottom: 1px solid #e1e6eb;
+    position: relative;
+  }
+
+  .tab {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 16px;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    color: #767676;
+    position: relative;
+    margin-right: 30px;
+  }
+
+  .tab svg {
+    width: 20px;
+    height: 20px;
+  }
+
+  .activeTab {
+    color: var(--primary);
+  }
+
+  .activeTab::after {
+    content: "";
+    position: absolute;
+    bottom: -1px;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background-color: var(--primary);
+  }
+
+  .tabContent {
+    padding-top: 16px;
+  }
+}
+
+@media (max-width: 740px) {
+  .MainCallCards {
+    width: 100% !important;
+  }
+}
+
+@media (max-width: 780px) {
+  .RobiInfo {
+    flex-wrap: wrap;
+  }
+}

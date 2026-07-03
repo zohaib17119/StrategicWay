@@ -1,0 +1,179 @@
+.viewer {
+  position: fixed;
+  top: 16px;
+  right: 16px;
+  width: 320px;
+  max-height: calc(100% - 32px);
+  padding: 16px;
+  border-radius: 18px;
+  background: var(--learning-ai-overlay-surface, rgba(15, 27, 55, 0.92));
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  color: #ffffff;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+  backdrop-filter: blur(10px);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  z-index: 1500;
+}
+
+.viewerExpanded {
+  width: 420px;
+  max-width: calc(100% - 32px);
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.heading {
+  font-size: var(--f16);
+  font-family: "Grpahik Medium", sans-serif;
+}
+
+.headerActions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.iconButton {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: none;
+  background: rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.iconButton:hover {
+  background: rgba(255, 255, 255, 0.25);
+}
+
+.closeButton {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: none;
+  background: rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.closeButton:hover {
+  background: rgba(255, 255, 255, 0.25);
+}
+
+.body {
+  flex: 1;
+  overflow-y: auto;
+  padding-right: 4px;
+}
+
+.body::-webkit-scrollbar {
+  width: 6px;
+}
+
+.body::-webkit-scrollbar-thumb {
+  background-color: rgba(255, 255, 255, 0.35);
+  border-radius: 9999px;
+}
+
+.placeholder {
+  font-size: var(--f14);
+  font-family: "Grpahik Regular", sans-serif;
+  color: rgba(255, 255, 255, 0.7);
+  margin: 0;
+}
+
+.list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+}
+
+.item {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 12px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.itemHeader {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.itemBadge {
+  align-self: flex-start;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: rgba(161, 207, 255, 0.28);
+  color: rgba(255, 255, 255, 0.92);
+  font-size: var(--f12);
+  font-family: "Grpahik Medium", sans-serif;
+}
+
+.context {
+  margin: 0;
+  font-size: var(--f13);
+  font-family: "Grpahik Regular", sans-serif;
+  color: rgba(255, 255, 255, 0.78);
+}
+
+.image {
+  max-width: 100%;
+  border-radius: 10px;
+  background: #ffffff;
+  padding: 8px;
+}
+
+.mathWrapper {
+  display: flex;
+  justify-content: center;
+  padding: 8px;
+  border-radius: 10px;
+  background: rgba(12, 40, 86, 0.4);
+  margin-bottom: 6px;
+}
+
+.mathEquation {
+  overflow-x: auto;
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+
+.mathEquation :global(.katex) {
+  font-size: 0.95em;
+}
+
+.latex {
+  display: inline-block;
+  padding: 6px 8px;
+  border-radius: 6px;
+  background: rgba(0, 0, 0, 0.35);
+  color: rgba(255, 255, 255, 0.85);
+  font-family: "JetBrains Mono", "Consolas", monospace;
+  font-size: 12px;
+  word-break: break-word;
+}

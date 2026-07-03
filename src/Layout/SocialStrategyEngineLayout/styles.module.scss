@@ -1,0 +1,48 @@
+.MainHeading {
+    font-size: var(--f40);
+    color: var(--black);
+    font-family: 'Grpahik Medium', sans-serif;
+    margin: 10px 0px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+@media (max-width: 768px) {
+    .MainHeading {
+        font-size: var(--f32);
+        margin: 8px 0px;
+    }
+}
+
+@media (max-width: 576px) {
+    .MainHeading {
+        font-size: var(--f26);
+        margin: 6px 0px;
+        white-space: normal;
+    }
+}
+
+@media (max-width: 480px) {
+    .MainHeading {
+        font-size: var(--f22);
+        margin: 5px 0px;
+        white-space: normal;
+    }
+}
+
+@media (max-width: 380px) {
+    .MainHeading {
+        font-size: var(--f20);
+        margin: 4px 0px;
+        white-space: normal;
+    }
+}
+
+@media (max-width: 300px) {
+    .MainHeading {
+        font-size: var(--f18);
+        margin: 4px 0px;
+        white-space: normal;
+    }
+}

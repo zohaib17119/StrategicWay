@@ -1,0 +1,204 @@
+// Main container styles
+.container {
+  height: 100vh;
+  width: 100%;
+  background-color: white;
+  color: black;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  position: relative;
+}
+
+// Main content area
+.mainContent {
+  display: flex;
+  flex: 1;
+  overflow: hidden;
+  position: relative;
+  padding-top: 3rem; // pt-12
+  padding-bottom: 3.5rem; // pb-14
+
+  @media (min-width: 768px) {
+    padding-top: 3.5rem; // pt-14
+    padding-bottom: 0; // pb-0
+  }
+}
+
+.InnerPageContainer {
+  display: flex;
+  flex: 1;
+  position: relative;
+  min-width: 0;
+  max-width: 100%;
+  overflow: hidden;
+}
+
+
+// Main content area
+.mainArea {
+  color: black;
+  background-color: white;
+  padding: 10px 10px;
+  overflow: hidden;
+  flex: 1;
+  overflow-y: auto;
+  min-width: 0;
+  max-width: 100%;
+  flex-shrink: 0;
+  flex-grow: 1;
+  @media(max-width: 768px) {
+    padding: 10px 0;
+  }
+  @media (max-width: 480px) {
+    padding: 5px 0;
+  }
+}
+
+.noPadding {
+  padding: 0 !important;
+}
+
+.InnerPageContainer {
+  color: black;
+  background-color: white;
+  padding: 10px 20px;
+  display: flex;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  justify-content: space-between;
+  flex-shrink: 0;
+  overflow: hidden;
+  
+  &.noPadding {
+    padding: 0 !important;
+  }
+}
+
+// Right tab styles
+.rightTabContainer {
+  width: 360px;
+  min-width: 360px;
+  max-width: 360px;
+  height: 100%;
+  background-color: transparent;
+  flex-shrink: 0;
+  overflow: hidden;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+  display: flex;
+  flex-direction: row;
+
+  &.collapsed {
+    width: 40px;
+    min-width: 40px;
+    max-width: 40px;
+    background-color: transparent;
+    
+    // Hide only the content, keep toggle visible
+    .rightTabContent {
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+    }
+  }
+
+  @media (max-width: 1024px) {
+    width: 320px;
+    min-width: 320px;
+    max-width: 320px;
+
+    &.collapsed {
+      width: 35px;
+      min-width: 35px;
+      max-width: 35px;
+    }
+  }
+
+  @media (max-width: 768px) {
+    padding: 0px 10px;
+    width: 100%;
+    min-width: 100%;
+    max-width: 100%;
+    position: fixed;
+    top: 3rem;
+    right: 0;
+    height: calc(100vh - 3rem);
+    z-index: 20;
+  }
+
+  @media (max-width: 480px) {
+    width: 100%;
+    min-width: 100%;
+    max-width: 100%;
+  }
+}
+
+// Right tab content wrapper
+.rightTabContent {
+  flex: 1;
+  overflow-y: auto;
+  overflow-x: hidden;
+  position: relative;
+  margin-left: 40px;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  background-color: white;
+
+  @media (max-width: 1024px) {
+    margin-left: 35px;
+  }
+}
+// Right tab close button
+.rightTabCloseButton {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  z-index: 21;
+  cursor: pointer;
+  font-size: 1.5rem;
+  color: #666;
+  font-weight: bold;
+  transition: all 0.2s ease;
+  background-color: rgba(255, 255, 255, 0.8);
+  border-radius: 50%;
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  // Hide on desktop screens
+  @media (min-width: 769px) {
+    display: none;
+  }
+
+  &:hover {
+    color: #333;
+    background-color: rgba(255, 255, 255, 1);
+    transform: scale(1.1);
+  }
+
+  @media (max-width: 768px) {
+    display: flex;
+    top: 0.75rem;
+    right: 0.75rem;
+    font-size: 1.25rem;
+    width: 25px;
+    height: 25px;
+  }
+
+  @media (max-width: 480px) {
+    top: 0.5rem;
+    right: 0.5rem;
+    font-size: 1.125rem;
+    width: 22px;
+    height: 22px;
+  }
+}
+
+@media(max-width:560px){
+  .mainContent{
+    padding-bottom: 2.5rem;
+  }
+}

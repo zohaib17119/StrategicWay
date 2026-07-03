@@ -1,0 +1,90 @@
+.loginInps_main {
+  p {
+    text-align: left;
+    padding: 2px 15px;
+  }
+}
+
+.dFlexRow {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+}
+
+.signUpMain {
+  flex-direction: column;
+  max-width: 500px;
+  margin: 0 auto;
+  text-align: center;
+  .w100 {
+    width: 100%;
+  }
+  .signUpForm {
+    padding-top: 10px;
+    > div {
+      display: block;
+      position: relative;
+      margin: 5px auto;
+    }
+    .rememText {
+      display: flex;
+      justify-content: space-between;
+      font-size: var(--f16);
+      color: var(--gray45);
+      margin: 15px 0;
+      cursor: pointer;
+      span {
+        padding-left: 10px;
+      }
+    }
+  }
+}
+
+@media (max-width: 1100px) {
+  .signUpMain {
+    padding: 20px;
+  }
+}
+.PaymentInput{
+  position: relative;
+  width: 100%;
+  min-height: 60px;
+  border-radius: 30px;
+  padding: 15px 20px;
+  background: #efefef;
+  display: flex;
+  align-items: center;
+  input{
+    width: 70%;
+    color: var(--gray45);
+    background: transparent;
+    border: none;
+    height: 100%;
+    
+    &:focus {
+      border: none;
+      outline: none;
+    };
+  }
+
+  .logoDiv{
+    position: absolute;
+    right: 20px;
+    width: 25%;
+    display: flex;
+  justify-content: space-between;
+    img{
+      width: 40px;
+      height: 30px;
+      
+      
+    }
+
+  }
+}
+@media (max-width: 1500px) {
+  .PaymentInput{
+    min-height: 40px;
+    padding: 5px ;
+    }
+}

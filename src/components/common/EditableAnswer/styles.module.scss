@@ -1,0 +1,166 @@
+.TextEditorMainWrapper {
+  min-height: 150px;
+  background-color: #EFEFEF;
+  display: flex;
+  padding: 0px 15px 0px 0px;
+
+}
+
+.TextEditor {
+  font-size: var(--f20);
+  padding: 20px 15px 20px 30px;
+  font-family: "Grpahik Semibold", sans-serif;
+  resize: none;
+  outline: none;
+  background-color: #EFEFEF;
+  line-height: 1.2;
+  overflow-y: hidden;
+  border: none;
+  min-height: 15vh;
+  width: 93%;
+  color: #000;
+}
+
+.TextEditorMainWrapperWhite {
+  min-height: 150px;
+  background-color: #fff;
+  display: flex;
+  padding: 0px 15px 0px 0px;
+  border: 1px solid var(--gray);
+}
+
+.TextEditorWhite {
+  font-size: var(--f20);
+  padding: 20px 15px 20px 30px;
+  font-family: "Grpahik Semibold", sans-serif;
+  resize: none;
+  outline: none;
+  background-color: #fff;
+  line-height: 1.2;
+  overflow-y: hidden;
+  border: none;
+  min-height: 15vh;
+  width: 93%;
+  color: #000;
+}
+
+.ActionButtons {
+  width: 7%;
+  position: relative;
+  display: flex;
+}
+
+.EditIcon {
+  button {
+    margin-left: 20px;
+    font-size: 25px;
+  }
+}
+
+.editIconStyle {
+  font-family: "Grpahik Regular", sans-serif !important;
+  position: absolute;
+}
+
+.cancelBtnStyle {
+  position: absolute;
+  bottom: 5px;
+}
+
+@media (max-width: 800px) {
+  .TextEditorMainWrapper {
+    padding: 10px 25px 10px 0px;
+  }
+
+  .TextEditorMainWrapperWhite {
+    padding: 0px 25px 0px 0px;
+  }
+}
+
+@media (max-width: 1440px) {
+  .TextEditor {
+    font-size: var(--f20);
+    padding: 10px 15px 10px 30px;
+    font-family: "Grpahik Semibold", sans-serif;
+    resize: none;
+    outline: none;
+    background-color: #EFEFEF;
+    line-height: 1.2;
+    overflow-y: scroll;
+    border: none;
+    min-height: 15vh;
+    width: 93%;
+  }
+
+  .ActionButtons {
+    width: 7%;
+    position: relative;
+    display: flex;
+  }
+
+  .EditIcon {
+    button {
+      margin-left: 20px;
+      font-size: 25px;
+    }
+  }
+
+  .editIconStyle {
+    font-family: "Grpahik Regular", sans-serif !important;
+    position: absolute;
+  }
+
+  .cancelBtnStyle {
+    position: absolute;
+    bottom: 5px;
+  }
+
+}
+
+@media (max-width: 1440px) {
+  .TextEditorWhite {
+    font-size: var(--f20);
+    padding: 20px 15px 20px 30px;
+    font-family: "Grpahik Semibold", sans-serif;
+    resize: none;
+    outline: none;
+    background-color: #fff;
+    line-height: 1.2;
+    overflow-y: scroll;
+    border: none;
+    min-height: 15vh;
+    width: 93%;
+  }
+
+  .ActionButtons {
+    width: 7%;
+    position: relative;
+    display: flex;
+  }
+
+  .EditIcon {
+    button {
+      margin-left: 20px;
+      font-size: 25px;
+    }
+  }
+
+  .editIconStyle {
+    font-family: "Grpahik Regular", sans-serif !important;
+    position: absolute;
+  }
+
+  .cancelBtnStyle {
+    position: absolute;
+    bottom: 5px;
+  }
+
+}
+@media (max-width:500px) {
+  .TextEditor {
+    padding: 10px 0px 5px 10px;
+    font-size: 14px;
+    width: 90%;
+
+  }
+}

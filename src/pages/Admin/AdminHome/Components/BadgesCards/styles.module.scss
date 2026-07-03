@@ -1,0 +1,172 @@
+.BadgesComponentMainWrapper {
+    width: 100%;
+    display: flex;
+    margin: 20px 0px;
+    align-items: center;
+    @media (max-width:1250px) {
+        display: block;
+    }
+}
+
+.BadgesComponentBadgeSideMainWrapper {
+    width: 83%;
+}
+
+.BadgesComponentButtonSide {
+
+    width: 15%;
+    display: flex;
+    flex-direction: column;
+}
+
+.BadgesComponentBadgeSideMain {
+    display: flex;
+    flex-wrap: wrap;
+    padding: 0 0 0 10px;
+}
+
+.DropdownMainWrapper {
+    position: relative;
+    cursor: pointer;
+    margin: 10px 0px;
+    background-color: white;
+    font-size: var(--f16);
+    min-width: 0;
+
+
+}
+
+.DropdownMain {
+    height: 42px;
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    gap: 8px;
+    border: 1px solid var(--black);
+    font-family: "Grpahik Regular", sans-serif;
+    background-color: transparent;
+    color: var(--black);
+    border-radius: 18px;
+    align-items: center;
+    padding: 10px;
+    min-width: 0;
+}
+
+.DropdownName {
+    flex: 1 1 auto;
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    line-height: 1.15;
+}
+
+.DropdownIcon {
+    flex: 0 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+    line-height: 1;
+}
+
+.lockIcon {
+    flex-shrink: 0;
+}
+
+.DropdownMenuMain {
+    border-radius: 0 0 23px 23px;
+    width: 100%;
+    z-index: 1;
+    border-bottom: 1px solid var(--black);
+    border-right: 1px solid var(--black);
+    border-left: 1px solid var(--black);
+    top: 26.7px;
+    position: absolute;
+    padding: 10px 0px;
+    font-family: "Grpahik Regular", sans-serif;
+    background-color: white;
+}
+
+.DropdownMenuName {
+    padding: 0px 10px;
+    display: flex;
+    justify-content: space-between;
+
+    @keyframes spin {
+        from {
+            transform: rotate(0deg);
+        }
+
+        to {
+            transform: rotate(360deg);
+        }
+    }
+
+    .spinner {
+        display: inline-block;
+        animation: spin infinite linear 2000ms;
+    }
+
+}
+
+.DropdownMenuName:hover {
+    padding: 0px 10px;
+
+    background-color: #e9ecef;
+}
+
+
+@media (max-width: 1170px) {
+    .DropdownMainWrapper {
+        font-size: var(--f12);
+    }
+}
+@media (max-width: 1250px) {
+    .BadgesComponentBadgeSideMainWrapper {
+        width: 100%;
+    }
+    .DropdownMainWrapper {
+        font-size: var(--f16);
+        width: 100%;
+        margin: 0;
+    }
+
+    .BadgesComponentButtonSide {
+        width: 100%;
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+        padding: 0 10px;
+        box-sizing: border-box;
+    }
+}
+@media (max-width: 400px) {
+    .BadgesComponentMainWrapper {
+        margin: 16px 0px;
+    }
+
+    .DropdownMainWrapper {
+        font-size: clamp(10px, 3.1vw, 12px);
+    }
+
+    .DropdownMain {
+        height: 40px;
+        padding: 8px 10px;
+        border-radius: 16px;
+    }
+
+    .DropdownName {
+        font-size: clamp(10px, 3.1vw, 12px);
+    }
+
+    .DropdownIcon {
+        font-size: 14px;
+        margin-left: 2px;
+    }
+
+    .BadgesComponentButtonSide {
+        gap: 8px;
+        padding: 0 12px;
+    }
+}

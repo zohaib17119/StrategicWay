@@ -1,0 +1,222 @@
+.rolesList {
+    padding-left: 30px;
+    border-right: 2px solid var(--white-ef);
+    height: 100%;
+    .createRoleBtn {
+        color: var(--primary);
+
+        &:hover {
+            color: var(--secondary);
+            transition: all .5s ease-in-out;
+        }
+    }
+}
+
+.userAndPermTabMain{
+    margin-left: 60px;
+}
+
+.userAndPerm_tab {
+    border: none;
+
+    li {
+        position: relative;
+
+        button {
+            border: none !important;
+            padding: 0 30px;
+            margin: 0;
+        }
+    }
+
+    li:first-child {
+        button {
+            padding-left: 0;
+        }
+
+        &::before {
+            content: '';
+            width: 1px;
+            height: 90%;
+            background-color: var(--gray);
+            position: absolute;
+            top: 5%;
+            right: 0;
+        }
+    }
+}
+
+.usersList_table {
+    width: 100%;
+
+    tr {
+        td {
+            padding: 10px;
+            font-size: var(--f20);
+            font-family: "Grpahik Regular", sans-serif;
+        }
+    }
+}
+
+// Features list CSS
+.permissionContainer {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.featureListContainer {
+    flex-grow: 1;
+    max-height: 50vh;
+    overflow: hidden;
+}
+.saveBtnContainer {
+    position: sticky;
+    bottom: 30px;
+    background: white;
+    padding: 10px;
+    text-align: right;
+}
+.featureList {
+    max-height: 50vh;
+    overflow-y: auto;
+    &::-webkit-scrollbar{
+        display: none;
+    }
+    .FeaturesMain{
+        padding-left: 30px;
+    }
+    .feature_Module {
+        padding: 10px 0;
+        border-bottom: 2px solid var(--white-ae);
+        input[type="checkbox"] {
+            width: 20px;
+            height: 20px;
+        }
+    }
+    .feature_mainModule {
+        input[type="checkbox"] {
+            width: 25px;
+            height: 25px;
+        }
+    }
+    .SecondaryColorFeatures {
+        border-left: 5px solid var(--secondary);
+        .feature_Module {
+            input[type="checkbox"] {
+                accent-color: var(--secondary);
+            }
+        }
+    }
+    .yellowColorFeatures {
+        border-left: 5px solid var(--yellow);
+        .feature_Module {
+            input[type="checkbox"] {
+                accent-color: var(--yellow);
+            }
+        }
+    }
+    .primaryColorFeatures {
+        border-left: 5px solid var(--primary);
+        .feature_Module {
+            input[type="checkbox"] {
+                accent-color: var(--primary);
+            }
+        }
+    }
+
+    .grayColorFeatures {
+        border-left: 5px solid var(--gray);
+        .feature_Module {
+            input[type="checkbox"] {
+                accent-color: var(--gray);
+            }
+        }
+    }
+}
+
+
+// CreateRoleModal_Main 
+.CreateRoleModal_Main{
+    max-width: 1100px;
+}
+
+@media(max-width:1650px){
+    .CreateRoleModal_Main_Content{
+        width: 90%;
+        height: 90vh;
+        margin: auto;
+        overflow: auto;
+    }
+}
+@media(max-width:1280px){
+    .userAndPermTabMain{
+        margin-left: 20px;
+    }
+    .rolesList{
+        padding-left: 15px;
+    }
+}
+@media(max-width:1150px){
+    .rolesList{
+        padding-left: 5px;
+    }
+}
+@media(max-width:991px){
+    .rolesList{
+        border: none;
+        padding-left: 30px;
+        display: flex;
+        column-gap: 20px;
+        flex-wrap: wrap;
+        .createRoleBtn {
+            flex: 0 0 100%;
+        }
+    }
+}
+
+
+.ScollableDiv {
+    padding: 20px 18px 50px 30px;
+    display: flex;
+    justify-content: space-between;
+    overflow-x: scroll;
+    scrollbar-width: 100;
+}
+
+.ScollableDiv::-webkit-scrollbar-track {
+    border-radius: 10px;
+    background-color: transparent;
+}
+.ScollableDiv::-webkit-scrollbar {
+    width: 0px;
+    height: 10px;
+    background-color: transparent;
+}
+.ScollableDiv::-webkit-scrollbar-thumb {
+    border-radius: 10px;
+    background-color: var(--gray);
+}
+.ScollableDiv::-webkit-scrollbar-thumb:hover {
+    background-color: var(--primary);
+}
+
+  .table{
+    width: 100%;
+    tr{
+        th:not(.action_th) {
+            min-width: 150px;
+            padding: 15px 20px;
+            font-weight: 400;
+            color: var(--black);
+        }
+        .action_th{
+            min-width: 50px;
+        }
+        td{
+            padding: 10px 20px;
+            color: var(--black);
+            font-weight: 300;
+        }
+    }
+}

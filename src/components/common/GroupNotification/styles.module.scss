@@ -1,0 +1,86 @@
+.NotificationMainWrapper {
+  margin: 5px 0px;
+  padding: 5px 0px;
+  border-bottom: 1px solid var(--GoLiveInputFieldsBGColor);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+}
+
+.NotificationMainWrapper:hover {
+  margin: 5px 0px;
+  padding: 5px 0px;
+
+  .NotificationMessage {
+    color: var(--black) !important;
+  }
+
+  .NotificationTime {
+    color: var(--black) !important;
+  }
+}
+
+.Readed {
+  color: rgb(60, 60, 60) !important;
+}
+
+.ProfileImage {
+  height: 40px;
+  width: 40px;
+
+  img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 100%;
+  }
+}
+
+.avatarStyling {
+  border-radius: 50%;
+  min-width: 40px;
+  min-height: 40px;
+  font-size: var(--f15);
+  font-family: "Grpahik Regular", sans-serif;
+  max-width: 100%;
+  overflow: hidden;
+  justify-content: center;
+  cursor: pointer;
+  color: var(--white);
+  background: var(--primary);
+  height: 40px;
+  width: 40px;
+  display: flex;
+  align-items: center;
+}
+
+.NotificationMessage {
+  color: var(--black);
+  font-size: var(--f16);
+  font-family: "Grpahik Regular", sans-serif;
+}
+
+.NotificationTime {
+  color: var(--gray);
+  font-size: var(--f14);
+  font-family: "Grpahik Light", sans-serif;
+}
+
+.ReadCircle {
+  background-color: var(--yellow);
+  width: 10px;
+  height: 10px;
+  border-radius: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ActionButton {
+  button {
+    border-radius: 8px;
+    font-size: var(--f15);
+    padding: 7px 0px;
+  }
+}

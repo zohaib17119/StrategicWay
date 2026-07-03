@@ -1,0 +1,22 @@
+.menList {
+  margin: 0;
+  padding: 0;
+}
+
+.viewAllContainer {
+  cursor: pointer;
+}
+
+.viewAllBtn {
+  font-size: var(--f15);
+  padding-left: 5px;
+
+  span {
+    margin-right: 5px;
+    color: var(--primary);
+  }
+
+  svg {
+    color: var(--primary);
+  }
+}

@@ -1,0 +1,772 @@
+.workspaceLayoutSlider {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  width: 100%;
+  z-index: 40;
+  background: #fff;
+  box-shadow: 0px -2px 10px 0px rgb(128 128 128 / 35%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 20px;
+  transition: all 0.3s ease;
+  overflow: visible; /* Changed from hidden to visible */
+}
+
+.workspaceLayoutSlider.expanded {
+  min-height: 60px;
+}
+
+.workspaceLayoutSlider.collapsed {
+  min-height: 20px;
+  padding: 5px 20px;
+}
+
+.dropdownButton {
+  position: absolute;
+  top: -20px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 41;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.toggleBtn {
+  background: #fff;
+  border: none;
+  border-radius: 50%;
+  width: 35px;
+  height: 35px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: none;
+  transition: all 0.3s ease;
+  font-size: 18px;
+  color: #495057;
+  font-weight: 600;
+  position: relative;
+  z-index: 42;
+
+  &:hover {
+    background: #f8f9fa;
+    border: none;
+    color: #495057;
+    transform: translateY(-3px);
+    box-shadow: none;
+  }
+
+  &:active {
+    transform: translateY(-1px);
+    box-shadow: 0px -3px 6px 0px rgba(0, 0, 0, 0.15);
+  }
+
+  // Add a subtle pulse animation
+  &:focus {
+    outline: none;
+    animation: pulse 0.6s ease-in-out;
+  }
+}
+
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.1);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.header {
+  width: 100%;
+  max-width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  font-size: 16px;
+  font-weight: 500;
+  color: #333;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.content {
+  width: 100%;
+  max-width: 100%;
+  transition: all 0.3s ease;
+}
+
+.contentArea {
+  width: 100%;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+}
+
+.swiperContainer {
+  width: 100%;
+  height: 100%;
+  padding: 10px !important;
+  overflow: hidden;
+  position: relative;
+}
+
+.swiperSlide {
+  height: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.slideBox {
+  width: 100%;
+  height: 120px;
+  background: #e9ecef;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  box-shadow: none;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  position: relative;
+
+  &:hover {
+    transform: translateY(-2px);
+    box-shadow: none;
+  }
+}
+
+// ===== SLIDE STYLES MOVED TO UserCard/styles.module.scss =====
+// These styles are now handled by the UserCard component
+
+.leftContent {
+  flex: 1;
+  text-align: left;
+}
+
+.rightContent {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  width: 100%;
+}
+
+.workspaceInfo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #495057;
+  font-size: var(--f12);
+  font-weight: 500;
+}
+
+.workspaceName {
+  color: #333;
+  font-weight: 400;
+}
+
+.participantsInfo {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #6c757d;
+  font-size: var(--f12);
+  font-weight: 500;
+}
+
+.participantsIcon {
+  font-size: 16px;
+  color: #6c757d;
+}
+
+.participantsText {
+  color: #6c757d;
+  font-size: var(--f12);
+  font-weight: 500;
+}
+
+.actionButtons {
+  display: flex;
+  align-items: center;
+}
+
+.actionBtn {
+  background: transparent;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+  color: #495057;
+
+  &:hover {
+    background: #f8f9fa;
+    color: #007bff;
+    transform: scale(1.05);
+  }
+
+  &:active {
+    transform: scale(0.95);
+  }
+}
+
+.collapsed .content {
+  opacity: 1;
+  transform: translateY(0);
+  pointer-events: auto;
+}
+
+.collapsed .contentArea {
+  min-height: 0;
+  padding: 0;
+  background: transparent;
+}
+
+// ===== COMPLETE RESPONSIVE DESIGN =====
+
+@media (min-width: 1200px) {
+  .workspaceLayoutSlider {
+    padding: 10px 20px;
+  }
+  
+  .workspaceLayoutSlider.expanded {
+    min-height: 60px;
+  }
+  
+  .slideBox {
+    height: 120px;
+  }
+  
+  .workspaceName {
+    font-size: 14px;
+  }
+  
+  .participantsText {
+    font-size: var(--f10);
+
+  }
+  
+  .actionBtn {
+    font-size: 14px;
+  }
+}
+
+@media (min-width: 992px) and (max-width: 1199px) {
+  .workspaceLayoutSlider {
+    padding: 8px 18px;
+  }
+  
+  .workspaceLayoutSlider.expanded {
+    min-height: 55px;
+  }
+  
+  .slideBox {
+    height: 110px;
+  }
+  
+  .workspaceName {
+    font-size: 13px;
+  }
+  
+  .participantsText {
+    font-size: var(--f10);
+
+  }
+  
+  .actionBtn {
+    font-size: 13px;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 991px) {
+  .workspaceLayoutSlider {
+    padding: 10px 20px;
+    min-height: 55px;
+  }
+  
+  .workspaceLayoutSlider.expanded {
+    min-height: 70px;
+  }
+  
+  .header {
+    font-size: 15px;
+  }
+  
+  .rightContent {
+    gap: 15px;
+  }
+  
+  .workspaceName {
+    font-size: 15px;
+  }
+  
+  .participantsText {
+    font-size: var(--f12);
+
+  }
+  
+  .slideBox {
+    height: 110px;
+  }
+}
+
+@media (min-width: 576px) and (max-width: 767px) {
+  .workspaceLayoutSlider {
+    padding: 8px 15px;
+    min-height: 50px;
+  }
+  
+  .workspaceLayoutSlider.expanded {
+    min-height: 65px;
+  }
+  
+  .workspaceLayoutSlider.collapsed {
+    min-height: 15px;
+    padding: 4px 15px;
+  }
+  
+  .dropdownButton {
+    top: -18px;
+  }
+  
+  .toggleBtn {
+    width: 32px;
+    height: 32px;
+    font-size: 16px;
+  }
+  
+  .header {
+    font-size: 14px;
+  }
+  
+  .rightContent {
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  
+  .workspaceInfo {
+    gap: 6px;
+  }
+  
+  .workspaceName {
+    font-size: 14px;
+  }
+  
+  .participantsInfo {
+    gap: 4px;
+  }
+  
+  .participantsText {
+    font-size: var(--f12);
+
+  }
+  
+  .actionButtons {
+    gap: 8px;
+  }
+  
+  .actionBtn {
+    font-size: 14px;
+  }
+  
+  .slideBox {
+    height: 110px;
+  }
+}
+
+@media (max-width: 575px) {
+  .workspaceLayoutSlider {
+    padding: 8px 12px;
+    min-height: 50px;
+    bottom: 2.5rem;
+  }
+  
+  .workspaceLayoutSlider.expanded {
+    min-height: 70px;
+  }
+  
+  .workspaceLayoutSlider.collapsed {
+    min-height: 15px;
+    padding: 4px 12px;
+  }
+  
+  .dropdownButton {
+    top: -18px;
+  }
+  
+  .toggleBtn {
+    width: 35px;
+    height: 35px;
+    font-size: 16px;
+  }
+  
+  .header {
+    font-size: 14px;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+  }
+  
+  .rightContent {
+    gap: 8px;
+    flex-wrap: wrap;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+  }
+  
+  .workspaceInfo {
+    gap: 4px;
+    justify-content: center;
+  }
+  
+  .workspaceName {
+    font-size: var(--f13);
+    text-align: center;
+  }
+  
+  .participantsInfo {
+    gap: 3px;
+    justify-content: center;
+  }
+  
+  .participantsText {
+    font-size: var(--f12);
+
+  }
+  
+  .actionButtons {
+    gap: 0px;
+    justify-content: center;
+  }
+  
+  .actionBtn {
+    font-size: 12px;
+  }
+  
+  .slideBox {
+    height: 150px;
+  }
+}
+
+// Extra Small Mobile (max-width: 320px)
+@media (max-width: 320px) {
+  .workspaceLayoutSlider {
+    padding: 8px 12px;
+    min-height: 50px;
+  }
+  
+  .workspaceLayoutSlider.expanded {
+    min-height: 75px;
+  }
+  
+  .workspaceLayoutSlider.collapsed {
+    min-height: 15px;
+    padding: 4px 12px;
+  }
+  
+  .dropdownButton {
+    top: -18px;
+  }
+  
+  .toggleBtn {
+    width: 35px;
+    height: 35px;
+    font-size: 16px;
+  }
+  
+  .header {
+    font-size: 12px;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+  }
+  
+  .rightContent {
+    gap: 6px;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+  }
+  
+  .workspaceInfo {
+    gap: 3px;
+    justify-content: center;
+  }
+  
+  .workspaceName {
+    font-size: 12px;
+    text-align: center;
+  }
+  
+  .participantsInfo {
+    gap: 2px;
+    justify-content: center;
+  }
+  
+  .participantsText {
+    font-size: var(--f10);
+
+  }
+  
+  .actionButtons {
+    gap: 0px;
+    justify-content: center;
+  }
+  
+  .actionBtn {
+    font-size: 11px;
+  }
+  
+  .slideBox {
+    height: 130px;
+  }
+}
+
+// ===== ADDITIONAL RESPONSIVE BREAKPOINTS =====
+
+// Ultra Large Desktop (1400px+)
+@media (min-width: 1400px) {
+  .workspaceLayoutSlider {
+    padding: 12px 25px;
+  }
+  
+  .workspaceLayoutSlider.expanded {
+    min-height: 65px;
+  }
+  
+  .slideBox {
+    height: 120px;
+  }
+  
+  .workspaceName {
+    font-size: 15px;
+  }
+  
+  .participantsText {
+    font-size: var(--f12);
+
+  }
+  
+  .actionBtn {
+    font-size: 15px;
+  }
+}
+
+// Medium Desktop (1024px - 1199px)
+@media (min-width: 1024px) and (max-width: 1199px) {
+  .workspaceLayoutSlider {
+    padding: 8px 20px;
+  }
+  
+  .slideBox {
+    height: 110px;
+  }
+}
+
+// Large Tablet (900px - 1023px)
+@media (min-width: 900px) and (max-width: 1023px) {
+  .workspaceLayoutSlider {
+    padding: 10px 20px;
+  }
+  
+  .slideBox {
+    height: 115px;
+  }
+  
+  .rightContent {
+    gap: 18px;
+  }
+}
+
+// Medium Tablet (800px - 899px)
+@media (min-width: 800px) and (max-width: 899px) {
+  .workspaceLayoutSlider {
+    padding: 9px 18px;
+  }
+  
+  .slideBox {
+    height: 105px;
+  }
+  
+  .rightContent {
+    gap: 16px;
+  }
+}
+
+// Small Tablet (600px - 767px)
+@media (min-width: 600px) and (max-width: 767px) {
+  .workspaceLayoutSlider {
+    padding: 8px 15px;
+  }
+  
+  .slideBox {
+    height: 95px;
+  }
+  
+  .rightContent {
+    gap: 10px;
+  }
+}
+
+// Large Mobile (480px - 575px)
+@media (min-width: 480px) and (max-width: 575px) {
+  .workspaceLayoutSlider {
+    padding: 10px 16px;
+  }
+  
+  .header {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+  
+  .rightContent {
+    gap: 10px;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+  }
+  
+  .slideBox {
+    height: 140px;
+  }
+}
+
+// Medium Mobile (400px - 479px)
+@media (min-width: 400px) and (max-width: 479px) {
+  .workspaceLayoutSlider {
+    padding: 9px 14px;
+  }
+  
+  .header {
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+  }
+  
+  .rightContent {
+    gap: 8px;
+    flex-wrap: wrap;
+    justify-content: center;
+    flex-direction: row;
+  }
+  
+  .slideBox {
+    height: 125px;
+  }
+}
+
+// Small Mobile (360px - 399px)
+@media (min-width: 360px) and (max-width: 399px) {
+  .workspaceLayoutSlider {
+    padding: 8px 12px;
+  }
+  
+  .header {
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+  }
+  
+  .rightContent {
+    gap: 6px;
+    flex-direction: row;
+    align-items: center;
+    width: 100%;
+  }
+  
+  .slideBox {
+    height: 115px;
+  }
+}
+
+// ===== SWIPER RESPONSIVE BREAKPOINTS =====
+// These work with the Swiper breakpoints in the component
+// 320px: 2 slides
+// 576px: 3 slides  
+// 768px: 4 slides
+// 992px: 5 slides
+// 1200px+: 6 slides
+
+// ===== TOUCH AND INTERACTION IMPROVEMENTS =====
+@media (hover: none) and (pointer: coarse) {
+  .toggleBtn {
+    width: 40px;
+    height: 40px;
+    font-size: 20px;
+  }
+  
+  .actionBtn {
+    font-size: 16px;
+  }
+  
+  .slideBox {
+    min-height: 100px;
+  }
+}
+
+// ===== HIGH DPI DISPLAYS =====
+@media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
+  .workspaceLayoutSlider {
+    box-shadow: 0px -2px 20px 0px rgb(128 128 128 / 25%);
+  }
+  
+  .toggleBtn {
+    box-shadow: 0px -3px 12px 0px rgba(0, 0, 0, 0.1);
+  }
+}
+
+// ===== LANDSCAPE ORIENTATION =====
+@media (orientation: landscape) and (max-height: 600px) {
+  .workspaceLayoutSlider {
+    padding: 5px 15px;
+  }
+  
+  .workspaceLayoutSlider.expanded {
+    min-height: 50px;
+  }
+  
+  .slideBox {
+    height: 80px;
+  }
+  
+  .rightContent {
+    gap: 10px;
+  }
+}
+
+@media(max-width:560px){
+  .workspaceLayoutSlider{
+    .rightContent{
+      flex-direction: row;
+    }
+  }
+  .workspaceName{
+    max-width: 145px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .toggleBtn{
+    height: 28px;
+    width: 28px;
+    border: 1px solid var(--off-white);
+  }
+}

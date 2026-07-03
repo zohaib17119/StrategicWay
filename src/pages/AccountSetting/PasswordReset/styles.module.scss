@@ -1,0 +1,14 @@
+.newPassField_main{
+    align-items: flex-end;
+    justify-content: space-between;
+    >div{
+        width: calc(100% - 60px);
+    }
+    .chkIcon_pass{
+        width: 60px;
+        font-size: var(--f26);
+        padding-bottom: 20px;
+        text-align: right;
+        color: var(--primary);
+    }
+}

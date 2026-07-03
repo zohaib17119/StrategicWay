@@ -1,0 +1,178 @@
+.categorySection {
+  width: 100%;
+  overflow: visible; // Allow the inner container to handle overflow
+  margin: 10px 0 ;
+}
+.statsTable {
+  margin: 20px 0;
+ 
+
+  .categoryHeader {
+    background-color: black;
+    color: white;
+    padding: 10px;
+
+    .categoryTitle {
+      margin: 0;
+      padding: 10px;
+      font-size: 16px;
+      font-weight: bold;
+    }
+  }
+
+  // Scrollable table container for baseball stats with many columns
+  .tableContainer {
+    width: 100%;
+    overflow-x: auto;
+    overflow-y: visible;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+
+    // Thin custom scrollbar styling
+    &::-webkit-scrollbar {
+      height: 4px;
+    }
+
+    &::-webkit-scrollbar-track {
+      background: #f1f1f1;
+      border-radius: 2px;
+    }
+
+    &::-webkit-scrollbar-thumb {
+      background: #c1c1c1;
+      border-radius: 2px;
+
+      &:hover {
+        background: #a8a8a8;
+      }
+    }
+  }
+
+  // Table styles
+  .styledTable {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 0; // Remove margin since container handles spacing
+    table-layout: auto; // Allow columns to distribute evenly when space is available
+    min-width: 100%; // Ensure table takes full width when possible
+
+    thead {
+      font-weight: bold;
+      text-transform: uppercase;
+
+      .tableHeader {
+        padding: 12px 8px;
+        text-align: center;
+        border-bottom: 2px solid white;
+        white-space: nowrap; // Prevent header text from wrapping
+        font-size: 12px;
+
+        &.yearColumn {
+          width: 80px;
+          min-width: 80px;
+        }
+
+        &.teamColumn {
+          width: 80px;
+          min-width: 80px;
+        }
+
+        // Baseball/Basketball stat columns - flexible width
+        &.statColumn {
+          min-width: 70px;
+          padding: 12px 10px;
+          // Allow these columns to expand to fill available space
+        }
+      }
+    }
+
+    padding: 10px;
+    text-align: center;
+    border-bottom: 2px solid white;
+
+    // Set specific widths for columns
+    &:first-child {
+      // YEAR column
+      width: 80px;
+    }
+
+    &:nth-child(2) {
+      // TEAM column  
+      width: 80px;
+    }
+
+    // Other stat columns will share remaining width equally
+  }
+}
+    // Table body
+    tbody {
+      .statsRow:nth-child(odd) {
+        background-color: #f0f4fa; // Light blue background for rows
+        transition: background-color 0.3s ease;
+
+        &:hover {
+          background-color: #e0ebf9; // Slightly darker on hover
+        }
+      }
+
+      .statsRow {
+        .tableCell {
+          padding: 12px 8px;
+          text-align: center;
+          border-bottom: 1px solid #ddd;
+          color: #333;
+          font-size: 13px !important;
+          white-space: nowrap;
+
+          // Specific styling for year/team columns
+          &.yearCell {
+            width: 80px;
+            min-width: 80px;
+            font-weight: 500;
+          }
+
+          &.teamCell {
+            width: 80px;
+            min-width: 80px;
+            font-weight: 600;
+          }
+
+          // Stat cells - flexible width to fill available space
+          &.statCell {
+            min-width: 70px;
+            padding: 12px 10px;
+          }
+        }
+      }
+
+      .totalsRow {
+        background-color: #d9e8f8; // Slightly darker shade for totals
+
+        .tableCell {
+          padding: 12px 8px;
+          text-align: center;
+          border-bottom: 1px solid #ddd;
+          color: #333;
+          font-size: 13px !important;
+          font-weight: bold;
+          white-space: nowrap;
+        }
+      }
+    }
+  
+
+  // Media query for responsive behavior
+  @media (max-width: 768px) {
+    .tableHeader,
+    .tableCell {
+      font-size: 11px;
+      padding: 8px 6px;
+      min-width: 50px;
+    }
+
+    .categoryTitle {
+      font-size: 14px;
+    }
+    
+   
+  }

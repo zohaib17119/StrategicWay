@@ -1,0 +1,25 @@
+.mentorshipCardMain{
+    padding: 15px;
+    max-height: 80vh;
+    overflow: auto;
+    
+    .infoAndProfileMain{
+        gap: 10px;
+        .personInfo{
+            width: calc(100% - 115px);
+        }
+    }
+    .headingMain{
+        position: relative;
+        padding: 15px 0;
+        &::after{
+            content: '';
+            width: 80%;
+            height: 2px;
+            background-color: #DCDFE4;
+            position: absolute;
+            top: 0;
+            left: 0;
+        }
+    }
+}

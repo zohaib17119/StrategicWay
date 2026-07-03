@@ -1,0 +1,253 @@
+.leftHeader {
+  margin-bottom: 8px;
+}
+
+.leftHeaderTitle {
+  font-family: var(--Graphik);
+  font-weight: 600;
+  font-size: 18px;
+}
+
+.meetingControls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.meetingField {
+  border: none;
+  background: var(--dull-white);
+  border-radius: 4px;
+  padding: 6px 10px;
+  font-family: var(--Graphik);
+  font-size: 12px;
+  color: var(--gray30);
+  min-width: 110px;
+  width: auto;
+}
+
+.meetingTzField {
+  border: none;
+  background: var(--dull-white);
+  border-radius: 4px;
+  padding: 6px 10px;
+  font-family: var(--Graphik);
+  font-size: 12px;
+  color: var(--gray30);
+  width: 44px;
+  text-align: center;
+}
+
+.meetingTo {
+  font-family: var(--Graphik);
+  font-size: 12px;
+  color: var(--gray2);
+}
+
+.calendarButton {
+  border: none;
+  background: var(--dull-white);
+  border-radius: 8px;
+  width: 28px;
+  height: 28px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--gray30);
+}
+
+.surveyScroll {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+}
+
+.submitRow {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 16px;
+}
+
+.sidePanel {
+  padding: 24px 16px;
+  height: calc(100vh - 190px);
+  overflow: scroll;
+}
+.sidePanel::-webkit-scrollbar {
+  width: 6px;
+}
+
+.sidePanel::-webkit-scrollbar-thumb {
+  background-color: #cfd4dc;
+  border-radius: 6px;
+}
+
+.sidePanel::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.panelHeader {
+  margin-bottom: 12px;
+}
+
+.panelTitle {
+  font-family: var(--Graphik);
+  font-weight: 600;
+}
+
+.panelTabs {
+  margin-top: 8px;
+  display: flex;
+  gap: 14px;
+}
+
+.tab {
+  border: none;
+  padding: 0;
+  background: transparent;
+  font-family: var(--Graphik);
+  font-size: 12px;
+  color: var(--gray2);
+}
+
+.activeTab {
+  color: var(--primary);
+}
+
+.timeFrame {
+  margin-top: 12px;
+}
+
+.timeFrameLabel {
+  font-family: var(--Graphik);
+  font-size: 12px;
+  color: var(--gray2);
+  margin-bottom: 6px;
+}
+
+.timeFrameControls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.timeSeparator {
+  font-size: 12px;
+  color: var(--gray2);
+}
+
+.timeField {
+  padding: 6px 8px;
+  border: 1px solid var(--gray5);
+  border-radius: 4px;
+  font-size: 12px;
+  color: var(--gray2);
+  width: 89px;
+  text-align: center;
+  background-color: var(--white-ef);
+}
+
+.tzField {
+  padding: 6px 8px;
+  border: 1px solid var(--gray5);
+  border-radius: 4px;
+  font-size: 12px;
+  color: var(--gray2);
+  width: 52px;
+  text-align: center;
+  background-color: var(--white-ef);
+}
+
+.goalsBlock {
+  margin-top: 12px;
+}
+
+.personalGoalsBlock {
+  margin-top: 12px;
+}
+
+.tasksBlock {
+  margin-top: 16px;
+}
+
+.tasksHeader {
+  font-family: var(--Graphik);
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.taskFilters {
+  display: grid;
+  gap: 10px;
+}
+
+.taskList {
+  margin-top: 10px;
+}
+
+.noTasks {
+  font-family: var(--Graphik);
+  font-size: 14px;
+  color: var(--gray2);
+  text-align: center;
+  padding: 16px 0;
+}
+
+.successModal {
+  :global(.modal-content) {
+    border-radius: 16px;
+    border: none;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.15);
+  }
+
+  :global(.modal-dialog) {
+    max-width: 560px;
+  }
+}
+
+.successModalBody {
+  padding: 40px;
+  text-align: center;
+  position: relative;
+}
+
+.closeButton {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  background: transparent;
+  border: none;
+  font-size: 22px;
+  color: var(--gray2);
+  cursor: pointer;
+  line-height: 1;
+}
+
+.iconContainer {
+  margin-bottom: 16px;
+}
+
+.checkmarkIcon {
+  width: 90px;
+  height: 90px;
+}
+
+.modalTitle {
+  font-family: var(--Graphik);
+  font-weight: 700;
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.modalMessage {
+  font-family: var(--Graphik);
+  font-size: 14px;
+  color: var(--gray2);
+  margin-bottom: 18px;
+}
+
+.okButton {
+  width: 100%;
+}

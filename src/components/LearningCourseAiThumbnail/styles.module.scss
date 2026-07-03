@@ -1,0 +1,259 @@
+// Tokens
+$gold: #d89f25;
+$maroon: #8c1e1f;
+$white: #ffffff;
+$stretegic-bg: #083a65;
+$stretegic-sub: #2e7990;
+$shadow-strong: 0 20px 40px rgba(0, 0, 0, 0.15);
+$text-shadow-strong: 2px 2px 4px rgba(0, 0, 0, 0.3);
+$text-shadow-soft: 1px 1px 3px rgba(0, 0, 0, 0.2);
+
+// Root
+.thumbnailContainer {
+  --thumb-w: 100%;
+  --thumb-ar: 2/1;
+  width: var(--thumb-w);
+  height: var(--thumb-h, auto);
+  aspect-ratio: var(--thumb-ar);
+  display: block;
+}
+
+// Wrapper
+.thumbnailWrapper {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  box-shadow: $shadow-strong;
+  border-radius: 16px;
+  background: #0d0d0d;
+  container-type: inline-size; // enable container queries
+}
+
+// Layout
+.grid {
+  display: flex;
+  height: 100%;
+  grid-template-columns: 1fr 2fr;
+
+  @media (max-width: 576px) {
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr 1fr;
+  }
+}
+
+// Image
+.imagePane {
+  overflow: hidden;
+  width: 40%;
+
+  img,
+  .imageFallback {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+
+  .imageFallback {
+    background: linear-gradient(135deg, #2a2a2a, #1a1a1a);
+  }
+}
+
+// Content
+.contentSection {
+  width: 60%;
+  background:
+    radial-gradient(ellipse at center, rgba($gold, 0.1) 0%, transparent 70%),
+    linear-gradient(135deg, rgba($gold, 0.9) 0%, rgba($maroon, 0.85) 100%);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  
+
+  &.stretegicMode {
+    background: $stretegic-bg;
+    background: linear-gradient(135deg, #21384b 0%, #073a66 100%);
+  }
+}
+
+.contentFlex {
+  display: flex;
+  flex-direction: column;
+  width: 86%;
+}
+
+// Typography (scales with container width)
+.titleMain {
+  text-transform: uppercase;
+  // font-size: clamp(var(--tm-min, 18px), var(--tm-fluid, 3cqw), var(--tm-max, 32px));
+  font-size: var(--f24);
+  font-weight: 800;
+  color: $white;
+  text-shadow: $text-shadow-strong;
+  margin-bottom: 6px;
+  line-height: 1.05;
+
+  .stretegicMode & {
+    text-transform: none;
+  }
+}
+.titleMainsmall {
+  text-transform: uppercase;
+  font-size: 0.85vw;
+  font-weight: 800;
+  color: $white;
+  text-shadow: $text-shadow-strong;
+  margin-bottom: 3px;
+  line-height: 1.05;
+
+  .stretegicMode & {
+    text-transform: none;
+  }
+}
+
+.titleSub {
+  text-transform: uppercase;
+  // font-size: clamp(var(--ts-min, 16px), var(--ts-fluid, 2.2cqw), var(--ts-max, 22px));
+  font-size: var(--f22);
+  font-weight: 600;
+  color: $maroon;
+  text-shadow: $text-shadow-soft;
+  margin-bottom: 8px;
+  line-height: 1.05;
+
+  .stretegicMode & {
+    color: $stretegic-sub;
+    text-transform: none;
+  }
+}
+.titleSubsmall {
+  text-transform: uppercase;
+  font-size: 0.75vw;
+  font-weight: 600;
+  color: $maroon;
+  text-shadow: $text-shadow-soft;
+  margin-bottom: 3px;
+  line-height: 1.05;
+
+  .stretegicMode & {
+    color: $stretegic-sub;
+    text-transform: none;
+  }
+}
+
+.decorativeLine {
+  width: 50%;
+  max-width: 260px;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, $maroon, transparent);
+  border-radius: 2px;
+
+  .stretegicMode & {
+    background: linear-gradient(90deg, transparent, $stretegic-sub, transparent);
+    opacity: 0.5;
+  }
+}
+
+.equationHighlight {
+  background: rgba($maroon, 0.25);
+  backdrop-filter: blur(5px);
+  border: 2px solid rgba($maroon, 0.45);
+  border-radius: 12px;
+  font-size: clamp(var(--eq-min, 14px), var(--eq-fluid, 1.8cqw), var(--eq-max, 16px));
+  margin-top: 10px;
+  letter-spacing: 0.6px;
+  text-align: center;
+  padding: 2px;
+  font-family: "Graphik", system-ui, sans-serif;
+  color: $white;
+}
+
+.courseButton {
+  border: 1px solid rgba($stretegic-sub, 0.6);
+  border-radius: 8px;
+  padding: 10px 40px;
+  margin-top: 20px;
+  color: $white;
+  font-family: "Georgia", serif;
+  text-transform: uppercase;
+  letter-spacing: 8px;
+  font-size: 16px;
+  width: fit-content;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.courseButtonSmall {
+  border: 1px solid rgba($stretegic-sub, 0.6);
+  border-radius: 4px;
+  padding: 4px 12px;
+  margin-top: 8px;
+  color: $white;
+  font-family: "Georgia", serif;
+  text-transform: uppercase;
+  letter-spacing: 4px;
+  font-size: 0.65vw;
+  width: fit-content;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.05);
+}
+.equationHighlightsmall {
+  background: rgba($maroon, 0.25);
+  backdrop-filter: blur(5px);
+  border: 2px solid rgba($maroon, 0.45);
+  border-radius: 12px;
+  font-size: 0.50vw;
+  margin-top: 4px;
+  letter-spacing: 0.6px;
+  text-align: center;
+  font-family: "Graphik", system-ui, sans-serif;
+  color: $white;
+}
+
+// Math symbols
+.mathSymbol {
+  position: absolute;
+  font-size: clamp(16px, 2.5cqw, 24px);
+  color: rgba($white, 0.3);
+  font-weight: 700;
+}
+
+.mathSymbol1 {
+  top: 8%;
+  right: 4%;
+  transform: rotate(-15deg);
+}
+
+.mathSymbol2 {
+  bottom: 6%;
+  right: 6%;
+  transform: rotate(20deg);
+}
+
+.mathSymbol3 {
+  top: 12%;
+  left: 58%;
+  transform: rotate(10deg);
+}
+
+.mathSymbol4 {
+  bottom: 14%;
+  left: 64%;
+  transform: rotate(-25deg);
+}
+
+// Glow
+.cornerGlow {
+  position: absolute;
+  inset: -20%;
+  pointer-events: none;
+  background: radial-gradient(400px 400px at 110% -10%,
+      rgba($gold, 0.18) 0%,
+      transparent 60%);
+}

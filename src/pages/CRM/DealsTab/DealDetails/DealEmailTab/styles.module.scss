@@ -1,0 +1,19 @@
+.emailContMain {
+    display: flex;
+    border-bottom: 1px solid var(--gray);
+    .emailUsername {
+        width: 10%;
+    }
+
+    .emailSubj {
+        width: 20%;
+    }
+
+    .emailBody {
+        width: 60%;
+    }
+
+    .emailDate {
+        width: 10%;
+    }
+}

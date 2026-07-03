@@ -1,0 +1,82 @@
+.AddGoalModal {
+    max-width: 1000px;
+}
+
+.AddGoalModalBody {
+    padding: 40px;
+    border: none;
+    border-radius: 40px;
+}
+
+.HeaderMainWrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.Description {
+    margin: 0px;
+    padding: 0px;
+
+    p {
+        margin: 10px 0px;
+        padding: 0px;
+        font-size: var(--f16);
+        font-family: "Grpahik Regular", sans-serif;
+
+        span {
+            font-family: "Grpahik SemiBold", sans-serif;
+
+        }
+    }
+}
+
+.UserInfoMainWrapper {
+    max-height: 50vh;
+    overflow-y: scroll;
+}
+
+.UserInfoMain {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 10px;
+    padding-top: 10px;
+    border-radius: 10px;
+}
+
+.Active {
+    background-color: var(--white-ae);
+
+}
+
+.UserName {
+    margin-top: 5px;
+    font-size: var(--f14);
+    font-family: "Grpahik Medium", sans-serif !important;
+
+}
+
+.ActionButtonWrapper {
+    display: flex;
+    justify-content: end;
+    gap: 20px;
+    align-items: center;
+
+    .CheckBoxMain {
+        display: flex;
+        gap: 10px;
+        align-items: center;
+
+        span {
+            font-size: var(--f16);
+            font-family: "Grpahik Regular", sans-serif;
+        }
+    }
+
+    button {
+        margin: 0px;
+        padding: 5px 10px;
+        font-size: var(--f18);
+    }
+}

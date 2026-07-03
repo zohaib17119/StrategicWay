@@ -1,0 +1,138 @@
+.wrapper {
+    background: #fff;
+    border: 1px solid #e8e8e8;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.wrapperPlain {
+    background: transparent;
+    border: none;
+    border-radius: 0;
+    overflow: visible;
+
+    .gridRow:last-child {
+        border-bottom: 1px solid #e8e8e8;
+    }
+
+    .cell:nth-child(odd) {
+        border-right: none;
+    }
+}
+
+.title {
+    font-size: var(--f16);
+    font-family: "Grpahik Medium", sans-serif;
+    color: var(--black);
+    padding: 16px 20px 12px;
+    border-bottom: 1px solid #e8e8e8;
+}
+
+.gridRow {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0;
+    border-bottom: 1px solid #e8e8e8;
+
+    &:last-child {
+        border-bottom: none;
+    }
+
+    @media (max-width: 576px) {
+        grid-template-columns: 1fr;
+    }
+}
+
+.cell {
+    padding: 18px 20px;
+    min-height: 88px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+
+    &:nth-child(odd) {
+        border-right: 1px solid #e8e8e8;
+    }
+
+    @media (max-width: 576px) {
+        border-right: none !important;
+        border-bottom: 1px solid #e8e8e8;
+
+        &:last-child {
+            border-bottom: none;
+        }
+    }
+}
+
+.label {
+    font-size: var(--f14);
+    font-family: "Grpahik Medium", sans-serif;
+    color: var(--black);
+    margin-bottom: 8px;
+}
+
+.valueRow {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 12px;
+    flex: 1;
+}
+
+.value {
+    font-size: var(--f14);
+    font-family: "Grpahik Regular", sans-serif;
+    color: #333;
+    line-height: 1.4;
+    flex: 1;
+    word-break: break-word;
+}
+
+.changeLink {
+    font-size: var(--f14);
+    font-family: "Grpahik Medium", sans-serif;
+    color: var(--primary, #0d6efd);
+    background: none;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+    white-space: nowrap;
+    flex-shrink: 0;
+
+    &:hover {
+        text-decoration: underline;
+    }
+}
+
+.modalHeader {
+    font-size: var(--f18);
+    font-family: "Grpahik Medium", sans-serif;
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.modalBody {
+    padding-top: 8px;
+}
+
+.modalFooter {
+    border-top: none;
+    justify-content: flex-end;
+}
+
+.checkList {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.checkItem {
+    font-size: var(--f14);
+    font-family: "Grpahik Regular", sans-serif;
+}
+
+.dividerModal {
+    height: 1px;
+    background: #e8e8e8;
+    margin: 16px 0;
+}

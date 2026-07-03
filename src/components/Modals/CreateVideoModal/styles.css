@@ -1,0 +1,24 @@
+.VideoModal {
+  .modal-content {
+    padding: 10px !important;
+    width: 900px;
+
+  }
+}
+
+.modal-header .VideoModalHeader {
+  font-family: "Roboto Medium", sans-serif;
+  font-size: var(--f20);
+}
+
+.video-player video {
+  width: 100%;
+  border-radius: 15px;
+}
+
+.Recordingtimer {
+  width: 100%;
+  text-align: center;
+  font-family: "Roboto Medium", sans-serif;
+
+}

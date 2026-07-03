@@ -1,0 +1,92 @@
+.surveyCard {
+  padding: 20px 25px 13px 25px;
+  position: relative;
+  margin: 10px 0px;
+  background-color: #ffffff;
+  border-radius: 17px;
+  box-shadow: 0px 4px 10px 0px #0000001A;
+  width: 100%;
+}
+
+.surveyCard .surveyBox {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.surveyCard .contentLeft {
+  max-width: 520px;
+}
+
+.surveyCard .catt {
+  font-size: var(--f12);
+  text-transform: uppercase;
+  color: #bf161f;
+}
+
+.surveyCard .title {
+  font-size: var(--f24);
+  color: #161616;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: -webkit-box;
+  -webkit-line-clamp: 1;
+  -webkit-box-orient: vertical;
+  margin: 5px 0 10px 0;
+}
+
+.surveyCard .contentLeft p {
+  font-size: var(--f16);
+  line-height: 20px;
+  color: #656565;
+  font-family: "Grpahik Regular", sans-serif;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  margin-bottom: 2px;
+  -webkit-box-orient: vertical;
+}
+
+.surveyCard .contentRight h5 {
+  font-size: var(--f30);
+  color: #000;
+  margin-bottom: 0;
+}
+
+.surveyCard .contentRight .status {
+  font-size: var(--f12);
+  text-align: end;
+  font-family: "Grpahik Medium", sans-serif;
+  text-transform: capitalize;
+}
+
+.surveyCard {
+  .contentRight {
+    .dueDate {
+      text-align: end;
+      text-transform: capitalize;
+      font-size: var(--f12);
+      color: var(--gray);
+      font-family: "Grpahik Medium", sans-serif !important;
+    }
+  }
+}
+
+.surveyCard .check {
+  position: absolute;
+  top: 5px;
+  right: 15px;
+  width: 12px;
+  height: 12px;
+  cursor: pointer;
+}
+
+.contentRight {
+  min-width: 105px;
+}
+
+.Blocked_card {
+  background-color: #bf161f17;
+  opacity: 0.8;
+}

@@ -1,0 +1,128 @@
+.chatSection {
+  width: 100%;
+  height: 265px;
+  margin-bottom: 50px;
+
+  .chartList {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: flex-end;
+
+    .AlignTheDots {
+      display: flex;
+      align-items: center;
+      margin-bottom: 15px;
+
+      h4 {
+        max-width: 250px;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+
+      }
+    }
+
+    .chartColor1 {
+      width: 15px;
+      height: 15px;
+      background-color: var(--primary);
+      margin: 5px;
+      border-radius: 50%;
+    }
+
+    .chartColor2 {
+      width: 15px;
+      height: 15px;
+      background-color: var(--yellow);
+      margin: 5px;
+      border-radius: 50%;
+    }
+
+    .chartColor3 {
+      width: 15px;
+      height: 15px;
+      background-color: var(--black);
+      margin: 5px;
+      border-radius: 50%;
+    }
+
+    .chartColor4 {
+      width: 15px;
+      height: 15px;
+      background-color: var(--secondary);
+      margin: 5px;
+      border-radius: 50%;
+    }
+
+    .f15 {
+      font-size: 15px;
+    }
+
+  }
+}
+
+.customTooltip {
+  background-color: rgba(0, 0, 0, 0.8);
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  padding: 15px;
+
+  .label {
+    font-family: "Grpahik Regular", sans-serif;
+    font-size: var(--f14);
+    line-height: 1.5;
+  }
+
+  .percentage {
+    font-family: "Grpahik Regular", sans-serif;
+    font-size: var(--f14);
+  }
+}
+
+@media (max-width: 1700px) {
+  .chatSection {
+    .chartList {
+      .AlignTheDots {
+        h4 {
+          max-width: 200px;
+
+        }
+      }
+
+    }
+  }
+}
+
+@media (max-width: 1500px) {
+  .chatSection {
+    .chartList {
+      .AlignTheDots {
+        h4 {
+          max-width: 180px;
+
+        }
+      }
+
+    }
+  }
+
+}
+
+@media (max-width: 991px) {
+  .chatSection {
+    .chartList {
+      .AlignTheDots {
+        h4 {
+          max-width: 100%;
+
+        }
+      }
+    }
+  }
+}
+
+.respCount {
+  min-height: 220px;
+}

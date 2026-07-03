@@ -1,0 +1,32 @@
+.emailContMain {
+    display: flex;
+    border-bottom: 1px solid var(--gray);
+    .emailUsername {
+        width: 10%;
+    }
+
+    .emailSubj {
+        width: 20%;
+        font-weight: 500;
+        font-size: 16px;
+        text-transform: capitalize;
+    }
+
+    .emailBody {
+        width: 55%;
+    }
+
+    .emailDate {
+        width: 15%;
+    }
+}
+.emailHead{
+    h4{
+        font-size: 20px !important;
+        text-transform: capitalize;
+        font-weight: 600;
+    }
+}
+.editor iframe{
+    border: none !important;
+}

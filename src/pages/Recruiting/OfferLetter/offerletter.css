@@ -1,0 +1,75 @@
+.jobs_main_wrapper {
+  width: 95%;
+}
+.addjob_button {
+  width: 100%;
+}
+.addjob_button button {
+  width: 180px;
+  height: 40px;
+  border-radius: 30px;
+  background-color: var(--primary);
+  color: white;
+  border: none;
+  font-family: "Grpahik Regular", sans-serif;
+}
+.addJobBtn button{
+  width: 100%;
+}
+.SearchComponent input{
+  padding: 6px 25px;
+  margin: 5px;
+}
+
+.wc_search{
+  display: flex;
+  flex-direction: row;
+  justify-content:flex-end;
+}
+.AdjustTheWidthOfSearchOfferLetter{
+  width: 50%;
+  margin-right: 80px;
+}
+.jobs_header {
+  width: 100%;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  font-family: "Grpahik Medium", sans-serif;
+}
+.offerLetterTable table {
+  width: 95%;
+}
+.offerLetterTable table tr {
+  height: 50px;
+  border-bottom: 1px solid gray;
+}
+.offerLetterTable table tr th {
+  font-family: "Grpahik Light", sans-serif;
+  color: #b4b4b4;
+  font-style: italic;
+  font-size: var(--f20);
+}
+.OfferLetter_Applicant_Name {
+  font-family: "Grpahik Medium", sans-serif;
+  font-size: var(--f20);
+}
+.OfferLetter_Entities{
+  font-family: "Grpahik Regular", sans-serif;
+  font-size: var(--f20);
+}
+
+.job_pagination ul {
+  width: 100%;
+  height: 80px;
+  align-items: center;
+  display: flex !important;
+  justify-content: center;
+  font-family: "Grpahik Regular", sans-serif;
+}
+.job_pagination ul li button {
+  color: #b4b4b4;
+}
+.offerLetterTable .job_title {
+  font-family: "Grpahik Medium", sans-serif;
+}

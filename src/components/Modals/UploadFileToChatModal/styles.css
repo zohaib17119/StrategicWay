@@ -1,0 +1,90 @@
+.native_file_uploader {
+  width: 6.25rem;
+  height: 6.25rem;
+  text-align: center;
+}
+
+.modal-660px{
+  max-width: 660px;
+}
+
+.modal-content{
+  padding: 12px 20px;
+  width: 100%;
+  border-radius: 20px;
+  margin: 0 10px;
+}
+.swiperContainer {
+  position: relative;
+  max-width: 735px;
+}
+.swiperContainer .customSwiperButton {
+  position: absolute;
+  top: 45%;
+  transform: translateY(-50%);
+  z-index: 1;
+  cursor: pointer;
+}
+.swiperContainer .customSwiperButtonPrev {
+  left: -25px;
+}
+.swiperContainer .customSwiperButtonNext {
+  right: -25px;
+}
+.swiperContainer .swiperContainer .customSwiperButton img {
+  height: 16px;
+}
+.slideImg {
+  max-height: 270px;
+  max-width: 450px;
+  margin: auto;
+}
+.slideImg img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+}
+.slideImg.messagesScreenFileUploader img {
+  height: 456px;
+  height: 256px;
+  object-fit: contain;
+}
+
+.swiper-horizontal > .swiper-pagination-bullets .swiper-pagination-bullet,
+.swiper-pagination-horizontal.swiper-pagination-bullets
+  .swiper-pagination-bullet {
+  background-color: var(--black);
+}
+.remove-uploaded-asset {
+  position: absolute;
+  background: var(--yellow);
+  color: var(--white-ef);
+  top: 20px;
+  right: 10px;
+  z-index: 9999;
+  border-radius: 25px;
+  font-size: var(--f15);
+  padding: 5px 9px;
+}
+.remove-uploaded-asset svg {
+  font-size: var(--f15);
+  color: var(--white-ef);
+}
+
+.swiper-button-next:after,
+.swiper-button-prev:after {
+  font-family: swiper-icons;
+  text-transform: none !important;
+  color: #030303;
+  font-size: var(--f15) !important;
+  font-weight: 900;
+  background: #f5a41d;
+  padding: 6px 9px;
+  border-radius: 100px;
+}
+.errorMsg div {
+  color: red;
+  font-size: var(--f16);
+  margin-top: 0;
+  display: block;
+}

@@ -1,0 +1,123 @@
+.headerMain {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: var(--secondary);
+  padding: 12px 19px 12px 19px;
+  height: 65px;
+
+  ul {
+    margin: 0;
+    padding: 0;
+
+    li {
+      margin: 0 10px;
+
+      .iconHead {
+        color: var(--white);
+        font-size: 26px;
+        position: relative;
+        cursor: pointer;
+
+        .TotalMessageCount {
+          position: absolute;
+          z-index: 1;
+          bottom: -4px;
+          right: -10px;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          width: 22px;
+          height: 22px;
+          border-radius: 100%;
+          font-family: "Grpahik Regular", sans-serif;
+          font-size: var(--f12);
+          color: var(--white);
+          background-color: var(--yellow);
+        }
+      }
+    }
+  }
+}
+
+.iconpoint {
+  div {
+    padding: 6px 15px;
+    border: 2px solid var(--gray);
+    border-radius: 90px;
+    display: flex;
+    align-items: center;
+
+    span {
+      margin: 0 8px;
+    }
+  }
+
+  :hover {
+    border-color: var(--secondary);
+  }
+}
+
+.menuIcon {
+  cursor: pointer;
+  margin: 5px 10px 0 0;
+}
+
+.search_icon {
+  color: var(--white);
+  height: 30px !important;
+  min-width: 15% !important;
+  border-radius: 50% !important;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  svg {
+    height: 26px;
+    width: 26px;
+    font-size: var(--f10);
+    color: var(--white);
+
+    :hover {
+      color: var(--white);
+    }
+  }
+
+  :hover {
+    color: var(--white);
+    background-color: var(--primary);
+    border-radius: 50%;
+    padding: 2px;
+  }
+}
+
+@media(max-width:980px) {
+  .stretegicLogo {
+    max-width: 120px;
+
+    img {
+      max-width: 100%;
+    }
+  }
+
+  .menuIcon {
+    max-width: 25px;
+    margin: 5px 0 0 0;
+
+    img {
+      width: 100%;
+    }
+  }
+
+  .headerMain {
+    padding: 12px;
+
+    ul {
+      li {
+        margin: 0 6px;
+      }
+    }
+  }
+}

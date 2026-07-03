@@ -1,0 +1,19 @@
+.matchingTest{
+    position: relative;
+    display: flex;
+    justify-content: center ;
+    h4{
+        font-weight: 700;
+    }
+    p{
+        font-size: 21px;
+        
+    }
+    .matchRate{
+        text-align: center;
+        position: absolute;
+        top: 35%;
+        left: 30%;
+
+    }
+}

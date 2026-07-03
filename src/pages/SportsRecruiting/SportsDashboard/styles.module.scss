@@ -1,0 +1,21 @@
+
+.dashboardMain {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+  }
+  
+  .dashboardTabsWrapper {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    margin-top: 30px;
+    margin-bottom: 40px;
+  }
+  
+  @media (max-width: 768px) {
+    .dashboardTabsWrapper {
+      justify-content: center;
+    }
+  }
+  

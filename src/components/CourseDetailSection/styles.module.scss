@@ -1,0 +1,143 @@
+.InteractiveAvatarMainWrapper {
+    width: 100%;
+    padding: 20px;
+}
+
+.CourseHeading {
+    color: var(--primary);
+    font-size: var(--f16);
+    font-family: "Grpahik Medium", sans-serif;
+    margin-left: 15px;
+
+}
+
+.CourseName {
+    font-size: var(--f24);
+    font-family: "Grpahik Medium", sans-serif;
+    margin-left: 15px;
+
+}
+
+.CoursePostDate {
+    color: var(--gray);
+    font-size: var(--f16);
+    font-family: "Grpahik Regular", sans-serif;
+    margin-left: 15px;
+}
+
+.CourseViewsShares {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: var(--f16);
+    color: var(--gray2);
+    font-family: "Grpahik Regular", sans-serif;
+
+}
+
+.DescriptionHeading {
+    font-size: var(--f20);
+    font-family: "Grpahik Medium", sans-serif;
+}
+
+.CourseDetailHeading {
+    margin-top: 5px;
+    font-size: var(--f16);
+    font-family: "Grpahik Medium", sans-serif;
+
+}
+
+.CourseDescription {
+    font-size: var(--f12);
+    font-family: "Grpahik Regular", sans-serif;
+
+}
+
+.CourseNextButtonMainWrapper {
+    font-size: var(--f14);
+    font-family: "Grpahik Regular", sans-serif;
+    color: var(--primary);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.NextLessonImage {
+    width: 100%;
+    height: 300px;
+    cursor: pointer;
+    box-shadow: 0 4px 10px 0 rgba(0, 0, 0, 0.10);
+
+    video {
+        background-color: var(--light-white);
+        width: 100%;
+        height: 100%;
+        border-radius: 10px;
+    }
+}
+
+.CourseNextPartHeading {
+    font-size: var(--f14);
+    font-family: "Grpahik Regular", sans-serif;
+    color: var(--primary);
+}
+
+
+.learningCreatTxt {
+    .course_details {
+        font-size: var(--f14);
+        font-family: "Grpahik Regular", sans-serif;
+        line-height: 18px;
+        color: var(--gray45);
+    }
+}
+
+
+.TranscriptMainWrapper {
+    position: relative;
+    padding: 15px;
+    height: 170px;
+    border: 1px solid var(--gray);
+    border-radius: 10px;
+    font-size: var(--f14);
+    font-family: "Grpahik Regular", sans-serif;
+
+    textarea {
+        width: 100%;
+        resize: none;
+        outline: none;
+        height: 100%;
+        border: none;
+
+        &::-webkit-scrollbar {
+            display: none;
+        }
+    }
+
+}
+
+.AvatarMainWrapper {
+    position: relative;
+}
+
+.ActionButtonMainWrapper {
+    position: absolute;
+    bottom: 1.4cqw;
+    height: 3cqw;
+    width: 100%;
+    font-size: 1cqw;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+
+    button {
+        width: 1cqw;
+    }
+}
+
+@media (max-width: 1077px) and (min-width: 992px) {
+    .CourseViewsSharesCount{
+        font-size: var(--f14);
+    }
+   
+}

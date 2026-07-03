@@ -1,0 +1,35 @@
+.BrandLogoMainWrapper {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 20px;
+    padding: 20px 0;
+}
+
+.BrandLogoImageMain {
+    width: 55px;
+    display: flex;
+    justify-content: center;
+    margin-top: 15px;
+
+    img {
+        width: 40px;
+    }
+}
+
+.BrandLogoMain {
+    width: calc(100% - 55px);
+}
+
+.BrandLogoHeadingBox {
+    padding: 20px 30px;
+    margin: 0 0 20px;
+    background-color: #efefef;
+    filter: drop-shadow(0 3px 6px #efefef);
+}
+
+.UploadBoxMainWrapper {
+    padding: 30px 50px 30px 30px;
+    min-height: 150px;
+    position: relative;
+}

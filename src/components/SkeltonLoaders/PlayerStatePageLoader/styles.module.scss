@@ -1,0 +1,47 @@
+.skeletonContainer {
+  padding: 20px;
+}
+
+.skeletonHeader {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+
+  .skeletonPlayerInfo {
+    margin-left: 20px;
+    display: flex;
+    flex-direction: column;
+  }
+}
+.skeletonPlayerFilter { 
+  display: flex;
+  gap: 25px;
+  flex-direction: row;
+}
+
+.skeletonTabs {
+  display: flex;
+  gap: 20px;
+  margin-top: 40px;
+  margin-bottom: 20px;
+}
+
+.skeletonStats {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+  margin-bottom: 20px;
+
+  .skeletonStatBox {
+    flex: 1;
+  }
+}
+
+.skeletonTable {
+  margin-top: 20px;
+}
+
+.skeletonTableRow {
+  margin-top: 10px;
+}

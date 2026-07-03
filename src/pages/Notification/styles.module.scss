@@ -1,0 +1,44 @@
+// .containerElement {
+
+.MainHeading {
+  font-size: var(--f40);
+  color: #191919;
+  font-family: "Grpahik Medium", sans-serif !important;
+  .MainButton{
+    border: 1px solid black;
+    color: grey;
+    font-size: 20px;
+    &:hover{
+      border: 1px solid orange;
+      color:black;
+          }
+  }
+}
+
+.loadingComMsg {
+  text-align: center;
+  color: var(--primary);
+  font-weight: 500;
+}
+
+.messagesBody {
+  height: calc(100vh - 155px) !important;
+}
+
+.loader {
+  display: flex;
+  height: 100%;
+  width: 100%;
+  align-items: center;
+  justify-content: center;
+
+  div {
+    width: 5rem !important;
+    height: 5rem !important;
+  }
+
+}
+
+.containerElement::-webkit-scrollbar {
+  display: none;
+}

@@ -1,0 +1,136 @@
+.secondary {
+    font-size: 0.9rem;
+    color: gray;
+    margin-top: 25px;
+}
+
+.liveCam {
+    img {
+        width: 100%;
+        min-height: 250px;
+    }
+
+}
+
+.videoContainer {
+    width: 100%;
+    height: 250px;
+    position: relative;
+    background-color: black;
+    video {
+        position: absolute;
+        background-color: black;
+        border-radius: 5px;
+        width: 100%;
+        height: 100%;
+    }
+
+    div.disabledContainer {
+        width: 100%;
+        height: 250px;
+        position: absolute;
+
+        div.LiveIcon {
+            width: 50px;
+            height: 30px;
+            background-color: grey;
+            position: absolute;
+            left: 10px;
+            top: 10px;
+            border-radius: 5px;
+        }
+        div.disabledCameraDescription{
+            position: absolute;
+            left: 50%;
+            top: 50%;
+            width: 95%;
+            transform: translate(-50%, -50%);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            gap: 10px;
+            .IconStyling{
+                color: white;
+            }
+            span{
+                font-size: 12px;
+                text-align: center;
+                opacity: 0.5;
+            }
+            div.retryBtn{
+                width: 170px;
+                height: 35px;
+                background-color: white;
+                border-radius: 10px;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                color: black;
+                cursor: pointer;
+            }
+        }
+    }
+}
+
+.modal800w {
+    max-width: 1000px;
+
+    .modalBody {
+        border-radius: 25px;
+    }
+}
+
+.invites {
+    color: darkgray;
+    margin-top: 12px;
+    font-size: .7rem;
+    font-weight: 100;
+}
+
+.customInputRight {
+    width: 60%;
+    height: 100%;
+    border: none;
+    outline: none;
+    padding: 5px 10px;
+    font-size: var(--f15);
+    border-radius: 8px;
+    background-color: var(--GoLiveInputFieldsBGColor);
+}
+
+.customInputLeft {
+    width: 100%;
+    height: 100%;
+    border: none;
+    outline: none;
+    padding: 15px 20px;
+    font-size: var(--f15);
+    border-radius: 8px;
+    background-color: var(--GoLiveInputFieldsBGColor);
+}
+
+.InlineIconAndSelecter {
+    display: flex;
+}
+
+.IconStyling {
+    font-size: xx-large;
+    margin-right: 15px;
+}
+
+.AddingSomePadding {
+    margin-top: 10px;
+    margin-bottom: 30px;
+}
+
+.AddSomeMArginTop {
+    margin-top: 30px;
+    margin-left: 15px;
+}
+
+.GiveSomeMArginLeft {
+    width: 90%;
+    margin-left: 40px;
+}

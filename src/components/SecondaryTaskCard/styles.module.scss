@@ -1,0 +1,179 @@
+$AdjustTheLenghtOfProgressBar: 55px;
+$AdjustTheLenghtOfProgressBar2: 50px;
+
+.TaskCardMainWrapper {
+    margin: 15px 0;
+    background-color: #ffffff;
+    box-shadow: 0px 3px 6px #EFEFEF, 0px 2px 6px #EFEFEF;
+    padding: 15px 25px;
+    border-radius: 20px;
+
+}
+
+.taskGoalHeadingActive {
+    color: var(--primary);
+    font-size: var(--f14);
+    text-transform: uppercase;
+    font-family: "Grpahik Medium";
+
+    @media (max-width:800px) {
+        font-size: 12px !important;
+    }
+}
+
+.taskProgressMain {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: nowrap !important;
+
+    .taskprogressText {
+        width: $AdjustTheLenghtOfProgressBar;
+        text-align: right;
+
+        span:first-child {
+            padding-right: 10px;
+        }
+
+        span:last-child {
+            cursor: pointer;
+        }
+    }
+
+    .taskProgressbar {
+        width: calc(100% - ($AdjustTheLenghtOfProgressBar));
+    }
+}
+
+//task Status Styles
+.taskReadyToTest {
+    border-left: 5px solid var(--yellow);
+    padding-left: 10px;
+    background-color: #fff7e6;
+}
+
+.taskAccepted {
+    border-left: 5px solid var(--primary);
+    padding-left: 10px;
+    background-color: #e6f0ff;
+}
+
+.taskRejected {
+    border-left: 5px solid var(--red);
+    padding-left: 10px;
+    background-color: #ffe6e6;
+}
+
+.taskBlocked {
+    border-left: 5px solid var(--gray);
+    padding-left: 10px;
+    background-color: #f0f0f0;
+    cursor: not-allowed;
+}
+
+.taskReopened {
+    border-left: 5px solid var(--c-radish-orange);
+    padding-left: 10px;
+    background-color: #FFEDE5;
+}
+
+.ProgressBarDone {
+    height: 10px;
+    border-radius: 20px;
+    transition: all 0.5s ease-in-out;
+}
+
+.taskHeadingActive {
+    font-size: var(--f20);
+    color: var(--black);
+    margin: 5px 0;
+    text-transform: capitalize;
+    font-family: "Grpahik regular", sans-serif !important;
+}
+
+.taskHeadingActive {
+    .taskTitle {
+        display: inline-block;
+        max-width: calc(100% - 80px);
+        vertical-align: middle;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+        margin-left: 8px;
+    }
+}
+
+.taskDescription {
+    font-size: var(--f16);
+    color: var(--black);
+    margin: 5px 0;
+    font-family: "Grpahik regular", sans-serif !important;
+}
+
+.taskDescriptionClamp {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.assigneeOfTask {
+    display: flex;
+    justify-content: end;
+    gap: 10px;
+    align-items: center;
+    font-family: "Grpahik regular" !important;
+
+    @media (max-width:800px) {
+        justify-content: start;
+    }
+}
+
+.taskProgressMain2 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: nowrap !important;
+
+    .taskprogressText2 {
+        width: $AdjustTheLenghtOfProgressBar2;
+        text-align: right;
+
+        span:first-child {
+            padding-right: 10px;
+        }
+
+        span:last-child {
+            cursor: pointer;
+        }
+    }
+
+    .taskProgressbar2 {
+        width: calc(100% - ($AdjustTheLenghtOfProgressBar2));
+    }
+}
+
+.smallEdit {
+    display: flex;
+    justify-content: end;
+}
+
+.progressBarRowBottom {
+        display: flex;
+    }
+
+// @media (max-width:920px) {
+//     .progressBarRowTop {
+//         display: none;
+//     }
+
+//     .smallEdit {
+//         display: flex;
+//         justify-content: end;
+//     }
+
+//     .progressBarRowBottom {
+//         display: flex;
+//     }
+// }

@@ -1,0 +1,125 @@
+.userListScroll {
+  height: calc(60vh - 339px) !important;
+  overflow-y: auto;
+  overflow-x: hidden;
+  transition: all;
+  animation-duration: 10000ms;
+  transition-duration: 10000ms;
+}
+
+.TotalMessageCount {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 25px;
+  height: 25px;
+  border-radius: 100%;
+  font-family: "Grpahik Regular", sans-serif;
+  font-size: var(--f14);
+  color: white;
+  background-color: var(--secondary);
+}
+
+@media(max-height:950px) {
+  .userListScroll {
+    height: calc(60vh - 334px) !important;
+  }
+
+}
+
+@media(max-height:850px) {
+  .userListScroll {
+    height: calc(60vh - 334px) !important;
+  }
+
+}
+
+.AccordionMain {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0px 0px;
+}
+
+.subSpaceAccordionItem {
+  border: none;
+  background: transparent;
+  padding: 0;
+
+  .subSpaceAccordionBody {
+    padding: 0px 0px;
+
+  }
+}
+
+@media (max-height: 950px) {
+  .userImg45 {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    overflow: hidden;
+  }
+
+  .imgFull {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .username {
+    font-size: 14px;
+  }
+
+  .Message {
+    font-size: 12px;
+  }
+
+  .subSpaceAccordionItem {
+    .subSpaceAccordionBody {
+      p {
+        font-size: var(--f14);
+      }
+    }
+  }
+
+  .subspaceMessageCount {
+    padding: 0px 7px;
+  }
+
+}
+
+@media (max-height: 850px) {
+  .userImg45 {
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+    overflow: hidden;
+  }
+
+  .imgFull {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .username {
+    font-size: 12px;
+  }
+
+  .Message {
+    font-size: 10px;
+  }
+
+  .subSpaceAccordionItem {
+    .subSpaceAccordionBody {
+      p {
+        font-size: var(--f12);
+      }
+    }
+  }
+
+  .subspaceMessageCount {
+    padding: 0px 6px;
+  }
+}

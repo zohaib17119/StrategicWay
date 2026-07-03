@@ -1,0 +1,33 @@
+.FolderMainWrapper {
+    margin-top: 20px;
+    padding-top: 5px;
+}
+
+.FolderHeaderMain {
+    display: flex;
+    align-items: center;
+    font-family: "Grpahik Medium", sans-serif;
+    text-transform: capitalize;
+    font-size: var(--f28);
+    font-family: "Grpahik Medium", sans-serif !important;
+
+}
+
+.FolderSliderMain {
+    width: 100%;
+    padding: 10px 0px 10px 0px;
+}
+.UploadFileMain {
+    width: 270px;
+    height: 230px;
+    border-style: dashed;
+    border-radius: 0.637rem;
+    margin: 0rem 0.625rem 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-color: var(--primary);
+    cursor: pointer;
+    color: var(--primary);
+  }
+  

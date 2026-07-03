@@ -1,0 +1,379 @@
+.panel {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  width: 40%;
+  max-height: calc(100% - 32px);
+  padding: 16px;
+  border-radius: 18px;
+  background: var(--learning-ai-overlay-surface, rgba(6, 15, 35, 0.72));
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+  backdrop-filter: blur(8px);
+  overflow: hidden;
+  z-index: 12;
+}
+
+.panelExpanded {
+  top: 12px;
+  left: 12px;
+  right: 12px;
+  bottom: 12px;
+  width: auto;
+  height: auto;
+  max-height: none;
+  padding: 24px;
+  border-radius: 20px;
+  gap: 16px;
+}
+
+.actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+.actionButton {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: none;
+  background: rgba(255, 255, 255, 0.08);
+  color: rgba(255, 255, 255, 0.85);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+  font-size: var(--f16);
+}
+
+.actionButton:hover {
+  background: rgba(255, 255, 255, 0.18);
+  color: #ffffff;
+}
+
+.close {
+  background: rgba(255, 79, 79, 0.22);
+  color: #ffffff;
+}
+
+.close:hover {
+  background: rgba(255, 79, 79, 0.32);
+}
+
+.content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding-right: 4px;
+  overflow: hidden;
+}
+
+.panelExpanded .content {
+  gap: 14px;
+}
+
+.heading {
+  font-size: var(--f16);
+  font-family: "Grpahik Medium", sans-serif;
+  letter-spacing: 0.2px;
+}
+
+.panelExpanded .heading {
+  font-size: var(--f18);
+}
+
+.placeholder {
+  font-size: var(--f14);
+  font-family: "Grpahik Regular", sans-serif;
+  color: rgba(255, 255, 255, 0.64);
+  margin: 0;
+}
+
+.listWrapper {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  overflow-y: auto;
+  padding-right: 6px;
+}
+
+.text {
+  font-size: var(--f14);
+  font-family: "Grpahik Regular", sans-serif;
+  line-height: 1.45;
+  color: rgba(255, 255, 255, 0.82);
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.panelExpanded .text {
+  font-size: var(--f16);
+}
+
+.entry {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 12px 14px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+  height: 100%;
+  box-sizing: border-box;
+  overflow-wrap: anywhere;
+}
+
+.entryActive {
+  border-color: rgba(255, 187, 85, 0.85);
+  background: rgba(255, 187, 85, 0.08);
+}
+
+.entryMeta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: var(--f12);
+  color: rgba(255, 255, 255, 0.65);
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+}
+
+.entryType {
+  font-family: "Grpahik Medium", sans-serif;
+}
+
+.entryType[data-type='summary'] {
+  color: rgba(111, 192, 255, 0.95);
+}
+
+.entryType[data-type='equation'] {
+  color: rgba(182, 255, 160, 0.95);
+}
+
+.entryTime {
+  font-family: "Grpahik Regular", sans-serif;
+}
+
+.equationPreview {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 8px 10px;
+  border-radius: 10px;
+  background: rgba(0, 0, 0, 0.18);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.equationPreviewItem {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.equationContext {
+  margin: 0;
+  font-size: var(--f13);
+  font-family: "Grpahik Regular", sans-serif;
+  color: rgba(255, 255, 255, 0.74);
+}
+
+.equationFallback {
+  display: inline-block;
+  padding: 6px 8px;
+  border-radius: 6px;
+  background: rgba(0, 0, 0, 0.35);
+  color: rgba(255, 255, 255, 0.85);
+  font-family: "JetBrains Mono", "Consolas", monospace;
+  font-size: var(--f12);
+  word-break: break-word;
+}
+
+.equationMathPreview {
+  display: flex;
+  justify-content: flex-start;
+  padding: 4px 6px;
+  border-radius: 8px;
+  background: rgba(12, 40, 86, 0.35);
+  overflow-x: auto;
+  overflow-y: hidden;
+}
+
+.equationMathPreview :global(.katex) {
+  font-size: 0.9em;
+}
+
+.moreEquations {
+  margin: 0;
+  font-size: var(--f12);
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.equationButton {
+  align-self: flex-start;
+  padding: 6px 12px;
+  border-radius: 999px;
+  border: none;
+  background: rgba(86, 157, 255, 0.25);
+  color: rgba(255, 255, 255, 0.92);
+  font-size: var(--f12);
+  font-family: "Grpahik Medium", sans-serif;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.equationButton:hover {
+  background: rgba(86, 157, 255, 0.4);
+}
+
+.export:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.exportContainer {
+  position: absolute;
+  top: -9999px;
+  left: -9999px;
+  width: 7.5in;
+  padding: 32px;
+  background: #ffffff;
+  color: #1a1f36;
+  font-family: "Grpahik Regular", sans-serif;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.12);
+}
+
+.exportHeader {
+  margin-bottom: 18px;
+}
+
+.exportTitle {
+  margin: 0;
+  font-size: var(--f24);
+  font-family: "Grpahik Medium", sans-serif;
+  color: #1a1f36;
+}
+
+.exportSubheading {
+  margin: 4px 0 0;
+  font-size: var(--f13);
+  color: rgba(26, 31, 54, 0.6);
+}
+
+.exportEntries {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.exportEntry {
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  border-radius: 12px;
+  padding: 16px;
+  background: #fafbff;
+  box-shadow: 0 12px 24px rgba(15, 35, 95, 0.08);
+}
+
+.exportEntryHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.exportEntryType {
+  font-family: "Grpahik Medium", sans-serif;
+  font-size: var(--f14);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: #0f235f;
+}
+
+.exportEntryTime {
+  font-family: "Grpahik Regular", sans-serif;
+  font-size: var(--f12);
+  color: rgba(15, 35, 95, 0.6);
+}
+
+.exportText {
+  margin: 0;
+  font-size: var(--f14);
+  line-height: 1.6;
+  color: #1a1f36;
+}
+
+.exportEquations {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-top: 10px;
+}
+
+.exportEquationItem {
+  border-radius: 10px;
+  background: rgba(0, 114, 248, 0.06);
+  padding: 12px;
+  border: 1px solid rgba(0, 114, 248, 0.16);
+}
+
+.exportEquationContext {
+  margin: 0 0 6px;
+  font-size: var(--f13);
+  color: rgba(15, 35, 95, 0.7);
+}
+
+.exportEquationMath {
+  padding: 8px;
+  border-radius: 8px;
+  background: #ffffff;
+  display: flex;
+  justify-content: center;
+  overflow-x: auto;
+}
+
+.exportEquationMath :global(.katex) {
+  font-size: 1em;
+}
+
+.exportEquationImage {
+  display: block;
+  margin: 8px auto 0;
+  max-width: 100%;
+  border-radius: 8px;
+  background: #ffffff;
+  padding: 6px;
+}
+
+.exportEmpty {
+  margin: 0;
+  font-size: var(--f14);
+  color: rgba(26, 31, 54, 0.5);
+}
+
+@media(max-width:1650px){
+  .panel{
+      max-height: calc(100% - 32px);
+      padding: 6px;
+      gap: 4px;
+  }
+}
+@media(max-width:1450px){
+  .text{
+    font-size: var(--f12);
+  }
+  .heading{
+    font-size: var(--f13);
+  }
+  .actionButton{
+    width: 24px;
+    height: 24px;
+  }
+}

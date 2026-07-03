@@ -1,0 +1,133 @@
+.wrapper {
+  margin-top: 24px;
+  padding-left: 4px;
+}
+
+.timeline {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+.line {
+  position: absolute;
+  left: 15px;
+  top: 20px;
+  bottom: 20px;
+  width: 2px;
+  background-color: #e0e0e0;
+  border-radius: 1px;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.step {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 16px;
+  position: relative;
+  z-index: 1;
+}
+
+.step:last-child {
+  margin-bottom: 0;
+}
+
+.stepLeft {
+  width: 32px;
+  min-width: 32px;
+  flex-shrink: 0;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding-top: 2px;
+}
+
+.iconWrap {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.iconWrap svg {
+  width: 14px;
+  height: 14px;
+}
+
+.iconComplete {
+  background-color: #17a2b8;
+  color: white;
+}
+
+.iconInProgress {
+  background-color: #9e9e9e;
+  color: white;
+}
+
+.iconPending {
+  background-color: #fd7e14;
+  color: white;
+}
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.spinner {
+  animation: spin 0.8s linear infinite;
+}
+
+.card {
+  flex: 1;
+  min-width: 0;
+  padding: 12px 14px;
+  border-radius: 12px;
+  background: #f8f9fa;
+  border: 1px solid #eee;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+}
+
+.statusLabel {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  margin-bottom: 4px;
+  text-transform: uppercase;
+}
+
+.statusComplete {
+  color: #17a2b8;
+}
+
+.statusInProgress {
+  color: #6c757d;
+}
+
+.statusPending {
+  color: #fd7e14;
+}
+
+.cardText {
+  font-size: 14px;
+  line-height: 1.4;
+  color: #333;
+  margin: 0;
+}
+
+.sectionTitle {
+  font-size: 14px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 12px;
+  padding-left: 4px;
+}

@@ -1,0 +1,26 @@
+.searchBar{
+    padding-left: 3rem;
+}
+
+.EventImg{
+    height: 220px;
+    margin: 35px auto;
+    border-radius: 8px;
+    overflow: hidden;
+    img{
+        height: 100%;
+        width: 100%;
+        object-fit: cover;
+    }
+}
+
+.friendRecom{
+    h4{
+        padding-bottom: 3px;
+    }
+}
+p.seeMore{
+    font-size: var(--f14);
+    color: var(--primary);
+    cursor: pointer;
+}

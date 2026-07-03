@@ -1,0 +1,25 @@
+
+.AddScrollbarInTable {
+  padding: 0px 15px 0px 0px;
+  display: flex;
+  justify-content: space-between;
+  overflow-y: scroll;
+  scrollbar-width: 100;
+  max-height: 400px;
+}
+
+.AddScrollbarInTable::-webkit-scrollbar-track {
+  border-radius: 10px;
+}
+.AddScrollbarInTable::-webkit-scrollbar {
+  width: 3px;
+  height: 5px;
+  background-color: var(--very-light-gray);
+}
+.AddScrollbarInTable::-webkit-scrollbar-thumb {
+  border-radius: 10px;
+  background-color: var(--gray);
+}
+.AddScrollbarInTable::-webkit-scrollbar-thumb:hover {
+  background-color: var(--primary);
+}

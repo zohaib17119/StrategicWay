@@ -1,0 +1,99 @@
+.SettingSidebarMainWrapper {
+  border-right: 2px solid var(--white-ef);
+
+  ul {
+    li {
+      font-family: "Grpahik Medium", sans-serif;
+      font-size: var(--f20);
+
+      ul {
+        margin: 10px 0;
+
+        li {
+          cursor: pointer;
+          padding: 7px 5px 7px 30px;
+          margin: 5px 0;
+          transition: all .5s ease-in-out;
+          font-family: "Grpahik Regular", sans-serif;
+          font-size: var(--f20);
+
+          &:hover {
+            background-color: var(--white-ef);
+          }
+        }
+
+        li.active {
+          background-color: var(--white-ef);
+        }
+      }
+    }
+  }
+}
+
+@media(max-width:1150px) {
+  .SettingSidebarMainWrapper {
+    ul {
+      li {
+        ul {
+          li {
+            padding-left: 12px;
+          }
+        }
+      }
+    }
+  }
+
+}
+
+@media(max-width:992px) {
+  .SettingSidebarMainWrapper {
+    margin-bottom: 20px;
+    border: none;
+  }
+}
+
+
+@media(max-width:991px) {
+  .SettingSidebarMainWrapper {
+    position: relative;
+  }
+
+  .SettingSidebarMainWrapper>ul {
+    visibility: hidden;
+    top: -1020px;
+    position: absolute;
+    width: 100%;
+    background: #fff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    z-index: 10;
+    padding: 20px;
+    transition: all 0.8s;
+  }
+
+  .SettingSidebarMainWrapper .SettingSidebarMain {
+    transition: all 0.8s;
+    top: 30px;
+    visibility: visible;
+
+  }
+
+  .SettingSidebarMainWrapper ul li ul li {
+    padding: 3px 5px 3px 20px;
+    margin: 5px 0;
+  }
+}
+
+.menuIcon {
+  display: none;
+  font-size: 22px;
+  cursor: pointer;
+
+  @media (max-width: 991px) {
+    display: block;
+    position: absolute;
+    top: -20px;
+    right: 0px;
+    z-index: 20;
+    cursor: pointer;
+  }
+}

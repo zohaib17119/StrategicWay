@@ -1,0 +1,50 @@
+.uploaderLabel{
+    padding: 60px;
+    border: 2px dashed var(--primary);
+    border-radius: 10px;
+    position: relative;
+    cursor: pointer;
+    >button{
+        pointer-events: none;
+    }
+}
+.dragActive{
+    border-color: var(--primary);
+    background-color: rgba(0, 0, 0, 0.03);
+}
+.size-10{
+    padding: 10px;
+}
+.simpleButton{
+    color: red;
+    .attachIconwrap{
+            display: none!important;
+    }
+    button{
+        background-color: transparent!important;
+        color: var(--primary)!important;
+        border: none!important;
+        flex-direction: row!important;
+        gap: 0!important;
+        font-size: var(--f20)!important;
+    }
+}
+.uploaderLabel span{
+    font-weight: 400;
+}
+.attactIcon{
+    color: var(--primary);
+    font-size: var(--f40);
+}
+
+.urlFile{
+    width: 100px;
+    height: 100px;
+    display: block;
+    margin: 0 auto;
+}
+@media(max-width:768px){
+    .uploaderLabel{
+        padding: 40px;
+    }
+}

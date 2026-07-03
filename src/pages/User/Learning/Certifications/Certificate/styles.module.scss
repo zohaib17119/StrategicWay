@@ -1,0 +1,189 @@
+.certificateMain {
+    position: relative;
+    border: 2px solid var(--gray);
+    padding: 10px;
+    border-radius: 10px;
+    overflow: hidden;
+    .shapeLeft {
+        width: 130px;
+        position: absolute;
+        top: 10px;
+        left: 10px;
+        max-width: 100%;
+    }
+
+    .shapeRight {
+        position: absolute;
+        bottom: 10px;
+        right: 10px;
+        width: 80px;
+        max-width: 100%;
+    }
+
+    .infoIcon {
+        position: absolute;
+        cursor: pointer;
+        top: 10px;
+        right: 10px;
+
+        button {
+            all: unset !important;
+            padding: 5px;
+        }
+    }
+
+    .certificateInnerCon {
+        margin: 0 60px;
+
+        .topLogo {
+            display: block;
+            margin: 20px 0 0 auto;
+            max-width: 100px;
+
+            img {
+                width: 100%;
+                object-fit: contain;
+            }
+        }
+
+        .certificateText {
+            text-align: right;
+            margin: 30px 0 15px;
+            text-transform: uppercase;
+
+            h2 {
+                color: var(--primary);
+                font-size: var(--f24);
+                font-family: "Grpahik Bold", sans-serif;
+            }
+
+            h3 {
+                color: var(--gray);
+                font-size: var(--f13);
+            }
+        }
+
+        .introText {
+            color: var(--gray);
+            text-align: right;
+            text-transform: capitalize;
+            font-size: var(--f10);
+            font-style: italic;
+        }
+
+        .userName {
+            font-size: var(--f35);
+            text-align: right;
+            margin: 10px 0 0;
+            font-family: "Cursive", sans-serif;
+            font-style: italic;
+            color: var(--yellow);
+            font-weight: 600;
+        }
+
+        .description {
+            font-size: var(--f10);
+            color: var(--gray);
+            line-height: 1;
+            margin: 20px 0;
+        }
+
+        .certificateFooter {
+            img {
+                max-width: 70px;
+            }
+
+            .footerSigns {
+                color: #929292;
+                div {
+                    width: 45%;
+                    justify-content: center;
+
+                    p:first-child {
+                        font-size: var(--f8);
+                    }
+
+                    p:last-child {
+                        font-size: var(--f6);
+                    }
+                }
+            }
+        }
+    }
+
+}
+
+.takeQuizBtn {
+    padding: 4px 15px;
+    border-radius: 3px;
+    background-color: var(--primary);
+    color: #fff;
+    cursor: pointer;
+    margin: 5px 0 0 0;
+
+    &:hover {
+        background-color: var(--secondary);
+    }
+}
+
+.disableCertificate {
+    opacity: 0.7;
+}
+
+// CSS FOR LARGE CERTIFICATE 
+.large_certificateMain {
+    padding: 20px;
+    border-radius: 10px;
+    .shapeLeft {
+        width: 200px;
+        left: 0;
+        top: -10px;
+    }
+    .shapeRight {
+        width: 150px;
+        right: 0;
+        bottom: 0;
+    }
+    .certificateInnerCon {
+        margin: 0 130px;
+        .topLogo {
+            max-width: 180px;
+        }
+        .certificateText {
+            margin: 50px 0 30px;
+            h2 {
+                font-size: var(--f40);
+            }
+            h3 {
+                font-size: var(--f18);
+            }
+        }
+        .introText {
+            color: var(--gray);
+            font-size: var(--f16);
+        }
+        .userName {
+            font-size: var(--f60);
+            margin: 40px 0 0;
+        }
+        .description {
+            font-size: var(--f16);
+            margin: 40px 0;
+        }
+        .certificateFooter {
+            img {
+                max-width: 120px;
+            }
+            .footerSigns {
+                div {
+                    p:first-child {
+                        font-size: var(--f16);
+                    }
+                    p:last-child {
+                        font-size: var(--f12);
+                    }
+                }   
+            }
+        }
+    }
+}

@@ -1,0 +1,81 @@
+
+.filterAndButtonsDiv{
+  margin-top: 80px;
+}
+.filterHead {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 10px 0;
+  border-bottom: 1px solid #a7a7a7;
+  padding: 10px 0;
+  svg {
+    font-size: var(--f29);
+    margin: 8px;
+  }
+  .start {
+    display: flex;
+  }
+}
+.checkboxMainDiv {
+  margin: 0px 30px 30px;
+  > div {
+    >div{
+      margin: 10px 0;
+      gap: 10px;
+    }
+    > input[type="checkbox"] {
+      border-radius: 0;
+      border: 1px solid #a3a3a3;
+      &:checked {
+        background-color: var(--primary);
+        border-color: var(--primary);
+        font-size: var(--f18);
+      }
+    }
+
+    label {
+      display: inline-block;
+      color: #191919;
+      font-family: "Grpahik Medium", sans-serif;
+    }
+  }
+}
+
+.newCategoryBtn{
+  display: flex;
+  margin-top: 20px;
+  margin-bottom: 10px;
+
+}
+
+
+
+.filterDropdownMain {
+  .filterToggleHeading {
+    all: unset;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    background-color: transparent !important;
+    border-color: transparent !important;
+    color: #000 !important;
+    &::after {
+      display: none;
+    }
+  }
+
+  .filterToggleHeading:hover {
+    all: unset;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+  }
+
+  .filterDropdownMenu{
+    padding: 20px;
+    min-width: 250px;
+    max-height: 300px;
+    overflow: auto;
+  }
+}

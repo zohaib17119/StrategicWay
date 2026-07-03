@@ -1,0 +1,277 @@
+.postsMain{
+  padding: 1.3rem;
+  box-shadow: 0px 0px 20px var(--dull-white);
+  border-radius: 1rem;
+  margin: 2rem 10px;
+}
+
+.withoutTopMargin{
+  margin-top: 0;
+}
+
+.postshead {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 0;
+}
+
+.userImg {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  overflow: hidden;
+}
+
+.FullImg {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  max-height: 450px;
+}
+
+.SmallImg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.postOwner {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  cursor: pointer;
+  h4 {
+    font-size: var(--f20);
+  }
+
+  .postedTime {
+    font-size: var(--f15);
+    color: #b2b2b2;
+  }
+
+  span {
+    font-size: var(--f20);
+    color: #b2b2b2;
+  }
+}
+
+.postImg {
+  display: block;
+  position: relative;
+  width: 100%;
+  height: 350px;
+}
+
+.LessonDetails {
+  padding: 15px 0;
+
+  h2 {
+    color: var(--primary);
+    font-size: var(--f20);
+    line-height: normal;
+    padding: 5px 0;
+  }
+
+  h3 {
+    color: #000;
+    font-size: var(--f15);
+    line-height: normal;
+  }
+
+  p {
+    font-size: var(--f15);
+    line-height: normal;
+  }
+}
+
+.reacteduserImgs {
+  width: 25px;
+  height: 25px;
+  border-radius: 50%;
+  overflow: hidden;
+}
+
+.dflexSpaceBt {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 0;
+}
+
+.reactedUsers {
+  span {
+    font-size: var(--f12);
+    color: #b2b2b2;
+  }
+
+  .shareText {
+    margin-left: 5px;
+  }
+}
+
+.postActionBtns {
+  padding: 3px 0;
+  border-top: 2px solid #eef0f2;
+  border-bottom: 2px solid #eef0f2;
+  button{
+    min-width: 55px;
+  }
+}
+.post {
+  margin: 0 auto;
+  padding: 4px;
+  img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 4px;
+  }
+  caption {
+    font-size: var(--f18);
+    margin-top: 8px;
+  }
+}
+
+
+
+
+
+.commentUserImg {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  overflow: hidden;
+}
+
+.commentInp {
+  display: inline-block;
+  width: 85%;
+  input{
+    width: 100%;
+    padding: 0.5rem;
+    border: none;
+    border-radius: 5px;
+    background-color: var(--dull-white);
+  }
+}
+
+.postText {
+  font-size: var(--f13);
+  margin-bottom: 0px;
+  padding: 40px 0px;
+  position: absolute;
+  z-index: 1;
+}
+
+.postText1 {
+  font-size: var(--f13);
+  margin-bottom: 0px;
+  padding: 12px 0px;
+}
+
+.postContainer {
+  display: flex;
+  justify-content: center;
+}
+
+.postMentionees {
+  font-style: oblique;
+}
+
+.allreacteduserImgs {
+  display: flex;
+  gap: 5px;
+  height: 25px;
+  width: 25px;
+  overflow: hidden;
+  border-radius: 50%;
+  img{
+    object-fit: cover;
+    max-width: 25px;
+  }
+}
+
+.comments {
+  display: flex;
+  flex-direction: column;
+  padding: 20px 0;
+  margin-left: 30px;
+}
+
+.commentOwner {
+  display: flex;
+  gap: 10px;
+  padding:16px;
+  h5 {
+    font-size: var(--f15);
+  }
+
+  p {
+    font-size: var(--f15);
+    color: #050505b8;
+  }
+  /* Add other styles for .commentOwner as needed */
+}
+
+.reactComment {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding-left: 10px; /* Adjust the padding as needed */
+}
+
+.reactionComment {
+  margin-bottom: 5px; /* Adjust the margin as needed */
+}
+.likeButton, .replyButton {
+  margin-right: 10px;
+  cursor: pointer;
+}
+.sharedMain {
+  margin: 10px;
+  border: 1px solid gray;
+  border-radius: 10px;
+  padding: 0 20px 20px 20px;
+}
+
+.eventCard {
+  margin: 10px;
+  border: 1px solid gray;
+  border-radius: 20px;
+  height: 400px;
+  background-color: var(--primary);
+
+
+}
+
+.eventText {
+  margin-left: 80px;
+  margin-top: 30px;
+  color: #fff;
+  font-size: var(--f20);
+}
+
+.joinSpaceWrapper {
+  display: flex;
+  justify-content: center;
+  margin-top: 170px;
+}
+
+.postCommentBox{
+  button{
+    padding: 21.5px 14px;
+    svg{
+      font-size: 22px;
+    }
+  }
+  .commentBtnWrapper{
+    button{
+      margin-left: 0;
+    }
+  }
+}
+
+.menuItem{
+  div{
+    width: 100%!important;
+  }
+}

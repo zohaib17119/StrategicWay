@@ -1,0 +1,23 @@
+.SignupMainWrapper {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    flex-direction: column;
+    min-height: 100vh;
+    max-width: 500px;
+    margin: 0 auto;
+    text-align: center;
+
+
+}
+
+.w100 {
+    width: 100%;
+}
+
+.BackToLogin {
+    font-size: var(--f16);
+    color: var(--gray45);
+    margin: 20px 0;
+    cursor: pointer;
+}

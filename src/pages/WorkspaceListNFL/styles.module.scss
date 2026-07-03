@@ -1,0 +1,55 @@
+.workspaceListCard {
+
+    .workspaceListCard_inner {
+        padding: 20px 15px;
+        margin: 0 10px 10px;
+        border-radius: 8px;
+        height: 125.87px;
+
+        p {
+            font-family: "Grpahik Regular", sans-serif;
+        }
+    }
+}
+
+.workspaceTabHeading {
+    border-bottom: 2px solid #000;
+    padding: 40px 0 0;
+    gap: 40px;
+
+    li {
+        all: unset;
+
+        button {
+            font-family: "Grpahik Regular", sans-serif;
+            letter-spacing: 0;
+            padding: 10px;
+            background-color: transparent !important;
+            border: none !important;
+            color: var(--secondary);
+            font-size: var(--f18);
+
+            &:hover {
+                color: var(--secondary);
+            }
+        }
+
+        button.active {
+            color: var(--secondary);
+        }
+    }
+}
+
+.deleteIcon {
+    position: absolute;
+    height: 25px;
+    width: 23px;
+    right: 50px;
+}
+
+// hide component on less than 768px
+@media (max-width: 950px) {
+  .deleteIcon {
+    top: 95px !important;
+  }
+}

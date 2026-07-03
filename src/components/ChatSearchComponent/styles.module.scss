@@ -1,0 +1,360 @@
+.searchComp_main {
+  position: relative;
+  width: 100%;
+
+  .searchComp_results {
+    width: 100%;
+    position: absolute;
+    z-index: 10000;
+    padding: 25px;
+    max-height: 280px;
+    overflow: auto;
+    border-radius: 10px;
+
+    li {
+      &:hover {
+        color: var(--secondary);
+      }
+    }
+  }
+
+  .dropDown button::after {
+    display: none;
+  }
+
+  .dropDown button {
+    box-shadow: none !important;
+  }
+
+  .searchMain {
+    color: var(--black);
+
+    button {
+      display: inline-flex;
+      width: 40px;
+      height: 40px;
+      justify-content: end;
+      align-items: center;
+      background-color: transparent;
+      border: none;
+      outline: none;
+      color: var(--gray);
+      font-size: var(--f16);
+      transition: background-color 0.5s ease-in-out;
+      margin-right: 0;
+    }
+
+    input {
+      display: block;
+      width: 80%;
+      border: none;
+      outline: none;
+      background: transparent;
+      font-size: var(--f15);
+      margin-left: 0;
+    }
+
+    /* clears the ‘X’ from Internet Explorer */
+    input[type="search"]::-ms-clear {
+      display: none;
+      width: 0;
+      height: 0;
+    }
+
+    input[type="search"]::-ms-reveal {
+      display: none;
+      width: 0;
+      height: 0;
+    }
+
+    input::-webkit-search-decoration,
+    input::-webkit-search-cancel-button,
+    input::-webkit-search-results-button,
+    input::-webkit-search-results-decoration {
+      display: none;
+    }
+
+    input::-ms-clear {
+      display: none;
+      width: 0;
+      height: 0;
+    }
+
+    input::-ms-reveal {
+      display: none;
+      width: 0;
+      height: 0;
+    }
+  }
+
+  .searchMain.search1 {
+    border-radius: 8px;
+
+    input {
+      &::placeholder {
+        font-family: 'Grpahik regular', sans-serif;
+        font-weight: 400;
+        font-size: var(--f14);
+      }
+    }
+  }
+
+  .searchMain.search3 {
+    border-bottom: 1px solid #DBDBDB;
+    height: auto;
+
+    input {
+      padding: 20px 40px;
+    }
+  }
+
+  .searchComp_results.relative {
+    position: relative;
+    top: -6px;
+    padding: 10px 20px;
+    border-radius: 20px;
+    border-top-left-radius: 0;
+    border-top-right-radius: 0;
+
+    li {
+      margin-bottom: 10px !important;
+    }
+  }
+
+  .searchComp_results.reply {
+    li {
+      padding: 10px;
+      border-radius: 10px;
+      margin-bottom: 6px !important;
+
+      button {
+        padding: 0 !important;
+        margin: 0 !important;
+      }
+    }
+  }
+
+  .searchMain.search1 {
+    border: none;
+    border-radius: 30px;
+    background-color: var(--dull-white);
+    height: 45px;
+
+    button {
+      border-radius: 30px;
+      color: var(--white);
+      width: 45px;
+      right: 0;
+      left: unset;
+    }
+
+    button.secondary:hover,
+    button.primary {
+      background-color: var(--primary);
+    }
+
+    button.primary:hover,
+    button.secondary {
+      background-color: var(--secondary);
+    }
+
+    input {
+      padding: 10px 25px;
+    }
+  }
+
+  .searchMain.small {
+    height: 35px;
+
+    button {
+      width: 35px;
+      font-size: var(--f14);
+    }
+  }
+
+  .SetTheBgColor {
+    background-color: var(--GoLiveInputFieldsBGColor) !important;
+  }
+
+  .AjustTheWidthSearch {
+    width: 65% !important;
+  }
+
+  .searchForAddAJob {
+    margin-top: 25px;
+    padding: 8px;
+  }
+
+}
+
+.blueText {
+  color: var(--primary);
+}
+
+@mixin keyframes($name) {
+  & {
+    @keyframes #{$name} {
+      @content;
+    }
+  }
+}
+
+@mixin animate($animation, $duration, $method, $times) {
+  & {
+    animation: $animation $duration $method $times;
+  }
+}
+
+.loadingSpinner {
+  @include keyframes(rotateContinous) {
+    from {
+      transform: rotate(0deg);
+    }
+
+    to {
+      transform: rotate(360deg);
+    }
+  }
+
+  @include animate(rotateContinous, 2s, linear, infinite);
+}
+
+.DirectChatSearchMain {
+  display: flex;
+  align-items: center;
+  width: 100% !important;
+  padding: 10px 20px;
+  transition: all ease-in-out;
+  transition-duration: 100ms;
+}
+
+.DirectChatSearchMain:hover {
+  background-color: #F4F9FC;
+  border-radius: 10px;
+  width: 100% !important;
+}
+
+.SearchedIcon {
+  color: var(--gray) !important;
+  margin-left: 10px;
+}
+
+.ChatSearchInput {
+  margin-left: 10px;
+  width: 100% !important;
+
+  input {
+    display: block;
+    width: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: var(--f16);
+    font-family: 'Grpahik regular', sans-serif;
+  }
+
+  input[type="search"]::-ms-clear {
+    display: none;
+    width: 0;
+    height: 0;
+  }
+
+  input[type="search"]::-ms-reveal {
+    display: none;
+    width: 0;
+    height: 0;
+  }
+
+  input::-webkit-search-decoration,
+  input::-webkit-search-cancel-button,
+  input::-webkit-search-results-button,
+  input::-webkit-search-results-decoration {
+    display: none;
+  }
+
+  input::-ms-clear {
+    display: none;
+    width: 0;
+    height: 0;
+  }
+
+  input::-ms-reveal {
+    display: none;
+    width: 0;
+    height: 0;
+  }
+
+  input {
+    &::placeholder {
+      font-family: 'Grpahik regular', sans-serif;
+      font-weight: 400;
+      font-size: var(--f14);
+    }
+  }
+}
+
+@mixin keyframes($name) {
+  @keyframes #{$name} {
+    @content;
+  }
+}
+
+@mixin animate($animation, $duration, $method, $times) {
+  & {
+    animation: $animation $duration $method $times;
+  }
+}
+
+.loadingSpinner {
+  @include keyframes(rotateContinous) {
+    from {
+      transform: rotate(0deg);
+    }
+
+    to {
+      transform: rotate(360deg);
+    }
+  }
+
+  @include animate(rotateContinous, 2s, linear, infinite);
+}
+
+.DropdownBoxMain {
+  background-color: #ffffff;
+  box-shadow:0px 2px 28px -15px #07040473;
+  padding: 25px;
+  border-radius: 20px;
+  max-height: 50vh;
+  overflow-y: auto;
+}
+
+.NoResultFound {
+  text-align: center;
+  font-family: 'Grpahik regular', sans-serif;
+  font-size: var(--f14);
+}
+
+.zifour {
+  z-index: 4000 !important;
+}
+
+@media(max-width:768px){
+  .DirectChatSearchMain{
+    padding: 5px;
+  }
+  .SearchedIcon{
+    margin-left: 5px;
+  }
+}
+
+@media(max-width:560px){
+  .SearchParent{
+    position: initial!important;
+  }
+  .zifour{
+    position: absolute;
+    left: 0;
+    right: 0;
+    margin: 0 auto;
+  }
+}

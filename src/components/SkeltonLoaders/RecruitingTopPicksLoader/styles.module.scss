@@ -1,0 +1,65 @@
+.topPick {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-radius: 10px;
+    margin: 10px 0;
+
+
+    .playerImg {
+
+
+        width: 70px;
+        height: 70px;
+        background-color: #e0e0e0;
+        border-radius: 50%;
+        animation: pulse 1.5s infinite ease-in-out;
+
+    }
+
+    .playerstats {
+        margin-left: 10px;
+
+        .playername {
+            height: 20px;
+            width: 120px;
+            background-color: #e0e0e0;
+            border-radius: 4px;
+            animation: pulse 1.5s infinite ease-in-out;
+        }
+
+        .playerno {
+            height: 18px;
+            width: 80px;
+            background-color: #e0e0e0;
+            border-radius: 4px;
+            animation: pulse 1.5s infinite ease-in-out;
+            margin-top: 10px;
+        }
+    }
+
+
+    .score {
+        height: 60px;
+        width: 60px;
+        background-color: #e0e0e0;
+        border-radius: 4px;
+        animation: pulse 1.5s infinite ease-in-out;
+        margin-top: 10px;
+    }
+}
+
+
+@keyframes pulse {
+    0% {
+        background-color: #f0f0f0;
+    }
+
+    50% {
+        background-color: #e0e0e0;
+    }
+
+    100% {
+        background-color: #f0f0f0;
+    }
+}

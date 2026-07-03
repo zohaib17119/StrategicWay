@@ -1,0 +1,38 @@
+.userlistSelectMain {
+    position: relative;
+
+    .usersListMain {
+        max-height: 400px;
+        overflow: auto;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background-color: #fff;
+        z-index: 999;
+        padding: 10px;
+        box-shadow: 0px 3px 6px #00000082;
+        border-radius: 10px;
+        border-top-left-radius: 0;
+        border-top-right-radius: 0;
+
+        input {
+            width: 15px;
+            height: 15px;
+            cursor: pointer;
+        }
+
+        .userRow {
+            padding: 12px 0;
+            border-bottom: 1px solid var(--white-ae);
+
+            .userDetails {
+                width: calc(100% - 150px);
+            }
+        }
+
+        .userListScroll {
+            max-height: 75vh !important;
+        }
+    }
+}

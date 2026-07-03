@@ -1,0 +1,71 @@
+.reosurceMember {
+    margin-right: 10px;
+    background-color: var(--secondary);
+    border-radius: 100px;
+    color: var(--white);
+    height: 42px;
+    width: 42px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    h5{
+        font-size: var(--f12);
+        font-family: "Grpahik Medium", sans-serif;
+    }
+}
+
+.resourceDiscription {
+    p {
+        color: var(--black);
+        font-size: var(--f14);
+        font-family: "Grpahik Regular", sans-serif;
+    }
+}
+.resourceImg{
+    border-radius: 50%;
+    width: 113px;
+    height: 110px;
+    overflow: hidden;
+    img{
+        width: 100%;
+        height: 100%;
+        max-width: 300px;
+        object-fit: cover;
+    }
+}
+
+
+.leaveGroupBtn{
+    margin-top: 10px;
+    button{
+        background-color: var(--black);
+        color: var(--white);
+        border: none;
+        font-family: "Grpahik Regular", sans-serif;
+        font-size: var(--f14); 
+        padding: 9px 30px;
+        &:hover{
+            border: none;
+            font-size: var(--f14); 
+        }
+    }
+}
+
+.resourceInfoCardMain.large{
+    .resourceImg{ 
+        margin-left: 20px;
+        margin-bottom: 10px;
+    }
+    
+}
+.resourceInfoCardMain.small{
+    max-width: 232px;
+    .leaveGroupBtn{
+        text-align: center;
+    }
+    .resourceImg{
+        margin: auto;
+        margin-bottom: 10px;
+    }
+    
+}

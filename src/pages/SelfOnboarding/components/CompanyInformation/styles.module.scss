@@ -1,0 +1,133 @@
+.loginInps_main {
+  position: relative;
+  display: inline-block;
+  p {
+    text-align: left;
+    padding: 2px 15px;
+  }
+  select{
+      width: 100%;
+      padding: 16px 30px;
+      border-radius: 30px;
+      background-color: var(--white-ef);
+      border-color: var(--white-ef);
+      color: var(--black);
+      font-weight: 400;
+      font-size: var(--f16);
+      font-family: "Grpahik Regular", sans-serif;
+      min-height: 60px;
+      appearance: none;
+      padding-right: 3.3rem;
+  }
+  .dropdownIcon {
+    position: absolute;
+    top: 30px;
+    right: 1rem;
+    transform: translateY(-50%);
+    font-size: var(--f26);
+    color: var(--gray2);
+    pointer-events: none;
+    transition: transform 0.3s ease;
+  }
+  .open {
+    transform: translateY(-50%) rotate(180deg);
+  }
+}
+
+.dFlexRow {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+}
+
+.signUpMain {
+  flex-direction: column;
+  max-width: 500px;
+  margin: 0 auto;
+  max-height: 85vh;
+  overflow-y: auto;
+  scrollbar-gutter: stable;
+  text-align: center;
+  .w100 {
+    width: 100%;
+  }
+  .signUpForm {
+    padding-top: 5px;
+    > div {
+      display: block;
+      position: relative;
+      margin: 5px auto;
+    }
+    .rememText {
+      display: flex;
+      justify-content: space-between;
+      font-size: var(--f16);
+      color: var(--gray45);
+      margin: 15px 0;
+      cursor: pointer;
+      span {
+        padding-left: 10px;
+      }
+    }
+  }
+}
+
+.logoUploadSection {
+  label {
+    padding: 15px;
+  }
+  .logoPreviewRow {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    border: 2px dashed var(--primary);
+    border-radius: 10px;
+    justify-content: center;
+    height: 148px;
+    margin-bottom: 15px;
+  }
+  .logoImg {
+    width: 100px;
+    max-height: 100px;
+    object-fit: contain;
+    border-radius: 8px;
+    border: 1px solid var(--white-ef);
+  }
+  .logoUploadFlow {
+    margin-top: 12px;
+  }
+  .logoPreviewUpload {
+    margin-top: 12px;
+  }
+  .logoPreviewWithRemove {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 15px;
+    border: 2px dashed var(--primary);
+    border-radius: 10px;
+    justify-content: center;
+    height: 148px;
+  }
+  .removeFileIcon {
+    font-size: var(--f24);
+    color: var(--gray2);
+    cursor: pointer;
+    &:hover {
+      color: var(--primary);
+    }
+  }
+}
+.selectWrapperMid{
+  gap: 5px;
+  .loginInps_main{
+    width: 100%;
+  }
+}
+
+@media (max-width: 1100px) {
+  .signUpMain {
+    padding: 20px;
+  }
+}

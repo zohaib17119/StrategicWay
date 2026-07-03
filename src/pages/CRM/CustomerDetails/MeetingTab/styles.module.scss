@@ -1,0 +1,18 @@
+.meetingListDropdown {
+    button {
+        text-decoration: none;
+        box-shadow: unset !important;
+
+        &::after {
+            display: none;
+        }
+    }
+
+    .deleteBtn {
+        background: transparent !important;
+    }
+
+    .deleteBtn:hover {
+        opacity: 0.9;
+    }
+}

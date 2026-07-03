@@ -1,0 +1,72 @@
+.messagesTable {
+    padding-top: 20px;
+    height: 80%;
+    overflow-y: scroll;
+    position: relative;
+}
+.messagesTab{
+    position: relative; 
+    height: 50vh;
+}
+.tableHeader {
+    cursor: pointer;
+    transition: all 0.3s;
+   
+    .text {
+        background-color: #233849;
+        color: white;
+        font-size: 18px;
+        font-family: 'Roboto Regular', sans-serif;
+        padding: 15px;
+        border-radius: 0 6px 6px 6px;
+        margin-top: 10px;
+    }
+}
+
+.bottomDiv {
+    position: absolute;
+    bottom: 20px;
+    width: 100%;
+
+    .messageInput {
+        width: 95%;
+        border: none;
+        padding: 10px 10px 10px 20px;
+        height: 50px;
+        background: #F1F1F1;
+        font-size: 15px;
+        font-family: 'Roboto Regular', sans-serif;
+        border-radius: 10px;
+    }
+
+    .sendBtn {
+        width: 54px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: var(--white);
+        border: 1px solid var(--primary);
+        border-radius: 0.25rem;
+        background: var(--primary);
+        transition: all .5s ease-in-out;
+        height: 45px;
+      
+    }
+    .disabled{
+       opacity: 0.5;
+       cursor: not-allowed;
+    }
+}
+
+.noMessagesContainer {
+  min-height: 300px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.noMessagesIcon {
+  font-size: 48px;
+  opacity: 0.7;
+}

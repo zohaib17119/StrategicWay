@@ -1,0 +1,72 @@
+.GoalDropdownMainWrapper {
+    position: relative;
+}
+
+.GoalDropDownHeaderWrapper {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+    font-size: var(--f16) !important;
+    font-family: "Grpahik Regular", sans-serif !important;
+}
+
+.GoalDropDownHeaderWrapper:hover {
+    color: var(--primary);
+}
+
+.GoalDropDownBodyWrapper {
+    position: absolute;
+    box-shadow: 0px 0px 15px 2px #00000069;
+    border-radius: 10px;
+    background-color: var(--white);
+    max-height: 25vh !important;
+    overflow-y: scroll;
+    overflow-x: hidden;
+    top: 30px;
+    left: -100px;
+    z-index: 999999999 !important;
+    width: 320px !important;
+}
+
+.GoalDropDownBodyWrapper::-webkit-scrollbar {
+    width: 5px;
+    height: 10px;
+}
+
+.GoalDropDownBodyWrapper::-webkit-scrollbar-thumb {
+    background: rgba(136, 136, 136, 0.278);
+    border-radius: 50px;
+}
+
+.GoalDropDownBodyWrapper::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+
+.GoalDropDownMenuHeading {
+    cursor: pointer;
+    font-size: var(--f16) !important;
+    color: var(--black) !important;
+    font-family: "Grpahik Medium", sans-serif !important;
+    padding: 5px 10px;
+}
+
+.GoalDropDownMenuNotGoalFound {
+    font-size: var(--f16) !important;
+    color: var(--black) !important;
+    font-family: "Grpahik Medium", sans-serif !important;
+    padding: 5px 10px;
+    text-align: center;
+}
+
+.GoalDropDownMenuHeading:hover {
+    color: var(--white) !important;
+    background-color: var(--primary);
+}
+
+
+.GoalDropDownMenuHeading.Show {
+    color: var(--white) !important;
+    background-color: var(--primary);
+}

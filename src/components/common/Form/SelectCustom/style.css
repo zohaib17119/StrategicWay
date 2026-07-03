@@ -1,0 +1,218 @@
+.SelectCustomMain_qambar .css-13cymwt-control,
+.SelectCustomMain_qambar .css-t3ipsp-control {
+  border-radius: 30px;
+  font-size: var(--f10);
+  box-shadow: none;
+  border: 1px solid var(--light-gray);
+  min-height: 35px;
+}
+
+/* //for squared variant  */
+.SelectCustomMain_qambar.squared .css-13cymwt-control,
+.SelectCustomMain_qambar.squared .css-t3ipsp-control {
+  border-radius: 10px;
+  height: 35px;
+}
+
+/* //for bottomOutline variant  */
+.SelectCustomMain_qambar.bottomOutline .css-13cymwt-control,
+.SelectCustomMain_qambar.bottomOutline .css-t3ipsp-control {
+  border-radius: 0px;
+  border: none;
+  border-bottom: 1px solid var(--light-gray);
+}
+
+.SelectCustomMain_qambar .css-t3ipsp-control:hover {
+  border-color: var(--primary);
+}
+/* .SelectCustomMain_qambar .css-t3ipsp-control, */
+.SelectCustomMain_qambar .css-art2ul-ValueContainer2 {
+  padding: 6px 10px 10px 20px;
+}
+.SelectCustomMain_qambar .css-1u9des2-indicatorSeparator {
+  display: none;
+}
+.SelectCustomMain_qambar .css-1xc3v61-indicatorContainer,
+.SelectCustomMain_qambar .css-15lsz6c-indicatorContainer {
+  padding: 8px 20px 8px 8px;
+}
+.SelectCustomMain_qambar .css-4xgw5l-IndicatorsContainer2 {
+  height: 35px;
+}
+.SelectCustomMain_qambar .css-1xc3v61-indicatorContainer svg,
+.SelectCustomMain_qambar .css-15lsz6c-indicatorContainer svg {
+  width: 20px;
+  height: 20px;
+}
+/* .SelectCustomMain_qambar .css-1nmdiq5-menu .css-1jj59y3-MenuList2{
+    text-transform: capitalize;
+} */
+.SelectCustomMain_qambar .css-1nmdiq5-menu .css-1jj59y3-MenuList2::-webkit-scrollbar {
+  display: none;
+}
+
+/* // selected from menu  */
+.SelectCustomMain_qambar .css-tr4s17-option {
+  background-color: var(--primary);
+}
+
+/* // item from menu list  */
+/* .SelectCustomMain_qambar .css-10wo9uf-option{
+
+} */
+
+.SelectCustomMain_qambar .css-1nmdiq5-menu {
+  z-index: 99;
+}
+
+/* /// CREATEABLE SELECT CSS  */
+.creatableSelect_main .addIcon {
+  width: 50px;
+  height: 35px;
+  border: 1px solid var(--light-gray);
+  justify-content: center;
+  border-radius: 10px;
+  border-top-left-radius: 0;
+  border-bottom-left-radius: 0;
+}
+.creatableSelect_main .SelectCustomMain_qambar {
+  width: calc(100% - 50px);
+}
+.creatableSelect_main .SelectCustomMain_qambar .css-13cymwt-control {
+  border-right: 0 !important;
+  border-top-right-radius: 0 !important;
+  border-bottom-right-radius: 0 !important;
+}
+
+
+
+.creatableSelect_main .addNewOption_input {
+  font-size: var(--f16);
+  border: 1px solid var(--light-gray);
+  width: calc(100% - 60px);
+  padding: 10px;
+  height: 35px;
+  border-top-left-radius: 10px;
+  border-bottom-left-radius: 10px;
+  border-right: 0;
+}
+
+.addJobSelectField .css-t3ipsp-control {
+  border-top-right-radius: 0px !important;
+  border-bottom-right-radius: 0px !important;
+}
+
+.creatableSelect_main.addJobSelectField .addIcon {
+  height: 46px;
+}
+
+.creatableSelect_main.addJobSelectField.selectGoal .addIcon {
+  height: 41px;
+  width: 41px;
+  color: var(--gray);
+}
+
+.SelectCustomMain_qambar.addJobSelectField .css-1xc3v61-indicatorContainer,
+.SelectCustomMain_qambar.addJobSelectField .css-15lsz6c-indicatorContainer {
+  padding: 10px 12px 8px 0px;
+}
+
+.SelectCustomMain_qambar.addJobSelectField .css-13cymwt-control,
+.SelectCustomMain_qambar.addJobSelectField .css-t3ipsp-control {
+  font-size: var(--f16);
+  min-height: 46px;
+}
+
+.SelectCustomMain_qambar.roleLikeSelect .css-13cymwt-control,
+.SelectCustomMain_qambar.roleLikeSelect .css-t3ipsp-control {
+  font-size: var(--f10);
+  min-height: 35px;
+}
+
+.SelectCustomMain_qambar.roleLikeSelect .css-1dimb5e-singleValue {
+  font-family: 'Grpahik Regular', sans-serif;
+  text-transform: capitalize;
+}
+
+.SelectCustomMain_qambar.addJobSelectField.selectGoal .css-13cymwt-control,
+.SelectCustomMain_qambar.addJobSelectField.selectGoal .css-t3ipsp-control {
+  font-size: var(--f20) !important;
+  min-height: 41px;
+}
+
+.SelectCustomMain_qambar.addJobSelectField.selectGoal .css-art2ul-ValueContainer2 {
+  padding: 2px 10px;
+  font-family: 'Grpahik Regular', sans-serif;
+}
+
+.SelectCustomMain_qambar.addJobSelectField.selectGoal .addNewOption_input {
+  width: calc(100% - 41px);
+}
+
+.SelectCustomMain_qambar.addJobSelectField.selectGoal .css-15lsz6c-indicatorContainer svg,
+.SelectCustomMain_qambar.addJobSelectField.selectGoal .css-1xc3v61-indicatorContainer svg {
+  color: var(--black);
+  height: 25px;
+  width: 25px;
+}
+
+.creatableSelect_main.addJobSelectField .addNewOption_input {
+  width: calc(100% - 50px);
+  padding-left: 20px;
+  height: 46px;
+}
+
+.SelectCustomMain_qambar .css-sghwvz-placeholder {
+  max-width: 100%;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.SelectEthnicity_rim .css-1jqq78o-placeholder {
+  max-width: 100%;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.SelectCustomMain_qambar.addJobSelectField.addjobsskills .css-13cymwt-control {
+  overflow: auto;
+  min-height: 46px;
+}
+
+.selectOneMain_rimsha12.addJobSelectFields_rim.selectGoals_rim .css-13cymwt-control,
+.selectOneMain_rimsha12.addJobSelectFields_rim.selectGoals_rim .css-t3ipsp-control {
+  font-size: var(--f16);
+  display: flex !important;
+  justify-content: center !important;
+  border-radius: 10px 0px 0px 10px;
+}
+
+.selectOneMain_rimsha12.addJobSelectFields_rim.selectGoals_rim .css-art2ul-ValueContainer2 {
+  padding: 2px 10px;
+  font-family: 'Grpahik Regular', sans-serif;
+}
+
+.selectOneMain_rimsha12.addJobSelectFields_rim.selectGoals_rim .addNewOption_input {
+  width: calc(100% - 41px);
+}
+
+.selectOneMain_rimsha12.addJobSelectFields_rim.selectGoals_rim .css-15lsz6c-indicatorContainer svg,
+.selectOneMain_rimsha12.addJobSelectFields_rim.selectGoals_rim .css-1xc3v61-indicatorContainer svg {
+  color: var(--black);
+  height: 25px;
+  width: 25px;
+
+}
+
+.creatableSelect_main.addJobSelectFields_rim.selectGoals_rim .addIcons_rim {
+  width: 41px;
+  color: var(--gray);
+  display: flex;
+  justify-content: center;
+  align-items: center!important;
+  border-radius: 0px 10px 10px 0px;
+  border: 1px solid var(--light-gray);
+
+}

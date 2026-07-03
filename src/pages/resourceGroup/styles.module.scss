@@ -1,0 +1,30 @@
+.alighnBaseLine{
+    align-items: baseline;
+}
+.spaceBetween{
+    justify-content: space-between;
+}
+.resourceGroupList{
+    margin-bottom: 100px;
+    margin-top: 20px;
+}
+
+.CreateResourceGroupBtn{
+    button{
+        display: flex;
+        padding: 7px 55px;
+        flex-direction: row-reverse; 
+        gap: 6px;
+        span{
+            font-size: var(--f16);
+            font-family: "Grpahik Regular", sans-serif;
+            svg{
+                height: 12px;
+            }
+        }
+    }
+}
+.findMoreGrp{
+    padding-top: 25px;
+    border-top: 1px solid #DBDBDB;
+}

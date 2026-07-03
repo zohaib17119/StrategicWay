@@ -1,0 +1,60 @@
+.DirectChatUserProfileMainWrapper {
+    cursor: pointer;
+    border-right: 2px solid #DBDBDB;
+}
+
+.DirectChatUserInfoWrapper {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.DirectChatUserName {
+    font-size: var(--f16) !important;
+    font-family: "Grpahik Medium", sans-serif !important;
+    width: 170px;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    overflow: hidden;
+
+}
+
+.DirectChatUserStatus {
+    font-size: var(--f12) !important;
+    font-family: "Grpahik Medium", sans-serif !important;
+    color: var(--gray) !important;
+}
+
+.DirectChatUserInfo {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 2px;
+}
+
+.DirectChatUserStatusMain {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.DirectChatUserPresence {
+    margin-bottom: 6px;
+}
+
+.newMessages {
+    background-color: var(--yellow);
+    border-radius: 100%;
+    color: var(--white);
+    padding: 4px 8px;
+    font-size: var(--f10) !important;
+    font-family: "Grpahik Medium", sans-serif !important;
+
+}
+
+@media(max-width:768px){
+    .DirectChatUserInfoWrapper{
+        gap: 8px;
+    }
+}

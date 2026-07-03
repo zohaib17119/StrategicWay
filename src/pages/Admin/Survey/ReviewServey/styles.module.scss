@@ -1,0 +1,46 @@
+.TemplateListScroll{
+    max-height: 500px;
+    overflow-y: auto;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+.TemplateListScroll::-webkit-scrollbar-track
+{
+    -webkit-box-shadow: inset 0 0 6px rgba(0,0,0,0.3);
+    background-color: #F5F5F5;
+    border-radius: 10px;
+}
+
+.TemplateListScroll::-webkit-scrollbar
+{
+    width: 4px;
+    background-color: #F5F5F5;
+}
+
+.TemplateListScroll::-webkit-scrollbar-thumb
+{
+    background-color: var(--gray);
+    border-radius: 10px;
+}
+
+.surveyBtn{
+    margin-top: 10px;
+    Button{
+        width:100%;
+        height: 60px;
+    }
+}
+.cardboxshadowqa{
+    background-color: #ffffff;
+  box-shadow: 0px 3px 6px #dbdbdb;
+  padding: 10px 25px;
+  border-radius: 20px;
+  text-align: center;
+  margin: 10px;
+  min-width: 150px;
+}
+
+.singleTemplateList{
+    max-height: 65dvh;
+    overflow-y: auto;
+}

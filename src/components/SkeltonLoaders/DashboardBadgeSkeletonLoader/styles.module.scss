@@ -1,0 +1,20 @@
+
+.CountCardMainWrapper {
+  width: calc(25% - 246px);
+  height: 118px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all .5s ease-in-out;
+  display: flex;
+  align-items: center;
+  padding: 35px 20px;
+  margin: 0px 15px 0px 0px;
+  flex: 1 1 0%;
+ 
+}
+.CountCardMain {
+  display: flex;
+  width: 135.438px;
+  align-items: center;
+  gap: 20px;
+}

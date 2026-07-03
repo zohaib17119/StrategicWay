@@ -1,0 +1,26 @@
+.modalPlayDivMain {
+    border: 1px solid var(--gray);
+    padding: 20px;
+    border-radius: 10px;
+
+    .activePlayMain {
+        border: 3px solid var(--primary);
+        padding: 10px;
+        border-radius: 10px;
+
+        img {
+            width: 100%;
+            height: 140px;
+        }
+    }
+
+    .normalPlayMain{
+        border: 1px solid var(--gray);
+        padding: 10px 10px 30px;
+        border-radius: 6px;
+        img {
+            width: 100%;
+            height: 60px;
+        }
+    }
+}

@@ -1,0 +1,36 @@
+.alignTheDateWidgetsIcon{
+    display: flex;
+    flex-direction: row;
+    align-items: end;
+    justify-content: flex-end;
+  }
+  .alignTheDateWidgetsDate{
+    display: flex;
+    flex-direction: row;
+    align-items: end;
+    justify-content: flex-end;
+  
+  .dateInpMain{
+    display: flex;
+    max-width: 260px;
+    overflow: hidden;
+    text-align: center;
+    position: relative;
+    justify-content: space-between;
+      .dateFormateStart,
+      .dateFormateEnd{
+          border: none;
+          background-color: transparent;
+          appearance: none;
+          font-size: var(--f12);
+          color: var(--primary);
+          font-family: "Grpahik Regular", sans-serif;
+      }
+      .dateFormateEnd{
+        margin-right: 23px;
+      }
+      .dateFormateStart{
+        margin-right: 12px;
+      }
+    }
+  }

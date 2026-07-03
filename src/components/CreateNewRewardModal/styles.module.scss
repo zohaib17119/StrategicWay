@@ -1,0 +1,105 @@
+.userCreatePost {
+  padding: 20px 20px;
+  border-radius: 10px;
+}
+
+.primary {
+  background-color: var(--primary);
+}
+
+.secondary {
+  background-color: var(--secondary);
+}
+
+.createpostBtnsMain {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+.createpostBtns {
+  .selected_files_main{
+    display: flex;
+    gap: 10px;
+    .uploadedImg_view{
+     max-width: 100px;
+    }
+    svg{
+     color: var(--secondary);
+     cursor: pointer;
+    }
+  }
+  .fileUpload{
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--primary);
+    svg{
+      font-size: var(--f22);
+    }
+  }
+  input{
+    display: none;
+  }
+}
+
+.custom_width {
+  max-width: 850px;
+  border-radius: 2rem;
+
+  .rounded {
+    border-radius: 2rem;
+  }
+}
+
+.toggleParent {
+  padding-left: 0;
+  .selectUser{
+    padding-left: 14px;
+    padding-right: 0px; 
+  }
+  .selectPoint{
+    padding-left: 0;
+    padding-right: 0px;
+  }
+  .dropdown-toggle {
+    button {
+      margin-right: 0;
+    }
+  }
+
+  ::after {
+    display: none;
+  }
+}
+
+.rewardTextArea {
+  padding: 15px;
+  border: none;
+  background-color: var(--dull-white);
+}
+
+.rewardPoints{
+  display: flex;
+  padding: 10px 20px;
+  border: none;
+  background-color: var(--dull-white);
+  min-width: 250px;
+  border-radius: 50px;
+  justify-content: space-between;
+  input{
+    border: none;
+    background-color: transparent;
+    width: 100%;
+  }
+  p{
+    color: var(--gray);
+    font-size: var(--f18);
+    span{
+      font-size: var(--f18);
+      color: var(--primary);
+    }
+  }
+}

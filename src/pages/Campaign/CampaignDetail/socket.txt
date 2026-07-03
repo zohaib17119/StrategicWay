@@ -1,0 +1,70 @@
+import React, { Component } from 'react';
+import { Text } from 'react-native';
+import SocketManager from './SocketManager'; // Adjust the import path accordingly
+
+class MyComponent extends Component {
+  componentDidMount() {
+    const socketManager = SocketManager.getInstance();
+
+    // Listen for socket error events
+    socketManager.on('socketError', this.handleSocketError);
+  }
+
+  componentWillUnmount() {
+    const socketManager = SocketManager.getInstance();
+
+    // Remove the event listener to prevent memory leaks
+    socketManager.off('socketError', this.handleSocketError);
+  }
+
+  handleSocketError = (error) => {
+    // Handle socket errors here
+    console.error('Socket Error:', error);
+    // You can display a notification, update state, or take any other appropriate action.
+  }
+
+  render() {
+    return (
+      <Text>Hello, World!</Text>
+      // Your component's UI and logic
+    );
+  }
+}
+
+export default MyComponent;
+
+
+
+
+// SocketManager.js
+
+import EventEmitter from 'events';
+
+class SocketManager extends EventEmitter {
+  constructor() {
+    super();
+    this.socket = null;
+    this.setupSocket();
+  }
+
+  setupSocket() {
+    // Initialize and configure your socket connection here.
+    // This could be using libraries like Socket.io or WebSocket.
+    // Add event listeners for your socket events and handle errors.
+    // For example:
+    // this.socket.on('connect', () => {
+    // });
+    // this.socket.on('error', (error) => {
+    //   this.emit('socketError', error);
+    // });
+  }
+
+  static getInstance() {
+    if (!this.instance) {
+      this.instance = new SocketManager();
+    }
+    return this.instance;
+  }
+}
+
+export default SocketManager;

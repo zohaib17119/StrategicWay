@@ -1,0 +1,36 @@
+
+.CountCardMainWrapper {
+  width: calc(25% - 246px);
+  height: 118px;
+  border-radius: 10px;
+  cursor: pointer;
+  box-shadow: 0 0px 20px rgb(0 0 0 / 5%);
+  background-color: #ffffff;
+  transition: all .5s ease-in-out;
+  display: flex;
+  align-items: center;
+  padding: 35px 20px;
+  margin: 0px 15px 0px 0px;
+  flex: 1 1 0%;
+  &:hover {
+    background-color: #f2f2f1;
+  }
+}
+
+.CountCardMain {
+  display: flex;
+  width: 250px;
+  align-items: center;
+  gap: 20px;
+}
+@media (max-width: 1240px) {
+  .CountCardMainWrapper {
+    flex: 1 1 40%;
+    margin: 10px 10px 0px 0px;
+  }
+}
+@media (max-width: 991px) {
+  .CountCardMainWrapper {
+    flex: 1 1 100%;
+  }
+}

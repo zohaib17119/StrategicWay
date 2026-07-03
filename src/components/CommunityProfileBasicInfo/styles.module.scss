@@ -1,0 +1,135 @@
+.userProfileImg {
+  display: block;
+  position: relative;
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  border: 3px solid var(--primary);
+  button {
+    position: absolute;
+    bottom: 5px; 
+    right: -6px;
+  }
+  margin: auto;
+}
+
+.imgFull { 
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 100px;
+}
+
+.username {
+  font-size: var(--f25);
+  font-weight: 600;
+  color: var(--black);
+  margin-top: 10px;
+  font-family: "Grpahik Semibold", sans-serif;
+}
+
+.description {
+  font-size: var(--f15);
+}
+
+.userDesignation {
+  color: var(--gray);
+  font-size: var(--f18);
+}
+
+.openToText {
+  font-size: var(--f14);
+  color: var(--primary);
+}
+
+.userBasicInfo {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  width: 18%;
+}
+
+.userBasicInfoMPage {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  align-content: center;
+}
+
+
+
+// css for cropper
+
+$breakpoint-sm: 600px;
+.circleCrop {
+  overflow: hidden;
+  border-radius: 50%;
+  width: 100%;
+  height: 0;
+  padding-bottom: 100%; 
+  position: relative;
+}
+
+// .cropContainer img {
+.circleCrop img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.rectangle {
+  overflow: hidden;
+  width: 100%;
+  height: 0;
+  padding-bottom: 54%; 
+  position: relative;
+}
+
+// .cropContainer img {
+.rectangle img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+
+.cropButton {
+  flex-shrink: 0;
+  margin-left: 16px;
+}
+
+.controls {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+
+  @media (min-width: #{$breakpoint-sm}) {
+    flex-direction: row;
+    align-items: center;
+  }
+}
+
+.sliderContainer {
+  display: flex;
+  flex: 1;
+  align-items: center;
+}
+
+.sliderLabel {
+  @media (max-width: #{$breakpoint-sm}) {
+    min-width: 65px;
+  }
+}
+
+.slider {
+  padding: 22px 0px;
+  margin-left: 32px;
+
+  @media (min-width: #{$breakpoint-sm}) {
+    flex-direction: row;
+    align-items: center;
+    margin: 0 16px;
+  }
+}

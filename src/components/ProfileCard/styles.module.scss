@@ -1,0 +1,58 @@
+.profileCardMain {
+    overflow: hidden;
+
+    .profileCardImg {
+        position: relative;
+        text-align: center;
+        cursor: pointer;
+        img {
+            width: 100%;
+            overflow: hidden;
+            max-height: 110px;
+            object-fit: cover;
+            object-position: center;
+        }
+        .profileImgCircle{
+                position: absolute;
+                max-width: 70px;
+                margin: auto;
+                left: 0;
+                right: 0;
+                bottom: -35px;
+        }
+    }
+
+    .profileHeading {
+        text-align: center;
+        cursor: pointer;
+        h4{
+            padding: 0;
+        }
+        .designation {
+            color: var(--gray);
+        }
+
+        .status {
+            color: var(--primary);
+        }
+    }
+
+    .profileViewData {
+        padding: 25px 0;
+        border-top: 0.1px solid var(--gray);
+        border-bottom: 0.1px solid var(--gray);
+        margin: 25px auto;
+    }
+
+    .profileData {
+        display: flex;
+        justify-content: space-between;
+        p {
+            color: var(--grey);
+
+            span {
+                color: var(--primary);
+            }
+        }
+    }
+}

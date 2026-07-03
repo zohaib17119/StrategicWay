@@ -1,0 +1,53 @@
+.requestCard {
+  box-shadow: 3px 4px 21px -10px grey;
+  padding: 15px;
+  border-radius: 20px;
+  margin-bottom: 30px;
+}
+
+.requestCardActions {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.noticeText {
+  padding: 0;
+  color: gray;
+  font-size: var(--f18);
+}
+
+.acceptBtn {
+  font-size: var(--f20);
+}
+
+.ignoreRequestBtn {
+  color: red;
+}
+
+.memberInfo {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.memberRole {
+  color: gray;
+}
+
+.memberSeeking {
+  color: #ffb73b;
+}
+
+.memberImg {
+  height: 120px;
+  border-radius: 100px;
+}
+
+.viewMemberProfile {
+  color: #008fac;
+  font-weight: 500;
+}
+
+/*# sourceMappingURL=styles.module.css.map */

@@ -1,0 +1,30 @@
+.card {
+    display: flex;
+    flex-direction: column;
+    border: 2px solid #ccc;
+    border-radius: 8px;
+    padding: 16px;
+    cursor: pointer;
+    margin: 4px;
+    transition: border-color 0.3s;
+    
+    .checkbox {
+        display: flex;
+        justify-content: space-between;
+        input[type='checkbox'] {
+            accent-color: #ccc;
+        }
+    }
+    .content{
+        p{
+            text-align: start;
+        }
+    }
+}
+
+.selected {
+    border-color: var(--primary);
+    .checkbox input[type='checkbox'] {
+        accent-color: var(--primary);
+    }
+}

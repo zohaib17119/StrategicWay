@@ -1,0 +1,329 @@
+.fixedTheHeightOfTheComponent{
+    height: 86vh;
+    overflow: auto;
+}
+.interviewspace_main_wrapper {
+    width: 100%;
+    display: flex;
+  }
+  
+  .interviewer_question_section {
+    width: 100%;
+  }
+  
+  .interview_header {
+    width: 95%;
+    height: 70px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .interview_name {
+    width: 70%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+  }
+  
+  .interview_name h2 {
+    font-family: "Grpahik Medium", sans-serif;
+  }
+  
+  .interviewer {
+    width: 25%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+  }
+  
+  .interviewer1 {
+    height: 50px;
+    width: 50px;
+    margin-left: 5px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .interviewer2 {
+    height: 50px;
+    width: 50px;
+    margin-left: 5px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: lightgrey;
+  }
+  
+  .interview_end_btn {
+    width: 25%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .interview_end_btn button {
+    width: 150px;
+    height: 40px;
+    border-radius: 30px;
+    background-color: #bf161f;
+    color: white;
+    border: none;
+    font-family: "Grpahik Regular", sans-serif;
+  }
+  
+  .interview_question {
+    width: 95%;
+    height: 30px;
+    display: flex;
+    align-items: center;
+  }
+  
+  .interview_question span {
+    margin: 5px;
+    font-family: "Grpahik Regular", sans-serif;
+  }
+  
+  .interview_screen {
+    width: 95%;
+    height: 560px;
+  }
+  .interview_footer {
+    width: 95%;
+    display: flex;
+  }
+  
+  .notes {
+    width: 50%;
+    height: 200px;
+  }
+  
+  .notes_header {
+    width: 100%;
+    height: 25%;
+    display: flex;
+    align-items: center;
+  }
+  
+  .notes_header h3 {
+    font-family: "Grpahik Medium", sans-serif;
+  }
+  
+  .notes_input {
+    width: 90%;
+    height: 75%;
+  }
+  
+  .notes_input textarea {
+    width: 100%;
+    height: 100%;
+    padding: 10px;
+  }
+  
+  .notes_input textarea::-webkit-input-placeholder {
+    font-size: var(--f15);
+    font-family: "Grpahik Regular", sans-serif;
+    color: gray;
+  }
+  
+  .candidate_rating {
+    width: 50%;
+    height: 200px;
+  }
+  
+  .candidate_header {
+    width: 100%;
+    height: 25%;
+    display: flex;
+    align-items: center;
+  }
+  
+  .candidate_header h3 {
+    font-family: "Grpahik Medium", sans-serif;
+  }
+  .rating{
+    margin-left: 20px;
+  }
+  .rating  svg{
+    color: #f5ab30;
+    font-size: 26px;
+  }
+  .interviewnotesAlign{
+    display: flex;
+    align-items: center;
+  }
+  
+  .interviewTextArea textarea{
+    width: 100%;
+    padding: 10px;
+    border-radius: 10px;
+  }
+  
+  .interviewer_profile_section {
+    width: 35%;
+    display: flex;
+    justify-content: center;
+  }
+  
+  .interviewer1 .MuiAvatar-root {
+    width: 100% !important;
+    height: 100% !important;
+  }
+  @media (max-width: 1416px) {
+    .profile_tabs ul li {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: "Grpahik Regular", sans-serif;
+      padding: 0 10px;
+    }
+  }
+  .text-preview {
+    font-size: var(--f14);
+    font-family: "Grpahik Regular", sans-serif;
+  }
+  .avatar {
+    width: 60px !important;
+    height: 60px !important;
+  }
+  @media (max-width: 1470px) {
+    .interview_name h2 {
+      font-size: var(--f20) !important;
+      font-family: "Grpahik Medium", sans-serif;
+    }
+  
+    .notes_header h3 {
+      font-size: var(--f22) !important;
+      font-family: "Grpahik Medium", sans-serif;
+    }
+  
+    .candidate_header h3 {
+      font-size: var(--f22) !important;
+      font-family: "Grpahik Medium", sans-serif;
+    }
+  
+    .profile_user h3 {
+      margin: 0;
+      font-size: var(--f22) !important;
+    }
+  }
+  
+  @media (max-width: 1350px) {
+    .interviewer1 {
+      height: 40px;
+      width: 40px;
+      margin-left: 5px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+  
+    .interviewer2 {
+      height: 40px;
+      width: 40px;
+      margin-left: 5px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background-color: lightgrey;
+    }
+    .interview_end_btn button {
+      width: 140px;
+      height: 35px;
+      border-radius: 30px;
+      background-color: #bf161f;
+      color: white;
+      border: none;
+      font-size: var(--f15);
+      font-family: "Grpahik Regular", sans-serif;
+    }
+  }
+  
+  @media (max-width: 1297px) {
+    .profile_tabs ul li {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: "Grpahik Regular", sans-serif;
+      padding: 0 5px;
+    }
+  }
+  
+  @media (max-width: 1120px) {
+    .interview_name h2 {
+      font-size: var(--f20) !important;
+      font-family: "Grpahik Medium", sans-serif;
+    }
+  
+    .notes_header h3 {
+      font-size: var(--f20) !important;
+      font-family: "Grpahik Medium", sans-serif;
+    }
+  
+    .candidate_header h3 {
+      font-size: var(--f20) !important;
+      font-family: "Grpahik Medium", sans-serif;
+    }
+  
+    .profile_user h3 {
+      margin: 0;
+      font-size: var(--f18) !important;
+    }
+  }
+  
+  @media (max-width: 1178px) {
+    .profile_tabs ul li {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: "Grpahik Regular", sans-serif;
+      font-size: var(--f14);
+    }
+  }
+  
+  @media (max-width: 1097px) {
+    .profile_tabs ul li {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: "Grpahik Regular", sans-serif;
+      font-size: var(--f12);
+    }
+    .interviewer1 {
+      height: 35px;
+      width: 35px;
+      margin-left: 5px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .interviewer2 {
+      height: 35px;
+      width: 35px;
+      margin-left: 5px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background-color: lightgrey;
+    }
+    .interview_end_btn button {
+      width: 130px;
+      height: 30px;
+      border-radius: 30px;
+      background-color: #bf161f;
+      color: white;
+      border: none;
+      font-size: var(--f13);
+      font-family: "Grpahik Regular", sans-serif;
+    }
+  }
+  

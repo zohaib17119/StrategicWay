@@ -1,0 +1,404 @@
+.pdfImgBtnsMain {
+  button {
+    background-color: transparent;
+    border: none;
+    outline: none;
+    span {
+      opacity: 0;
+      transition: all 0.5s ease-in-out;
+    }
+    &:hover {
+      span {
+        opacity: 1;
+      }
+    }
+  }
+}
+.alignTheDateWidgets{
+  display: flex;
+  flex-direction: column;
+  align-items: end;
+}
+.AlignThecardsOfUSerDashboard{
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+}
+
+.recommendreward{
+  margin-top: 80px;
+}
+
+
+
+
+.gapAnalysisTable table th:first-child {
+  border: none;
+}
+.hmAnalysisTable table tr th {
+  font-size: var(--f16);
+}
+.hmAnalysisTable table th,
+.hmAnalysisTable table td {
+  min-width: 170px;
+}
+.gapAnalysisTable table th {
+  text-align: center;
+  padding: 10px 20px;
+  border: none;
+  font-weight: 400;
+}
+.gapAnalysisTable table th span {
+  display: block;
+}
+.bgBlue {
+  background-color: var(--primary);
+}
+.textWhite {
+  color: #fff;
+}
+.bgYellow {
+  background-color: #f5a41d;
+}
+.gapAnalysisTable table td {
+  padding: 10px 20px;
+  border: 1px solid #000;
+}
+.gapAnalysisTable table tbody tr:first-child td:first-child {
+  border-left: 0;
+}
+.gapAnalysisTable table tbody tr:first-child td {
+  border-top: 0;
+}
+.gapAnalysisNotifHead {
+  gap: 5px;
+}
+.gapAnalysisNotifHead .userSmallImg {
+  display: block;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  overflow: hidden;
+}
+.gapAnalysisNotifHead .userSmallImg img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.gapAnalysisNotifHead .f10Justnow {
+  font-size: var(--f11);
+  color: #929292;
+}
+.gapAnalysisNotifBody {
+  margin: 10px 0;
+}
+.gapAnalysisNotifBody p {
+  font-size: var(--f14);
+  color: #000000;
+  display: block;
+  width: 70%;
+}
+.hmGapAnalysisNotif .gapAnalysisNotifFoot {
+  margin-top: 30px;
+}
+.hmGapAnalysisNotif .gapAnalysisNotifFoot span {
+  color: #929292;
+  font-size: var(--f12);
+  font-family: "Grpahik regular", sans-serif;
+  margin-right: 7px;
+}
+.gapAnalysisNotifBody .iconBtn {
+  font-size: var(--f10);
+  font-family: "Grpahik Medium", sans-serif;
+  color: var(--primary);
+  padding: 0 !important;
+  outline: none;
+  border: none;
+}
+.gapAnalysisNotifFoot button.iconBtn {
+  padding: 0;
+  outline: none;
+  border: none;
+}
+.hmGapAnalysisNotif ul li {
+  padding: 15px 0;
+  border-bottom: 1px solid #e9e9e9;
+}
+.f16Graphik {
+  font-size: var(--f16);
+  font-family: "Grpahik Medium", sans-serif;
+  color: #191919;
+}
+.writeSomething .formGroup {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 43px 0 2px;
+  border-bottom: 1px solid #e9e9e9;
+}
+.writeSomething .formGroup input {
+  border: 0;
+  font-size: var(--f15);
+  font-family: "Grpahik light", sans-serif;
+  color: #929292;
+  padding-left: 0;
+  box-shadow: none;
+}
+.writeSomething .formGroup button {
+  background: none;
+  border: none;
+}
+.hmFollowers {
+  margin-right: 30px;
+}
+.hmFollowers h2,
+.addFollowers h2 {
+  font-size: var(--f16);
+  font-family: "Grpahik regular", sans-serif;
+}
+.addFollowers h2 img {
+  max-width: 16px;
+  max-height: 16px;
+  image-rendering: -webkit-optimize-contrast;
+}
+section.hmAnalytics {
+  padding-top: 40px;
+}
+
+.hmCourse video {
+  width: 100%;
+}
+
+
+
+.hmStatBox {
+  justify-content: center;
+  text-align: center;
+  border-radius: 15px;
+  padding: 16px;
+  margin-bottom: 10px;
+}
+
+
+section.mediaReview,
+.hmMediaCampaign {
+  padding-top: 100px;
+}
+.hmMediaRow {
+  margin-top: 30px;
+}
+.mediaVideo {
+  margin-top: 20px;
+}
+.mediaVideo video {
+  width: 100%;
+}
+.leaveComment {
+  max-width: 576px;
+  border: 1px solid #000;
+  border-radius: 12px;
+  padding: 20px;
+  margin: 30px auto 0;
+}
+.hmCommentProfile img {
+  margin-right: 15px;
+  max-width: 30px;
+  max-height: 30px;
+}
+.hmCommentProfile input {
+  border: 0;
+  font-size: var(--f15);
+  width: 100%;
+}
+.hmCommentBottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-left: 44px;
+  margin-top: 20px;
+}
+.timmer {
+  margin-right: 20px;
+}
+
+.timmer,
+.hmPrivacy {
+  background: #f8fbfe;
+  border: 0;
+  border-radius: 4px;
+  padding: 8px 15px;
+  color: #777e90;
+}
+.timmer svg,
+.hmPrivacy .dropdown svg {
+  font-size: var(--f17);
+}
+.timmer span,
+.hmPrivacy .dropdown button {
+  font-size: var(--f15);
+  margin: 0 5px;
+  font-family: "Grpahik light", sans-serif;
+  color: #000;
+  letter-spacing: 1px;
+  padding: 0;
+}
+.hmPrivacy .dropdown button svg {
+  padding-right: 4px;
+}
+.hmPrivacy button {
+  background: none;
+  border: none;
+}
+.hmPrivacy .dropdown button:after {
+  display: none;
+}
+.hmPrivacy .dropdown-item {
+  font-size: var(--f14);
+  font-family: "Grpahik light", sans-serif;
+}
+.hmPrivacy .dropdownItem:active {
+  background: var(--primary);
+}
+.hmPrivacy ul.dropdownMenu.show {
+  border-radius: 10px;
+}
+.sendComment svg {
+  margin-right: 8px;
+  cursor: pointer;
+}
+.sendComment svg path {
+  color: #929292;
+  transition: all 0.4s ease;
+}
+
+.sendComment svg path:hover {
+  color: #bd3d6b;
+}
+.sendComment img {
+  width: 16px;
+}
+.f16Graphik {
+  font-size: var(--f16);
+  font-family: "Grpahik Medium", sans-serif;
+  color: #191919;
+}
+.hmMediaNotif .gapAnalysisNotifBody p {
+  width: 100%;
+  font-size: var(--f14);
+  color: #000000;
+}
+.hmMediaNotif .gapAnalysisNotifBody h2 {
+  font-size: var(--f15);
+  margin-top: 8px;
+}
+.hmGapAnalysisNotif .gapAnalysisNotifFoot span {
+  color: #929292;
+  font-size: var(--f12);
+  font-family: "Grpahik regular", sans-serif;
+  margin-right: 7px;
+}
+.medCamRow {
+  margin-top: 40px;
+}
+.mediaCm1 > img {
+  margin-bottom: 40px;
+}
+.colorCode {
+  margin-bottom: 15px;
+}
+.colorCode span {
+  display: inline-block;
+  width: 45px;
+  height: 45px;
+  border-radius: 15px;
+  margin-right: 20px;
+  border: 1px solid #707070;
+  cursor: pointer;
+}
+.colorCode .blackBg {
+  background-color: #111111;
+}
+.colorCode h3 {
+  font-size: var(--f15);
+  font-family: "Grpahik regular", sans-serif;
+  color: #111111;
+  margin: 0;
+}
+.colorCode .redBg {
+  background-color: #e31937;
+}
+.colorCode .blueBg {
+  background-color: #144178;
+}
+.colorCode .grayBg {
+  background-color: #d5d5d5;
+}
+.colorCode .whiteBg {
+  background-color: #fff;
+}
+.medCamSlider .swiper-slide div img {
+  width: 100% !important;
+  background-color: rebeccapurple;
+}
+section.posSec {
+  padding: 50px 0;
+}
+section.posSec .swiper-slide img {
+  width: 100% !important;
+  display: block;
+  position: relative;
+}
+
+ //Performance Goals Date
+
+
+
+//Admin Tasks
+
+
+
+
+/// QAMBAR CSS REWARDS CARDS 
+
+.rewardsImgCards{
+  width: 100%;
+  height: 120px;
+  border-radius: 10px;
+  img{
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+}
+.analyticsGraphMain{
+  display: block;
+  width: 95%;
+  margin: 0 auto;
+}
+
+@media (max-width: 1400px) {
+  .AlignThecardsOfUSerDashboard{
+    margin-top: 20px;
+    flex-direction: row;
+    gap: 10px;
+  }
+  .increaseTheWidthOfCards{
+    gap: 20px;
+    width: 100%;
+    .width50Percent{
+      width: 50%;
+    }
+  }
+  
+}
+@media (max-width: 780px) {
+
+  .AlignThecardsOfUSerDashboard{
+    flex-direction: column;
+  }
+  .increaseTheWidthOfCards{
+    .width50Percent{
+      width: 100%;
+    }
+  }
+}

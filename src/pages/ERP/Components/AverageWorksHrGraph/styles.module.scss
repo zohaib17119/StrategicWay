@@ -1,0 +1,35 @@
+//  QAMBAR SCSS ADMIN HOME STARTS 10feb23
+
+
+.scorecardGraphBox {
+    height: 100%;
+    border-radius: 20px;
+    box-shadow: 0 0px 20px rgb(0 0 0 / 5%);
+    padding: 40px 25px 0 25px !important;
+    width: 100%;
+    position: relative;
+  
+    .scorecardContent {
+      width: 90%;
+  
+      .scorecardFilterSelecter {
+        display: flex;
+        align-items: center;
+        justify-content: flex-start;
+      }
+    }
+  
+    .enlargeIcon {
+      position: absolute;
+      top: 30px;
+      right: 30px;
+      color: var(--gray);
+      cursor: pointer;
+    }
+  }
+  
+  @media (max-width: 1160px) {
+    .scorecardFilterSelecter {
+      justify-content: center !important;
+    }
+  }

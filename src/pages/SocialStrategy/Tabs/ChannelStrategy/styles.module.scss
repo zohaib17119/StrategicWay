@@ -1,0 +1,50 @@
+.MainHeading {
+    font-size: var(--f24);
+    color: var(--black);
+    font-family: 'Grpahik Medium', sans-serif;
+    margin: 10px 0px;
+}
+
+.channelCardBoxMain {
+    min-width: 300px;
+    width: 31%;
+}
+
+@media (max-width: 1100px) {
+    .channelCardBoxMain {
+        min-width: 280px;
+        width: 47%;
+    }
+}
+
+@media (max-width: 768px) {
+    .MainHeading {
+        font-size: var(--f20);
+    }
+    .channelCardBoxMain {
+        min-width: 260px;
+        width: 47%;
+    }
+}
+
+@media (max-width: 576px) {
+    .MainHeading {
+        font-size: var(--f18);
+    }
+    .channelCardBoxMain {
+        min-width: unset;
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .MainHeading {
+        font-size: var(--f16);
+    }
+}
+
+@media (max-width: 300px) {
+    .MainHeading {
+        font-size: var(--f14);
+    }
+}

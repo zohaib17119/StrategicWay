@@ -1,0 +1,4 @@
+export const WORKSPACE_TYPES = {
+    MATCHUP: 'MATCHUP',
+    WORKSPACE: 'WORKSPACE',
+}

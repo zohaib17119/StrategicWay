@@ -1,0 +1,47 @@
+.leftBtnsMain{
+    max-width: 260px;
+    
+}
+.certificateMain{
+    position: relative;
+    padding-left: 60px;
+    &::before{
+        content: '';
+        width: 1px;
+        height: calc(100% + 200px);
+        background: #9292926b;
+        position: absolute;
+        top: 0;
+        left: 0;
+    }
+}
+
+.PostCertificateMain{
+    .postHeader{
+        border-bottom: 2px solid #9292926b;
+        .iconCross{
+            cursor: pointer;
+            svg{
+                color: #9292926b;
+                &:hover{
+                    color: #000;
+                }
+            }
+        }
+    }
+    .postFooter{
+        margin-top: 20px;
+        border-top: 2px solid #9292926b;
+    }
+    textarea{
+        resize: none;
+        height: 50px;
+        width: 100%;
+        border: none;
+        outline: none;
+        line-height: 1;
+        &::-webkit-scrollbar{
+            display: none;
+        }
+    }
+}

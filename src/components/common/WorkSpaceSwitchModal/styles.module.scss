@@ -1,0 +1,22 @@
+.deleteModalMain{
+    text-align: center;
+    color: var(--black);
+    .modalIcon{
+        width: 130px;
+        height: 170px;
+        margin: 0 auto 10px;
+        img{
+            width: 100%;
+            height: 100%;
+        }
+    }
+    .moduleTitle{
+        margin: 10px 0;
+    }
+    .warning{
+        margin: 20px 0;
+    }
+    button{
+        margin: 20px 0;
+    }
+}

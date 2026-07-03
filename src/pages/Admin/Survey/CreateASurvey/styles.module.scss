@@ -1,0 +1,69 @@
+.TemplateListScroll {
+    max-height: 800px;
+    overflow-y: auto;
+    margin: 20px auto;
+}
+
+.TemplateListScroll::-webkit-scrollbar-track {
+    -webkit-box-shadow: inset 0 0 6px rgba(0, 0, 0, 0.3);
+    background-color: #F5F5F5;
+    border-radius: 10px;
+}
+
+.TemplateListScroll::-webkit-scrollbar {
+    width: 4px;
+    background-color: #F5F5F5;
+}
+
+.TemplateListScroll::-webkit-scrollbar-thumb {
+    background-color: var(--gray);
+    border-radius: 10px;
+}
+
+.surveyBtn {
+    Button {
+        width: 316px;
+        height: 60px;
+    }
+    .surveyAddBtn{
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        color: var(--white);
+        border-radius: 50px;
+        text-align: center;
+        transition: all 0.5s ease-in-out;
+        font-family: "Grpahik Medium", sans-serif;
+    }
+}
+.sendSurveyRadio > div > label{
+        font-size: var(--f24)!important;
+        font-weight: 600;
+        line-height: 1.3;
+        margin-bottom: 12px;
+        font-family: "Grpahik Semibold", sans-serif;
+}
+.sendSurveyRadioWidth{
+    width: 400px;
+}
+.nameServeyInput {
+    label {
+        font-size: var(--f24);
+        font-family: "Grpahik Medium", sans-serif !important;
+        line-height: 0;
+    }
+
+    input {
+        font-size: var(--f16);
+        border-radius: 0;
+        border: none;
+        padding: 5px 0px 5px 0px;
+        border-bottom: 1px solid #00000042;
+    }
+}
+
+.sendSurveyRadio {
+    .selectUser {
+        margin-top: 10px;
+    }
+}

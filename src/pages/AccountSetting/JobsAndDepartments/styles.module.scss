@@ -1,0 +1,35 @@
+.listMain li:not(:last-of-type){
+    border-bottom: 2px solid var(--white-ef);
+}
+
+
+
+.userAndPerm_tab {
+    border: none;
+
+    li {
+        position: relative;
+
+        button {
+            border: none !important;
+            padding: 0 30px;
+            margin: 0;
+        }
+    }
+
+    li:first-child {
+        button {
+            padding-left: 0;
+        }
+
+        &::before {
+            content: '';
+            width: 1px;
+            height: 90%;
+            background-color: var(--gray);
+            position: absolute;
+            top: 5%;
+            right: 0;
+        }
+    }
+}

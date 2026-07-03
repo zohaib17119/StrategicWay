@@ -1,0 +1,115 @@
+.profileHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 24px 0;
+  gap: 24px;
+  flex-wrap: wrap;
+
+  .profileInfo {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+
+    .avatar {
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      overflow: hidden;
+      flex-shrink: 0;
+
+      img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+    }
+
+    .userDetails {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+
+      .userName {
+        font-size: 24px;
+        font-weight: 700;
+        margin: 0;
+        color: #1a1a1a;
+      }
+
+      .userRole {
+        font-size: 14px;
+        color: #666;
+        margin: 0;
+      }
+
+      .userStatus {
+        font-size: 14px;
+        color: #f5a623;
+        font-weight: 500;
+      }
+    }
+  }
+
+  .actionButtons {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    flex-wrap: wrap;
+
+    button {
+      padding: 10px 20px;
+      border-radius: 8px;
+      font-size: 14px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      border: none;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      white-space: nowrap;
+
+      &:hover {
+        opacity: 0.9;
+      }
+    }
+
+    .primaryBtn {
+      background: #f5a623;
+      color: #fff;
+    }
+
+    .secondaryBtn {
+      background: #34495e;
+      color: #fff;
+    }
+
+    .tertiaryBtn {
+      background: #17a2b8;
+      color: #fff;
+    }
+
+    .dropdownBtn {
+      background: #fff;
+      color: #1a1a1a;
+      border: 1px solid #e0e0e0;
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  .profileHeader {
+    flex-direction: column;
+    align-items: flex-start;
+
+    .actionButtons {
+      width: 100%;
+      
+      button {
+        flex: 1;
+        min-width: 120px;
+      }
+    }
+  }
+}

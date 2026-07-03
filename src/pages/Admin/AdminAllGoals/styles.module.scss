@@ -1,0 +1,101 @@
+.tabsNav {
+  margin: 5px 0;
+  border: 2px solid #efefef;
+  padding: 10px 0 0px;
+  border-left: 0;
+  border-right: 0;
+
+  .tab_button {
+    color: var(--black);
+    font-size: var(--f20);
+    cursor: pointer;
+    padding: 0 10px;
+    font-family: "Grpahik Regular", sans-serif;
+  }
+}
+
+.topBtns {
+  align-items: center;
+  justify-content: end;
+}
+
+.AllGoalstabsNav {
+  border-top: 0;
+}
+
+.paginationWrapperGoal {
+  position: fixed;
+  width: 100%;
+  right: 0;
+  bottom: 0;
+  height: 85px;
+  background: white;
+  z-index: 9;
+  div{
+    justify-content: end;
+  }
+}
+
+@media (max-width: 1400px) {
+  .topBtns {
+    align-items: start;
+    justify-content: start;
+  }
+
+}
+
+@media(max-width:1280px) {
+  .tabsNav {
+    .tab_button {
+      padding: 5px 10px;
+    }
+  }
+}
+
+@media(max-width:980px) {
+  .tabsNav {
+    .tab_button {
+      padding: 5px;
+    }
+  }
+}
+
+@media(max-width:760px) {
+  .paginationWrapperGoal {
+    bottom: 50px;
+  }
+}
+@media(max-width:568px) {
+  .paginationWrapperGoal {
+
+    bottom: 45px;
+   div{
+    justify-content: center;
+   }
+  }
+  .scrollableHeightAdminAllGoals {
+    max-height: calc(100vh - 350px) !important;
+  }
+ .paginationStyles {
+    justify-content: center !important;
+
+    button{
+      padding: 0 ;
+      min-width: 2rem;
+      height: 1.5rem;
+      font-size: 0.75rem;
+    }
+  }
+}
+@media(max-width:680px) {
+  .tabsNav {
+    ul {
+      flex-wrap: nowrap;
+      overflow-x: auto;
+    }
+
+    .tab_button {
+      width: 115px;
+    }
+  }
+}

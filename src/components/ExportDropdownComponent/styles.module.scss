@@ -1,0 +1,65 @@
+.DropdownMainWrapper {
+    position: relative;
+    cursor: pointer;
+    margin: 10px 0px;
+    background-color: white;
+    font-size: var(--f16);
+
+
+}
+
+.DropdownMain {
+    height: 45px;
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    border: 1px solid var(--black);
+    font-family: "Grpahik Regular", sans-serif;
+    background-color: transparent;
+    color: var(--black);
+    border-radius: 23px;
+    align-items: center;
+    padding: 10px;
+}
+
+.DropdownMenuMain {
+    border-radius: 0 0 23px 23px;
+    width: 100%;
+    z-index: 1;
+    border-bottom: 1px solid var(--black);
+    border-right: 1px solid var(--black);
+    border-left: 1px solid var(--black);
+    top: 26.7px;
+    position: absolute;
+    padding: 10px 0px;
+    font-family: "Grpahik Regular", sans-serif;
+    background-color: white;
+}
+
+.DropdownMenuName {
+    padding: 0px 10px;
+    display: flex;
+    justify-content: space-between;
+
+    @keyframes spin {
+        from {
+            transform: rotate(0deg);
+        }
+
+        to {
+            transform: rotate(360deg);
+        }
+    }
+
+    .spinner {
+        display: inline-block;
+        animation: spin infinite linear 2000ms;
+    }
+
+}
+
+.DropdownMenuName:hover {
+    padding: 0px 10px;
+
+    background-color: #e9ecef;
+}

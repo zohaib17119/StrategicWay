@@ -1,0 +1,15 @@
+.surveyQuestions{
+    display: block;
+    width: 100%;
+    max-height: 100vh;
+    overflow-y: scroll;
+}
+.businessInfo_AuthLayout{
+    display: flex;
+    height: 100vh;
+    align-items: center;
+    justify-content: center;
+    >div{
+        max-width: 800px;
+    }
+}

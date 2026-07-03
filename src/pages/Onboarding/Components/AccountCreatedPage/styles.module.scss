@@ -1,0 +1,41 @@
+.dFlexRow {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+}
+
+.signUpMain {
+  flex-direction: column;
+  max-width: 500px;
+  margin: 0 auto;
+  text-align: center;
+  .w100 {
+    width: 100%;
+  }
+  video{
+    width: 100%;
+  }
+  .signUpForm {
+    padding-top: 50px;
+    > div {
+      display: block;
+      position: relative;
+      margin: 5px auto;
+    }
+    h4{
+      text-align: start;
+    }
+  }
+}
+
+@media (max-width: 1600px) {
+  .signUpMain {
+    padding: 20px;
+    
+    video{
+      height: 180px;
+      width: 75%;
+      margin: 10px auto;
+    }
+  }
+}

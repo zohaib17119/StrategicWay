@@ -1,0 +1,10 @@
+.AddRecipient{
+    display: flex;
+    flex-wrap: wrap;
+}
+.width_1000{
+    max-width: 1000px;
+    .modalContent{
+        border-radius: 30px;
+    }
+}

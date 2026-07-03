@@ -1,0 +1,75 @@
+.container {
+    background: #fff;
+    padding: 40px;
+    width: 95%;
+    margin: 0 auto;
+  }
+  
+  .playersList {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  
+  .playerCard {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px;
+    border-bottom: 1px solid var(--silver);
+    transition: box-shadow 0.3s;
+    
+    &:hover {
+      border-radius: 8px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+    }
+  }
+  
+  .playerInfo {
+    display: flex;
+    align-items: center;
+    .MyPlayerAvatar{
+      position: relative;
+      .playerStar{
+          position: absolute;
+          bottom: -5px;
+          right: 0px;
+          font-size: var(--f24);
+          color: var(--yellow);
+      }
+    }
+    .details{
+        margin-left: 15px;
+    }
+  }
+  
+  .stats {
+    display: flex;
+    gap: 12px;
+    
+    .stat {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      border-radius: 10px;
+      padding: 10px 10px 10px 10px;
+      height: 60px;
+      width: 60px;
+      border: 1px solid var(--gray);
+    }
+  }
+  
+  /* Responsive styles */
+  @media (max-width: 600px) {
+    .playerCard {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+    
+    .stats {
+      justify-content: space-around;
+      width: 100%;
+      margin-top: 8px;
+    }
+  }
+  

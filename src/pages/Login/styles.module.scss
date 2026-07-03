@@ -1,0 +1,279 @@
+.loginInps_main {
+    p {
+        text-align: left;
+        padding: 2px 15px;
+    }
+}
+.loginInps {
+    display: flex !important;
+    align-items: center !important;
+    gap: 10px;
+    p {
+        text-align: left;
+        padding: 2px 15px;
+        white-space: nowrap;
+    }
+    input{
+      width: 340px;
+    }
+  }
+
+.dFlexRow{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+
+.signUpMain{
+    flex-direction: column;
+    min-height: 100vh;
+    max-width: 500px;
+    margin: 0 auto;
+    text-align: center;
+    .w100{
+        width: 100%;
+    }
+    .socialIcons{
+        gap: 20px;
+        margin: 30px 0;
+        button{
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            background: var(--white);
+            color: var(--white);
+            box-shadow: 0 0.365vw 0.625vw 0.104vw rgb(0 0 0 / 7%);
+            transition: 0.3s ease-in-out;
+        }
+        button:hover {
+            opacity: 0.7;
+        }
+        button:first-child{
+            img{
+                max-width: 60%;
+            }
+        }
+        button:nth-child(2){
+            background: #3B5998;
+        }
+        button:last-child{
+            background: #55ACEE;
+        }
+    }
+    .signUpForm{
+        padding-top: 50px;
+        >div{
+            display: block;
+            position: relative;
+            margin: 5px auto;
+        }
+        .rememText{
+            font-size: var(--f16);
+            color: var(--gray45);
+            margin: 15px 0;
+            cursor: pointer;
+            span{
+                padding-left: 10px;
+            }
+        }
+        .accountProcesses{
+            display: flex;
+            justify-content: space-between;
+            font-size: var(--f16);
+            color: var(--gray45);
+            margin: 15px 0;
+            cursor: pointer;
+        }
+    }
+    .loginForm{
+        padding-top: 180px;
+        padding-bottom: 100px;
+        >div{
+            display: block;
+            position: relative;
+            margin: 5px auto;
+        }
+        
+        .rememText{
+            font-size: var(--f16);
+            color: var(--gray45);
+            margin: 15px 0;
+            cursor: pointer;
+            span{
+                padding-left: 10px;
+            }
+        }
+        .accountProcesses{
+            display: flex;
+            justify-content: space-between;
+            font-size: var(--f16);
+            color: var(--gray45);
+            margin: 15px 0;
+            cursor: pointer;
+        }
+    }
+}
+
+.customCheckbox {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: 8px;
+    width: 36px;
+    height: 20px;
+    position: relative;
+    flex-shrink: 0;
+}
+
+.rememberMe {
+    opacity: 0;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 999;
+    cursor: pointer;
+}
+
+.privacyTermsSection {
+    position: sticky;
+    bottom: 110px;
+    top: 85%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+}
+
+.dot {
+    display: inline-block;
+    width: 6px;
+    height: 6px;
+    background-color: var(--gray);
+    margin: 0 8px;
+    border-radius: 50%;
+}
+
+.privacyLink,
+.termsLink {
+    color: var(--black);
+    font-size: var(--f15);
+    margin-bottom: 10px;
+    text-decoration: none;
+    font-family: "Grpahik Semibold", sans-serif;
+    &:hover {
+      color: var(--primary);
+    }
+}
+
+label.rememberCustom {
+    height: 20px;
+    width: 36px;
+    background-color: var(--gray);
+    position: relative;
+    border-radius: 20px;
+    transition: 0.3s ease-in-out;
+    cursor: pointer;
+    display: block;
+}
+
+label.rememberCustom:after {
+    content: '';
+    position: absolute;
+    width: 14px;
+    height: 14px;
+    background: var(--white);
+    top: 50%;
+    transform: translateY(-50%);
+    left: 3px;
+    border-radius: 50%;
+    transition: 0.3s ease-in-out;
+}
+
+.rememberMe:checked~label.rememberCustom:after {
+    background: var(--white);
+    left: 19px;
+}
+
+.rememberMe:checked~label.rememberCustom{
+    background: var(--primary);
+}
+
+
+@media (max-width: 1100px) {
+    .signUpMain{
+        padding: 20px;
+    }
+}
+
+@media (max-width: 768px) {
+    .signUpMain {
+        .loginForm {
+            padding-top: 80px;
+            padding-bottom: 50px;
+        }
+        
+        .signUpForm {
+            padding-top: 30px;
+        }
+    }
+    
+    .loginInps {
+        flex-direction: column !important;
+        align-items: flex-start !important;
+        gap: 5px !important;
+        
+        input {
+            width: 100% !important;
+        }
+        
+        p {
+            padding: 2px 15px !important;
+            font-size: 16px !important;
+        }
+    }
+}
+
+@media (max-width: 480px) {
+    .signUpMain {
+        padding: 15px;
+        
+        .loginForm, .signUpForm {
+            padding-top: 40px;
+        }
+    }
+    
+    .privacyTermsSection {
+        position: relative;
+        bottom: auto;
+        top: auto;
+        margin-top: 40px;
+        align-items: center;
+    }
+    
+    // Slightly smaller for very small screens
+    .customCheckbox {
+        width: 32px;
+        height: 18px;
+        margin-left: 6px;
+    }
+    
+    label.rememberCustom {
+        height: 18px;
+        width: 32px;
+        border-radius: 18px;
+    }
+    
+    label.rememberCustom:after {
+        width: 12px;
+        height: 12px;
+        left: 3px;
+    }
+    
+    .rememberMe:checked~label.rememberCustom:after {
+        left: 17px;
+    }
+}

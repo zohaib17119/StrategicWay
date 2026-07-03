@@ -1,0 +1,39 @@
+.toggle {
+  display: flex;
+  align-items: center;
+  margin: 20px 0;
+
+  input[type='checkbox'] {
+    margin-right: 10px;
+    transform: scale(1.2);
+    width: 18px;
+    height: 16px;
+    position: relative;
+    appearance: none;
+    border: 2px solid var(--gray);
+    border-radius: 2px;
+    min-height: 0px !important;
+    padding: 0px !important;
+    cursor: pointer;
+
+    &:checked {
+      background-color: var(--primary);
+      border: 2px solid var(--primary);
+    }
+
+    &::after {
+      content: '✔';
+      position: absolute;
+      top: 55%;
+      left: 50%;
+      transform: translate(-50%, -50%) scale(1);
+      font-size: 16px;
+      color: #fff;
+      display: none;
+    }
+
+    &:checked::after {
+      display: block;
+    }
+  }
+}

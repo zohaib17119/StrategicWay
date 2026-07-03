@@ -1,0 +1,37 @@
+.createCallBtn{
+  button{
+      padding: 6px 40px !important;
+  }
+}
+.ScollableDiv {
+  padding: 0 18px 50px 0;
+  display: flex;
+  justify-content: space-between;
+  overflow-x: scroll;
+  scrollbar-width: 100;
+
+  .table {
+      table-layout: fixed; // Fix column widths
+      width: 100%; // Make the table take the full width of the container
+    }
+    .table th, 
+    .table td {
+      padding: 10px;
+    }
+    .alignLeft {
+      text-align: left; // Align the "Date" column to the left
+      width: 15%; // Wider for "Date" column
+    }
+    
+    .table th:nth-child(2), 
+    .table td:nth-child(2) {
+      text-align: center; // Center align "Duration"
+      width: 30%; // Fixed width for "Duration"
+    }
+    
+    .table th:nth-child(3), 
+    .table td:nth-child(3) {
+      width: 25%; // Fixed width for "Recording"
+    }
+    
+}

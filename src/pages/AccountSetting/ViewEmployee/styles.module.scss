@@ -1,0 +1,10 @@
+.editEmployeeMain{
+    justify-content: space-between;
+    .employeeDetails{
+        width: calc(100% - 150px);
+        .fieldRow{
+            border-bottom: 2px solid var(--white-ae);
+            padding: 20px 0;
+        }
+    }
+}

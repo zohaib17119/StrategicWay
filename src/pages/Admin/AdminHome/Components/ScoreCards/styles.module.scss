@@ -1,0 +1,75 @@
+//  QAMBAR SCSS ADMIN HOME STARTS 10feb23
+
+
+.scorecardGraphBox {
+  height: 100%;
+  border-radius: 20px;
+  box-shadow: 0 0px 20px rgb(0 0 0 / 5%);
+  padding: 40px 25px;
+  width: 100%;
+  position: relative;
+
+     @media (max-width:568px) {
+      padding: 30px 10px;
+    }
+.discContent{
+  width: 100% !important;
+}
+  .scorecardContent {
+    width: 90%;
+    @media (max-width:568px) {
+      width: 100%;
+    }
+
+    .scorecardFilterSelecter {
+      display: flex;
+      align-items: center;
+      justify-content: flex-start;
+      width: 35%;
+    }
+  }
+
+  .enlargeIcon {
+    position: absolute;
+    top: 30px;
+    right: 30px;
+    color: var(--gray);
+    cursor: pointer;
+  }
+}
+
+@media (max-width: 1160px) {
+  .scorecardFilterSelecter {
+    justify-content: center !important;
+  }
+}
+.scorecardFilterSelecter{
+  input{
+    width: 48%;
+    height: 40px;
+    border-radius: 10px;
+    padding: 0 20px;
+    border: 1px solid var(--gray);
+    background-color: var(--white);
+    color: var(--black);
+    font-size: 14px;
+    font-weight: 500;
+    margin-right: 20px;
+    &:focus {
+      outline: none;
+      border-color: var(--primary);
+      box-shadow: 0 0 0 2px rgba(0, 123, 255, 0.25);
+    }
+    &::placeholder {
+      color: var(--gray);
+    }
+  }
+}
+
+@media (max-width:375px) {
+  .cultureCardHeading{
+    h4{
+      font-size: 14px !important; 
+    }
+  }
+}

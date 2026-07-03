@@ -1,0 +1,33 @@
+.custom-item--active {
+    background-color: var(--primary);
+    color: var(--white)
+}
+
+@media (max-width:568px) {
+   .Naver{
+     button {
+        font-size: 0.6rem !important;
+        height: 1.9rem !important;
+        margin-left: .2rem !important;
+        margin-right: .2rem !important;
+        min-width: 2rem !important;
+        padding-left: .3rem !important;
+        padding-right: .3rem !important;
+    }
+   }
+}
+
+@media (max-width:340px) {
+    .Naver {
+        button {
+            font-size: 0.5rem !important;
+            height: 1.5rem !important;
+            margin-left: .2rem !important;
+            margin-right: .2rem !important;
+            min-width: 1.5rem !important;
+            padding-left: .3rem !important;
+            padding-right: .3rem !important;
+        }
+    }
+
+}

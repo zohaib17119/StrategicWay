@@ -1,0 +1,115 @@
+.ProspectCardMain {
+  border-radius: 17px;
+  box-shadow: 0px 3px 6px #efefef;
+  padding: 20px;
+  margin: 20px 0px 20px 0px;
+  width: 100%;
+
+}
+
+.CompanyDetailMainWrapper {
+  display: flex;
+  width: 100%;
+  gap: 15px;
+}
+
+.CompanyName {
+  font-size: var(--f20);
+  font-family: "Grpahik Medium", sans-serif;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  white-space: nowrap;
+  width: 150px;
+}
+
+.CompanyField {
+  font-size: var(--f16);
+  font-family: "Grpahik Regular", sans-serif;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  white-space: nowrap;
+  width: 150px;
+}
+
+.HashTagMain {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+
+.FunctionHeading {
+  color: var(--primary);
+  margin-bottom: 10px !important;
+}
+
+.HashTag {
+  font-size: var(--f16);
+  font-family: "Grpahik Regular", sans-serif;
+}
+
+.HashTagCount {
+  font-size: var(--f16);
+  font-family: "Grpahik Medium", sans-serif;
+}
+
+.LocationMain {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+
+}
+
+.CompanyImage {
+  img {
+    border-radius: 50%;
+    max-width: 45px;
+    max-height: 45px;
+    width: 45px;
+    height: 45px;
+    object-fit: contain;
+  }
+}
+
+.LocationHeading {
+  font-size: var(--f16);
+  font-family: "Grpahik Regular", sans-serif;
+}
+
+.LocationAddress {
+  font-size: var(--f16);
+  font-family: "Grpahik Medium", sans-serif;
+}
+
+.ButtonMainWrapper {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 10px;
+
+}
+
+.ContactsIconsMain {
+  display: flex;
+  align-items: center;
+}
+
+.EmailIconMain {
+  width: 27px;
+  height: 27px;
+  cursor: pointer;
+}
+
+.PhoneIconMain {
+  width: 27px;
+  height: 27px;
+  cursor: pointer;
+}
+
+.LinkedinIconMain {
+  width: 27px;
+  height: 27px;
+  cursor: pointer;
+}

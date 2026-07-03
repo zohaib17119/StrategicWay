@@ -1,0 +1,133 @@
+:root {
+    --asideLeft-width: 120px;
+    --asideRight-width: 260px;
+    --aside-width: 380px;
+    --maintop-nav-height: 270px;
+}
+
+.asideMain {
+    display: flex;
+    flex-direction: row;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+}
+
+.mainAuthLayout {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    max-width: 100%;
+    overflow: hidden;
+
+    .authLayoutChildrens {
+        display: block;
+        width: 50%;
+        background-color: #fff;
+    }
+}
+
+.mainWrapperqa {
+    display: flex;
+    justify-content: space-between;
+}
+
+.sidebar {
+    display: flex;
+    flex-direction: row;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 999;
+}
+
+.mainContent {
+    display: block;
+    width: 100%;
+}
+
+.headerWrapper {
+    display: block;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    right: 0;
+    padding: 0px 100px 30px 50px;
+    background: #fff;
+    z-index: 99;
+}
+
+.Task_headerWrapper {
+    display: block;
+    position: fixed;
+    width: calc(100% - var(--aside-width));
+    top: 0;
+    right: 0;
+    padding: 10px 100px 20px 50px;
+    background: #fff;
+    z-index: 99;
+}
+
+.goal_headerWrapper {
+    display: block;
+    position: fixed;
+    height: 100px;
+    width: calc(100% - var(--aside-width));
+    top: 0;
+    right: 0;
+    padding: 30px 100px 30px 50px;
+    background: #fff;
+    z-index: 99;
+}
+
+.pagesInnerContent {
+    padding-top: var(--maintop-nav-height);
+}
+
+.goal_pagesInnerContent {
+    padding-top: 80px
+}
+
+.settingMainContent {
+    margin-left: 0;
+    width: 97%;
+    padding: 0;
+}
+
+.settingHeaderWrapper {
+    display: block;
+}
+
+@media(max-width:1700px) {
+    :root {
+        --asideLeft-width: 100px; 
+    }
+    // .settingMainContent {
+    // .settingHeaderWrapper {
+}
+@media(max-width:1280px) {
+    // .mainContent {
+    .settingHeaderWrapper {
+        padding: 15px 100px 15px 50px;
+        
+    }
+}
+
+@media(max-width:991px) {
+    .mainContent {
+        padding: 30px 40px 30px 40px;
+    }
+    .settingHeaderWrapper {
+        padding: 15px 40px 5px 40px;
+        
+    }
+    .mainAuthLayout {
+    
+        .authLayoutChildrens {
+            width: 100%;
+        }
+    }
+}
+

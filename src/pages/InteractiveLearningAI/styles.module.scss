@@ -1,0 +1,994 @@
+:root {
+  --learning-ai-overlay-surface: rgba(12, 12, 16, 0.94);
+  --learning-ai-progress-surface: rgba(10, 16, 34, 0.92);
+  --learning-ai-progress-border: rgba(255, 255, 255, 0.1);
+  --learning-ai-progress-text: rgba(255, 255, 255, 0.95);
+  --learning-ai-progress-muted: rgba(255, 255, 255, 0.6);
+  --learning-ai-progress-badge-passed: #27ae60;
+  --learning-ai-progress-badge-inprogress: #f1c40f;
+  --learning-ai-progress-badge-locked: #7f8fa6;
+}
+
+.InteractiveAvatarMainWrapper {
+  width: 100%;
+  padding: 0px;
+}
+
+.CourseHeading {
+  color: var(--primary);
+  font-size: var(--f16);
+  font-family: "Grpahik Medium", sans-serif;
+    margin-left: 15px;
+
+}
+
+.CourseName {
+  font-size: var(--f22);
+  font-family: "Grpahik Medium", sans-serif;
+    margin-left: 15px;
+
+
+}
+.learningCreate{
+  padding: 10px;
+}
+.CoursePostDate {
+  color: var(--gray);
+  font-size: var(--f16);
+  font-family: "Grpahik Regular", sans-serif;
+    margin-left: 15px;
+
+}
+
+.CourseViewsShares {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: var(--f16);
+  color: var(--gray2);
+  font-family: "Grpahik Regular", sans-serif;
+
+}
+.CourseViewsShares[disabled] {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+@media (max-width: 1077px) and (min-width: 992px) {
+    .CourseViewsSharesCount{
+        font-size: var(--f12);
+    }
+   
+}
+.DescriptionHeading {
+  font-size: var(--f24);
+  font-family: "Grpahik Medium", sans-serif;
+
+}
+
+.CourseDetailHeading {
+  font-size: var(--f16);
+  font-family: "Grpahik Medium", sans-serif;
+
+}
+
+.CourseDescription {
+  font-size: var(--f12);
+  font-family: "Grpahik Regular", sans-serif;
+
+}
+
+.OverviewCard {
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 18px;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  height: 100%;
+  margin-left: 5px;
+}
+
+.OverviewHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.OverviewTitle {
+  margin: 0;
+  font-size: var(--f18);
+  font-family: "Grpahik Medium", sans-serif;
+  color: #1a1f36;
+}
+
+.OverviewTag {
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: rgba(0, 114, 248, 0.12);
+  color: #0060d4;
+  font-size: var(--f12);
+  font-family: "Grpahik Medium", sans-serif;
+}
+
+.OverviewBody {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  color: #2a2f45;
+}
+
+.OverviewParagraph {
+  margin: 0;
+  font-size: var(--f14);
+  line-height: 1.6;
+  font-family: "Grpahik Regular", sans-serif;
+  color: inherit;
+}
+
+.OverviewFallback {
+  margin: 0;
+  font-size: var(--f14);
+  font-family: "Grpahik Regular", sans-serif;
+  color: rgba(0, 0, 0, 0.5);
+}
+
+.OverviewMathInline {
+  display: inline-flex;
+  align-items: center;
+  background: rgba(0, 114, 248, 0.1);
+  border-radius: 6px;
+  padding: 1px 6px;
+  margin: 0 3px;
+}
+
+.OverviewMathBlock {
+  display: block;
+  background: rgba(0, 114, 248, 0.08);
+  border-radius: 10px;
+  padding: 10px 12px;
+  overflow-x: auto;
+}
+
+.OverviewMathBlock :global(.katex) {
+  font-size: 0.95em;
+}
+
+.OverviewMathInline :global(.katex) {
+  font-size: 0.95em;
+}
+
+.OverviewMathError {
+  display: inline-block;
+  padding: 2px 6px;
+  border-radius: 6px;
+  background: rgba(204, 0, 0, 0.12);
+  color: rgba(204, 0, 0, 0.9);
+  font-family: "Grpahik Mono", monospace;
+  font-size: var(--f12);
+}
+
+.SidePanelWrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.CourseNextButtonMainWrapper {
+  font-size: var(--f14);
+  font-family: "Grpahik Regular", sans-serif;
+  color: var(--primary);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.NextLessonImage {
+  cursor: pointer;
+  box-shadow: 0 4px 10px 0 rgba(0, 0, 0, 0.10);
+
+  img {
+    width: 100%;
+    height: 100%;
+    border-radius: 10px;
+  }
+}
+
+
+
+.LessonNavigationWrapper {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+@media (max-width: 768px) {
+  .LessonNavigationWrapper {
+    grid-template-columns: 1fr;
+  }
+}
+
+.LessonNavButton {
+  position: relative;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  border-radius: 14px;
+  background: #ffffff;
+  padding: 10px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  box-shadow: 0 8px 26px rgba(15, 35, 95, 0.12);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+  cursor: pointer;
+}
+
+.LessonNavButton:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 40px rgba(15, 35, 95, 0.18);
+  border-color: rgba(0, 114, 248, 0.35);
+}
+
+.LessonNavButtonDisabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+  box-shadow: none;
+  transform: none;
+}
+
+.LessonNavButtonDisabled .LessonNavIcon {
+  background: rgba(0, 0, 0, 0.06);
+  color: rgba(0, 0, 0, 0.4);
+}
+
+.LessonNavIcon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: rgba(0, 114, 248, 0.12);
+  color: #0060d4;
+  font-size: var(--f16);
+}
+
+.LessonNavContent {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  flex: 1;
+}
+
+.LessonNavTitle {
+  font-size: var(--f14);
+  font-family: "Grpahik Medium", sans-serif;
+  color: #1a1f36;
+  margin: 2px;
+}
+
+.LessonNavSubtitle {
+  font-size: var(--f13);
+  font-family: "Grpahik Regular", sans-serif;
+  color: rgba(26, 31, 54, 0.72);
+}
+
+.LessonNavMeta {
+  font-size: var(--f12);
+  font-family: "Grpahik Regular", sans-serif;
+  color: rgba(26, 31, 54, 0.55);
+}
+
+
+.learningCreatTxt {
+  margin-bottom: 10px;
+  .course_details {
+    font-size: var(--f14);
+    font-family: "Grpahik Regular", sans-serif;
+    line-height: 18px;
+    color: var(--gray45);
+  }
+}
+
+
+.TranscriptMainWrapper {
+  position: relative;
+  padding: 0px 15px 15px 15px;
+  max-height: 260px;
+  border: 1px solid var(--gray);
+  border-radius: 10px;
+  font-size: var(--f14);
+  font-family: "Grpahik Regular", sans-serif;
+  overflow-y: auto;
+  background-color: var(--white, #fff);
+  display: flex;
+  flex-direction: column;
+
+  &::-webkit-scrollbar {
+    width: 6px;
+  }
+
+  &::-webkit-scrollbar-thumb {
+    background-color: rgba(0, 0, 0, 0.2);
+    border-radius: 6px;
+  }
+}
+
+.TranscriptMainWrapperExpanded {
+  max-height: 520px;
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.12);
+}
+
+.TranscriptList {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.TranscriptItem {
+  display: flex;
+  gap: 12px;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid transparent;
+  background-color: rgba(0, 0, 0, 0.03);
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+  cursor: pointer;
+}
+
+.TranscriptItemActive {
+  border-color: var(--primary, #0072F8);
+  background-color: rgba(0, 114, 248, 0.12);
+  box-shadow: 0 6px 18px rgba(0, 114, 248, 0.1);
+}
+
+.TranscriptNumber {
+  flex-shrink: 0;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background-color: rgba(0, 0, 0, 0.08);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  color: rgba(0, 0, 0, 0.6);
+}
+
+.TranscriptItemActive .TranscriptNumber {
+  background-color: var(--primary, #0072F8);
+  color: var(--white, #fff);
+}
+
+.TranscriptContent {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.TranscriptTitle {
+  font-weight: 600;
+  font-size: 15px;
+  color: rgba(0, 0, 0, 0.8);
+}
+
+.TranscriptParagraph {
+  color: rgba(0, 0, 0, 0.7);
+  line-height: 1.5;
+}
+
+.TranscriptActions {
+  display: flex;
+  align-items: flex-start;
+  margin-left: auto;
+}
+
+.TranscriptEyeButton {
+  border: none;
+  background: transparent;
+  padding: 6px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: rgba(0, 0, 0, 0.5);
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.TranscriptEyeButton:enabled:hover {
+  background-color: rgba(0, 114, 248, 0.12);
+  color: var(--primary, #0072F8);
+}
+
+.TranscriptEyeButton:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.TranscriptEmpty {
+  text-align: center;
+  color: rgba(0, 0, 0, 0.5);
+  padding: 12px 0;
+}
+
+.TranscriptHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+  gap: 12px;
+  position: sticky;
+  top: 0;
+  left: 0;
+  right: 0;
+  padding: 8px 0;
+  background: var(--white);
+  z-index: 1;
+}
+
+.TranscriptHeaderActions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.TranscriptHeading {
+  font-family: "Grpahik Medium", sans-serif;
+  font-size: var(--f16);
+  color: rgba(0, 0, 0, 0.85);
+}
+
+.TranscriptRefreshButton {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border: 1px solid var(--primary, #0072F8);
+  color: var(--primary, #0072F8);
+  background-color: transparent;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: var(--f12);
+  font-family: "Grpahik Medium", sans-serif;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.TranscriptRefreshButton:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.TranscriptRefreshButton:not(:disabled):hover,
+.TranscriptResizeButton:not(:disabled):hover {
+  background-color: rgba(0, 114, 248, 0.1);
+}
+
+.TranscriptResizeButton {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border: 1px solid rgba(0, 0, 0, 0.12);
+  background-color: #fff;
+  color: rgba(0, 0, 0, 0.65);
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: var(--f12);
+  font-family: "Grpahik Medium", sans-serif;
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+
+.TranscriptResizeButton:not(:disabled):hover {
+  background-color: rgba(0, 114, 248, 0.1);
+  border-color: rgba(0, 114, 248, 0.35);
+  color: #0060d4;
+}
+.TranscriptResizeButton[aria-pressed='true'] {
+  background-color: rgba(0, 114, 248, 0.12);
+  border-color: rgba(0, 114, 248, 0.4);
+  color: #0060d4;
+}
+
+.TranscriptRefreshIconSpinning {
+  animation: transcriptSpin 1.1s linear infinite;
+}
+
+@keyframes transcriptSpin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.TranscriptStatus {
+  text-align: center;
+  color: rgba(0, 0, 0, 0.55);
+  font-family: "Grpahik Regular", sans-serif;
+  font-size: var(--f13);
+  padding: 16px 0;
+}
+
+.TranscriptEntries {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding-bottom: 8px;
+}
+
+.TranscriptEntry {
+  border-radius: 12px;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  padding: 12px 14px;
+  background-color: rgba(0, 0, 0, 0.02);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.TranscriptEntryAssistant {
+  border-left: 3px solid var(--primary, #0072F8);
+}
+
+.TranscriptEntryUser {
+  border-left: 3px solid #0ab68b;
+}
+
+.TranscriptEntrySystem {
+  border-left: 3px solid rgba(0, 0, 0, 0.3);
+}
+
+.TranscriptEntryHeader {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.TranscriptSpeaker {
+  font-family: "Grpahik Medium", sans-serif;
+  font-size: var(--f14);
+  color: rgba(0, 0, 0, 0.85);
+}
+
+.TranscriptTimestamp {
+  font-family: "Grpahik Regular", sans-serif;
+  font-size: var(--f12);
+  color: rgba(0, 0, 0, 0.5);
+}
+
+.TranscriptBubble {
+  border-radius: 10px;
+  background-color: rgba(255, 255, 255, 0.9);
+  padding: 10px 12px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  line-height: 1.5;
+  color: rgba(0, 0, 0, 0.8);
+  font-family: "Grpahik Regular", sans-serif;
+}
+
+.TranscriptTextSegment {
+  white-space: pre-wrap;
+}
+
+.TranscriptMathInline {
+  display: inline-flex;
+  align-items: center;
+  background-color: rgba(0, 114, 248, 0.08);
+  padding: 2px 6px;
+  border-radius: 6px;
+}
+
+.TranscriptMathBlock {
+  width: 100%;
+  background-color: rgba(0, 114, 248, 0.08);
+  padding: 10px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: center;
+}
+
+.TranscriptMathError {
+  display: inline-block;
+  padding: 4px 6px;
+  border-radius: 6px;
+  background-color: rgba(204, 0, 0, 0.12);
+  color: rgba(204, 0, 0, 0.9);
+  font-family: "Grpahik Mono", monospace;
+  font-size: var(--f12);
+}
+
+.QuizDecisionOverlay {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background: rgba(0, 0, 0, 0.55);
+  z-index: 1800;
+}
+
+.QuizDecisionCard {
+  width: min(90%, 420px);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 24px;
+  border-radius: 18px;
+  background: rgba(12, 18, 32, 0.95);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  box-shadow: 0 28px 60px rgba(0, 0, 0, 0.35);
+  color: #ffffff;
+  backdrop-filter: blur(12px);
+}
+
+.QuizDecisionHeader {
+  font-size: var(--f20, 20px);
+  font-family: "Grpahik Medium", sans-serif;
+  margin: 0;
+}
+
+.QuizDecisionMessage {
+  margin: 0;
+  font-size: var(--f14, 14px);
+  line-height: 1.5;
+  color: rgba(255, 255, 255, 0.82);
+}
+
+.QuizDecisionActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: flex-end;
+}
+
+.QuizDecisionActions button {
+  border: none;
+  border-radius: 999px;
+  padding: 10px 18px;
+  font-size: var(--f14, 14px);
+  font-family: "Grpahik Medium", sans-serif;
+  cursor: pointer;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.QuizDecisionPrimary {
+  background: #f2bd2c;
+  color: #300808;
+}
+
+.QuizDecisionPrimary:hover {
+  transform: translateY(-1px);
+}
+
+.QuizDecisionSecondary {
+  background: rgba(242, 189, 44, 0.16);
+  color: rgba(242, 189, 44, 0.92);
+}
+
+.QuizDecisionSecondary:disabled,
+.QuizDecisionDismiss:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.QuizDecisionDismiss {
+  background: rgba(255, 255, 255, 0.08);
+  color: rgba(255, 255, 255, 0.82);
+}
+
+.QuizDecisionDismiss:hover,
+.QuizDecisionSecondary:hover {
+  transform: translateY(-1px);
+}
+
+.EquationModalOverlay {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1050;
+  padding: 24px;
+  background-color: transparent;
+}
+
+.EquationModalCard {
+  width: min(90%, 720px);
+  background-color: #fff;
+  border-radius: 16px;
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.16);
+  display: flex;
+  flex-direction: column;
+  max-height: 90vh;
+}
+
+.EquationModalHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 20px;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+.EquationModalTitle {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+  color: rgba(0, 0, 0, 0.85);
+}
+
+.EquationModalCloseButton {
+  border: none;
+  background: transparent;
+  font-size: 22px;
+  line-height: 1;
+  cursor: pointer;
+  color: rgba(0, 0, 0, 0.5);
+  transition: color 0.2s ease;
+}
+
+.EquationModalCloseButton:hover {
+  color: rgba(0, 0, 0, 0.8);
+}
+
+.EquationModalBody {
+  padding: 20px;
+  overflow-y: auto;
+}
+
+.EquationModalFooter {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 20px;
+  border-top: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+.EquationModalNav {
+  display: flex;
+  gap: 10px;
+}
+
+.EquationModalNav button {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  border: 1px solid rgba(0, 0, 0, 0.12);
+  background-color: #fff;
+  color: rgba(0, 0, 0, 0.55);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.EquationModalNav button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.EquationModalNav button:not(:disabled):hover {
+  color: var(--primary, #0072F8);
+  border-color: var(--primary, #0072F8);
+  background-color: rgba(0, 114, 248, 0.08);
+}
+
+.EquationModalCloseAction {
+  border: none;
+  background-color: var(--primary, #0072F8);
+  color: #fff;
+  padding: 10px 22px;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.EquationModalCloseAction:hover {
+  background-color: #005fcc;
+}
+
+.EquationModalContent {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  align-items: center;
+}
+
+.EquationModalImageWrapper {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  background-color: rgba(0, 0, 0, 0.02);
+  padding: 12px;
+  border-radius: 12px;
+}
+
+.EquationModalImageWrapper img {
+  max-width: 100%;
+  height: auto;
+}
+
+.EquationModalEquation {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-items: center;
+  color: rgba(0, 0, 0, 0.7);
+}
+
+.EquationModalEquation code {
+  background-color: rgba(0, 0, 0, 0.06);
+  padding: 8px 12px;
+  border-radius: 6px;
+  font-family: "Courier New", Courier, monospace;
+}
+
+.EquationModalEmpty {
+  text-align: center;
+  color: rgba(0, 0, 0, 0.55);
+}
+.EquationModalContent {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  align-items: center;
+}
+
+.EquationModalImageWrapper {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  background-color: rgba(0, 0, 0, 0.02);
+  padding: 12px;
+  border-radius: 12px;
+}
+
+.EquationModalImageWrapper img {
+  max-width: 100%;
+  height: auto;
+}
+
+.EquationModalEquation {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-items: center;
+  color: rgba(0, 0, 0, 0.7);
+}
+
+.EquationModalEquation code {
+  background-color: rgba(0, 0, 0, 0.06);
+  padding: 8px 12px;
+  border-radius: 6px;
+  font-family: "Courier New", Courier, monospace;
+}
+
+.AvatarMainWrapper {
+  position: relative;
+}
+
+.ActionButtonMainWrapper {
+  position: absolute;
+  bottom: 1.4cqw;
+  height: 3cqw;
+  width: 100%;
+  font-size: 1cqw;
+  margin: 0 auto;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  button{
+    width: auto;
+  }
+}
+
+.OverlayReopen {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  padding: 6px 18px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  background: rgba(6, 15, 35, 0.8);
+  color: rgba(255, 255, 255, 0.9);
+  font-size: var(--f14);
+  font-family: "Grpahik Medium", sans-serif;
+  letter-spacing: 0.4px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+  z-index: 900;
+}
+
+.OverlayReopen:hover {
+  background: rgba(10, 24, 52, 0.92);
+  transform: translateY(-1px);
+}
+
+.QuestionReopen {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  padding: 6px 18px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  background: rgba(6, 15, 35, 0.8);
+  color: rgba(255, 255, 255, 0.9);
+  font-size: var(--f14);
+  font-family: "Grpahik Medium", sans-serif;
+  letter-spacing: 0.4px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+  z-index: 900;
+}
+
+.QuestionReopen:hover {
+  background: rgba(10, 24, 52, 0.92);
+  transform: translateY(-1px);
+}
+@media (max-width: 468px) {
+ .ShareMainWrapper{
+  justify-content: flex-start !important;
+  margin-left: 10px;
+ }
+ .CourseHeading{
+  margin-top: 20px;
+ }
+ .CourseName{
+  font-size: var(--f20);
+  line-height: 25px;
+ }
+ .nav-link{
+  font-size: var(--f12);
+  margin: 10px 0 !important;
+ }
+ .InteractiveAvatarMainWrapper{
+  padding: 0 !important;
+ }
+}
+
+@media (max-width: 1650px) {
+  .LessonNavigationWrapper{
+    gap: 0px;
+    grid-template-columns: 1fr;
+  }
+  .LessonNavButton{
+    margin: 5px 0;
+  }
+  .LessonNavIcon{
+    width: 30px;
+    height: 30px;
+  }
+  .CourseViewsSharesCount{
+    min-width: 60px;
+  }
+  .CourseHeading{
+    margin-left: 0;
+  }
+  .CourseName{
+    margin-left: 0;
+  }
+  .CoursePostDate{
+    margin-left: 0;
+  }
+} 
+@media (max-width: 765px) {
+  .OverviewCard{
+    margin-left: 0;
+  }
+} 

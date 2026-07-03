@@ -1,0 +1,74 @@
+.FolderMainWrapper {
+    margin-top: 20px;
+    padding-top: 5px;
+}
+
+.FolderHeaderMain {
+    display: flex;
+    align-items: center;
+    font-family: "Grpahik Medium", sans-serif;
+    font-size: var(--f28);
+    font-family: "Grpahik Medium", sans-serif !important;
+
+}
+
+.FolderSliderMain {
+    width: 100%;
+    padding: 10px 0px 10px 0px;
+}
+
+.UploadFileMain {
+    width: 269px;
+    height: 269px;
+    border-style: dashed;
+    border-radius: 0.637rem;
+    margin: 0rem 0.625rem 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-color: var(--primary);
+    cursor: pointer;
+    color: var(--primary);
+}
+
+.UploadFileMainSideClose {
+    width: 269px;
+    height: 269px;
+    border-style: dashed;
+    border-radius: 0.637rem;
+    margin: 0rem 0.625rem 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-color: var(--primary);
+    cursor: pointer;
+    color: var(--primary);
+}
+
+@media(max-width:1630px) {
+    .UploadFileMain {
+        width: 200px;
+    }
+}
+
+@media(max-width:1507px) {
+    .UploadFileMain {
+        width: 180px;
+    }
+}
+
+@media(max-width:1448px) {
+    .UploadFileMain {
+        width: 160px;
+    }
+
+    .UploadFileMainSideClose {
+        width: 230px;
+    }
+}
+
+@media(max-width:1025px) {
+    .UploadFileMainSideClose {
+        width: 240px;
+    }
+}

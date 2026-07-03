@@ -1,0 +1,98 @@
+
+.surveyBtn {
+    Button {
+        width: 100%;
+    }
+    .surveyAddBtn{
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        color: var(--white);
+        border-radius: 50px;
+        text-align: center;
+        transition: all 0.5s ease-in-out;
+        font-family: "Grpahik Medium", sans-serif;
+    }
+}
+.sendSurveyRadio > div{
+    > label {
+        font-size: var(--f24);
+        font-weight: 600;
+        line-height: 1.3;
+        font-family: "Grpahik Semibold", sans-serif;
+    }
+}
+
+.eventNmaeInput {
+    max-width: 500px;
+    label {
+        font-size: var(--f24);
+        font-weight: 600;
+        line-height: 1.3;
+        font-family: "Grpahik Semibold", sans-serif;
+    }
+
+    input {
+        border-radius: 0;
+        border: none;
+        padding-left: 0;
+        border-bottom: 1px solid var(--gray);
+    }
+}
+
+.sendSurveyRadio {
+    .selectUser {
+        margin-top: 10px;
+    }
+}
+
+.selectPrivacyMain{
+    margin-top: 20px;
+    *{
+        transition: all .5s ease-in-out;
+    }
+    .selectPrivacy{
+        padding: 20px;
+        height: 90px;
+        border: 2px solid transparent;
+        border-radius: 10px;
+        img{
+            display: inline-block;
+            width: 75px;
+            object-fit: contain;
+        }
+        svg{
+            font-size: var(--f40);
+        }
+        span{
+            font-size: var(--f16);
+            color: var(--black);
+        }
+    }
+    .selectPrivacy.active,
+    .selectPrivacy:hover{
+        border: 2px solid var(--secondary);
+        border-radius: 10px;
+        cursor: pointer;
+        svg{
+            color: var(--secondary);
+        }
+        img{
+            filter: invert(9%) sepia(76%) saturate(3750%) hue-rotate(337deg) brightness(159%) contrast(113%);
+        }
+    }
+}
+
+.eventDate_and_time{
+    justify-content: space-between;
+    border-bottom: 1px solid var(--gray);
+    .eventDate{
+        width: 45%;
+    }
+}
+
+.eventScheduleDescription{
+    textarea{
+        font-family: "Grpahik Regular";
+    }
+}

@@ -1,0 +1,89 @@
+.learningMainC{
+
+  .modules{
+    justify-content: space-between;
+
+   
+    .CoursesliderMain{
+      justify-content: flex-start;
+      .Courseslider{
+        margin-right: 2%;
+        h3{
+        font-size: var(--f20);
+        line-height: 24px;
+        margin: 5px 0;
+        font-weight: 600;
+
+        }
+      }
+    }
+  
+}
+}
+div .videoTxt {
+  display: flex;
+  margin: 30px 0;
+  > div {
+    + div {
+      > h4 {
+        font-size: var(--f22);
+      }
+    }
+  }
+}
+.modules {
+  display: flex;
+  margin: 50px 0;
+  justify-content: center;
+  p {
+    font-size: var(--f14);
+    font-family: "Grpahik REgular", sans-serif;
+    color: var(--color-c9);
+  }
+
+  .row {
+    width: 100%;
+  }
+}
+.smTxt {
+  color: #2494ae;
+  text-align: right;
+  font-weight: 400;
+  font-size: var(--f20);
+  font-family: "Grpahik Regular", sans-serif;
+  cursor: pointer;
+  svg {
+    color: #2494ae;
+    fill: #2494ae;
+    path {
+      stroke: #2494ae;
+    }
+  }
+}
+.pageHeadings {
+  font-size: var(--f32);
+  line-height: 48px;
+  color: var(--black);
+  margin: 20px 0;
+  font-family: "Grpahik Medium", sans-serif;
+}
+.CoursesliderMain {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  .Courseslider {
+    max-width: 24%;
+    flex: 0 0 24%;
+  }
+}
+.btn1 {
+  max-width: 350px;
+}
+.btn2 {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  button {
+    margin: 20px 0;
+  }
+}

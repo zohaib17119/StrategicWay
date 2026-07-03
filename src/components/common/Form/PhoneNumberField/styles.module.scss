@@ -1,0 +1,25 @@
+.phonefield_main {
+  label{
+    font-size: var(--f16);
+  }
+  .phoneInpDiv {
+    height: 40px;
+    border: 1px solid var(--GoLiveInputFieldsBGColor);
+    border-radius: 10px;
+    overflow: hidden;
+    font-size: var(--f18);
+    > div {
+      background: var(--dull-white);
+      padding: 10px 15px;
+    }
+    input {
+      border: none;
+      outline: none;
+      padding: 10px 15px;
+      border-radius: 10px;
+      font-family: "Graphik Regular", sans-serif;
+      font-size: var(--f16);
+      color: var(--gray);
+    }
+  }
+}

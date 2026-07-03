@@ -1,0 +1,159 @@
+.surveyBox {
+  border-radius: 17px;
+  box-shadow: 0 3px 6px #efefef;
+  padding: 10px 0 10px 15px;
+  position: relative;
+  width: 100%;
+  font-family: 'Grpahik Medium', sans-serif;
+  margin: 0 0 10px;
+  padding: 15px;
+  @media (max-width:350px) {
+    padding: 10px;
+  }
+}
+
+.GoalToolTip {
+  width: 100%;
+  display: flex;
+  justify-content: end;
+  align-items: center;
+}
+
+.surveyCatt {
+  font-size: var(--f12);
+  line-height: 1px;
+  margin-bottom: 0;
+  font-family: "Grpahik Medium";
+  text-transform:capitalize  ;
+  @media (max-width:400px) {
+    font-size: 9px !important;
+  }
+}
+
+.surveyNumber {
+  font-size: var(--f30);
+  color: #000;
+  font-family: "Grpahik Medium", sans-serif;
+
+  .CountGoals {
+    display: block;
+    font-size: var(--f12);
+    text-transform: capitalize;
+    color: #000;
+    font-family: "Grpahik Medium", sans-serif;
+    margin-top: -5px;
+  }
+}
+
+.surveyRatio {
+  margin-top: 10px;
+  font-size: var(--f12);
+
+  .arrowIcon {
+    transform: rotate(45deg);
+    font-size: var(--f16);
+    margin-right: 5px;
+  }
+
+  span {
+    color: #656565;
+  }
+}
+
+.surveyContent{
+  
+}
+// conditional Variants 
+.black {
+  .surveyCatt {
+    font-size: var(--f12);
+    color: var(--black);
+  }
+
+  .surveyRatio {
+    color: var(--primary);
+  }
+}
+
+.secondary {
+  .surveyCatt {
+    font-size: var(--f12);
+    color: var(--secondary);
+
+  }
+
+  .surveyRatio {
+    color: var(--primary);
+  }
+}
+
+.primary {
+  .surveyCatt {
+    font-size: var(--f12);
+    color: var(--primary);
+
+  }
+
+  .surveyRatio {
+    color: var(--secondary);
+  }
+}
+
+.yellow {
+  .surveyCatt {
+    font-size: var(--f12);
+    color: var(--yellow);
+
+  }
+
+  .surveyRatio {
+    color: var(--primary);
+  }
+}
+
+.red {
+  .surveyCatt {
+    font-size: var(--f12);
+    color: var(--red);
+
+  }
+
+  .surveyRatio {
+    color: var(--primary);
+  }
+}
+
+.lightBlue {
+  .surveyCatt {
+    font-size: var(--f12);
+    color: var(--primary);
+
+  }
+
+  .surveyRatio {
+    color: var(--primary);
+  }
+}
+
+.darkBlue {
+  .surveyCatt {
+    font-size: var(--f12);
+    color: var(--dark-secondary);
+
+  }
+
+  .surveyRatio {
+    color: var(--primary);
+  }
+}
+
+.AdjustTheFontFamilyForTooltip {
+  font-family: "Grpahik Light", sans-serif !important;
+  font-size: var(--f14);
+  width: 200px;
+  
+}
+
+.px-2 {
+  padding-left: 15.5rem !important;
+}

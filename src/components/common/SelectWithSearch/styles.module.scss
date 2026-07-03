@@ -1,0 +1,94 @@
+ .SelectWithSearchMainWrapper {
+   position: relative;
+
+   input {
+     width: 100%;
+     height: 40px;
+     border: none;
+     outline: none;
+     color: var(--black);
+     border-radius: 30px;
+     background-color: var(--light-white) !important;
+     padding: 8px 20px;
+     font-size: var(--f20);
+
+     &::placeholder {
+       font-size: 14px;
+     }
+   }
+ }
+
+ .SelectWithSearchMain {
+   position: relative;
+
+ }
+
+ .SearchButton {
+   position: absolute;
+   right: 1px;
+   top: -5px;
+   height: 50px;
+   font-size: var(--f24);
+   width: 51px;
+   border-radius: 100%;
+   color: var(--white);
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   background-color: var(--primary);
+ }
+
+ .select_with_search {
+   margin-top: 10px;
+
+
+   input {
+     width: 100%;
+     height: 45px;
+     border: none;
+     outline: none;
+     border-bottom: 1px solid #ccc;
+     color: var(--black);
+   }
+
+   label {
+     color: var(--primary);
+     font-size: var(--f24);
+   }
+
+   .downIcon {
+     font-size: var(--f20);
+     position: absolute;
+     right: 10px;
+     top: 40px;
+     color: var(--primary);
+
+     :hover {
+       background-color: var(--light-white);
+     }
+   }
+ }
+
+ .optionsBox {
+   background-color: var(--white);
+   position: absolute;
+   top: 100%;
+   left: 0;
+   width: 100%;
+   max-height: 220px;
+   overflow-y: auto;
+   box-shadow: 0 5px 6px 3px rgb(0 0 0 / 41%);
+   border-radius: 10px;
+   padding: 20px;
+   display: none;
+   z-index: 999;
+
+   li {
+     cursor: pointer;
+     text-transform: capitalize;
+   }
+ }
+
+ .optionsBox.show {
+   display: block;
+ }

@@ -1,0 +1,80 @@
+.textarea_main {
+  textarea {
+    width: 100%;
+    height: 100px;
+    resize: none;
+    outline: none;
+    font-family: "Grpahik Regular", sans-serif;
+  }
+}
+.textarea_main.BaseOnContent {
+  textarea {
+    height: fit-content;
+  }
+  textarea::-webkit-scrollbar-track{
+	-webkit-box-shadow: inset 0 0 6px rgba(0,0,0,0.3);
+	border-radius: 10px;
+	background-color: #F5F5F5;
+}
+
+textarea::-webkit-scrollbar{
+	width: 4px;
+	background-color: #F5F5F5;
+}
+
+textarea::-webkit-scrollbar-thumb{
+	border-radius: 10px;
+	-webkit-box-shadow: inset 0 0 6px rgba(0,0,0,.3);
+	background-color: #555555a6;
+}  
+}
+
+// VARIANTS
+
+.square {
+  textarea {
+    border: 1px solid var(--GoLiveInputFieldsBGColor);
+    padding: 15px;
+    border-radius: 10px;
+  }
+}
+
+
+.borderBottom {
+  textarea {
+    border: none;
+    border-bottom: 1px solid var(--gray);
+    border-radius: 0;
+    padding-left: 0;
+  }
+}
+
+.changeThePlacehoderFont.borderBottom {
+  textarea {
+   font-family: 'Grpahik Regular', sans-serif;
+   font-size: var(--f20);
+   color: var(--black) !important;
+   min-height: 10vh;
+  }
+  textarea::-webkit-scrollbar-track{
+    -webkit-box-shadow: inset 0 0 6px var(--white);
+    border-radius: 10px;
+    background-color: var(--white);
+  }
+  textarea::-webkit-scrollbar{
+    width: 4px;
+    background-color: var(--white);
+  }
+  
+  textarea::-webkit-scrollbar-thumb{
+    border-radius: 10px;
+    -webkit-box-shadow: inset 0 0 6px var(--white);
+    background-color: var(--white);
+  } 
+}
+
+.descriptionFont{
+  textarea {
+    font-size: var(--f16);
+  }
+}

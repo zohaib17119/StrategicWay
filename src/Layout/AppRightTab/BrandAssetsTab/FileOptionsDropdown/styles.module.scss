@@ -1,0 +1,14 @@
+.fileOptionsDropdown{
+    >div{
+        background-color: #fff;
+    }
+}
+.bottomRightQa{
+    >div{
+        inset: unset !important;
+        transform: translate(5px, -105px) !important;
+        a{
+            padding: 0.08rem 1rem !important;
+        }
+    }
+}

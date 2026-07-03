@@ -1,0 +1,49 @@
+.CreateCourseMainWrapper {
+    width: 100%;
+    padding: 20px;
+}
+@media (max-width:700px){
+  .CreateCourseMainWrapper {
+    padding: 0px 18px 0px 12px;
+  }
+}
+
+.lable {
+    border: 2px dashed var(--primary);
+    border-radius: 15px;
+    margin: 15px auto;
+    min-height: 150px;
+    width: 100%;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    position: relative;
+    cursor: pointer;
+    margin-bottom: 40px;
+
+    span {
+        color: var(--primary);
+        font-size: var(--f22);
+        font-family: "Grpahik Medium", sans-serif;
+
+        svg {
+            font-size: var(--f44);
+        }
+    }
+
+    input[type="radio"]:checked+& {
+        border: 2px solid var(--primary);
+        background-color: var(--light-Blue);
+    }
+}
+
+.CreateButton {
+    height: 0;
+    width: 0;
+    padding: 0;
+    margin: 0;
+    visibility: hidden;
+    display: none;
+}

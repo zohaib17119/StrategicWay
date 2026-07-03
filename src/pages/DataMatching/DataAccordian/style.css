@@ -1,0 +1,118 @@
+/* Accordion styles (already present) */
+.accordion .accordion-item {
+  border-radius: 10px !important;
+  box-shadow: 0 0 8px rgba(0,0,0,0.07);
+  margin-bottom: 1.5rem;
+}
+.accordion .accordion-header {
+  font-size: 1.1rem;
+  padding: 1rem  !important;
+}
+.accordion .accordion-body {
+  background: #f8fafc;
+  border-radius: 0 0 1rem 1rem;
+}
+
+/* Table styles for clean look */
+.accordion .accordion-body table {
+  background: transparent;
+  border-collapse: collapse;
+  width: 100%;
+}
+
+.accordion .accordion-body th,
+.accordion .accordion-body td {
+  border: none;
+  border-bottom: 1px solid #e5e7eb;
+  /* Only bottom border */
+  padding: 0.75rem 0.5rem;
+  background: transparent;
+  font-size: var(--f14);
+}
+
+.accordion .accordion-body th {
+  color: #b4b4b4;
+  font-style: italic;
+  font-weight: 400;
+  background: transparent;
+  border-bottom: 2px solid #e5e7eb;
+}
+
+.accordion .accordion-body tr:last-child td {
+  border-bottom: none;
+  /* Remove border from last row */
+}
+
+.accordion .accordion-body td {
+  color: #222;
+  font-size: var(--f14);
+  background: transparent;
+}
+
+@keyframes skeleton-blink {
+  0% {
+    opacity: 1;
+  }
+
+  50% {
+    opacity: 0.4;
+  }
+
+  100% {
+    opacity: 1;
+  }
+}
+
+/* 2. Apply to your skeleton elements */
+.skeleton {
+  background-color: #e0e0e0;
+  /* light gray base */
+  border-radius: 4px;
+  /* rounded corners */
+  animation: skeleton-blink 1.2s ease-in-out infinite;
+}
+
+.custom-table thead th {
+  font-size: var(--f14);
+  padding: 5px 3px;
+  font-weight: 400 !important;
+  font-family: 'Grpahik Medium', sans-serif !important;
+}
+
+.custom-table tbody td {
+  font-size: var(--f14);
+  padding: 5px 3px;
+  font-family: 'Grpahik Regular', sans-serif !important;
+}
+
+@media (max-width: 850px) {
+
+  .accordion .accordion-body th,
+  .accordion .accordion-body td {
+    padding: 0.1rem;
+    background: transparent;
+    font-size: var(--f12);
+  }
+
+  .accordion .accordion-body td {
+    color: #222;
+    font-size: var(--f12);
+    background: transparent;
+  }
+
+  .custom-table thead th {
+    font-size: var(--f12);
+    padding: 5px 2px;
+    font-family: 'Grpahik Medium', sans-serif !important;
+  }
+
+  .custom-table tbody td {
+    font-size: var(--f12);
+    padding: 5px 2px;
+    font-family: 'Grpahik Regular', sans-serif !important;
+  }
+
+}
+.table-light th{
+  background-color: white !important;
+}

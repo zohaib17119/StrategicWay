@@ -1,0 +1,68 @@
+.tableHeading {
+    background: black;
+    padding: 10px 15px;
+    border-radius: 5px 5px 0 0;
+    border: 1px solid black;
+}
+.TableMainWrapper {
+    width: 100%;
+    overflow-x: scroll;
+    scrollbar-width: thin; /* For Firefox */
+    scrollbar-color: var(--primary) transparent; /* For Firefox */
+
+    &::-webkit-scrollbar {
+        height: 6px; /* Adjust the height of the scrollbar */
+    }
+
+    &::-webkit-scrollbar-thumb {
+        background-color: var(--primary); /* Color of the scrollbar */
+        border-radius: 10px; 
+    }
+
+    &::-webkit-scrollbar-track {
+        background: transparent; /* Background of the scrollbar track */
+    }
+    tbody,
+    td,
+    tfoot,
+    th,
+    thead,
+    tr {
+        border-style: solid;
+        border-color: var(--silver) !important;
+    }
+    td {
+       .positionStatusDropdown{
+        padding: 2px;
+        border-radius: 10px;
+        font-size: var(--f14);
+       } 
+    }
+
+    table {
+        width: 100%;
+        border: 1px solid var(--silver);
+        border-color: var(--silver) !important;
+        margin:0;
+
+        thead {
+            tr {
+                border-color: var(--silver) !important;
+            }
+        }
+
+        tbody {
+            .trHover{
+                cursor: pointer;
+            }
+            .trHover:hover {
+                background-color: var(--playerTableRowColor);
+            }
+            tr {
+                td:first-child h4{
+                    color: var(--primary) !important;
+                }
+            }
+        }
+    }
+}

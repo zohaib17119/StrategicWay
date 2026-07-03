@@ -1,0 +1,48 @@
+.marginLeftInTasksHeading {
+    margin-left: 20px;
+}
+
+.taskCounterForSlider {
+    display: flex;
+    align-items: center;
+
+    .taskCounter {
+        h4 {
+            margin-right: 14px;
+            font-size: var(--f20);
+            height: 30px;
+            width: 30px;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+    }
+}
+
+.goals_slider_main {
+    display: block;
+    width: 90%;
+    margin: 0 15px;
+}
+
+@media (max-width: 991px) {
+    .goals_slider_main {
+        width: 86%;
+    }
+}
+
+.taskLoaderOverlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    mix-blend-mode: multiply;
+    opacity: 0.8;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+    backdrop-filter: blur(2px);
+}

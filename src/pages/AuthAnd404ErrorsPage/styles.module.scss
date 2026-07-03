@@ -1,0 +1,60 @@
+.MainWrapper {
+    height: 100vh;
+    width: 100%;
+    padding: 10px;
+}
+
+.BackButton {
+    font-size: var(--f20);
+    color: var(--primary);
+    cursor: pointer;
+
+    .BackArrow {
+        margin-right: 5px;
+    }
+}
+
+.BackButton:hover {
+    text-decoration: underline;
+    color: var(--black);
+
+}
+
+.MainHeading {
+    font-size: var(--f40);
+    font-family: 'Graphik Medium', sans-serif;
+    text-align: center;
+    margin-top: 20px;
+
+}
+
+.MainDescription {
+    font-family: 'Graphik Regular', sans-serif;
+    font-size: var(--f16);
+    text-align: center;
+    margin-top: 20px;
+
+}
+
+.ContactButton {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+
+}
+
+.UpgradeVideoMainWrapper {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    margin-top: 20px;
+
+}
+
+.UpgradeVideo {
+    min-width: 300px;
+    max-width: 900px;
+    border-radius: 20px;
+    margin-top: 20px;
+
+}

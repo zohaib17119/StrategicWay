@@ -1,0 +1,149 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+.noticeContainer {
+  font-family: 'Inter', 'Grpahik Regular', 'Graphik Regular', Arial, sans-serif;
+  width: 100%;
+}
+
+.topRow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px 0 12px;
+}
+
+.topRowSpacer {
+  flex: 1;
+}
+
+.backButton {
+  width: 36px;
+  height: 36px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  border-radius: 8px;
+  background: transparent;
+  color: #6b7280;
+  cursor: pointer;
+
+  &:hover {
+    background: #f3f4f6;
+  }
+}
+
+.sendButton {
+  background: #0891b2;
+  border: none;
+  padding: 10px 28px;
+  border-radius: 999px;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+
+  &:hover {
+    background: #0e7490;
+  }
+}
+
+.card {
+  background: #80808012;
+  border: 1px solid #d9e1ea;
+  border-radius: 8px;
+  padding: 16px 16px 12px;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 70px 1fr;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 0;
+}
+
+.rowLabel {
+  font-size: 12px;
+  font-weight: 600;
+  color: #93a3b5;
+}
+
+.rowInput {
+  width: 100%;
+  height: 30px;
+  border: 1px solid #e5e7eb;
+  border-radius: 4px;
+  padding: 0 10px;
+  font-size: 13px;
+  color: #111827;
+  outline: none;
+
+  &:focus {
+    border-color: #0891b2;
+    box-shadow: 0 0 0 2px rgba(8, 145, 178, 0.12);
+  }
+}
+
+.editorWrap {
+  margin-top: 12px;
+  border: 1px solid #d9e1ea;
+  border-radius: 8px;
+  overflow: hidden;
+  background: #fff;
+}
+
+/* TinyMCE uses global classnames; scope via container */
+.editorWrap :global(.tox) {
+  border: none;
+}
+
+.editorWrap :global(.tox .tox-edit-area__iframe) {
+  background: #fff;
+}
+
+.editorWrap :global(.tox .tox-toolbar__primary) {
+  border-top: 1px solid #e5e7eb;
+}
+
+@media (max-width: 768px) {
+  .row {
+    grid-template-columns: 60px 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .row {
+    grid-template-columns: 50px 1fr;
+    gap: 8px;
+    padding: 6px 0;
+  }
+
+  .rowLabel {
+    font-size: 11px;
+  }
+
+  .rowInput {
+    font-size: 12px;
+    padding: 0 8px;
+  }
+
+  .sendButton {
+    padding: 8px 20px;
+    font-size: 13px;
+  }
+
+  .card {
+    padding: 12px;
+  }
+}
+
+@media (max-width: 360px) {
+  .row {
+    grid-template-columns: 1fr;
+  }
+
+  .rowLabel {
+    margin-bottom: 2px;
+  }
+}

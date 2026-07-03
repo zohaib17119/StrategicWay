@@ -1,0 +1,283 @@
+.videoCallnotJoin_screen_main,
+.videoCallMain_div{
+    display: block;
+    width: 100%;
+    height: 80%;
+}
+
+.adminmeeting{
+    height: 100%;
+}
+.adminmeeting .videoCallnotJoin_screen_main{
+    height: 100%;
+}
+
+.guestmeeting .videoCallnotJoin_screen_main{
+    height: 100%;
+}
+.guestmeeting{
+    height: 100vh;
+}
+.essityGuestmeeting{
+    height: 75vh;
+    width: 90%;
+    margin: auto;
+}
+.guestmeeting .videoCallnotJoin_screen{
+    height: 100%;
+}
+
+.videoCallMainScreen{
+    position: relative;
+    height: 100%;
+    width: 100%;
+    overflow: hidden;
+}
+
+.videoCallnotJoin_screen{
+    display: block;
+    width: 100%;
+    height: 80%;
+    background: #000;
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    position: relative;
+}
+.UserImg{
+    width: 75px;
+    height: 75px;
+    border-radius: 50%;
+    overflow: hidden;
+}
+.UserImg img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+.camMicBtn{
+    position: absolute;
+    bottom: 20px;
+    display: flex;
+    gap: 10px;
+}
+.camMicBtn span {
+    height: 45px;
+    width: 45px;
+    border-radius: 50px;
+    display: inline-block;
+    background-color: var(--gray);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+.camMicBtn span svg{
+    color: white;
+    font-size: 25px;
+}
+.camMicBtn .microphone{
+    background-color: var(--primary);
+}
+
+.user_disabeled_video_screen{
+    width: 150px;
+    height: 150px;
+    background-color: var(--primary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    border-radius: 50%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.local_user {
+    right: 10px;
+    bottom: 10px;
+    position: absolute;
+    background: #000;
+    border: 2px solid var(--primary);
+    width: 260px;
+    height: 170px;
+    z-index: 999;
+    border-radius: 10px;
+    overflow: hidden;
+}
+.notLocal {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: #000;
+}
+
+/* .local_user .videoInner{
+    border.videoInner
+} */
+.notLocal .videoInner{
+    width: 100%;
+    height: 100%;
+    background: #000;
+    overflow: hidden;
+}
+
+
+.onlyLocalUser .local_user {
+    width: 100%;
+    height: 100%;
+}
+.videoplayer_main .user_details{
+    color: #fff;
+    font-size: var(--f20);
+}
+
+/* .many_vs_many_meet .videoCallMainScreen > div:not(.local_user) {
+    position: unset;
+    width: 100%;
+    height: 100px;
+    margin: 10px 0;
+}
+
+.many_vs_many_meet .videoCallMainScreen {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 200px;
+} */
+
+
+
+.videoCallMainScreen.onlyLocalUser .local_user {
+    width: 100%;
+    height: 100%;
+}
+
+.user_control_button button {
+    color: #fff;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    font-size: var(--f20);
+}
+
+.user_control_button .muteUnmute_btn {
+    background: var(--primary);
+}
+
+.user_control_button .videoShowHide_btn {
+    background: var(--gray);
+}
+
+.user_control_button .screenSharing_btn {
+    background: var(--yellow);
+}
+.user_control_button .peopleBtn{
+    background-color: #000;
+}
+
+.userDetails_and_controls{
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    text-align: center;
+}
+
+.nameInp_meeting{
+    padding: 7px;
+    font-size: var(--f18);
+}
+
+
+
+
+/* /// DRAWER  */
+
+.videoCallMain_div.many_vs_many_meet .local_user {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    left: 0;
+    bottom: 0;
+}
+
+.drawer_users .videoplayer_main {
+    width: 90%;
+    height: 130px;
+    border: 2px solid var(--primary);
+    overflow: hidden;
+    margin: 10px auto;
+    position: relative;
+    border-radius: 10px;
+}
+
+.drawer_users {
+    position: absolute;
+    top: 0;
+    right: -220px;
+    width: 220px;
+    z-index: 99999;
+    padding: 40px 10px;
+    height: 90%;
+    overflow: auto;
+    background-color: #000;
+    height: 100%;
+}
+.drawer_users::-webkit-scrollbar{
+    width: 10px;
+    display: none;
+}
+
+.drawer_users .user_disabeled_video_screen{
+    width: 100px;
+    height: 100px;
+}
+
+.drawer_users.open_drawer_users{
+    right: 0;
+}
+.close_drwaer_btn{
+    background: #fff;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    position: absolute;
+    top: 0;
+    left: 10px;
+    font-size: var(--f24);
+}
+.videoInner{
+    width: 100%;
+    height: 100%;
+}
+.videoSpaceBtn {
+    min-width: 100px !important;
+    padding: 5px 0 !important;
+    margin-top: 5px;
+}
+
+.conversationRecap{
+    max-height: 100px;
+    overflow-y: auto;
+    padding-right: 10px;
+}
+.conversationRecap::-webkit-scrollbar-track{
+    -webkit-box-shadow: inset 0 0 6px rgba(0,0,0,0.3);
+    border-radius: 10px;
+    background-color: #F5F5F5;
+}
+.conversationRecap::-webkit-scrollbar{
+    width: 5px;
+    background-color: #F5F5F5;
+}
+.conversationRecap::-webkit-scrollbar-thumb{
+    border-radius: 10px;
+    -webkit-box-shadow: inset 0 0 6px rgba(96, 91, 91, 0.063);
+    background-color: #555;
+}

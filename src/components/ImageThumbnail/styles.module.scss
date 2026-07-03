@@ -1,0 +1,65 @@
+.thumbImg {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  cursor: pointer;
+  z-index: 5;
+  width: 100%;
+  height: 100%;
+  border-radius: 10px;
+  padding: 10px;
+  > div {
+    width: 100%;
+    height: 100%;
+    background-color: #fff;
+    > img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+  }
+
+  .uploadedthumb {
+    .thumbImg {
+      z-index: 1;
+    }
+  }
+  .closeV {
+    color: red;
+    font-size: var(--f28);
+    cursor: pointer;
+    position: absolute;
+    right: 5px;
+    top: 5px;
+  }
+  .videoBox {
+    position: relative;
+    margin: 15px;
+    max-width: 100%;
+    height: 100%;
+
+    video {
+      height: 600px;
+      width: 100%;
+    }
+
+    img {
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      transform: translate(-50%, -50%);
+      cursor: pointer;
+      z-index: 1;
+    }
+
+    span {
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      transform: translate(-50%, -50%);
+      cursor: pointer;
+      z-index: 1;
+    }
+  }
+}

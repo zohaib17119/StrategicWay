@@ -1,0 +1,19 @@
+.recogImg{
+    max-width: 100%;
+    width: 200px;
+    height: 200px;
+    margin: 0 auto;
+    border-bottom: 3px solid var(--very-light-gray);
+    padding-bottom: 20px;
+    margin-bottom: 15px;
+}
+.imgFull {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.recognitionMain{
+    box-shadow: 3px 4px 21px -10px grey;
+    padding: 10px 15px;
+    border-radius: 20px;
+}

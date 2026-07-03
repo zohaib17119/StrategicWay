@@ -1,0 +1,198 @@
+.detailsContainer {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  max-height: calc(100vh - 120px);
+}
+
+.headerRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+.metaBlock {
+  display: flex;
+  flex-direction: column;
+}
+
+.tabBar {
+  margin-top: 10px;
+  display: flex;
+  gap: 18px;
+  border-bottom: 1px solid #e6e6e6;
+  flex-wrap: wrap;
+  flex-shrink: 0;
+}
+
+.tabBtn {
+  border: none;
+  background: transparent;
+  padding: 10px 2px;
+  font-family: var(--Graphik);
+  font-size: 14px;
+  color: var(--gray2);
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.activeTab {
+  color: var(--primary);
+  border-bottom: 2px solid var(--primary);
+  font-weight: 500;
+}
+
+.contentWrap {
+  margin-top: 16px;
+  flex: 1;
+  overflow-y: auto;
+  overflow-x: hidden;
+  padding-right: 8px;
+  padding-bottom: 32px;
+  padding-left: 0;
+
+  &::-webkit-scrollbar {
+    width: 8px;
+  }
+
+  &::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  &::-webkit-scrollbar-thumb {
+    background-color: #d0d7de;
+    border-radius: 4px;
+
+    &:hover {
+      background-color: #b1b9c1;
+    }
+  }
+}
+
+.videoWrap {
+  background: #fff;
+}
+
+.video {
+  width: 100%;
+  border-radius: 8px;
+}
+
+// Video Section Styles
+.videoSectionWrapper {
+  background: linear-gradient(135deg, #f8fafc 0%, #f0f5f9 100%);
+  border-radius: 12px;
+  padding: 40px;
+  margin-bottom: 32px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.videoContent {
+  .videoSectionTitle {
+    font-family: var(--Graphik);
+    font-size: 20px;
+    font-weight: 600;
+    color: #1a1a1a;
+    margin-bottom: 24px;
+    letter-spacing: -0.3px;
+  }
+}
+
+.videoPlayer {
+  position: relative;
+  width: 100%;
+  background: #000;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  
+  video {
+    width: 100%;
+    height: auto;
+    display: block;
+    background: #000;
+  }
+}
+
+.noVideoPlaceholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  padding: 60px 40px;
+  background: #fff;
+  border-radius: 10px;
+  border: 2px dashed #d1d5db;
+}
+
+.videoIcon {
+  font-size: 56px;
+  opacity: 0.3;
+}
+
+.noVideoText {
+  font-family: var(--Graphik);
+  font-size: 16px;
+  font-weight: 500;
+  color: #9ca3af;
+  margin: 0;
+}
+
+// Extra Notes Section Styles
+.notesWrapper {
+  background: #fff;
+  border-radius: 12px;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.notesContent {
+  padding: 32px 40px;
+
+  .notesSectionTitle {
+    font-family: var(--Graphik);
+    font-size: 18px;
+    font-weight: 600;
+    color: #1a1a1a;
+    margin: 0 0 20px 0;
+    letter-spacing: -0.2px;
+  }
+}
+
+.notesInputWrapper {
+  position: relative;
+}
+
+.notesTextArea {
+  width: 100%;
+  padding: 16px 20px;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  font-family: var(--Graphik);
+  font-size: 14px;
+  line-height: 1.6;
+  color: #374151;
+  background: #f9fafb;
+  resize: none;
+  transition: all 0.2s ease;
+
+  &::placeholder {
+    color: #9ca3af;
+  }
+
+  &:focus {
+    outline: none;
+    border-color: #17a2b8;
+    background: #fff;
+    box-shadow: 0 0 0 3px rgba(23, 162, 184, 0.1);
+  }
+
+  &:read-only {
+    background: #f9fafb;
+    cursor: not-allowed;
+  }
+}

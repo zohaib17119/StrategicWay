@@ -1,0 +1,37 @@
+.customCard {
+  border-radius: 10px;
+  box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.5s ease-in-out;
+}
+.customCard:hover {
+  background: black !important;
+}
+.flexDirection{
+  flex-wrap: wrap !important;
+}
+
+.firstCard {
+  min-width: 88.36px;
+  height: 92px;
+  overflow: hidden;
+}
+@media(max-width: 800px) {
+  .firstCard {
+    height: 60px;
+  }
+  .secondCard{
+    min-width: 115px !important;
+  }
+  .secondRow{
+    justify-content: space-between;
+  }
+}
+.secondCard {
+  min-width: 122.116px;
+  height: 45px;
+  overflow: hidden;
+}

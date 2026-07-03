@@ -1,0 +1,9 @@
+
+.select {
+  cursor: pointer;
+  &:focus {
+    border-color: transparent;
+    outline: 0;
+    box-shadow: none;
+  }
+}

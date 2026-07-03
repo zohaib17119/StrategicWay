@@ -1,0 +1,868 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  /*   background: #efefef; */
+}
+
+.arrow_container {
+  width: 160px;
+  height: 160px;
+  background-color: transparent;
+  position: absolute;
+  z-index: 9;
+  top: 67px;
+  left: 67px;
+}
+
+.arrow_wrapper {
+  width: 160px;
+  height: 160px;
+  background-color: transparent;
+  position: relative;
+  transition: all 0.4s;
+}
+
+.arrow {
+  width: 0;
+  height: 0;
+  border-left: 20px solid transparent;
+  border-right: 20px solid transparent;
+  border-bottom: 37px solid #ffffff;
+  position: absolute;
+  top: 38px;
+  left: -52px;
+  transform: rotate(270deg);
+}
+
+.epns_meter_value {
+  position: absolute;
+  z-index: 15;
+}
+
+.meter_element_rect_left {
+  position: absolute;
+  background: #000000;
+  width: 128px;
+  height: 65px;
+  top: 82px;
+  left: -48px;
+  transform: rotate(20deg);
+  border-top: 2px solid white;
+}
+
+.meter_element_rect_right {
+  position: absolute;
+  background: var(--primary);
+  width: 128px;
+  height: 65px;
+  top: 82px;
+  right: -48px;
+  transform: rotate(-20deg);
+  border-top: 2px solid white;
+}
+
+.meter_label {
+  font-size: 13px;
+  position: absolute;
+  color: #000000;
+}
+
+.IQ_one {
+  bottom: 0px;
+  left: 70px;
+}
+
+.IQ_two {
+  bottom: 63%;
+  left: 15px;
+}
+
+.IQ_three {
+  bottom: 63%;
+  right: 15px;
+}
+
+.IQ_four {
+  right: 143px;
+  top: -20px;
+}
+
+.IQ_five {
+  bottom: 0px;
+  right: 58px;
+}
+
+.arrow_new_IQ {
+  position: absolute;
+  top: -8px;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 0;
+  height: 0;
+  border-left: 11px solid transparent;
+  border-right: 11px solid transparent;
+  border-bottom: 18px solid #fff;
+  /* Adjust the color and size as needed */
+  border-top: none;
+  z-index: 12;
+  box-shadow: 0px 1px 10px #0000000f;
+}
+
+.arrow_new_container {
+  width: 140px;
+  height: 140px;
+  background-color: white;
+  z-index: 10;
+  border-radius: 100%;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-content: center;
+  justify-content: center;
+  align-items: center;
+  border: 1px solid #efefef;
+  cursor: pointer;
+}
+
+.arrow_new {
+  position: absolute;
+  top: -8px;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 0;
+  height: 0;
+  border-left: 11px solid transparent;
+  border-right: 11px solid transparent;
+  border-bottom: 18px solid #fff;
+  border-top: none;
+  z-index: 12;
+  box-shadow: 0px 1px 10px #0000000f;
+}
+
+.arrow-pointer {
+  position: relative;
+  width: 0;
+  height: 0;
+  border-left: 10px solid transparent;
+  /* Adjust the size of the arrow */
+  border-right: 10px solid transparent;
+  border-bottom: 15px solid #007bff;
+  /* Adjust the color of the arrow */
+
+  /* Optional: Set the position and adjust as needed */
+  margin-left: 50px;
+  margin-top: 20px;
+}
+
+.speed-0 {
+  transform: rotate(0deg);
+}
+
+.speed-50 {
+  transform: rotate(50deg);
+}
+
+.speedometer__container__center__circle {
+  z-index: 1;
+}
+
+.speedometer__container__wrapper {
+  width: 300px;
+  margin: auto;
+  border: 0px solid #fff;
+  border-radius: 100%;
+  position: relative;
+}
+
+.speedometer__container {
+  width: 240px;
+  height: 230px;
+  border: 0px solid #fff;
+  border-radius: 100%;
+  margin: 10px auto;
+  position: relative;
+  // overflow: hidden;
+}
+
+.speedometer__container__center__point {
+  width: 20px;
+  height: 20px;
+  background-color: black;
+  border-radius: 50%;
+  position: absolute;
+  top: 137px;
+  left: 137px;
+}
+
+.speedometer__container__center__wrapper {
+  width: 150px;
+  height: 150px;
+  background-color: white;
+  z-index: 10;
+  border-radius: 100%;
+  position: absolute;
+  top: 18%;
+  left: 20%;
+  display: flex;
+  flex-direction: column;
+  align-content: center;
+  justify-content: center;
+  align-items: center;
+  // border: 2px solid #efefef;
+  cursor: pointer;
+
+  h3 {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    font-size: var(--f40);
+    letter-spacing: -3.2px;
+    color: #000000;
+    line-height: 0.7;
+    font-weight: 700;
+  }
+
+  h2 {
+    text-align: center;
+    font-size: 26px;
+    letter-spacing: -1.3px;
+    color: #000000;
+  }
+}
+
+// Commented out - unused scale styles
+// .speedometer__container__center__point__scale {
+//   width: 100px;
+//   height: 280px;
+//   background-color: black;
+//   border-radius-left-top: 200px;
+//   position: absolute;
+//   left: 143px;
+//   top: 7px;
+//   transform: rotate(90deg);
+// }
+
+.cone_red {
+  /* width: 0px;
+    height: 0;
+    border-left: 120px solid transparent;
+    border-right: 120px solid transparent;
+    border-top: 175px solid #bb151d;
+    border-radius: 50%;
+    top: -8px;
+    left: -28px;
+    transform: rotate(323deg);
+    position: absolute; */
+  width: 0px;
+  height: 0;
+  border-left: 90px solid transparent;
+  border-right: 90px solid transparent;
+  border-top: 145px solid #bb151d;
+  border-radius: 50%;
+  top: 7px;
+  left: -16px;
+  transform: rotate(318deg);
+  position: absolute;
+}
+
+.cone_yellow {
+  /* width: 0px;
+    height: 0;
+    border-left: 120px solid transparent;
+    border-right: 120px solid transparent;
+    border-top: 175px solid #f3a31f;
+    border-radius: 50%;
+    top: -12px;
+    right: -22px;
+    transform: rotate(33deg);
+    position: absolute; */
+  width: 0px;
+  height: 0;
+  border-left: 70px solid transparent;
+  border-right: 70px solid transparent;
+  border-top: 125px solid #f3a31f;
+  border-radius: 50%;
+  top: -5px;
+  right: 11px;
+  transform: rotate(23deg);
+  position: absolute;
+}
+
+.cone_blue {
+  /* width: 0px;
+    height: 0;
+    border-left: 120px solid transparent;
+    border-right: 120px solid transparent;
+    border-top: 175px solid #2494ac;
+    border-radius: 50%;
+    top: 84px;
+    right: -60px;
+    transform: rotate(102deg);
+    position: absolute; */
+  width: 0px;
+  height: 0;
+  border-left: 70px solid transparent;
+  border-right: 70px solid transparent;
+  border-top: 125px solid #2494ac;
+  border-radius: 50%;
+  top: 70px;
+  right: -18px;
+  transform: rotate(120deg);
+  position: absolute;
+}
+
+.cone_black {
+  /* width: 0px;
+    height: 0;
+    border-left: 120px solid transparent;
+    border-right: 120px solid transparent;
+    border-top: 175px solid #000000;
+    border-radius: 50%;
+    top: 90px;
+    right: 120px;
+    right: 115px;
+    transform: rotate(147deg);
+    transform: rotate(254deg);
+    position: absolute; */
+  width: 0px;
+  height: 0;
+  border-left: 70px solid transparent;
+  border-right: 70px solid transparent;
+  border-top: 125px solid #000000;
+  border-radius: 50%;
+  top: 70px;
+  left: -18px;
+  transform: rotate(-120deg);
+  position: absolute;
+}
+
+.cone_white_bottom {
+  width: 0px;
+  height: 0;
+  border-left: 90px solid transparent;
+  border-right: 90px solid transparent;
+  border-top: 145px solid #fff;
+  border-radius: 50%;
+  top: 120px;
+  left: 60px;
+  transform: rotate(180deg);
+  position: absolute;
+  z-index: 0;
+}
+
+.circle-container {
+  // width: 230px;
+  height: 230px;
+  // background-color: #3498db;
+  border-radius: 100%;
+  // margin: 10px auto;
+  position: relative;
+  overflow: hidden;
+}
+
+.quarter {
+  width: 50%;
+  height: 50%;
+  position: absolute;
+}
+
+.quarter:nth-child(1) {
+  top: 0;
+  left: 0;
+  transform: translate(-1px, -1px);
+  background-color: var(--dark-secondary);
+}
+
+.quarter:nth-child(2) {
+  top: 0;
+  left: 50%;
+  transform: translate(-1px, -1px);
+  background-color: var(--secondary);
+}
+
+.quarter:nth-child(3) {
+  bottom: 0%;
+  left: 0;
+  transform: translate(-1px, -1px);
+  background-color: var(--black);
+}
+
+.quarter:nth-child(4) {
+  bottom: 0%;
+  left: 50%;
+  transform: translate(-1px, -1px);
+  background-color: var(--primary);
+}
+
+/* Optional: Add styling for a 1px border between quarters */
+.quarter::after {
+  content: "";
+  position: absolute;
+  width: 2px;
+  height: 100%;
+  background-color: #fff;
+  /* Set the border color */
+}
+
+.quarter::before {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 1px;
+  background-color: #fff;
+  /* Set the border color */
+}
+.finance-date-range-wrapper {
+  position: relative;
+  width: fit-content;
+  margin: 0 auto;
+}
+
+.finance-date-range-trigger {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: #f8fbfe;
+  border: 1px solid #deebf1;
+  border-radius: 10px;
+  min-height: 40px;
+  min-width: 250px;
+  max-width: min(94vw, 320px);
+  padding: 8px 12px;
+  color: #111827;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+
+  &:hover {
+    border-color: #b7d5df;
+  }
+
+  &:focus-visible {
+    outline: none;
+    border-color: #2394ae;
+    box-shadow: 0 0 0 3px rgba(35, 148, 174, 0.18);
+  }
+
+  .calendarIcon {
+    color: var(--primary);
+    font-size: 17px;
+    flex-shrink: 0;
+  }
+}
+
+.finance-date-range-label {
+  flex: 1;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  text-align: left;
+  font-size: 14px;
+  font-family: "Grpahik Medium", "Graphik Medium", Arial, sans-serif;
+}
+
+.finance-date-range-chevron {
+  color: #6b7280;
+  font-size: 13px;
+  transform: rotate(0deg);
+  transition: transform 0.2s ease;
+}
+
+.finance-date-range-chevron.open {
+  transform: rotate(180deg);
+}
+
+.finance-date-range-dropdown {
+  position: absolute;
+  top: calc(100% + 8px);
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 90;
+  width: min(92vw, 320px);
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  box-shadow: 0 20px 40px rgba(15, 23, 42, 0.14);
+  padding: 8px;
+}
+
+.finance-date-range-panel {
+  display: block;
+}
+
+.finance-date-range-calendar {
+  min-width: 0;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+
+  .react-datepicker {
+    border: none;
+    width: 100%;
+    max-width: 304px;
+    font-family: "Grpahik Regular", "Graphik Regular", Arial, sans-serif;
+  }
+
+  .react-datepicker__header {
+    background: #ffffff;
+    border-bottom: 1px solid #edf2f6;
+  }
+
+  .react-datepicker__month-container {
+    width: 100%;
+    float: none;
+  }
+
+  .react-datepicker__month {
+    margin: 0.4rem;
+  }
+
+  .react-datepicker__day-name,
+  .react-datepicker__day {
+    width: 2rem;
+    line-height: 1.95rem;
+    margin: 0.08rem;
+  }
+
+  .react-datepicker__day--in-range,
+  .react-datepicker__day--in-selecting-range {
+    background: rgba(35, 148, 174, 0.14);
+    color: #111827;
+  }
+
+  .react-datepicker__day--selected,
+  .react-datepicker__day--range-start,
+  .react-datepicker__day--range-end {
+    background: #2394ae;
+    color: #ffffff;
+  }
+}
+
+.finance-date-range-footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 8px 0 0 0;
+  border-top: 1px solid #edf2f6;
+  margin-top: 8px;
+}
+
+.finance-date-range-reset-btn {
+  padding: 6px 16px;
+  font-size: 12px;
+  font-weight: 600;
+  background-color: #f3f4f6;
+  color: #6b7280;
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+
+  &:hover {
+    background-color: #e5e7eb;
+    color: #4b5563;
+    border-color: #d1d5db;
+  }
+
+  &:active {
+    background-color: #d1d5db;
+  }
+}
+
+@media (max-width: 991px) {
+  .finance-date-range-trigger {
+    min-width: 230px;
+    max-width: min(95vw, 300px);
+  }
+
+  .finance-date-range-dropdown {
+    left: 50%;
+    transform: translateX(-50%);
+    width: min(95vw, 300px);
+  }
+
+  .finance-date-range-calendar {
+    min-width: 0;
+
+    .react-datepicker {
+      max-width: 100%;
+    }
+  }
+}
+
+@media (max-width: 575px) {
+  .finance-date-range-wrapper {
+    width: min(95vw, 300px);
+  }
+
+  .finance-date-range-trigger {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .finance-date-range-dropdown {
+    width: min(95vw, 300px);
+  }
+}
+.score {
+  gap: 0.5rem;
+
+  .BulletLabel {
+    .scoreFontSize {
+      font-size: 11px;
+    }
+
+  }
+}
+
+.finance-score-list {
+  width: 100%;
+  max-width: 100%;
+  margin: 0;
+  padding: 0 8px;
+  box-sizing: border-box;
+  list-style: none;
+}
+
+@media (max-width: 1143px) {
+  .score {
+    gap: 0.3rem;
+
+    .BulletLabel {
+      .scoreFontSize {
+        font-size: 10px;
+      }
+    }
+  }
+}
+
+// Container for each pointer (caret + box)
+.finance-pointer-container {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  pointer-events: none;
+}
+
+// Wrapper for caret - animates along arc
+.finance-pointer-caret-wrapper {
+  position: absolute;
+  top: 0;
+  left: 0;
+  transform-origin: 0 0;
+  transition: transform 1.2s cubic-bezier(0.34, 1.56, 0.64, 1);
+  z-index: 31;
+  
+  .finance-pointer-container:nth-of-type(1) &.animate {
+    transition-delay: 0.4s;
+  }
+  
+  .finance-pointer-container:nth-of-type(2) &.animate {
+    transition-delay: 0.6s;
+  }
+}
+
+// Caret/pointer arrow pointing toward the center of the gauge
+.finance-pointer-caret {
+  position: absolute;
+  left: 50%;
+  top: 0;
+  transform: translateX(-50%);
+  width: 0;
+  height: 0;
+  border-left: 8px solid transparent;
+  border-right: 8px solid transparent;
+  border-top: 14px solid white;
+  filter: drop-shadow(0 -2px 3px rgba(0, 0, 0, 0.2));
+  z-index: 1;
+  opacity: 1;
+}
+
+// Generated caret - primary
+.finance-pointer-caret--generated {
+  border-top-color: var(--primary);
+  border-left-width: 9px;
+  border-right-width: 9px;
+  border-top-width: 15px;
+  filter: drop-shadow(0 -2px 3px rgba(35, 148, 174, 0.4));
+}
+
+// Target caret - secondary
+.finance-pointer-caret--target {
+  border-top-color: var(--secondary);
+  border-left-width: 9px;
+  border-right-width: 9px;
+  border-top-width: 15px;
+  filter: drop-shadow(0 -2px 3px rgba(35, 56, 73, 0.4));
+}
+
+// Generated / Target legend above speedometer
+.fp-legend {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  margin-bottom: 10px;
+  flex-wrap: wrap;
+}
+
+.fp-legend-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.fp-legend-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.fp-legend-dot--generated {
+  background-color: var(--primary);
+}
+
+.fp-legend-dot--target {
+  background-color: var(--secondary);
+}
+
+.fp-legend-label {
+  font-size: 13px;
+  color: #6b7280;
+  font-family: 'Grpahik Regular', 'Graphik Regular', Arial, sans-serif;
+}
+
+.fp-legend-value {
+  font-size: 13px;
+  font-weight: 600;
+  font-family: 'Grpahik Medium', 'Graphik Medium', Arial, sans-serif;
+  color: var(--primary);
+}
+
+// "EXCEEDS" badge shown inside the centre circle when generated > target
+.fp-exceeds-badge {
+  background: rgba(35, 148, 174, 0.12);
+  border-radius: 999px;
+  color: var(--primary);
+  font-family: 'Grpahik Medium', 'Graphik Medium', Arial, sans-serif;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  margin-top: 4px;
+  padding: 2px 8px;
+  text-align: center;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+// "+N%" chip shown next to the generated caret when exceeding
+.fp-exceed-marker {
+  background: var(--primary);
+  border-radius: 999px;
+  color: #ffffff;
+  font-family: 'Grpahik Medium', 'Graphik Medium', Arial, sans-serif;
+  font-size: 9px;
+  font-weight: 700;
+  left: 50%;
+  padding: 2px 5px;
+  position: absolute;
+  top: 16px;
+  transform: translateX(-50%);
+  white-space: nowrap;
+  z-index: 35;
+}
+
+// Wrapper for box - positioned further from speedometer (no animation)
+.finance-pointer-box-wrapper {
+  position: absolute;
+  top: 0;
+  left: 0;
+  transform-origin: 0 0;
+  z-index: 30;
+}
+
+// Box with content - fades in after caret stops
+.finance-pointer-box {
+  position: absolute;
+  border-radius: 6px;
+  padding: 6px 10px;
+  font-family: 'Grpahik Regular', 'Graphik Regular', Arial, sans-serif;
+  min-width: 90px;
+  margin-left: -45px;
+  margin-top: -20px;
+  opacity: 0;
+  transform: scale(0.8);
+  transition: opacity 0.4s ease, transform 0.4s ease;
+  
+  &.animate {
+    opacity: 1;
+    transform: scale(1);
+  }
+  
+  &.finance-pointer-generated.animate {
+    transition-delay: 1.8s;
+  }
+  
+  &.finance-pointer-target.animate {
+    transition-delay: 2.0s;
+  }
+  
+  @media (max-width: 768px) {
+    padding: 5px 8px;
+    min-width: 80px;
+  }
+}
+
+.finance-pointer-content {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.finance-pointer-label {
+  font-size: 11px;
+  font-weight: 400;
+  color: #9CA3AF; // Light gray text for label
+  text-transform: capitalize;
+  line-height: 1.2;
+}
+
+.finance-pointer-value {
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--primary); // Dark text for value
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
+@media (max-width: 400px) {
+  .finance-score-list {
+    justify-content: space-between !important;
+    row-gap: 6px;
+    column-gap: 6px !important;
+    padding: 0 10px;
+    margin: 0 auto;
+    width: 80%;
+  }
+
+  .finance-score-list > .score {
+    flex: 0 0 calc(50% - 6px);
+    max-width: calc(50% - 6px);
+    min-width: 0;
+  }
+
+  .finance-score-list .CirecleBullet {
+    margin-left: 0 !important;
+  }
+
+  .score .BulletLabel {
+    min-width: 0;
+  }
+
+  .score {
+    .BulletLabel {
+      .scoreFontSize {
+        font-size: 9px;
+      }
+    }
+  }
+}

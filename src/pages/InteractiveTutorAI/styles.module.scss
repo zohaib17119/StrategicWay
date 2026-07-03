@@ -1,0 +1,2253 @@
+.TutorPage {
+  width: 100%;
+  padding: 24px;
+}
+
+.PageHeader {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.VideoStage {
+  margin-top: 28px;
+}
+
+.RobiLogo {
+  padding: 15px;
+  background-color: var(--secondary);
+  width: 75px;
+  height: 70px;
+  border-radius: 10px;
+}
+
+.VideoSection {
+  position: relative;
+  width: 100%;
+  min-height: 420px;
+}
+
+.VideoFrame {
+  position: relative;
+  width: 100%;
+  min-height: 420px;
+  border-radius: 28px;
+  overflow: hidden;
+  background: linear-gradient(135deg, #04050a, #101c37);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.VideoElement {
+  width: 100%;
+  height: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  background: #070b16;
+}
+
+.StatusIndicator {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  z-index: 10;
+}
+
+.StatusBadge {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  background: rgba(8, 16, 40, 0.85);
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  border: 1px solid rgba(242, 189, 44, 0.3);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.StatusBadgeIdle {
+  background: rgba(15, 23, 42, 0.8);
+  border-color: rgba(148, 163, 184, 0.4);
+  color: #d1d8f6;
+}
+
+.StatusBadgeStudent {
+  background: rgba(242, 189, 44, 0.15);
+  border-color: rgba(242, 189, 44, 0.5);
+  color: #fddf7a;
+}
+
+.StatusBadgeTutor {
+  background: rgba(14, 165, 233, 0.18);
+  border-color: rgba(14, 165, 233, 0.5);
+  color: #7ed3ff;
+}
+
+.StatusBadgeWaiting {
+  background: rgba(249, 115, 22, 0.18);
+  border-color: rgba(249, 115, 22, 0.45);
+  color: #ffd2a1;
+}
+
+.StatusDot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #10b981;
+  animation: breathe 2s ease-in-out infinite;
+}
+
+.StatusDotIdle {
+  background: #94a3b8;
+  animation: breathe 2.4s ease-in-out infinite;
+}
+
+.StatusDotStudent {
+  background: #f2bd2c;
+  animation: pulse 1.8s ease-in-out infinite;
+}
+
+.StatusDotTutor {
+  background: #22d3ee;
+  animation: pulse 1.4s ease-in-out infinite;
+}
+
+.StatusDotWaiting {
+  background: #f97316;
+  animation: pulse 1.6s ease-in-out infinite;
+}
+
+.StatusDotPulse {
+  background: #f2bd2c;
+  animation: pulse 1.5s ease-in-out infinite;
+}
+
+.StatusText {
+  font-size: 13px;
+  font-weight: 500;
+  color: #f7f9ff;
+  letter-spacing: 0.3px;
+}
+
+@keyframes breathe {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.6;
+    transform: scale(0.9);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+    box-shadow: 0 0 0 0 rgba(242, 189, 44, 0.7);
+  }
+  50% {
+    opacity: 0.8;
+    box-shadow: 0 0 0 8px rgba(242, 189, 44, 0);
+  }
+}
+
+.VideoBadge,
+.VideoMeta {
+  position: absolute;
+  left: 20px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  background: rgba(8, 16, 40, 0.78);
+  color: #f7f9ff;
+  font-size: 13px;
+  letter-spacing: 0.3px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  backdrop-filter: blur(10px);
+}
+
+.VideoBadge {
+  bottom: 24px;
+}
+
+.VideoMeta {
+  bottom: 72px;
+}
+
+.VideoControls {
+  margin-top: 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.SummaryPanel {
+  position: absolute;
+  top: 18px;
+  left: 18px;
+  width: min(360px, calc(100% - 40px));
+}
+
+.SummaryPanelExpanded {
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  width: 100%;
+  height: 100%;
+  padding: 24px;
+  background: rgba(4, 7, 20, 0.45);
+  backdrop-filter: blur(6px);
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+  z-index: 20;
+}
+
+.SummaryCard {
+  background: rgba(5, 8, 23, 0.92);
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  color: #f6f7fb;
+  box-shadow: 0 10px 30px rgba(5, 10, 30, 0.35);
+}
+
+.SummaryCardExpanded {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.SummaryHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 20px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.SummaryHeaderButtons {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.SummaryTitle {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.SummaryToggle {
+  background: rgba(255, 255, 255, 0.1);
+  border: none;
+  color: #f6f7fb;
+  border-radius: 999px;
+  padding: 6px 12px;
+  font-size: 13px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.SummaryToggle:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.SummaryBody {
+  padding: 16px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-height: 360px;
+  overflow-y: auto;
+  padding-right: 12px;
+}
+
+.SummaryCardExpanded .SummaryBody {
+  flex: 1;
+  max-height: none;
+}
+
+.SessionSummaryList {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.SummaryLoading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  padding: 40px 20px;
+  text-align: center;
+  
+  p {
+    margin: 0;
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.8);
+    font-weight: 500;
+  }
+}
+
+.QuerySummaryWrapper {
+  background: rgba(6, 15, 32, 0.5);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 16px;
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.QuerySummaryWrapper header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: rgba(255, 255, 255, 0.72);
+  font-size: 14px;
+}
+
+.QuerySummaryList {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.QuerySummaryList article {
+  background: rgba(255, 255, 255, 0.04);
+  border-radius: 12px;
+  padding: 10px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.QuerySummaryLabel {
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: rgba(255, 255, 255, 0.55);
+}
+
+.QuerySummaryList p {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.QuerySummaryList time {
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.EquationSummaryWrapper {
+  background: rgba(6, 15, 32, 0.5);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 16px;
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.EquationSummaryWrapper header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.EquationSummaryWrapper header button {
+  border: none;
+  background: rgba(255, 255, 255, 0.15);
+  color: #fff;
+  border-radius: 999px;
+  padding: 4px 12px;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.EquationSummaryWrapper article {
+  background: rgba(255, 255, 255, 0.04);
+  border-radius: 12px;
+  padding: 10px 12px;
+}
+
+.EquationSummaryTitle {
+  margin: 0 0 8px;
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.EquationSummaryWrapper ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.EquationSummaryWrapper li button {
+  width: 100%;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  background: transparent;
+  border-radius: 10px;
+  padding: 8px 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.EquationSummaryWrapper li code {
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.SummaryItem {
+  margin-bottom: 16px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  
+  &:last-child {
+    margin-bottom: 0;
+    padding-bottom: 0;
+    border-bottom: none;
+  }
+}
+
+.SummaryItemTitle {
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.85);
+  font-weight: 500;
+}
+
+.SummaryItemDetail {
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.7);
+  line-height: 1.4;
+  margin-bottom: 8px;
+}
+
+.SummaryEquations {
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.SummaryEquationItem {
+  margin-bottom: 10px;
+  
+  &:last-child {
+    margin-bottom: 0;
+  }
+}
+
+.SummaryEquationContext {
+  font-size: 11px;
+  color: rgba(255, 255, 255, 0.5);
+  margin-bottom: 6px;
+  font-style: italic;
+}
+
+.SummaryEquationMath {
+  background: rgba(255, 255, 255, 0.03);
+  border-radius: 8px;
+  padding: 10px;
+  font-size: 13px;
+  
+  // Override katex styles for better visibility
+  :global(.katex) {
+    font-size: 1em;
+    color: rgba(255, 255, 255, 0.9);
+  }
+}
+
+.SummaryEquationFallback {
+  display: block;
+  background: rgba(255, 200, 200, 0.1);
+  border: 1px solid rgba(255, 100, 100, 0.3);
+  border-radius: 6px;
+  padding: 8px;
+  font-size: 11px;
+  color: rgba(255, 200, 200, 0.9);
+  font-family: 'Courier New', monospace;
+  word-break: break-all;
+}
+
+.SummaryMoreEquations {
+  font-size: 11px;
+  color: rgba(255, 255, 255, 0.4);
+  font-style: italic;
+  margin-top: 8px;
+}
+
+.SummaryEquationButton {
+  margin-top: 12px;
+  padding: 8px 16px;
+  background: rgba(242, 189, 44, 0.15);
+  border: 1px solid rgba(242, 189, 44, 0.3);
+  border-radius: 8px;
+  color: rgba(242, 189, 44, 1);
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  width: 100%;
+  
+  &:hover {
+    background: rgba(242, 189, 44, 0.25);
+    border-color: rgba(242, 189, 44, 0.5);
+  }
+  
+  &:active {
+    transform: scale(0.98);
+  }
+}
+
+.SummaryCollapsed .SummaryBody {
+  display: none;
+}
+
+.SummaryCollapsed .SummaryHeader {
+  border-bottom: none;
+}
+
+.SummaryClose {
+  background: rgba(255, 255, 255, 0.12);
+  border: none;
+  color: #fff;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  font-size: 16px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.SummaryReopen {
+  position: absolute;
+  top: 24px;
+  left: 24px;
+  border: none;
+  background: rgba(5, 8, 23, 0.9);
+  color: #fff;
+  border-radius: 999px;
+  padding: 6px 14px;
+  font-size: 13px;
+  cursor: pointer;
+  box-shadow: 0 6px 20px rgba(5, 10, 30, 0.45);
+  z-index: 5;
+}
+
+.EquationPanel {
+  position: fixed;
+  top: 24px;
+  right: 24px;
+  bottom: 24px;
+  width: 360px;
+  background: linear-gradient(180deg, #1a1508, #2d2410);
+  border-radius: 28px;
+  padding: 24px;
+  color: #f8fbff;
+  border: 1px solid rgba(242, 189, 44, 0.2);
+  min-height: 420px;
+  z-index: 1200;
+  box-shadow: 0 24px 50px rgba(242, 189, 44, 0.25);
+  display: flex;
+  flex-direction: column;
+}
+
+.EquationExpanded {
+  width: 420px;
+  max-width: calc(100vw - 48px);
+}
+
+.EquationPanel header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.EquationTitle {
+  font-size: var(--f18);
+  font-weight: 600;
+  color: #f2bd2c;
+}
+
+.EquationActions {
+  display: inline-flex;
+  gap: 8px;
+}
+
+.IconButton {
+  background: rgba(242, 189, 44, 0.15);
+  border: 1px solid rgba(242, 189, 44, 0.3);
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  display: grid;
+  place-items: center;
+  color: #f2bd2c;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  
+  &:hover {
+    background: rgba(242, 189, 44, 0.25);
+    border-color: rgba(242, 189, 44, 0.5);
+  }
+}
+
+.EquationList {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  flex: 1;
+  overflow-y: auto;
+  padding-right: 4px;
+}
+
+.EquationCard {
+  border-radius: 18px;
+  background: rgba(242, 189, 44, 0.08);
+  border: 1px solid rgba(242, 189, 44, 0.2);
+  padding: 16px;
+}
+
+.EquationEmpty {
+  margin-top: 32px;
+  padding: 26px;
+  border-radius: 18px;
+  border: 1px dashed rgba(255, 255, 255, 0.25);
+  text-align: center;
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.EquationLoading {
+  margin-top: 32px;
+  padding: 40px 26px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  text-align: center;
+  
+  p {
+    margin: 0;
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.8);
+    font-weight: 500;
+  }
+}
+
+.LoadingSpinner {
+  width: 40px;
+  height: 40px;
+  border: 3px solid rgba(242, 189, 44, 0.2);
+  border-top-color: #f2bd2c;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.EquationReopen {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  background: var(--primary);
+  color: #fff;
+  border: none;
+  border-radius: 999px;
+  padding: 10px 18px;
+  font-size: 14px;
+  font-weight: 600;
+  box-shadow: 0 10px 22px rgba(242, 189, 44, 0.35);
+  cursor: pointer;
+  z-index: 1200;
+}
+
+.EquationStepBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: rgba(242, 189, 44, 0.2);
+  color: #f2bd2c;
+  font-weight: 600;
+}
+
+.EquationContext {
+  margin-top: 10px;
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.9);
+  font-weight: 500;
+}
+
+.EquationImageWrapper {
+  margin-top: 12px;
+  padding: 12px;
+  border-radius: 14px;
+  background: rgba(242, 189, 44, 0.1);
+  border: 1px dashed rgba(242, 189, 44, 0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.EquationImage {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 8px;
+}
+
+.EquationLatex {
+  margin-top: 12px;
+  padding: 12px;
+  border-radius: 14px;
+  background: rgba(242, 189, 44, 0.1);
+  border: 1px dashed rgba(242, 189, 44, 0.3);
+  font-size: 14px;
+}
+
+.SelectedSessionInfo {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 16px;
+  background: linear-gradient(135deg, rgba(242, 189, 44, 0.08), rgba(206, 156, 6, 0.08));
+  border: 1px solid rgba(242, 189, 44, 0.2);
+  border-radius: 12px;
+  margin-bottom: 16px;
+  animation: fadeIn 0.3s ease;
+}
+
+.SelectedSessionContent {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex: 1;
+}
+
+.SelectedSessionLabel {
+  font-size: 13px;
+  font-weight: 500;
+  color: #475569;
+}
+
+.SelectedSessionTitle {
+  font-size: 14px;
+  font-weight: 600;
+  color: #f2bd2c;
+  cursor: pointer;
+  transition: color 0.2s ease;
+  
+  &:hover {
+    color: #ce9c06;
+    text-decoration: underline;
+  }
+}
+
+.UnselectSessionButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border: none;
+  background: rgba(242, 189, 44, 0.1);
+  border-radius: 8px;
+  color: #f2bd2c;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  flex-shrink: 0;
+  
+  &:hover {
+    background: rgba(242, 189, 44, 0.2);
+    color: #ce9c06;
+    transform: scale(1.05);
+  }
+  
+  &:active {
+    transform: scale(0.95);
+  }
+  
+  svg {
+    width: 16px;
+    height: 16px;
+  }
+}
+
+.SolvePanel {
+  margin-top: 32px;
+  background: #fff;
+  border-radius: 20px;
+  padding: 24px;
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04), 0 1px 2px rgba(0, 0, 0, 0.02);
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  transition: all 0.2s ease;
+}
+
+.SolveActions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  padding-bottom: 4px;
+}
+
+.SolveActionButtons {
+  display: inline-flex;
+  gap: 12px;
+}
+
+.SolveInputBox {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+  background: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 100%);
+  border: 1.5px solid rgba(0, 0, 0, 0.08);
+  border-radius: 16px;
+  padding: 20px;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+  overflow: hidden;
+}
+
+.SolveInputBox::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, #f2bd2c 0%, #ce9c06 100%);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.SolveInputBox:focus-within {
+  border-color: #f2bd2c;
+  box-shadow: 0 0 0 4px rgba(242, 189, 44, 0.1), 0 4px 12px rgba(0, 0, 0, 0.08);
+  background: #fff;
+}
+
+.SolveInputBox:focus-within::before {
+  opacity: 1;
+}
+
+.SolveInputBox img {
+  width: 36px;
+  height: 36px;
+  object-fit: contain;
+  flex-shrink: 0;
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.1));
+  transition: transform 0.2s ease;
+}
+
+.SolveInputBox:focus-within img {
+  transform: scale(1.05);
+}
+
+.ProblemComposer {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  position: relative;
+}
+
+.ComposerHelper {
+  background: linear-gradient(135deg, rgba(242, 189, 44, 0.05) 0%, rgba(206, 156, 6, 0.03) 100%);
+  border: 1px solid rgba(242, 189, 44, 0.12);
+  border-radius: 12px;
+  padding: 14px 18px;
+  font-size: 12.5px;
+  color: #475569;
+  backdrop-filter: blur(10px);
+  transition: all 0.2s ease;
+}
+
+.ComposerHelper:hover {
+  border-color: rgba(242, 189, 44, 0.2);
+  background: linear-gradient(135deg, rgba(242, 189, 44, 0.08) 0%, rgba(206, 156, 6, 0.05) 100%);
+}
+
+.ComposerHelperHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+  gap: 12px;
+}
+
+.ComposerHelperTitle {
+  margin: 0;
+  font-weight: 600;
+  color: #1e293b;
+  font-size: var(--f13);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.ComposerHelperTitle::before {
+  content: '💡';
+  font-size: 14px;
+}
+
+.ViewMoreTipsButton {
+  background: rgba(242, 189, 44, 0.1);
+  border: 1px solid rgba(242, 189, 44, 0.2);
+  border-radius: 6px;
+  padding: 4px 10px;
+  font-size: 11.5px;
+  font-weight: 600;
+  color: #f2bd2c;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  white-space: nowrap;
+}
+
+.ViewMoreTipsButton:hover {
+  background: rgba(242, 189, 44, 0.15);
+  border-color: rgba(242, 189, 44, 0.3);
+  transform: translateY(-1px);
+}
+
+.ComposerHelperList {
+  margin: 0;
+  padding-left: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  list-style: none;
+}
+
+.ComposerHelperList li {
+  color: #475569;
+  line-height: 1.6;
+  position: relative;
+  padding-left: 8px;
+  font-weight: 500;
+}
+
+.ComposerHelperList li::before {
+  content: '•';
+  position: absolute;
+  left: -18px;
+  color: #f2bd2c;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.ComposerHelperList code {
+  background: rgba(242, 189, 44, 0.12);
+  padding: 3px 8px;
+  border-radius: 5px;
+  font-family: 'SF Mono', 'Monaco', 'Cascadia Code', 'Roboto Mono', monospace;
+  font-size: 11.5px;
+  color: #f2bd2c;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  border: 1px solid rgba(242, 189, 44, 0.15);
+}
+
+// Tips Modal Styles
+.TipsModalOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(4px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2000;
+  padding: 20px;
+  animation: fadeIn 0.2s ease;
+}
+
+.TipsModal {
+  background: #fff;
+  border-radius: 20px;
+  max-width: 800px;
+  width: 100%;
+  max-height: 90vh;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+  animation: slideUp 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.TipsModalHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 24px;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+  background: linear-gradient(135deg, rgba(242, 189, 44, 0.05) 0%, rgba(206, 156, 6, 0.03) 100%);
+}
+
+.TipsModalTitle {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 700;
+  color: #1e293b;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.TipsModalTitle::before {
+  content: '📚';
+  font-size: 22px;
+}
+
+.TipsModalClose {
+  background: rgba(0, 0, 0, 0.05);
+  border: none;
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  font-size: 24px;
+  line-height: 1;
+  color: #64748b;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+}
+
+.TipsModalClose:hover {
+  background: rgba(220, 38, 38, 0.1);
+  color: #dc2626;
+  transform: scale(1.1);
+}
+
+.TipsModalContent {
+  padding: 24px;
+  overflow-y: auto;
+  flex: 1;
+}
+
+.TipsSection {
+  margin-bottom: 28px;
+}
+
+.TipsSection:last-child {
+  margin-bottom: 0;
+}
+
+.TipsSectionTitle {
+  margin: 0 0 16px 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: #1e293b;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.TipsSectionTitle::before {
+  content: '▸';
+  color: #f2bd2c;
+  font-size: 14px;
+}
+
+.TipsSectionList {
+  margin: 0;
+  padding-left: 24px;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.TipsSectionList li {
+  color: #334155;
+  line-height: 1.7;
+  position: relative;
+  font-weight: 500;
+}
+
+.TipsSectionList li::before {
+  content: '•';
+  position: absolute;
+  left: -20px;
+  color: #f2bd2c;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.TipsSectionList code {
+  background: rgba(242, 189, 44, 0.1);
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-family: 'SF Mono', 'Monaco', 'Cascadia Code', 'Roboto Mono', monospace;
+  font-size: 12px;
+  color: #f2bd2c;
+  font-weight: 600;
+}
+
+.SymbolsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 16px;
+  margin-top: 12px;
+}
+
+.SymbolItem {
+  background: linear-gradient(135deg, rgba(242, 189, 44, 0.04) 0%, rgba(206, 156, 6, 0.02) 100%);
+  border: 1px solid rgba(242, 189, 44, 0.12);
+  border-radius: 12px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  transition: all 0.2s ease;
+}
+
+.SymbolItem:hover {
+  border-color: rgba(242, 189, 44, 0.25);
+  background: linear-gradient(135deg, rgba(242, 189, 44, 0.08) 0%, rgba(206, 156, 6, 0.04) 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(242, 189, 44, 0.15);
+}
+
+.SymbolItem code {
+  background: rgba(242, 189, 44, 0.15);
+  padding: 8px 12px;
+  border-radius: 8px;
+  font-family: 'SF Mono', 'Monaco', 'Cascadia Code', 'Roboto Mono', monospace;
+  font-size: 16px;
+  color: #f2bd2c;
+  font-weight: 700;
+  text-align: center;
+  border: 1px solid rgba(242, 189, 44, 0.2);
+  display: block;
+}
+
+.SymbolItem span {
+  font-weight: 600;
+  color: #1e293b;
+  font-size: 13px;
+}
+
+.SymbolItem small {
+  color: #64748b;
+  font-size: 11.5px;
+  line-height: 1.5;
+}
+
+.SymbolItem small code {
+  background: rgba(242, 189, 44, 0.1);
+  padding: 2px 6px;
+  font-size: 11px;
+  font-weight: 600;
+  display: inline;
+  border: none;
+}
+
+.ComposerEditor {
+  min-height: 200px;
+  max-height: 400px;
+  overflow-y: auto;
+  border-radius: 12px;
+  border: 1.5px solid rgba(0, 0, 0, 0.08);
+  background: #fff;
+  padding: 18px 20px;
+  font-size: 15px;
+  line-height: 1.7;
+  color: #1e293b;
+  font-weight: 500;
+  outline: none;
+  white-space: pre-wrap;
+  word-break: break-word;
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', sans-serif;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(0, 0, 0, 0.2) transparent;
+}
+
+.ComposerEditor::-webkit-scrollbar {
+  width: 6px;
+}
+
+.ComposerEditor::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.ComposerEditor::-webkit-scrollbar-thumb {
+  background: rgba(0, 0, 0, 0.2);
+  border-radius: 3px;
+}
+
+.ComposerEditor::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 0, 0, 0.3);
+}
+
+.ComposerEditor:focus {
+  border-color: #f2bd2c;
+  box-shadow: 0 0 0 4px rgba(242, 189, 44, 0.08), 0 2px 8px rgba(0, 0, 0, 0.06);
+  background: #fff;
+}
+
+.ComposerEditor:empty::before {
+  content: attr(data-placeholder);
+  color: rgba(15, 23, 42, 0.45);
+  font-style: italic;
+}
+
+.ComposerActions {
+  display: flex;
+  justify-content: flex-end;
+  padding-top: 4px;
+  
+  :global(button) {
+    padding-left: 20px !important;
+    padding-right: 20px !important;
+    min-width: auto !important;
+  }
+}
+
+.EquationBadge {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 12px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, rgba(242, 189, 44, 0.12) 0%, rgba(206, 156, 6, 0.08) 100%);
+  border: 1px solid rgba(242, 189, 44, 0.2);
+  margin: 0 4px;
+  user-select: none;
+  vertical-align: middle;
+  cursor: default;
+  transition: all 0.2s ease;
+  box-shadow: 0 1px 3px rgba(242, 189, 44, 0.1);
+}
+
+.EquationBadge:hover {
+  background: linear-gradient(135deg, rgba(242, 189, 44, 0.16) 0%, rgba(206, 156, 6, 0.12) 100%);
+  transform: translateY(-1px);
+  box-shadow: 0 2px 6px rgba(242, 189, 44, 0.15);
+}
+
+.EquationBadge :global(.katex) {
+  font-size: 0.95em;
+}
+
+.EquationComposer {
+  background: #fff;
+  border: 1px solid var(--borderBottomLines);
+  border-radius: 16px;
+  padding: 16px;
+  box-shadow: 0 10px 24px rgba(15, 23, 42, 0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 280px; /* Space for MathLive virtual keyboard - allows scrolling to see input field */
+  scroll-margin-bottom: 300px; /* Ensures scroll position accounts for keyboard */
+  position: relative;
+  z-index: 10;
+}
+
+.EquationComposer :global(.MathFieldElement) {
+  min-height: 150px;
+}
+
+.EquationComposerActions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  padding-top: 8px;
+  border-top: 1px solid var(--borderBottomLines);
+  
+  :global(button) {
+    padding-left: 20px !important;
+    padding-right: 20px !important;
+    min-width: auto !important;
+    white-space: nowrap;
+  }
+}
+
+.MathFieldElement {
+  width: 100%;
+  min-height: 240px;
+  border-radius: 18px;
+  border: 1px solid rgba(15, 23, 42, 0.12);
+  background: #fff;
+  padding: 12px 16px;
+  box-sizing: border-box;
+  --keyboard-zindex: 1300;
+  font-size: 18px;
+  line-height: 1.5;
+}
+
+.MathFieldElement:focus-within {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(242, 189, 44, 0.15);
+}
+
+.FileChip {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  align-self: flex-start;
+  border-radius: 12px;
+  border: 1px solid rgba(242, 189, 44, 0.2);
+  padding: 8px 16px;
+  font-size: 13px;
+  background: linear-gradient(135deg, rgba(242, 189, 44, 0.1) 0%, rgba(206, 156, 6, 0.06) 100%);
+  color: #1e293b;
+  font-weight: 500;
+  transition: all 0.2s ease;
+  box-shadow: 0 1px 3px rgba(242, 189, 44, 0.1);
+}
+
+.FileChip:hover {
+  background: linear-gradient(135deg, rgba(242, 189, 44, 0.15) 0%, rgba(206, 156, 6, 0.1) 100%);
+  border-color: rgba(242, 189, 44, 0.3);
+  transform: translateY(-1px);
+  box-shadow: 0 2px 6px rgba(242, 189, 44, 0.15);
+}
+
+.RemoveFileButton {
+  background: rgba(0, 0, 0, 0.05);
+  border: none;
+  padding: 4px;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #64748b;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  width: 20px;
+  height: 20px;
+}
+
+.RemoveFileButton:hover {
+  background: rgba(220, 38, 38, 0.1);
+  color: #dc2626;
+  transform: scale(1.1);
+}
+
+.TabsWrapper {
+  margin-top: 30px;
+  background: #fff;
+  border-radius: 28px;
+  padding: 24px 28px;
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.04), 0 1px 2px rgba(0, 0, 0, 0.02);
+  overflow: hidden;
+}
+
+.TabList {
+  display: flex;
+  gap: 8px;
+  border-bottom: 2px solid rgba(0, 0, 0, 0.04);
+  padding-bottom: 0;
+  margin-bottom: 0;
+  position: relative;
+}
+
+.TabButton {
+  border: none;
+  background: transparent;
+  font-size: var(--f14);
+  font-weight: 500;
+  color: #64748b;
+  padding: 12px 20px;
+  border-radius: 12px 12px 0 0;
+  cursor: pointer;
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+  white-space: nowrap;
+  letter-spacing: 0.01em;
+  
+  &::before {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background: transparent;
+    transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+  
+  &:hover {
+    color: #1e293b;
+    background: rgba(0, 0, 0, 0.02);
+  }
+  
+  &:active {
+    transform: translateY(1px);
+  }
+}
+
+.TabButtonActive {
+  color: #f2bd2c;
+  background: linear-gradient(180deg, rgba(242, 189, 44, 0.06) 0%, rgba(242, 189, 44, 0.02) 100%);
+  font-weight: 600;
+  
+  &::before {
+    background: linear-gradient(90deg, #f2bd2c 0%, #ce9c06 100%);
+    box-shadow: 0 2px 8px rgba(242, 189, 44, 0.3);
+  }
+  
+  &:hover {
+    background: linear-gradient(180deg, rgba(242, 189, 44, 0.08) 0%, rgba(242, 189, 44, 0.03) 100%);
+    color: #f2bd2c;
+  }
+}
+
+.TabContent {
+  margin-top: 24px;
+  padding: 0 4px;
+  min-height: 200px;
+}
+
+.ProblemSection {
+  padding: 0;
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+.OverviewSection {
+  margin-top: 0;
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+.SessionRow {
+  row-gap: 24px;
+}
+
+.OverviewCard {
+  background: #ffffff;
+  border-radius: 24px;
+  padding: 20px;
+  border: 1px solid var(--borderBottomLines);
+  box-shadow: 0 18px 40px rgba(16, 24, 40, 0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  height: 100%;
+}
+
+.OverviewHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.OverviewTitle {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+  color: #101828;
+}
+
+.OverviewTag {
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: rgba(242, 189, 44, 0.12);
+  color: #f2bd2c;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.OverviewBody {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  color: #1f2937;
+}
+
+.OverviewParagraph {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.6;
+  color: inherit;
+}
+
+.HighlightList {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.HighlightList li {
+  padding: 8px 12px;
+  border-radius: 12px;
+  background: rgba(242, 189, 44, 0.08);
+  font-size: 14px;
+  color: #0f172a;
+}
+
+.LessonNavGroup {
+  margin-top: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.LessonNavButton {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  border: 1px solid var(--borderBottomLines);
+  border-radius: 18px;
+  padding: 14px 16px;
+  background: #f8fafc;
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.LessonNavButton:enabled:hover {
+  border-color: var(--primary);
+  transform: translateY(-2px);
+}
+
+.LessonNavButtonDisabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.LessonNavIcon {
+  width: 44px;
+  height: 44px;
+  border-radius: 14px;
+  background: #fff;
+  border: 1px solid var(--borderBottomLines);
+  display: grid;
+  place-items: center;
+  font-size: 16px;
+  color: var(--primary);
+}
+
+.LessonNavContent {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  text-align: left;
+  font-size: 14px;
+  color: #0f172a;
+}
+
+.LessonNavContent strong {
+  font-size: 15px;
+}
+
+.SideStack {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  height: 100%;
+}
+
+.OverviewList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.OverviewList li {
+  font-size: 14px;
+  color: #1f2937;
+  padding-left: 18px;
+  position: relative;
+}
+
+.OverviewList li::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--primary);
+  position: absolute;
+  left: 0;
+  top: 9px;
+}
+
+.TimelineList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.TimelineItem {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+}
+
+.TimelineBadge {
+  width: 36px;
+  height: 36px;
+  border-radius: 12px;
+  background: rgba(242, 189, 44, 0.1);
+  color: #f2bd2c;
+  font-weight: 600;
+  display: grid;
+  place-items: center;
+}
+
+.TimelineItem strong {
+  display: block;
+  font-size: 14px;
+  color: #0f172a;
+}
+
+.TimelineItem p {
+  margin: 4px 0 0;
+  font-size: 13px;
+  color: #475467;
+}
+
+.NotesCard {
+  width: 100%;
+  border-radius: 24px;
+  border: 1px solid var(--borderBottomLines);
+  background: #fff;
+  padding: 20px;
+  box-shadow: 0 16px 30px rgba(15, 23, 42, 0.08);
+}
+
+.NotesHeader {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 8px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--borderBottomLines);
+  button{
+    width: 95px;
+  }
+}
+
+.NotesTitle {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+  color: #101828;
+}
+
+.NotesHeader > span {
+  display: block;
+  font-size: 13px;
+  color: #475467;
+}
+
+.NotesTextarea {
+  margin-top: 20px;
+  padding: 0;
+  background: transparent;
+  
+  // Quill Editor styling
+  :global(.quillEditor-qambar) {
+    .ql-container {
+      min-height: 300px;
+      border-radius: 12px;
+      border: 1px solid var(--borderBottomLines);
+      font-size: 15px;
+      background: #fff;
+    }
+    
+    .ql-editor {
+      min-height: 300px;
+      padding: 20px;
+      line-height: 1.6;
+      
+      &.ql-blank::before {
+        color: #94a3b8;
+        font-style: normal;
+        left: 20px;
+      }
+    }
+    
+    .ql-toolbar {
+      border-radius: 12px 12px 0 0;
+      border: 1px solid var(--borderBottomLines);
+      border-bottom: none;
+      background: #f8fafc;
+      padding: 12px;
+    }
+  }
+}
+
+.TranscriptPanel {
+  margin-top: 0;
+  border-radius: 24px;
+  border: 1px solid var(--borderBottomLines);
+  background: #fff;
+  box-shadow: 0 18px 40px rgba(15, 23, 42, 0.08);
+  animation: fadeIn 0.3s ease-in-out;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.TranscriptPanelHeader {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.TranscriptHeading {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+  color: #101828;
+}
+
+.TranscriptPanelHeader span {
+  font-size: 13px;
+  color: #475467;
+}
+
+.TranscriptActions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.TranscriptActionButton {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border: 1px solid var(--borderBottomLines);
+  border-radius: 999px;
+  padding: 8px 14px;
+  font-size: 13px;
+  background: #f8fafc;
+  color: #0f172a;
+}
+
+.TranscriptScroller {
+  max-height: 420px;
+  overflow-y: auto;
+  padding-right: 6px;
+  transition: max-height 0.3s ease;
+}
+
+.TranscriptPanelExpanded .TranscriptScroller {
+  max-height: calc(100vh - 200px) !important; // Allow full viewport height minus header
+}
+
+.TranscriptPanelExpanded {
+  box-shadow: 0 24px 50px rgba(15, 23, 42, 0.12);
+  position: relative;
+  z-index: 10;
+}
+
+.TranscriptList {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding-right: 4px;
+  min-height: 100px;
+}
+
+.TranscriptMessage {
+  display: flex;
+  gap: 12px;
+  border: 1px solid var(--borderBottomLines);
+  border-radius: 18px;
+  padding: 12px 14px;
+  background: rgba(242, 189, 44, 0.04);
+}
+
+.TranscriptAvatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  background: #fff;
+  display: grid;
+  place-items: center;
+  font-weight: 600;
+  color: var(--primary);
+}
+
+.TranscriptBody {
+  flex: 1;
+}
+
+.TranscriptHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 13px;
+  color: #475569;
+  font-weight: 600;
+}
+
+.TranscriptText {
+  margin-top: 6px;
+  font-size: 14px;
+  color: #1e293b;
+  line-height: 1.5;
+  font-weight: 500;
+}
+
+.NotesEditor {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+
+.SessionPlaceholder {
+  min-height: 220px;
+}
+
+.EmptySession {
+  width: 100%;
+  height: 100%;
+  border-radius: 18px;
+  border: 1px dashed var(--borderBottomLines);
+}
+
+@media (max-width: 1199px) {
+  .TutorPage {
+    padding-right: 24px;
+  }
+
+  .VideoMeta,
+  .VideoBadge {
+    position: static;
+    margin-top: 12px;
+    display: inline-flex;
+  }
+
+  .SummaryPanel {
+    position: static;
+    width: 100%;
+    margin-top: 16px;
+  }
+
+  .EquationPanel {
+    position: static;
+    width: 100%;
+    max-height: none;
+    margin-top: 24px;
+    box-shadow: none;
+  }
+
+  .EquationReopen {
+    position: static;
+    margin-top: 12px;
+  }
+
+  .SideStack {
+    margin-top: 24px;
+  }
+}
+
+// Question Popup Styles
+.QuestionPopupOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(4px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2000;
+  padding: 20px;
+}
+
+.QuestionPopup {
+  background: #fff;
+  border-radius: 24px;
+  box-shadow: 0 24px 50px rgba(0, 0, 0, 0.3);
+  max-width: 600px;
+  width: 100%;
+  max-height: 90vh;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+}
+
+.QuestionPopupHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 24px;
+  border-bottom: 1px solid var(--borderBottomLines);
+  
+  h3 {
+    margin: 0;
+    font-size: 20px;
+    font-weight: 600;
+    color: #101828;
+  }
+}
+
+.CloseButton {
+  background: none;
+  border: none;
+  font-size: 28px;
+  line-height: 1;
+  color: #6b7280;
+  cursor: pointer;
+  padding: 0;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  transition: all 0.2s ease;
+  
+  &:hover {
+    background: rgba(0, 0, 0, 0.05);
+    color: #101828;
+  }
+}
+
+.QuestionContent {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.QuestionText {
+  font-size: 18px;
+  font-weight: 500;
+  color: #101828;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.OptionsList {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.Option {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 16px;
+  border: 2px solid var(--borderBottomLines);
+  border-radius: 12px;
+  background: #fff;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  text-align: left;
+  
+  &:hover {
+    border-color: var(--primary);
+    background: rgba(242, 189, 44, 0.05);
+  }
+}
+
+.OptionSelected {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 16px;
+  border: 2px solid var(--primary);
+  border-radius: 12px;
+  background: rgba(242, 189, 44, 0.1);
+  cursor: pointer;
+  transition: all 0.2s ease;
+  text-align: left;
+}
+
+.OptionCorrect {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 16px;
+  border: 2px solid #10b981;
+  border-radius: 12px;
+  background: rgba(16, 185, 129, 0.1);
+  cursor: pointer;
+  transition: all 0.2s ease;
+  text-align: left;
+}
+
+.OptionIncorrect {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 16px;
+  border: 2px solid #ef4444;
+  border-radius: 12px;
+  background: rgba(239, 68, 68, 0.1);
+  cursor: pointer;
+  transition: all 0.2s ease;
+  text-align: left;
+}
+
+.OptionLabel {
+  font-weight: 600;
+  color: var(--primary);
+  min-width: 24px;
+}
+
+.OptionText {
+  flex: 1;
+  font-size: 15px;
+  color: #101828;
+  line-height: 1.5;
+}
+
+.CorrectMark {
+  color: #10b981;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.IncorrectMark {
+  color: #ef4444;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.ExplanationBox {
+  padding: 16px;
+  border-radius: 12px;
+  background: rgba(242, 189, 44, 0.05);
+  border: 1px solid rgba(242, 189, 44, 0.2);
+  
+  h4 {
+    margin: 0 0 8px;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--primary);
+  }
+  
+  p {
+    margin: 0;
+    font-size: 14px;
+    color: #475467;
+    line-height: 1.6;
+  }
+}
+
+.QuestionActions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  padding-top: 8px;
+  border-top: 1px solid var(--borderBottomLines);
+}
+
+.SubmitButton {
+  background: var(--primary);
+  color: #fff;
+  border: none;
+  border-radius: 999px;
+  padding: 10px 24px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  
+  &:hover:not(:disabled) {
+    background: #ce9c06;
+    transform: translateY(-1px);
+    box-shadow: 0 8px 20px rgba(242, 189, 44, 0.3);
+  }
+  
+  &:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+}
+
+.ContinueButton {
+  background: #10b981;
+  color: #fff;
+  border: none;
+  border-radius: 999px;
+  padding: 10px 24px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  
+  &:hover:not(:disabled) {
+    background: #059669;
+    transform: translateY(-1px);
+    box-shadow: 0 8px 20px rgba(16, 185, 129, 0.3);
+  }
+  
+  &:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+}
+
+@media (max-width: 575px) {
+  .TutorPage {
+    padding: 10px;
+    .RobiLogo{
+      width: 40px;
+      height: 35px;
+      padding: 9px;
+    }
+  }
+  .TabsWrapper{
+    padding: 10px;
+  }
+  .TabList{
+    gap: 2px;
+    justify-content: space-evenly;
+  }
+  .TabButton{
+    padding: 8px 4px;
+    margin: 2px 0px;
+    font-size: var(--f11);
+  }
+  .SelectedSessionInfo{
+    margin-bottom: 0px;
+  }
+  .SolvePanel{
+    padding: 10px;
+    margin-top: 5px;
+    gap: 10px;
+  }
+  .TabContent{
+    margin-top: 10px;
+  }
+  .ComposerHelper{
+    padding: 10px;
+  }
+  .OverviewCard{
+    padding: 14px 12px;
+  }
+  .NotesCard{
+    padding: 12px;
+  }
+  .SolveInputBox{
+    padding: 10px;
+    gap: 5px;
+    flex-direction: column;
+  }
+  .ComposerHelperList{
+    gap: 5px;
+  }
+  .NotesHeader{
+    padding-bottom: 0px;
+    gap: 7px;
+  }
+  .TranscriptPanel{
+    gap: 8px;
+    padding: 12px;
+  }
+  .EquationPanel{
+    padding: 12px;
+  }
+  .SummaryPanelExpanded{
+    padding: 10px;
+  }
+  .SummaryHeader{
+    padding: 10px;
+  }
+  .SummaryBody{
+    padding: 10px;
+  }
+  .StatusBadge{
+    padding: 4px 7px;
+  }
+  .StatusIndicator{
+    left: 10px;
+    right: auto;
+    top: 14px;
+  }
+  .EquationEmpty{
+    margin-top: 10px;
+    padding: 12px;
+  }
+
+  .SolveActions {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 3px;
+  }
+
+  .VideoControls {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  
+  .QuestionPopup {
+    max-width: 100%;
+    margin: 0;
+    border-radius: 20px 20px 0 0;
+  }
+  
+  .QuestionPopupOverlay {
+    align-items: flex-end;
+    padding: 0;
+  }
+}

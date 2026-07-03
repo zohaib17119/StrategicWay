@@ -1,0 +1,213 @@
+.MainWrapper {
+    width: 100%;
+}
+
+.KeyContributorMain {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 50px;
+}
+
+.KeyContributionHeading {
+    font-size: var(--f24);
+    font-family: "Grpahik Medium", sans-serif !important;
+}
+
+.KeyContribution {
+    font-size: var(--f24);
+    font-family: "Grpahik Medium", sans-serif !important;
+
+}
+
+.MainHeading {
+    font-size: var(--f40);
+    color: #191919;
+    font-family: "Grpahik Medium", sans-serif !important;
+}
+
+.ProgressBar {
+    width: 100%;
+    background-color: #DBDBDB;
+    height: 15px;
+    border-radius: 10px;
+    transition: all 3s ease-in-out;
+}
+
+.ProgressBarDone {
+    height: 15px;
+    border-radius: 10px;
+    transition: all 0.5s ease-in-out;
+}
+
+.ProgressPercentage {
+    font-size: 42px;
+    font-family: "Grpahik Medium", sans-serif !important;
+
+    span {
+        font-size: var(--f12);
+    }
+}
+
+.ContentMainWrapper {
+    display: flex;
+    margin-top: 50px;
+    height: calc(100vh - 380px);
+    overflow-y: scroll;
+}
+
+.LeftSideMainWrapper {
+    width: 60%;
+}
+
+.KeyContributorMainHeading {
+    font-size: 32px;
+    font-family: "Grpahik SemiBold", sans-serif !important;
+}
+
+.KeyContributorDescription {
+    margin-top: 20px;
+
+    width: 483px;
+    font-size: var(--f20);
+    font-family: "Grpahik Regular", sans-serif !important;
+    line-height: normal;
+}
+
+.CareerButton {
+    margin-top:20px ;
+    display: flex;
+    justify-content: center;
+    width: 50%;
+}
+
+.RigthSideMainWrapper {
+    width: 40%;
+}
+
+.BannerImageMainWrapper {
+    position: relative;
+    width: 400px;
+    height: 400px;
+
+    img {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+    }
+
+    .TopButton1 {
+        position: absolute;
+        top: 2%;
+        left: 37%;
+        z-index: 1;
+        width: 100%;
+
+        button {
+            color: white;
+            background-color: rgba(0, 0, 0, 0.80);
+            font-size: var(--f16);
+            font-family: "Grpahik Regular", sans-serif !important;
+            padding: 5px 20px;
+            border-radius: 10px;
+        }
+    }
+
+    .TopButton2 {
+        position: absolute;
+        top: 20%;
+        left: -25%;
+        z-index: 1;
+        width: 100%;
+
+        button {
+            color: white;
+            background-color: rgba(0, 0, 0, 0.80);
+            font-size: var(--f16);
+            font-family: "Grpahik Regular", sans-serif !important;
+            padding: 5px 20px;
+            border-radius: 10px;
+        }
+    }
+
+    .BottomButton1 {
+        position: absolute;
+        bottom: 45%;
+        left: -20%;
+        z-index: 1;
+        width: 100%;
+
+        button {
+            color: white;
+            background-color: rgba(0, 0, 0, 0.80);
+            font-size: var(--f16);
+            font-family: "Grpahik Regular", sans-serif !important;
+            padding: 5px 20px;
+            border-radius: 10px;
+        }
+    }
+
+    .BottomButton2 {
+        position: absolute;
+        bottom: 22%;
+        left: 0%;
+        z-index: 1;
+        width: 100%;
+
+        button {
+            color: white;
+            background-color: rgba(0, 0, 0, 0.80);
+            font-size: var(--f16);
+            font-family: "Grpahik Regular", sans-serif !important;
+            padding: 5px 20px;
+            border-radius: 10px;
+        }
+    }
+}
+
+@media (max-width:1700px) {
+
+    .ContentMainWrapper {
+        display: flex;
+        flex-direction: column-reverse;
+        margin-top: 0px;
+        height: calc(100vh - 310px);
+    }
+
+    .RigthSideMainWrapper {
+        width: 100%;
+    }
+
+    .LeftSideMainWrapper {
+        width: 100%;
+    }
+
+    .BannerImageMainWrapper {
+        margin: auto;
+    }
+
+    .KeyContributorMainHeading {
+        text-align: center;
+    }
+
+    .KeyContributorDescription {
+        margin: auto;
+        text-align: center;
+    }
+
+    .CareerButton {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+        margin-bottom: 10px;
+    }
+}
+
+.showBLue {
+    background-color: var(--primary) !important;
+}
+
+.showBlack {
+    background-color: rgba(0, 0, 0, 0.80);
+}

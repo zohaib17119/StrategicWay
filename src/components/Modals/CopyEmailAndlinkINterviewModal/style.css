@@ -1,0 +1,66 @@
+.mainHeading p{
+    color: var(--gray);
+    font-size: var(--f15);
+    font-family: 'Grpahik Regular', sans-serif;
+
+}
+
+.CopiedBtn, .CopiedBtn2 {
+    position: relative; 
+    display: inline-block; 
+    margin-left: 370px;
+    bottom: 45px; 
+    color: var(--primary);
+    cursor: pointer;
+}
+
+.CopiedBtn2 {
+    top: 50%;
+}
+.custom-input-field:disabled, .custom-input-field[readonly] {
+    color: var(--gray) !important;
+    font-size: var(--f14);
+}
+
+.OkBtn {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 10px; 
+    cursor: pointer;
+}
+
+.OkBtn button {
+    padding: 6px 15px; 
+}
+
+.copy-icon{
+    font-size: var(--f14);
+    font-family: 'Grpahik Regular', sans-serif;
+}
+.CopyIcon{
+    font-size: large;
+}
+
+@media (max-width: 1400px) {
+    .CopiedBtn, .CopiedBtn2 {
+        margin-left: 300px;
+    }      
+}
+
+@media (max-width: 850px) {
+    .CopiedBtn, .CopiedBtn2 {
+        margin-left: 200px;
+    }      
+}
+
+@media (max-width: 767px) {
+    .CopiedBtn, .CopiedBtn2 {
+        margin-left: 220px;
+    }      
+}
+@media (max-width: 500px) {
+    .CopiedBtn, .CopiedBtn2 {
+        margin-left: 100px;
+       bottom: 60px;
+    }      
+}

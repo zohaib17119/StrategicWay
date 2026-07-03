@@ -1,0 +1,584 @@
+.interviewspace_main_wrapper {
+  width: 100%;
+  position: relative;
+}
+
+  body .loaderContainerStyle {
+    width: 100% !important;
+    height: calc(100vh - 145px) !important;
+  }
+  
+  
+  .interviewer_question_section {
+    width: 100%;
+    border-right: 2px solid lightgray;
+    height: calc(100vh - 125px);
+    overflow-y: auto;
+  }
+  .main_screen {position: relative;height: 100%;}
+
+button.userinfo_button {
+    position: absolute;
+    right: 3%;
+    top: 10px;
+    background: var(--primary);
+    border:1px solid  var(--primary);
+    padding: 10px 30px;
+    border-radius: 30px;
+    text-align: center;
+    color: white;
+    transition:all 0.7s ;
+    z-index: 999;
+}
+button.userinfo_button:hover{
+    background:transparent;
+    color:var(--primary);
+}
+button.joinreq_button{
+  top: 65px;
+}
+button.close_userinfo {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  font-size: 35px;
+  transition:all 0.7s
+}
+button.close_userinfo:hover{
+  transform:rotate(180deg)
+}
+.interviewRightTabs {
+  width: 30%;
+  position: absolute;
+  top: 0;
+  right: 2%;
+  background: white;
+  box-shadow: 0 0 10px 0 rgba(0, 0, 0, 0.1);
+  border-radius: 5px;
+  margin: 0 !important;
+  height: 70%;
+  z-index: 13;
+  border: 1px solid lightgray;
+}
+
+  .interview_header {
+    width: 95%;
+    height: 70px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .interview_name {
+    width: 70%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+  }
+  
+  .interview_name h2 {
+    font-family: "Grpahik Medium", sans-serif;
+  }
+  
+  .interviewer {
+    width: 25%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+  }
+  
+  .interviewer1 {
+    height: 50px;
+    width: 50px;
+    margin-left: 5px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .interviewer2 {
+    height: 50px;
+    width: 50px;
+    margin-left: 5px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: lightgrey;
+  }
+  
+  .interview_end_btn {
+    width: 25%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .interview_end_btn button {
+    width: 150px;
+    height: 40px;
+    border-radius: 30px;
+    background-color: #bf161f;
+    color: white;
+    border: none;
+    font-family: "Grpahik Regular", sans-serif;
+  }
+  
+  .interview_question {
+    width: 95%;
+    height: 30px;
+    display: flex;
+    align-items: center;
+  }
+  
+  .interview_question span {
+    margin: 5px;
+    font-family: "Grpahik Regular", sans-serif;
+  }
+  
+  .interview_screen {
+    width: 98%;
+    height: 90%;
+    border-radius: 10px;
+  }
+.main_screen {
+  position: relative;
+  height: 100%;
+}
+.hms-ui-c-eymTmi[data-state="open"][data-side="bottom"] {
+  left: 28%;
+  position: relative;
+}
+
+.hms-ui-c-pWkBE {
+  max-height: var(--hms-ui-space-14);
+  width: auto;
+  object-fit: contain;
+  display: none;
+}
+  /* .interview_screen img {
+      width: 100%;
+      height: 100%;
+  } */
+  @media(max-width:1900px){
+    .interview_screen {
+  
+      height: 68vh;
+    }
+    
+  }
+  @media(max-width:1440px){
+    .interview_screen {
+  
+      height: 66vh;
+    }
+    .hms-ui-c-eymTmi-ihlvpgG-css {
+      width: var(--hms-ui-space-64);
+      left: 30%;
+      position: relative;
+  }
+    .interviewspace_main_wrapper {
+      width: 100%;
+      display: block;
+    }
+  }
+  .interview_footer {
+    width: 95%;
+    display: flex;
+  }
+  
+  .notes {
+    width: 50%;
+    height: 200px;
+  }
+  
+  .notes_header {
+    width: 100%;
+    height: 25%;
+    display: flex;
+    align-items: center;
+  }
+  
+  .notes_header h3 {
+    font-family: "Grpahik Medium", sans-serif;
+  }
+  
+  .notes_input {
+    width: 90%;
+    height: 75%;
+  }
+  
+  .notes_input textarea {
+    width: 100%;
+    height: 100%;
+    padding: 10px;
+  }
+  
+  .notes_input textarea::-webkit-input-placeholder {
+    font-size: var(--f15);
+    font-family: "Grpahik Regular", sans-serif;
+    color: gray;
+  }
+  
+  .candidate_rating {
+    width: 50%;
+    height: 200px;
+  }
+  
+  .candidate_header {
+    width: 100%;
+    height: 25%;
+    display: flex;
+    align-items: center;
+  }
+  
+  .candidate_header h3 {
+    font-family: "Grpahik Medium", sans-serif;
+  }
+  
+  .rating  svg{
+    color: #f5ab30;
+    font-size: 26px;
+  }
+  
+  .interviewnotes textarea{
+    width: 100%;
+    padding: 10px;
+  }
+  
+  .interviewer_profile_section {
+    width: 35%;
+    display: flex;
+    justify-content: center;
+  }
+  
+  /* .inner_interview {
+    width: 95%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .profile_header {
+    width: 100%;
+    display: flex;
+    margin-bottom: 25px;
+  }
+  
+  .profile_user_image {
+    width: 25%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 10px;
+  }
+  
+  .profile_user {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+  
+  .profile_user h3 {
+    margin: 0;
+    font-size: var(--f18) !important;
+    font-family: "Grpahik Regular", sans-serif;
+  }
+  .profile_user span {
+    font-family: "Grpahik Regular", sans-serif;
+    font-size: var(--f10);
+  }
+  .profile_tabs {
+    width: 100%;
+  }
+  
+  .profile_tabs ul {
+    width: 100%;
+    display: flex;
+    padding: 0;
+  }
+  
+  .profile_tabs ul li {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: "Grpahik Regular", sans-serif;
+    padding: 0 15px;
+    font-size: var(--f14);
+  }
+  
+  .profile_tabs ul li:nth-child(-n + 2) {
+    border-right: 1px solid gray;
+  }
+  
+  .profile_tabs ul li a {
+    text-decoration: none;
+    color: gray;
+  }
+  
+  .profile_containt {
+    width: 100%;
+  }
+  
+  .profile_user_image .css-1u578xr-MuiAvatar-root {
+    width: 60px !important;
+    height: 60px !important;
+  } */
+  
+  .interviewer1 .MuiAvatar-root {
+    width: 100% !important;
+    height: 100% !important;
+  }
+  .profile_user_image {
+    width: 25% !important;
+}
+  /* .active {
+    color: #000;
+    font-size: var(--f15);
+    font-family: "Grpahik Semibold", sans-serif !important;
+  } */
+  /* .hms-ui-c-PJLV-iexQtqj-css {
+    background-color: #191919 !important;
+    border-radius: 10px;
+}
+.hms-ui-c-iwOMvD-gDjbZV-variant-h4 {
+  color: white !important;
+}
+.hms-ui-c-iwOMvD-iezFdGT-css {
+  color: #d1cfcf !important;
+}
+.hms-ui-c-iwOMvD {
+  font-family: var(--hms-ui-fonts-sans);
+  font-weight: var(--hms-ui-fontWeights-regular);
+  margin: 0px;
+  color: black;
+}
+.hms-ui-c-PJLV-idzFUdd-css {
+  background-color: grey !important;
+  
+}
+.hms-ui-c-PJLV-iiLiNLJ-css {
+  background-color: #191919 !important;
+}
+
+.hms-ui-c-gNDzlQ-hatmej-active-true {
+  background-color: white !important;
+  color: black !important;
+}
+.hms-ui-c-jxehuX-ehtDij-cv {
+  background-color: var(--hms-ui-colors-alert_error_default);
+  border: solid var(--hms-ui-space-px) var(--hms-ui-colors-alert_error_default);
+  color: white;
+}
+.hms-ui-c-eymTmi-ihlvpgG-css {
+  width: var(--hms-ui-space-64);
+  left: -186px !important;
+  position: absolute;
+}
+.hms-ui-c-iKBXPV:not([disabled]):focus > .hms-ui-c-cwsGJt {
+  align-items: center;
+  justify-content: center;
+  color: black ;
+}
+.hms-ui-c-cwsGJt{
+  color: white;
+}
+.hms-ui-c-jxehuX-ehtDij-cv:not([disabled]):hover {
+  border: solid var(--hms-ui-space-px) var(--hms-ui-colors-alert_error_bright);
+  background-color: white;
+}
+.hms-ui-c-jxehuX-hutJke-variant-standard {
+  background-color: white;
+  border: 1px solid var(--hms-ui-colors-secondary_default);
+  color: var(--hms-ui-colors-on_secondary_high);
+}
+.hms-ui-c-dEFTsU-fRKYWh-screenShare-true {
+  object-fit: cover;
+} */
+@media(max-width:1550px){
+  .hms-ui-c-dhzjXW-ifpkAvw-css {
+    overflow-y: scroll;
+    overflow-x: hidden;
+}
+button.hms-ui-c-iKBXPV.hms-ui-c-iKBXPV-ikkatLv-css.send-msg {
+  margin: 0 auto;
+}
+}
+  @media (max-width: 1416px) {
+    .profile_tabs ul li {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: "Grpahik Regular", sans-serif;
+      padding: 0 10px;
+    }
+  }
+  .text-preview {
+    font-size: var(--f14);
+    font-family: "Grpahik Regular", sans-serif;
+  }
+  .avatar {
+    width: 60px !important;
+    height: 60px !important;
+  }
+  @media (max-width: 1470px) {
+    .interview_name h2 {
+      font-size: var(--f20) !important;
+      font-family: "Grpahik Medium", sans-serif;
+    }
+  
+    .notes_header h3 {
+      font-size: var(--f22) !important;
+      font-family: "Grpahik Medium", sans-serif;
+    }
+  
+    .candidate_header h3 {
+      font-size: var(--f22) !important;
+      font-family: "Grpahik Medium", sans-serif;
+    }
+  
+    .profile_user h3 {
+      margin: 0;
+      font-size: var(--f18) !important;
+      font-family: "Grpahik Regular", sans-serif;
+  }
+  }
+  
+  @media (max-width: 1350px) {
+    .interviewer1 {
+      height: 40px;
+      width: 40px;
+      margin-left: 5px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+  
+    .interviewer2 {
+      height: 40px;
+      width: 40px;
+      margin-left: 5px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background-color: lightgrey;
+    }
+    .interview_end_btn button {
+      width: 140px;
+      height: 35px;
+      border-radius: 30px;
+      background-color: #bf161f;
+      color: white;
+      border: none;
+      font-size: var(--f15);
+      font-family: "Grpahik Regular", sans-serif;
+    }
+  }
+  
+  @media (max-width: 1297px) {
+    .profile_tabs ul li {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: "Grpahik Regular", sans-serif;
+      padding: 0 5px;
+    }
+    button.close_userinfo {
+      font-size: 24px;
+  }
+  }
+  
+  @media (max-width: 1120px) {
+    .interview_name h2 {
+      font-size: var(--f20) !important;
+      font-family: "Grpahik Medium", sans-serif;
+    }
+  
+    .notes_header h3 {
+      font-size: var(--f20) !important;
+      font-family: "Grpahik Medium", sans-serif;
+    }
+  
+    .candidate_header h3 {
+      font-size: var(--f20) !important;
+      font-family: "Grpahik Medium", sans-serif;
+    }
+  
+  }
+  .hms-ui-c-dhzjXW-ibsrtLl-css {
+    position: absolute;
+    left: var(--hms-ui-space-10);
+    display: none;
+}
+button.hms-ui-c-jxehuX.hms-ui-c-jxehuX-hutJke-variant-standard {
+  background: #bf161f;
+  border: 1px solid #bf161f !important;
+}
+.hms-ui-c-jxehuX-hutJke-variant-standard:not([disabled]):hover {
+  background-color: var(--hms-ui-colors-secondary_bright);
+  border: 1px solid var(--hms-ui-colors-secondary_bright) !important;
+}
+.hms-ui-c-dEFTsU-fRKYWh-screenShare-true {
+  object-fit: cover;
+}
+  .hms-ui-c-dhzjXW-iglzDqK-css {
+    position: absolute;
+    right: var(--hms-ui-space-10);
+    gap: var(--hms-ui-space-4);
+    left: 0;
+}
+  @media (max-width: 1178px) {
+    .profile_tabs ul li {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: "Grpahik Regular", sans-serif;
+      font-size: var(--f14);
+    }
+  }
+  
+  @media (max-width: 1097px) {
+    .profile_tabs ul li {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: "Grpahik Regular", sans-serif;
+      font-size: var(--f12);
+    }
+    .interviewer1 {
+      height: 35px;
+      width: 35px;
+      margin-left: 5px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .interviewer2 {
+      height: 35px;
+      width: 35px;
+      margin-left: 5px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background-color: lightgrey;
+    }
+    .interview_end_btn button {
+      width: 130px;
+      height: 30px;
+      border-radius: 30px;
+      background-color: #bf161f;
+      color: white;
+      border: none;
+      font-size: var(--f13);
+      font-family: "Grpahik Regular", sans-serif;
+    }
+  }
+  

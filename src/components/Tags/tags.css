@@ -1,0 +1,13 @@
+/* .custom-input-tag-group div {
+  border: none;
+  height: 35px;
+} */
+.rti--container {
+  border: none !important;
+}
+.classTagInput {
+  width: 100% !important;
+  margin: 10px 0px !important;
+  font-size: var(--f14);
+  font-family: "Grpahik Regular", sans-serif;
+}

@@ -1,0 +1,158 @@
+.SequenceDetailMainWrapper {
+    height: calc(100vh - 200px);
+    overflow-y: scroll;
+
+}
+
+.robiSettings {
+    margin: 20px 0px;
+    display: flex;
+    gap: 50px;
+    justify-content: end;
+}
+
+.RobiConsultantName {
+    padding: 5px 0;
+    width: 395.33px;
+    color: var(--gray);
+    font-size: var(--f24) !important;
+    border: none;
+    font-family: "Grpahik Regular", sans-serif !important;
+    border-bottom: 2px solid #DBDBDB;
+}
+
+.RobiConsultantNumber {
+    padding: 5px 0;
+    width: 395.33px;
+    color: var(--gray);
+    font-size: var(--f16) !important;
+    border: none;
+    font-family: "Grpahik Regular", sans-serif !important;
+    border-bottom: 2px solid #DBDBDB;
+}
+.RobiCallRadioButton{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: var(--f16) !important;
+    font-family: "Grpahik Regular", sans-serif !important;
+}
+.TaskMain {
+    .expandIcon {
+        svg {
+            color: #8EB7C1;
+            cursor: pointer;
+        }
+    }
+
+    .TaskNumbers {
+        p {
+            color: var(--white);
+            background-color: var(--secondary);
+            border-radius: 100px;
+            height: 39px;
+            width: 39px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+    }
+}
+
+.TableMainWrapper {
+    height: calc(60vh - 230px);
+    overflow-y: scroll;
+}
+
+.table {
+    .SocialIcons {
+        display: flex;
+        gap: 12px;
+
+        span {
+            svg {
+                font-size: var(--f24);
+            }
+        }
+    }
+
+    .checkbox {
+        height: 15px;
+        width: 15px;
+        accent-color: var(--primary);
+        cursor: pointer;
+        display: inline-block;
+        margin-top: 5px;
+    }
+
+    .avatar {
+        padding-top: 0;
+    }
+}
+
+.removeBtn {
+    span {
+        height: 25px;
+        width: 25px;
+        cursor: pointer;
+        border-radius: 100px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    span:hover {
+        background-color: var(--black);
+        color: var(--white);
+    }
+}
+
+.stepBtn {
+    display: flex;
+    justify-content: center;
+
+    button {
+        padding: 8px 30px;
+    }
+}
+
+.activateBtn {
+    display: flex;
+    justify-content: right;
+
+    button {
+        padding: 8px 30px;
+    }
+}
+
+.JobTitle {
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    overflow: hidden;
+    width: 250px;
+}
+
+.FieldInput {
+    width: 100%;
+    border: none;
+    outline: none;
+    font-size: var(--f16);
+    font-family: "Grpahik Regular", sans-serif !important;
+    background-color: white;
+    border-bottom: 1px solid var(--gray);
+    margin-top: 6px;
+    padding: 3px 0px;
+}
+
+.SequenceCardMainWrapper {
+    min-height: calc(60vh - 280px);
+}
+
+.NotFound {
+    height: calc(60vh - 280px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: var(--f24);
+
+}

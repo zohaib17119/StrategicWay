@@ -1,0 +1,86 @@
+.container {
+  padding-top: 2rem;
+  padding-bottom: 2rem;
+}
+
+.headerRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+  flex-wrap: wrap;
+}
+
+.title {
+  font-weight: 700;
+  margin-bottom: 0;
+  font-size: 1.5rem;
+  width: 350px;
+  text-align: end;
+}
+.card {
+  border-radius: 1.25rem;
+  box-shadow: 0 2px 16px rgba(30, 34, 90, 0.08);
+  border: none;
+  transition: box-shadow 0.2s;
+  position: relative;
+  height: 250px;
+  cursor: pointer;
+
+  &:hover {
+    box-shadow: 0 4px 24px rgba(30, 34, 90, 0.16);
+  }
+}
+
+
+.sheetImg {
+  width: 80px;
+  height: 100px;
+  object-fit: contain;
+  margin: 1.5rem auto 0;
+  display: block;
+}
+
+.sheetName {
+  font-weight: 600;
+  font-size: 1.1rem;
+  margin-bottom: 0.25rem;
+}
+
+.fileName {
+  color: black;
+  font-size: 14px;
+  margin-bottom: 1rem;
+}
+
+.actionBtns {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+ 
+  scrollbar-width: thin;
+  scrollbar-color: #ccc transparent;
+  justify-content: center;
+}
+
+
+.inputDiv {
+  display: flex;
+  justify-content: end;
+  align-items: center;
+}
+
+.eyeIcon {
+  position: absolute;
+  right: 10px;
+  top: 5px;
+  cursor: pointer;
+  color: var(--secondary);
+  font-size: 1.25rem;
+  transition: color 0.2s;
+}
+
+.fileCardsContainer{
+  height: calc(90vh - 220px);
+  overflow-y: auto;
+}

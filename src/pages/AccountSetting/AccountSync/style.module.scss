@@ -1,0 +1,111 @@
+.AccountSyncMainWrapper{
+    overflow: scroll;
+    height: calc(90vh - 100px);
+}
+.AccountDetailMainWrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 0px 0px;
+    width: 70%;
+    padding: 30px;
+    border-bottom: 1px solid #DBDBDB;
+    cursor: pointer;
+}
+
+.AccountDetailMainWrapper:hover {
+    background-color: var(--Light-Hover) !important;
+}
+@media (max-width: 770px) {
+    .AccountDetailMainWrapper {
+        width: 100%;
+        padding: 25px 20px;
+    }
+}
+
+.AccountLogoMain {
+    width: 50px;
+    height: 50px;
+
+    img {
+        width: 50px;
+        height: 50px;
+    }
+}
+
+.AccountName {
+    font-family: "Grpahik Regular", sans-serif !important;
+    font-size: var(--f24) !important;
+    color: var(--gray) !important;
+}
+
+.AccountName.Active {
+    color: var(--primary) !important;
+}
+
+.TickLogoMain {
+    width: 24px;
+    height: 24px;
+
+    img {
+        width: 24px;
+        height: 24px;
+    }
+}
+
+.AccountStatusMainWrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.AccountStatus {
+    font-family: "Grpahik Regular", sans-serif !important;
+    font-size: var(--f14) !important;
+    color: var(--gray) !important;
+}
+
+.AccountStatus.Active {
+    font-family: "Grpahik Regular", sans-serif !important;
+    font-size: var(--f14) !important;
+    color: var(--primary) !important;
+}
+
+.AccountSubtext {
+    font-family: "Grpahik Regular" !important;
+    font-size: 12px;
+    color: var(--gray) !important;
+    margin-top: 4px;
+}
+
+.AddButton {
+    color: var(--primary) !important;
+    padding: 0px !important;
+    margin: 0px !important;
+    font-size: var(--f24);
+    cursor: pointer;
+}
+
+.SyncButton {
+    color: var(--primary) !important;
+    padding: 0px !important;
+    margin: 0px !important;
+    font-size: var(--f18);
+    cursor: pointer;
+}
+
+.CancelButton {
+    color: var(--secondary) !important;
+    padding: 0px !important;
+    margin: 0px !important;
+    font-size: var(--f24);
+    cursor: pointer;
+}
+
+
+
+
+.emailProvidersLogo {
+    width: 40px;
+}

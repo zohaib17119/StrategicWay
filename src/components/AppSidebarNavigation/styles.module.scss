@@ -1,0 +1,312 @@
+// Main container styles
+
+  // Navigation styles
+  .navigation {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 3.5rem; // h-14
+    background-color: var(--secondary);
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    z-index: 60;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    color: #ffffff;
+  
+    @media (min-width: 768px) {
+      position: static;
+      width: 4rem; // w-16
+      height: 100%;
+      border-top: none;
+      border-right: 1px solid rgba(255, 255, 255, 0.1);
+      flex-direction: column;
+      justify-content: center;
+      gap: 2rem; // space-y-8
+      background-repeat: no-repeat;
+      background-size: cover;
+      background-position: center;
+    }
+  }
+
+  .navigationDesktop {
+    @media (min-width: 768px) {
+      background-color: transparent !important;
+    }
+  }
+
+  // Navigation icon styles
+  .navIcon {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: rgba(255, 255, 255, 0.7);
+    transition: all 0.2s;
+    font-size: 0.875rem;
+    background: transparent;
+    border: 2px solid white;
+    border-radius: 0.5rem;
+    padding: 0.5rem;
+    cursor: pointer;
+
+    &:hover {
+      color: white;
+      background-color: var(--primary);
+      border: 2px solid var(--primary);
+      transform: scale(1.1);
+    }
+  
+    @media (max-width: 768px) {
+      font-size: 0.75rem;
+      padding: 0.4rem;
+      border-radius: 0.4rem;
+    }
+    
+    @media (max-width: 480px) {
+      font-size: 0.7rem;
+      padding: 0.35rem;
+      border-radius: 0.35rem;
+    }
+    
+    @media (max-width: 360px) {
+      font-size: 0.65rem;
+      padding: 0.3rem;
+      border-radius: 0.3rem;
+    }
+  }
+  .robiMainWrapper{
+    padding: 0 !important;
+    width: 2.5rem;
+    height: 2.5rem;
+
+    @media (max-width: 768px) {
+      padding: 0 !important;
+      width: 2rem !important;
+      height: 2rem !important;
+
+    }
+    
+    @media (max-width: 480px) {
+      padding: 0 !important;
+      width: 2rem !important;
+      height: 2rem !important;
+    }
+    
+    @media (max-width: 360px) {
+      padding: 0 !important;
+      width: 1.5rem !important;
+      height: 1.5rem !important;
+    }
+  }
+  .navIconImage {
+    width: 1.5rem;
+    height: 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      filter: brightness(0) invert(1);
+    }
+
+    @media (max-width: 768px) {
+      width: 1.2rem;
+      height: 1.2rem;
+    }
+    
+    @media (max-width: 480px) {
+      width: 1rem;
+      height: 1rem;
+    }
+    
+    @media (max-width: 360px) {
+      width: 0.9rem;
+      height: 0.9rem;
+    }
+  }
+
+  .robiWrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 2.5rem;
+    height: 2.5rem;
+    
+    // Override RobiGlow's internal padding and sizing
+    ul {
+      margin: 0 !important;
+      padding: 0 !important;
+    }
+    
+    li {
+      padding: 0 !important;
+      width: 100% !important;
+      height: 100% !important;
+      display: flex !important;
+      align-items: center !important;
+      justify-content: center !important;
+      
+      img {
+        width: 100% !important;
+        height: 100% !important;
+        object-fit: contain !important;
+      }
+    }
+
+    @media (max-width: 768px) {
+      width: 2rem;
+      height: 2rem;
+    }
+    
+    @media (max-width: 480px) {
+      width: 2rem;
+      height: 2rem;
+    }
+    
+    @media (max-width: 360px) {
+      width: 1.5rem;
+      height: 1.5rem;
+    }
+  }
+
+  // RobiGlow Navigation Styles with Animations
+  .robiNavContainer {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    position: relative;
+    background-size: 400%;
+    border-radius: 0.5rem;
+    z-index: 0;
+    
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+
+    @media (max-width: 768px) {
+      border-radius: 0.4rem;
+    }
+    
+    @media (max-width: 480px) {
+      border-radius: 0.35rem;
+    }
+    
+    @media (max-width: 360px) {
+      border-radius: 0.3rem;
+    }
+  
+    
+    &:before {
+      content: "";
+      position: absolute;
+      top: -2px;
+      left: -2px;
+      right: -2px;
+      bottom: -2px;
+      z-index: -1;
+      background: linear-gradient(45deg, var(--primary), var(--primary-light), var(--primary-dark), var(--primary-accent), var(--primary-medium), var(--primary-deep), var(--primary-darker));
+      background-size: 200%;
+      border-radius: 0.5rem;
+      opacity: 0;
+      transition: 0.5s;
+    }
+  }
+  .tuskenavcontainer{
+ 
+    &:before {
+      content: "";
+      background: linear-gradient(45deg, var(--primary), #ffd166, #ce9c06, #ffeb99, #eab61b, #eab61b, #996600);
+    }
+  }
+  .robiToggleOn {
+    animation: robiAnimate 3s linear infinite;
+    border: 0;
+    background: var(--primary);
+    
+    &:before {
+      filter: blur(3px);
+      opacity: 1;
+      animation: robiAnimate 8s linear infinite;
+    }
+  }
+
+  .robiDisabled {
+    cursor: not-allowed !important;
+    opacity: 0.5;
+    border: 2px solid #ccc !important;
+
+    &:before {
+      opacity: 0 !important;
+    }
+  }
+
+  .robiDisabledIcon {
+    filter: grayscale(100%);
+  }
+
+  @keyframes robiAnimate {
+    0% {
+      background-position: 0%;
+    }
+    100% {
+      background-position: 400%;
+    }
+  }
+
+  // Home Navigation Styles
+  .homeLink {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    width: 100%;
+    height: 100%;
+    text-decoration: none;
+  }
+
+  // Strategy Navigation Styles
+  .strategyLink {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    width: 100%;
+    height: 100%;
+    text-decoration: none;
+  }
+
+  .settingsLink {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    width: 100%;
+    height: 100%;
+    text-decoration: none;
+  }
+
+  .permissionLockIcon {
+    position: absolute;
+    top: -6px;
+    right: -6px;
+    font-size: 20px;
+    color: #ccc;
+    z-index: 10;
+  }
+  
+  @media(max-width:560px){
+    .navigation{
+      height: 2.5rem;
+      justify-content: space-evenly;
+    }
+  }

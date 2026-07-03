@@ -1,0 +1,47 @@
+.stepperHeadingMain {
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    position: relative;
+    margin: 0 auto;
+    
+    .stepper_Step {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        position: relative;
+        z-index: 1;
+        background: white;
+
+        span {
+            width: 30px;
+            height: 30px;
+            border: 2px solid var(--gray);
+            border-radius: 50px;
+            margin: 0 auto;
+            background-color: #fff;
+            color: var(--gray);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .activeStep {
+            background-color: #fff;
+            color: var(--yellow);
+            border-color: var(--yellow);
+        }
+    }
+
+    &::after {
+        content: '';
+        width: 100%;
+        height: 1px;
+        background-color: var(--gray);
+        position: absolute;
+        top: 74%;
+        left: 0;
+        transform: translateY(-50%);
+        z-index: 0;
+    }
+}

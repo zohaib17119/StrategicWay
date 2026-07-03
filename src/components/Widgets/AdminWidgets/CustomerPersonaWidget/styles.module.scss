@@ -1,0 +1,162 @@
+.BrandAuditBox {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 20px;
+    padding: 20px 0;
+
+}
+
+.BrandAuditImage {
+    width: 55px;
+    display: flex;
+    justify-content: center;
+    margin-top: 15px;
+
+    img {
+        width: 40px;
+    }
+}
+
+.BrandAuditText {
+    width: calc(100% - 55px);
+}
+
+.BrandAuditHeadingBox {
+    padding: 20px 30px;
+    margin: 0 0 20px;
+    background-color: #efefef;
+    filter: drop-shadow(0 3px 6px #efefef);
+}
+
+.Question {
+    margin: 0 0 20px;
+
+    p {
+        padding: 10px 30px;
+        font-size: var(--f16);
+        font-family: "Grpahik Regular", sans-serif;
+        color: var(--eirie-black);
+        white-space: pre-line;
+    }
+}
+
+.PersonaAnswerBoxMainWrapper {
+    margin-left: 75px;
+    padding: 15px 20px;
+    background-color: #efefef;
+    filter: drop-shadow(0 3px 6px #efefef);
+    @media (max-width:550px) {
+         margin-left: 0 ;
+    }
+}
+
+.PersonaAnswerBoxMain {
+    margin-top: 20px;
+    padding: 15px;
+    border-left: 2px solid #DBDBDB;
+}
+
+.PersonaAnswerBoxMain:hover {
+    cursor: pointer;
+    background-color: #DBDBDB;
+
+}
+
+.AnswerHeadingMainWrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.AnswerHeading {
+    font-size: var(--f20);
+}
+
+.UnfinishedAnswerHeading {
+    font-size: var(--f20);
+    color: #929292;
+}
+
+.ActionButtonMain {
+    font-size: var(--f20);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+.AnswerSubHeading {
+    font-size: 15px;
+    font-family: "Grpahik Regular", sans-serif;
+    margin-top: 10px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #DBDBDB;
+}
+
+.UnfinishedAnswerSubHeading {
+    font-size: 15px;
+    font-family: "Grpahik Regular", sans-serif;
+    margin-top: 10px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #DBDBDB;
+    color: #929292;
+
+}
+
+.PersonaDetailMainWrapper {
+    margin-top: 5px;
+    max-width: 500px;
+}
+
+.PersonaDetail {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.PersonaDetailQuestion {
+    font-size: 15px;
+    font-family: "Grpahik Medium", sans-serif;
+    margin-top: 10px;
+    width: 30%;
+
+    @media (max-width:400px) {
+        font-size: 12px;
+    }
+}
+
+.PersonaDetailAnswer {
+    font-size: 15px;
+    font-family: "Grpahik Regular", sans-serif;
+    margin-top: 10px;
+    width: 65%;
+    @media (max-width:400px) {
+        font-size: 12px;
+    }
+
+}
+
+.ButtonBoxMainWrapper {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 10px;
+    gap: 20px;
+}
+
+.NotFound {
+    font-size: var(--f20);
+    font-family: "Grpahik Medium", sans-serif;
+    text-align: center;
+    color: var(--gray30);
+}
+
+@media (max-width:600px) {
+    .BrandAuditImage {
+        display: none !important;
+    }
+    .BrandAuditText{
+        width: 100%;
+    }
+}

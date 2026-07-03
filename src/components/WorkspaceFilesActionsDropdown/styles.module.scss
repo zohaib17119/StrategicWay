@@ -1,0 +1,67 @@
+
+.ActionDropDownMainWrapper {
+    position: relative;
+    cursor: pointer;
+    z-index: 99999 !important;
+}
+
+.ActionDropdownMenuMain {
+    box-shadow: 0px 3px 6px #DCDFE4;
+    background-color: white;
+    position: absolute;
+    z-index: 9999999999999999999999999 !important;
+    width: 170px;
+    top: -160px;
+    right: 0px;
+    padding: 5px;
+    border-radius: 10px;
+}
+
+.DropdownMenu {
+    font-size: var(--f14) !important;
+    color: var(--gray);
+    padding: 5px;
+
+}
+.DropdownMenu:hover {
+    font-size: var(--f14) !important;
+    color: white;
+    background-color: var(--gray);
+}
+
+.ActionDropDownMainMenuDocWrapper {
+    position: relative;
+    cursor: pointer;
+    z-index: 0 !important;
+}
+.ActionDropdownDocMenuMain {
+    box-shadow: 0px 3px 6px #DCDFE4;
+    background-color: white;
+    position: absolute;
+    z-index: 9999999999999999999999999 !important;
+    width: 116px;
+    top: -120px;
+    right: -22px;
+    padding: 3px;
+    border-radius: 10px;
+}
+
+.DropdownDocMenu {
+    font-size: var(--f12) !important;
+    color: var(--gray);
+    padding: 3px;
+}
+.DropdownDocMenu:hover {
+    font-size: var(--f12) !important;
+    color: white;
+    background-color: var(--gray);
+}
+
+@media(max-width:768px){
+    .ActionDropDownMainMenuDocWrapper{
+        button{
+            padding: 0;
+            margin: 0;
+        }
+    }
+}

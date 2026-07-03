@@ -1,0 +1,30 @@
+.surveyCard {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+
+  & + & {
+    margin-top: 16px;
+  }
+}
+
+.surveyContent {
+  flex: 1;
+}
+
+.surveyTitle {
+  margin: 0 0 8px 0;
+}
+
+.surveyDescription {
+  margin: 4px 0;
+}
+
+.takeSurveyButton {
+  border-radius: 30px;
+}
+

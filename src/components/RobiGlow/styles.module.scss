@@ -1,0 +1,127 @@
+// Original Css
+
+.robiglow {
+    cursor: pointer;
+    position: relative;
+    width: 45px !important;
+    max-height: 45px !important;
+    background-size: 400%;
+    border-radius: 12px;
+    z-index: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 6px;
+
+    img {
+        width: 45px !important;
+        height: 45px !important;
+    }
+}
+
+@keyframes animate {
+    0% {
+        background-position: 0%;
+    }
+
+    100% {
+        background-position: 400%;
+    }
+}
+
+.robiglow:before {
+    content: "";
+    position: absolute;
+    top: -5px;
+    left: -5px;
+    right: -5px;
+    bottom: -5px;
+    z-index: -1;
+    background: linear-gradient(45deg, var(--primary), #1fc0eb, #09a0c8, #4dd7fc, #2ca9ca, #2c88a1, #0089a2);
+    background-size: 200%;
+    border-radius: 12px;
+    opacity: 0;
+    transition: 0.5s;
+}
+
+.ToggleOn {
+    animation: animate 3s linear infinite;
+    border: 0;
+    background: var(--primary);
+}
+
+.ToggleOn:before {
+    filter: blur(5px);
+    opacity: 1;
+    animation: animate 8s linear infinite;
+}
+
+.disabled {
+    cursor: not-allowed !important;
+    opacity: 0.5;
+    border: 2px solid #ccc !important;
+
+    &:before {
+        opacity: 0 !important;
+    }
+}
+
+.disabledIcon {
+    filter: grayscale(100%);
+}
+
+.sideBarLockIcon {
+    font-size: 20px !important;
+    position: absolute;
+    top: -10px;
+    right: -16px;
+    color: var(--gray) !important;
+    z-index: 1;
+}
+
+@media (max-width: 1024px) {
+    .robiglow {
+        width: 35px !important;
+        max-height: 35px !important;
+        background-size: 400%;
+        border-radius: 5px;
+        z-index: 0;
+
+        img {
+            width: 100% !important;
+            height: 100% !important;
+        }
+    }
+}
+
+@media (max-width: 767px) {
+    .robiglow {
+        width: 30px !important;
+        max-height: 30px !important;
+        background-size: 400%;
+        border-radius: 5px;
+        z-index: 0;
+
+        img {
+            width: 100% !important;
+            height: 100% !important;
+        }
+    }
+}
+
+@media (max-width: 400px),
+(max-height: 700px) {
+    .robiglow {
+        width: 35px !important;
+        max-height: 35px !important;
+        background-size: 400%;
+        border-radius: 5px;
+        z-index: 0;
+
+        img {
+            width: 100% !important;
+            height: 100% !important;
+        }
+    }
+}
+

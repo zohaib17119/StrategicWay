@@ -1,0 +1,98 @@
+.tabNavigation {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+  flex-wrap: wrap;
+
+  .tabs {
+    display: flex;
+    gap: 0;
+    background: #f0f0f0;
+    border-radius: 30px;
+   
+
+    .tab {
+      padding: 6px 24px;
+      width: 130px;
+      margin: 0;
+      background: transparent;
+      border: none;
+      font-size: 14px;
+      font-weight: 500;
+      color: #666;
+      cursor: pointer;
+      border-radius: 30px;
+      transition: all 0.2s ease;
+      position: relative;
+
+      &:hover {
+        color: #333;
+      }
+
+      &.active {
+        background: #17a2b8;
+        color: #fff;
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+      }
+    }
+  }
+
+  .dateFilters {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+
+    .dateInput {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+
+      label {
+        font-size: 14px;
+        color: #666;
+        margin: 0;
+      }
+
+      input[type="date"] {
+        padding: 6px 10px;
+        border: none;
+        border-radius: 6px;
+        font-size: 14px;
+        cursor: pointer;
+        min-width: 140px;
+        color: #1a1a1a;
+        background: #fff;
+        position: relative;
+        &.dateField:invalid {
+          color: transparent;
+        }
+        &.dateField:invalid::before {
+          content: attr(placeholder);
+          color: #6c757d;
+          position: absolute;
+          left: 10px;
+        }
+        &.dateField:focus:invalid::before {
+          content: "";
+        }
+        &:focus {
+          outline: none;
+          border-color: #17a2b8;
+        }
+      }
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  .tabNavigation {
+    flex-direction: column;
+    align-items: flex-start;
+
+    .dateFilters {
+      width: 100%;
+      flex-wrap: wrap;
+    }
+  }
+}

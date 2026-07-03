@@ -1,0 +1,111 @@
+.alignTheDateWidgetsIcon {
+    display: flex;
+    flex-direction: row;
+    align-items: end;
+    justify-content: flex-end;
+
+    .marginBottomOfDateIcon {
+        margin-bottom: 0.2rem;
+    }
+}
+
+.alignTheDateWidgetsDate {
+    display: flex;
+    flex-direction: row;
+    align-items: end;
+    justify-content: flex-end;
+
+    .dateInpMain {
+        display: flex;
+        max-width: 260px;
+        overflow: hidden;
+        text-align: center;
+        position: relative;
+        justify-content: space-between;
+
+        .dateFormateStart,
+        .dateFormateEnd {
+            border: none;
+            background-color: transparent;
+            appearance: none;
+            font-size: var(--f12);
+            color: var(--primary);
+            font-family: "Grpahik Regular", sans-serif;
+        }
+
+        .dateFormateEnd {
+            margin-right: 23px;
+        }
+
+        .dateFormateStart {
+            margin-right: 28px;
+        }
+    }
+}
+
+@media (max-width: 1669px) {
+    .alignTheDateWidgetsIcon {
+        .marginBottomOfDateIcon {
+            margin-bottom: 0.5rem;
+        }
+    }
+}
+
+@media (max-width: 1023px) {
+    .alignTheDateWidgetsDate {
+        justify-content: flex-start;
+        margin-bottom: 10px;
+
+        .dateInpMain {
+            .dateFormateEnd {
+                margin-right: 23px;
+            }
+
+            .dateFormateStart {
+                margin-left: 16px;
+            }
+        }
+    }
+}
+
+@media (max-width: 991px) {
+    .alignTheDateWidgetsDate {
+        justify-content: flex-end;
+        margin-bottom: 0px;
+
+        .dateInpMain {
+            .dateFormateEnd {
+                margin-right: 23px;
+            }
+
+            .dateFormateStart {
+                margin-right: 14px;
+            }
+        }
+    }
+}
+
+@media (max-width: 604px) {
+    .alignTheDateWidgetsIcon {
+        margin-top: 10px;
+    }
+
+    .alignTheDateWidgetsDate {
+        justify-content: flex-start;
+        margin-bottom: 10px;
+
+        .dateInpMain {
+            .dateFormateEnd {
+                margin-right: 23px;
+            }
+
+            .dateFormateStart {
+                margin-left: 16px;
+            }
+        }
+    }
+
+    .scorecardFilterSelecter {
+        flex-wrap: wrap;
+    }
+}

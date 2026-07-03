@@ -1,0 +1,209 @@
+// LikesTooltip.module.scss
+
+// Variables
+$tooltip-bg: #ffffff;
+$tooltip-text: #212529;
+$tooltip-border: #e0e0e0;
+$tooltip-shadow: rgba(0, 0, 0, 0.15);
+$tooltip-hover-bg: #f8f9fa;
+$header-border: #f0f0f0;
+$avatar-bg: var(--primary);
+$avatar-text: #495057;
+$scrollbar-bg: #f5f5f5;
+$scrollbar-thumb: #d0d0d0;
+$scrollbar-thumb-hover: #b0b0b0;
+
+// Item height calculation (for showing exactly 2 items)
+$item-padding: 6px;
+$item-height: 40px; // 28px avatar + 6px top padding + 6px bottom padding
+$visible-items: 2;
+$list-max-height: calc(#{$item-height} * #{$visible-items});
+
+// Tooltip Wrapper
+.commentTabTooltipWrapper {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+}
+
+// Tooltip Container
+.commentTabTooltipContainer {
+  position: absolute;
+  bottom: calc(100% + 10px);
+  left: 60px;
+  transform: translateX(-50%);
+  background-color: $tooltip-bg;
+  border: 1px solid $tooltip-border;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px $tooltip-shadow;
+  z-index: 1000;
+  min-width: 150px;
+  max-width: 150px;
+  animation: commentTabTooltipFadeIn 0.2s ease-in-out;
+}
+
+// Tooltip Fade In Animation
+@keyframes commentTabTooltipFadeIn {
+  from {
+    opacity: 0;
+    transform: translateX(-50%) translateY(5px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+  }
+}
+
+// Tooltip Content
+.commentTabTooltipContent {
+  padding: 5px;
+}
+
+// Tooltip Header
+.commentTabTooltipHeader {
+  font-size: 13px;
+  font-weight: 600;
+  color: $tooltip-text;
+  padding-bottom: 8px;
+  border-bottom: 1px solid $header-border;
+  margin-bottom: 8px;
+  text-align: left;
+}
+
+// Tooltip List - Shows 2 items, rest scrollable
+.commentTabTooltipList {
+  max-height: $list-max-height;
+  overflow-y: auto;
+  overflow-x: hidden;
+  
+  // Custom Scrollbar
+  &::-webkit-scrollbar {
+    width: 6px;
+  }
+
+  &::-webkit-scrollbar-track {
+    background: $scrollbar-bg;
+    border-radius: 3px;
+  }
+
+  &::-webkit-scrollbar-thumb {
+    background: $scrollbar-thumb;
+    border-radius: 3px;
+    
+    &:hover {
+      background: $scrollbar-thumb-hover;
+    }
+  }
+
+  // Firefox scrollbar
+  scrollbar-width: thin;
+  scrollbar-color: $scrollbar-thumb $scrollbar-bg;
+}
+
+// Tooltip Item
+.commentTabTooltipItem {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: $item-padding 4px;
+  border-radius: 4px;
+  transition: background-color 0.15s ease;
+  min-height: $item-height;
+
+  &:hover {
+    background-color: $tooltip-hover-bg;
+  }
+}
+
+// Tooltip Avatar
+.commentTabTooltipAvatar {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  overflow: hidden;
+  flex-shrink: 0;
+  background-color: $avatar-bg;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+}
+
+.commentTabTooltipAvatarLetter {
+  font-size: 12px;
+  font-weight: 400;
+  color: $avatar-text;
+  color: var(--white);
+}
+
+// Tooltip Name
+.commentTabTooltipName {
+  font-size: 13px;
+  color: $tooltip-text;
+  font-weight: 500;
+  line-height: 1.4;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  flex: 1;
+}
+
+// Tooltip Arrow
+.commentTabTooltipArrow {
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 0;
+  height: 0;
+  border-left: 8px solid transparent;
+  border-right: 8px solid transparent;
+  border-top: 8px solid $tooltip-bg;
+  filter: drop-shadow(0 2px 1px rgba(0, 0, 0, 0.08));
+
+  &::before {
+    content: "";
+    position: absolute;
+    top: -9px;
+    left: -8px;
+    width: 0;
+    height: 0;
+    border-left: 8px solid transparent;
+    border-right: 8px solid transparent;
+    border-top: 8px solid $tooltip-border;
+  }
+}
+
+// Responsive adjustments
+@media (max-width: 768px) {
+  .commentTabTooltipContainer {
+    max-width: 240px;
+    min-width: 180px;
+  }
+
+  .commentTabTooltipHeader {
+    font-size: 12px;
+  }
+
+  .commentTabTooltipName {
+    font-size: 12px;
+  }
+
+  .commentTabTooltipAvatar {
+    width: 24px;
+    height: 24px;
+  }
+  
+  .commentTabTooltipItem {
+    min-height: 36px;
+  }
+  
+  .commentTabTooltipList {
+    max-height: calc(36px * #{$visible-items});
+  }
+}

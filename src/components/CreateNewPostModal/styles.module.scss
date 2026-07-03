@@ -1,0 +1,65 @@
+.width_550{
+    max-width: 550px;
+}
+.modalBody{
+    border-radius: 25px;
+    padding: 1.3rem;
+    .modal-body{
+        padding-top: 0;
+    }
+}
+.postInput{
+    textarea{
+        background-color: var(--dull-white);
+        border: none!important;
+        margin-bottom: 1rem;
+    }
+}
+.fileUpload{
+    min-height: 220px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    border: 2px solid var(--black);
+    flex-direction: column;
+    margin-top: 20px;
+    input{
+        height: 0;
+        padding: 0;
+        width: 0;
+    };
+}
+
+.uploadPostBtn{
+    text-align: right;
+    margin-top: 10px;
+}
+body .postBtn{
+    margin-left: auto;
+    display: block;
+    margin-top: 2rem;
+}
+
+.selected_files_main{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;    
+    .uploadedImg_div{
+    max-width: 80px;
+    margin:10px 0;
+    display: flex;
+    .uploadedImg_view{
+        height: 100%;
+        width: 100%;
+        object-fit: contain;
+    }
+    svg{
+        color: var(--secondary);
+        cursor: pointer;
+    }
+}
+
+}

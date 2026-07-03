@@ -1,0 +1,182 @@
+.createCallBtn {
+    button {
+        padding: 6px 40px !important;
+
+        &.cancelCall {
+            background-color: #dc3545 !important;
+            border-color: #dc3545 !important;
+
+            &:hover {
+                background-color: #c82333 !important;
+            }
+        }
+    }
+}
+.addKnowledgeBaseBtn {
+    display: flex;
+    height: 40px;
+    width: 40px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    padding: 5px;
+    background-color: var(--primary);
+    cursor: pointer;
+}
+
+.OverviewFieldRow {
+    padding: 20px 0;
+
+    .crmCallDatePicker {
+        border: none !important;
+        padding-left: 2px !important;
+        font-size: var(--f20);
+        cursor: pointer;
+        width: 300px;
+    }
+}
+
+.radioGroup {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 20px;
+
+    .radioLabel {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        font-size: var(--f20);
+        font-family: 'Grpahik Regular', sans-serif;
+        cursor: pointer;
+    }
+
+    .radioLabel input {
+        margin: 0;
+    }
+}
+
+
+.FieldHeading {
+    font-size: var(--f20);
+    font-family: "Grpahik Regular", sans-serif !important;
+    color: var(--gray);
+}
+
+.FieldInput {
+    width: 100%;
+    border: none;
+    outline: none;
+    font-family: "Grpahik Regular", sans-serif !important;
+    color: black !important;
+    background-color: white;
+}
+.NamePhNoInputField{
+    width: 100%;
+    border: none;
+    outline: none;
+    font-family: "Grpahik Regular", sans-serif !important;
+    color: black !important;
+    background-color: white;
+    border-bottom: 2px solid var(--silver) !important;
+}
+
+.DropdownInput {
+    display: flex;
+    align-items: center;
+    padding: 5px 20px;
+    border: 1px solid var(--gray);
+    border-radius: 20px;
+
+    input {
+        font-size: var(--f16) !important;
+        font-family: "Grpahik Regular", sans-serif !important;
+        color: var(--gray) !important;
+    }
+
+    input::placeholder {
+        font-size: var(--f16) !important;
+        font-family: "Grpahik Regular", sans-serif !important;
+        color: var(--gray) !important;
+    }
+}
+
+.DropdownMainWrapper {
+    position: absolute;
+    z-index: 9;
+    width: 100%;
+    height: 20vh;
+    overflow-y: scroll;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px 0px rgba(0, 0, 0, 0.10);
+}
+
+.DropdownMain {
+    margin-top: 10px;
+    padding: 5px 20px;
+    cursor: pointer;
+
+}
+
+.DropdownMain:hover {
+    margin-top: 10px;
+    background-color: #bfe5ee;
+
+}
+
+.StepName {
+    font-size: var(--f16);
+    font-family: "Grpahik Regular", sans-serif !important;
+    width: 100%;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    overflow: hidden;
+}
+
+.StepDescription {
+    font-size: var(--f14);
+    font-family: "Grpahik Regular", sans-serif !important;
+    color: #8EB7C1;
+}
+
+.InputCheckBox {
+    width: 25px;
+    height: 25px;
+}
+
+.addListDropdownMain{
+    button{
+        border: none !important;
+        margin: 0;
+        border-radius: 50%;
+        background-color: var(--primary) !important;
+        outline: none !important;
+        width: 40px;
+        height: 40px;
+        display: flex;
+        align-items: center;
+        justify-self: center;
+        font-size: var(--f20);
+        &::after{
+            display: none;
+        }
+    }
+}
+
+@media (max-width: 768px) {
+    .createCallMainSection{
+        .radioGroup {
+            flex-direction: column;
+            gap: 10px;
+        }
+    }
+}
+@media (max-width: 1500px) {
+    .createCallMainSection{
+        input, select {
+            min-height: 20px !important;
+            padding: 0px 6px !important;
+        }
+    }  
+}

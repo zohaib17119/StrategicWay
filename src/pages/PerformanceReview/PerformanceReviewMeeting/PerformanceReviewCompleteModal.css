@@ -1,0 +1,61 @@
+.prCompleteModalContent {
+  border-radius: 12px;
+  border: 0;
+}
+
+.prCompleteModal {
+  padding: 6px 6px 2px;
+}
+
+.prCompleteTitle {
+  font-family: "Grpahik Semibold";
+  font-size: 22px;
+  color: #111;
+  margin-bottom: 8px;
+}
+
+.prCompleteText {
+  font-family: "Grpahik Regular";
+  font-size: 12px;
+  color: #444;
+  line-height: 1.35;
+  margin-bottom: 14px;
+}
+
+.prCompleteActions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.prCompleteBtn {
+  border: 0;
+  border-radius: 999px;
+  padding: 8px 14px;
+  font-family: "Grpahik Medium";
+  font-size: 12px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.prCompleteBtn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.prCompleteBtnPdf {
+  background: #f5ab30;
+  color: #111;
+}
+
+.prCompleteBtnWord {
+  background: #e9eef5;
+  color: #111;
+}
+
+.prCompleteBtnDone {
+  background: #1aa6b2;
+  color: #fff;
+  margin-left: auto;
+}

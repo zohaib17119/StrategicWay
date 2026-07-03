@@ -1,0 +1,463 @@
+
+// ===== USER CARD SPECIFIC STYLES =====
+
+.slideVideoFull {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  width: 100%;
+  height: 100%;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: none;
+
+  video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+}
+
+.slideImage {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  overflow: hidden;
+  margin-bottom: 10px;
+  border: 3px solid #fff;
+  box-shadow: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+    display: block;
+  }
+}
+
+.initialsAvatar {
+  width: 100%;
+  height: 100%;
+  background: var(--primary, #007bff);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  font-weight: 600;
+  border-radius: 50%;
+}
+
+.slideName {
+  color: #333;
+  font-size: 14px;
+  font-weight: 500;
+  text-align: center;
+  line-height: 1.2;
+}
+
+.slideNameOverlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: rgba(0, 0, 0, 0.5);
+  color: white;
+  padding: 4px 8px;
+  font-size: 10px;
+  font-weight: 500;
+  text-align: center;
+  border-radius: 0 0 12px 12px;
+}
+
+// ===== RESPONSIVE STYLES =====
+
+// Large Desktop (1200px+)
+@media (min-width: 1200px) {
+  .slideImage {
+    width: 70px;
+    height: 70px;
+  }
+  
+  .initialsAvatar {
+    font-size: 24px;
+  }
+  
+  .slideName {
+    font-size: 15px;
+  }
+  
+  .slideNameOverlay {
+    font-size: 11px;
+    padding: 6px 10px;
+  }
+}
+
+// Desktop (992px - 1199px)
+@media (min-width: 992px) and (max-width: 1199px) {
+  .slideImage {
+    width: 65px;
+    height: 65px;
+  }
+  
+  .initialsAvatar {
+    font-size: 22px;
+  }
+  
+  .slideName {
+    font-size: 14px;
+  }
+}
+
+// Tablet (768px - 991px)
+@media (min-width: 768px) and (max-width: 991px) {
+  .slideImage {
+    width: 55px;
+    height: 55px;
+  }
+  
+  .initialsAvatar {
+    font-size: 18px;
+  }
+  
+  .slideName {
+    font-size: 13px;
+  }
+  
+  .slideNameOverlay {
+    font-size: 9px;
+    padding: 4px 6px;
+  }
+}
+
+// Mobile Large (576px - 767px)
+@media (min-width: 576px) and (max-width: 767px) {
+  .slideImage {
+    width: 50px;
+    height: 50px;
+  }
+  
+  .initialsAvatar {
+    font-size: 16px;
+  }
+  
+  .slideName {
+    font-size: 12px;
+  }
+  
+  .slideNameOverlay {
+    font-size: 8px;
+    padding: 3px 5px;
+  }
+}
+
+// Mobile Small (320px - 575px)
+@media (max-width: 575px) {
+  .slideImage {
+    width: 45px;
+    height: 45px;
+  }
+  
+  .initialsAvatar {
+    font-size: 14px;
+  }
+  
+  .slideName {
+    font-size: 11px;
+  }
+  
+  .slideNameOverlay {
+    font-size: 7px;
+    padding: 2px 4px;
+  }
+}
+
+// Extra Small Mobile (max-width: 320px)
+@media (max-width: 320px) {
+  .slideImage {
+    width: 40px;
+    height: 40px;
+  }
+  
+  .initialsAvatar {
+    font-size: 12px;
+  }
+  
+  .slideName {
+    font-size: 10px;
+  }
+  
+  .slideNameOverlay {
+    font-size: 6px;
+    padding: 2px 3px;
+  }
+}
+
+// ===== LEGACY STYLES (KEEP FOR COMPATIBILITY) =====
+
+.userAvatarMain {
+    width: 60px;
+    height: 60px;
+    justify-content: center;
+    overflow: hidden;
+    border-radius: 50%;
+
+    img {
+        width: 100% !important;
+        height: 100% !important;
+        object-fit: cover !important;
+        border-radius: 50% !important;
+        border: 3px solid var(--primary);
+    }
+}
+
+.UsersNameStyling {
+    position: absolute;
+    top: 72%;
+    color: var(--white);
+    margin-left: 0px;
+    border-radius: 20px;
+    padding: 4px 4px 4px 13px;
+    z-index: 9 !important;
+    background-color: #0000004D;
+    font-size: var(--f15);
+    width: 60%;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.myAvatar {
+    background-color: rgb(60, 64, 67);
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 7px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    .alignTheComponent {
+        display: flex;
+        justify-content: center;
+        margin-bottom: 15px;
+    }
+}
+
+.mainVideo{
+    height: 70vh;
+}
+// ===== SPEAKING INDICATOR WRAPPERS =====
+
+.avatarContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  padding: 8px 4px;
+}
+
+.avatarSection {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 68px; /* 60px avatar + 4px padding on each side */
+}
+
+.videoWrapper {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  border-radius: 12px;
+  
+  &.speaking{
+      box-shadow: 0 0 0 4px rgba(35, 56, 73, 0.6);
+      padding: 0px;
+      &::after{
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: inherit;
+      pointer-events: none;
+      box-shadow: 0 0 0 0 rgba(35, 56, 73, 0.6); /* #233849 with opacity */
+      animation: speakingPulse 1.25s ease-out infinite;
+    }
+  }
+}
+
+.avatarWrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  
+   &.speaking{
+     box-shadow: 0 0 0 3px rgba(35, 56, 73, 0.6);
+     padding: 0px;
+      &::after{
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: inherit;
+      pointer-events: none;
+      box-shadow: 0 0 0 0 rgba(35, 56, 73, 0.6); /* #233849 with opacity */
+      animation: speakingPulse 1.25s ease-out infinite;
+    }
+  }
+  
+  .slideImage {
+    margin-bottom: 0;
+  }
+}
+
+@keyframes speakingPulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(35, 56, 73, 0.6);
+  }
+  70% {
+    box-shadow: 0 0 0 15px rgba(35, 56, 73, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(35, 56, 73, 0);
+  }
+}
+
+// ===== RESPONSIVE ADJUSTMENTS =====
+
+// Large Desktop (1200px+)
+@media (min-width: 1200px) {
+  
+  .avatarSection {
+    min-height: 80px; /* 70px avatar + 5px padding on each side */
+  }
+  
+}
+
+// Desktop (992px - 1199px)
+@media (min-width: 992px) and (max-width: 1199px) {
+  
+  .avatarSection {
+    min-height: 75px; /* 65px avatar + 5px padding on each side */
+  }
+
+}
+
+// Tablet (768px - 991px)
+@media (min-width: 768px) and (max-width: 991px) {
+  
+  .avatarSection {
+    min-height: 63px; /* 55px avatar + 4px padding on each side */
+  }
+  
+  
+
+}
+
+// Mobile Large (576px - 767px)
+@media (min-width: 576px) and (max-width: 767px) {
+  
+  .avatarSection {
+    min-height: 58px; /* 50px avatar + 4px padding on each side */
+  }
+  
+}
+
+// Mobile Small (320px - 575px)
+@media (max-width: 575px) {
+  
+  .avatarSection {
+    min-height: 51px; /* 45px avatar + 3px padding on each side */
+  }
+  
+  
+}
+
+// Extra Small Mobile (max-width: 320px)
+@media (max-width: 320px) {
+  
+  .avatarSection {
+    min-height: 46px; /* 40px avatar + 3px padding on each side */
+  }
+  
+  
+  @keyframes speakingPulse {
+    0%, 100% {
+      box-shadow: 0 0 0 0 rgba(66, 133, 244, 0.7);
+    }
+    50% {
+      box-shadow: 0 0 0 2px rgba(66, 133, 244, 0.4);
+    }
+  }
+}
+// ===== MUTED ICON STYLES =====
+
+.mutedIcon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: 6px;
+  color: #fff;
+  font-size: 10px;
+  vertical-align: middle;
+  background-color: var(--secondary);
+  padding: 3px;
+  font-size: 12px;
+  border-radius: 50%;
+  border: 1px solid #fff;
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+.mutedIconAvatar {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  background-color: var(--secondary);
+  color: #fff;
+  width: 25px;
+  height: 25px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: var(--f16);
+  border: 2px solid #fff;
+  z-index: 10;
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+// ===== RESPONSIVE ADJUSTMENTS FOR MUTED ICONS =====
+
+@media (max-width: 1000px) {
+  .mutedIconAvatar{
+    width: 20px;
+    height: 20px;
+  }
+ 
+}
+@media (max-width: 767px) {
+  .mutedIconAvatar{
+    width: 18px;
+    height: 18px;
+    font-size: 12px;
+  }
+ 
+}

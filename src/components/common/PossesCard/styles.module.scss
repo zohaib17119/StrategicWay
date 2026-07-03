@@ -1,0 +1,146 @@
+.PossessCardMainWrapper {
+  @media (max-width:800px) {
+    height: 400px;
+  }
+    @media (max-width:600px) {
+    height: 250px;
+  }
+}
+
+.ModuleImageMain {
+  height: 100%;
+  position: relative;
+
+  img {
+    width: 100%;
+    height: 100%;
+    border-radius: 10px !important;
+    transition: background-color 0.3s ease;
+  }
+}
+
+.PossessCardMainWrapper:hover {
+  .ModuleImageMain {
+    img {
+      opacity: 0.1;
+    }
+  }
+
+  .ModuleName {
+    display: none;
+  }
+
+  .ModuleDescription {
+    display: block;
+    overflow-y: auto;
+  }
+
+  .CheckBox {
+    display: block;
+  }
+}
+
+.ModuleName {
+  position: absolute;
+  color: var(--white);
+  font-size: var(--f24);
+  font-family: "Grpahik Regular", sans-serif !important;
+  margin: 20px 20px;
+  padding: 0px 10px;
+  border-left: 2px solid var(--primary);
+  line-height: 30px;
+}
+
+.ModuleDescription {
+  display: none;
+  position: absolute;
+  top: 0;
+  left: 0 !important;
+  right: 0;
+  bottom: 0 !important;
+  font-family: "Grpahik Regular", sans-serif !important;
+  border-radius: 10px !important;
+  color: var(--black);
+  z-index: 3;
+  padding: 10px 15px;
+  font-size: var(--f14);
+}
+
+.ModuleImageMain:hover .ModuleDescription {
+  display: block;
+}
+
+.CheckBox {
+  display: none;
+  position: absolute;
+  bottom: 10px;
+  /* thoda neeche */
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 3;
+}
+
+.CheckBox input {
+  width: 0;
+  height: 0;
+}
+
+.CheckBox label {
+  width: 50px;
+  /* size chhota kiya */
+  height: 50px;
+  /* size chhota kiya */
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 4px solid var(--black);
+  /* border thoda patla kiya */
+  border-radius: 50%;
+  cursor: pointer;
+  position: relative;
+}
+
+.CheckBox label:before {
+  content: "";
+  width: 10px;
+  /* thoda chhota */
+  height: 25px;
+  /* thoda chhota */
+  position: absolute;
+  transform: rotate(45deg);
+  border-bottom: 4px solid var(--black);
+  /* border thoda patla kiya */
+  border-right: 4px solid var(--black);
+  /* border thoda patla kiya */
+  top: 6px;
+  /* position adjust kiya */
+  display: none;
+  z-index: 5;
+  transition: all 0.4s ease-in-out;
+}
+
+.CheckBoxInput:checked+label::before {
+  display: block;
+}
+
+
+.PossessCardMainWrapperChecked {
+  .ModuleImageMain {
+    img {
+      opacity: 0.1;
+    }
+  }
+
+  .ModuleName {
+    display: none;
+  }
+
+  .ModuleDescription {
+    display: block;
+  }
+
+  .CheckBox {
+    display: block;
+  }
+}

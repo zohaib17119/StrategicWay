@@ -1,0 +1,33 @@
+.modal {
+  overflow-x: hidden !important;
+}
+
+.menHR {
+  width: 100%;
+  color: gray;
+}
+
+.description {
+  font-size: var(--f15);
+}
+
+.bioInp{
+  width: 100%;
+  resize: none;
+  height: 100px;
+  padding: 10px;
+  background-color: transparent;
+  color: #000;
+  outline: none;
+  border-radius: 10px;
+}
+
+.bioInp:disabled{
+  border: none;
+  padding: 0;
+}
+
+.modalBodyMain{
+  max-height: 500px;
+  overflow: auto;
+}
